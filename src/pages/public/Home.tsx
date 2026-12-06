@@ -4,6 +4,7 @@ import { responsiveSource } from '@/components/EditorialPhoto'
 import { ArrowUpRight, Check, MapPin, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, IntroText, ParallaxImage, SectionTitle, TextLink } from '@/components/Primitives'
+import TrainerProfiles from '@/components/TrainerProfiles'
 import QuoteEstimator from '@/components/QuoteEstimator'
 import WhyTheRate from '@/components/WhyTheRate'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
@@ -80,6 +81,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <TrainerProfiles />
 
       <section className="section section-light">
         <div className="shell split-feature">
