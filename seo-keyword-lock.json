@@ -562,6 +562,11 @@
       "primaryKeyword": "berapa harga personal trainer ke rumah di jakarta",
       "role": "supporting-guide",
       "commercialOwner": "/pricing"
+    },
+    "/resources/how-villa-managers-add-wellness-revenue": {
+      "primaryKeyword": "how villa managers add wellness revenue",
+      "role": "supporting-guide",
+      "commercialOwner": "/villa-hotel-partners"
     }
   }
 }

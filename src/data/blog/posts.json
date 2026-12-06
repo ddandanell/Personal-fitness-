@@ -863,5 +863,41 @@
         "a": "Uang muka 50% mengonfirmasi sesi tunggal, sedangkan paket dibayar lunas di muka. Instruksi pembayaran ada di penawaran tertulis, dan kami tidak pernah meminta data kartu atau rekening lewat WhatsApp. Perubahan jadwal gratis hingga 24 jam sebelum sesi jika ketersediaan memungkinkan; di bawah 24 jam, sesi tetap dikenakan biaya."
       }
     ]
+  },
+  {
+    "slug": "how-villa-managers-add-wellness-revenue",
+    "briefId": "B038",
+    "title": "How Villa Managers Add Wellness Revenue in Bali",
+    "description": "How villa managers add wellness revenue in Bali: guests book private sessions at the villa and you earn 10% of what they paid. Ask on WhatsApp.",
+    "date": "2026-12-06",
+    "primaryQuery": "how villa managers add wellness revenue",
+    "service": "Booking",
+    "city": "Bali",
+    "landingPage": "/villa-hotel-partners",
+    "image": "/images/editorial/how-villa-managers-add-wellness-revenue.webp",
+    "imageAlt": "How villa managers add wellness revenue: a yoga teacher guides two guests on a Bali villa terrace beside the pool",
+    "bodyFile": "how-villa-managers-add-wellness-revenue.md",
+    "faqs": [
+      {
+        "q": "How much commission do villa managers earn?",
+        "a": "You earn 10% of what the guest paid on every session booked with your partner code or sent by your team. It is paid monthly by bank transfer with a statement. Guests pay the published website price, so the commission does not raise the guest's bill. Refunded sessions earn no commission."
+      },
+      {
+        "q": "Do we need staff or equipment to offer wellness sessions?",
+        "a": "No. The professional travels to the villa and the coordinator handles the quote, the booking and the payment. Most sessions need only a covered terrace, a pavilion, a lawn or a large living room. If a villa has a terrace, studio or large living room, we can review it after a space check."
+      },
+      {
+        "q": "Who takes the payment from the guest?",
+        "a": "The guest pays PersonalFitness.id directly, using the payment instructions on the written quote. A 50% deposit confirms each single booking, and packs are paid in full upfront. Your team never handles card or bank details, and we never ask for them in WhatsApp."
+      },
+      {
+        "q": "Which areas of Bali does the partner programme cover?",
+        "a": "Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Villas in other areas of Bali are on request, so send the location and we will confirm availability in writing before you offer sessions to guests."
+      },
+      {
+        "q": "Can we try it before signing up all our villas?",
+        "a": "Yes. The partner terms begin with a 30-day pilot at one or two villas. Either side can stop with 14 days' notice by email or WhatsApp, and any commission already earned is still paid. Only our short partner terms apply; there is no long contract."
+      }
+    ]
   }
 ]

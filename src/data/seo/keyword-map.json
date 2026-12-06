@@ -1492,6 +1492,20 @@
     "harga yoga privat di rumah jakarta"
    ],
    "target": "/pricing"
+  },
+  "/resources/how-villa-managers-add-wellness-revenue": {
+   "type": "support",
+   "money": false,
+   "status": "live",
+   "priority": "P3",
+   "primary": "how villa managers add wellness revenue",
+   "secondary": [
+    "villa ancillary revenue bali",
+    "villa upsell ideas bali",
+    "wellness commission for villa managers",
+    "in-villa yoga for guests revenue"
+   ],
+   "target": "/villa-hotel-partners"
   }
  }
 }
