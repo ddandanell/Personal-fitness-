@@ -1,4 +1,4 @@
-**Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa starts from Rp 1.050.000, the price already covers two people, and travel is included in all five areas we serve: Canggu, Seminyak, Sanur, Ubud and Uluwatu. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you.
+**Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa already includes two people, and travel is included in all five areas we serve: Canggu, Seminyak, Sanur, Ubud and Uluwatu.
 
 **[Ask for a yoga teacher at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20yoga%20teacher%20come%20to%20my%20villa%20in%20Bali%3F%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)**
 
@@ -19,23 +19,18 @@ The process is designed so you know exactly what you are getting before you pay 
 1. **Send one WhatsApp message.** Tell us your area, your dates, how many people will practise and a two-hour window that suits you, for example "Ubud, 22–25 November, two people, 07:00–09:00".
 2. **We check who is free.** A coordinator matches a teacher to your area, your dates and the style you want.
 3. **You get a written quote.** It names your teacher, the session format, the total and the cancellation rule. Nothing is booked until you accept it.
-4. **A 50% deposit confirms the booking.** Prepaid packs are paid in full upfront. Payment instructions are on the written quote, and we never ask for card or bank details in WhatsApp.
+Payment instructions are on the written quote, and we never ask for card or bank details in WhatsApp.
 5. **Your teacher arrives.** You practise. That is it.
 
 We reply between 08:00 and 20:00 Bali time, so a message sent in the evening is usually answered the next morning. You can also email hello@personalfitness.id if that is easier.
 
-## What private villa yoga costs
+## How private villa yoga is priced
 
-Here are the published 60-minute starting prices for private yoga in Bali. Two people are already included at the same rate, so couples and friends sharing a villa pay the same price as one person.
+There is no public rate card. A 60-minute session of [private yoga in Bali](/bali/private-yoga) already includes two people, so couples and friends sharing a villa are quoted for the same session as one person.
 
-- Single session: Rp 1.050.000
-- 3-session pack: Rp 1.000.000 per session
-- 5-session pack: Rp 950.000 per session
-- 10-session pack: Rp 850.000 per session
+Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu; for other parts of Bali, send the address and we check availability. There is no free intro class: the first visit is quoted in writing, so the quote and the hour always match. You can compare every service on our page of [personal trainer prices in Bali and Jakarta](/pricing), which explains how packages and quotes work for yoga, Pilates, meditation and training, and the written quote is always the final amount you pay.
 
-A 90-minute session adds 45% to the base rate. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu; for other parts of Bali, send the address and we check availability. There is no free intro class: the first visit is charged at the published rate, so the quote and the hour always match. You can compare every service on our page of [personal trainer prices in Bali and Jakarta](/pricing), which lists yoga, Pilates, meditation and training side by side, and the written quote is always the final number you pay.
-
-If you are staying a week or longer, a pack is the easiest way to lower the price per session and lock a regular morning slot into your holiday.
+If you are staying a week or longer, a pack is the easiest way to lock a regular morning slot into your holiday.
 
 ## Where a yoga teacher can come to your villa in Bali
 
@@ -63,7 +58,7 @@ Then the practice is shaped around you. Depending on what you ask for, it might 
 
 Couples can share the class when the teacher can adapt the practice to both of you, even if one person is new and the other is experienced. Mention whether you are happy with hands-on assistance or prefer verbal guidance only, and your teacher will follow that. Sessions can be taught in English or Bahasa Indonesia on request.
 
-Many guests like to end with a few quiet minutes of breathing. If you would like a whole hour of stillness, you can also book [guided meditation in Bali](/bali/guided-meditation) as a separate session; it also covers two people at its own rate.
+Many guests like to end with a few quiet minutes of breathing. If you would like a whole hour of stillness, you can also book [guided meditation in Bali](/bali/guided-meditation) as a separate session; it also covers two people as its own format.
 
 **Ready for a slower morning?** Tell us your villa area and the time you would like to start, and we will check which teacher is free. **[Send your dates on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20I%27d%20like%20private%20yoga%20at%20my%20villa%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0ATime%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)**
 
@@ -77,7 +72,7 @@ Many guests like to end with a few quiet minutes of breathing. If you would like
 
 **Friends sharing a villa.** A group morning practice is a relaxed way to start a girls' trip, a birthday week or a reunion. Again, groups of three or more get their own written quote.
 
-**Remote workers and long-stay guests.** A regular slot two or three mornings a week builds a steady routine without a studio membership. A pack keeps the price per session down.
+**Remote workers and long-stay guests.** A regular slot two or three mornings a week builds a steady routine without a studio membership. A pack suits a regular routine.
 
 **Anyone recovering from travel.** A restorative or gentle Hatha hour on your first or second day helps you feel looser after a long flight.
 
@@ -105,7 +100,7 @@ Often, yes. Availability depends on your area, dates and the time you want, so t
 
 ### How much does private yoga at a Bali villa cost?
 
-A 60-minute private yoga session in Bali starts from Rp 1.050.000 and includes up to two people. Packs lower the price per session: Rp 1.000.000 for 3 sessions, Rp 950.000 for 5 and Rp 850.000 for 10. A 90-minute session adds 45%. Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu.
+Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu.
 
 ### Do I need my own yoga mat?
 

@@ -1,6 +1,6 @@
 Mobility coaching and private strength training are both private 60-minute fitness sessions delivered at an agreed home, villa or apartment. They are not interchangeable, even though both can include controlled movement and both can be adapted to a beginner. The useful choice depends on what you want the hour to focus on.
 
-Choose [mobility coaching at home](/mobility-coaching) when the main purpose is active range, controlled joint movement and non-clinical stretching. Choose [private strength training at home](/personal-training) when the main purpose is a coached workout built around general strength, fitness and exercise progression. If you are still comparing the whole offer, the [services page](/services) keeps the six published sessions separate.
+Choose [mobility coaching at home](/mobility-coaching) when the main purpose is active range, controlled joint movement and non-clinical stretching. Choose [private strength training at home](/personal-training) when the main purpose is a coached workout built around general strength, fitness and exercise progression. If you are still comparing the whole offer, the [services page](/services) keeps the six sessions separate.
 
 This guide answers one informational question: which of these two fitness formats better matches your request? It does not replace either commercial service page, diagnose a condition or promise a physical result.
 
@@ -34,20 +34,20 @@ Use these practical differences:
 
 - Main focus: mobility coaching centres on controlled movement range and stretching; private strength training centres on a coached workout.
 - Typical setup: mobility often uses a mat, chair and wall; training uses clear floor plus any agreed light equipment.
-- Included people: both published starting rates include one person. Extra people are priced separately when the room and format allow.
+- Included people: both include one person. Extra people are quoted separately when the room and format allow.
 - Clinical boundary: neither service diagnoses, treats or rehabilitates an injury.
-- Duration: both published core formats are 60 minutes. A 90-minute request adds 45 percent of the city base when the longer appointment is accepted.
+- Duration: both published core formats are 60 minutes.
 - Confirmation: both need the address, participants, room, date window and actual professional availability checked before payment.
 
 Do not choose by assuming one service is easier or more advanced. A mobility visit can involve active, focused work. A beginner training appointment can be measured and straightforward. The correct label is the one that describes what you expect the professional to spend the hour doing.
 
-## Prices in Bali and Jakarta
+## Quotes in Bali and Jakarta
 
-The [pricing page](/pricing) publishes the same calculation blocks used for both services. [Mobility coaching](/mobility-coaching) starts at Rp 1.050.000 in Bali and Rp 1.125.000 in Jakarta for 60 minutes and one person in an accepted in-zone address. Private Strength Training starts at Rp 1.300.000 for 60 minutes and one person.
+The [pricing page](/pricing) explains how quotes work for both services. [Mobility coaching](/mobility-coaching) and private strength training are each quoted for 60 minutes and one person at an accepted in-zone address. An extra person and a longer session are quoted where the shared setup is accepted.
 
-An extra person adds Rp 250.000 in Bali or Rp 250.000 in Jakarta where the shared setup is accepted. Ninety minutes add 45 percent of the relevant city base. These are estimator rules, not proof that the requested professional, address or time is available.
+These are general rules, not proof that the requested professional, address or time is available.
 
-In Bali, Canggu, Seminyak, Sanur, Ubud and Uluwatu are the published Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request., and Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. In Jakarta, accepted South and Central Jakarta pockets use the published in-zone starting prices. North, West and East Jakarta remain by request, with instructor availability confirmed before an offer.
+In Bali, Canggu, Seminyak, Sanur, Ubud and Uluwatu are the Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request., and Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. In Jakarta, accepted South and Central Jakarta pockets use the in-zone coverage. North, West and East Jakarta remain by request, with instructor availability confirmed before an offer.
 
 Use the [Bali location hub](/bali) or [Jakarta location hub](/jakarta) to attach the right area rule to the session. Moving from one property to another can change access, travel and professional availability even when the service stays the same.
 
@@ -67,7 +67,7 @@ The first visit is paid. There is no free assessment hour hidden inside either s
 
 ## Can the services be combined in a programme
 
-The published programmes contain 3, 5 or 10 eligible visits with about 5, 10 or 20 percent reductions on session charges. A programme can contain different named fitness visits only when the schedule, professionals and exact scope are confirmed in writing.
+A programme can contain different named fitness visits only when the schedule, professionals and exact scope are confirmed in writing.
 
 For example, a resident might request private strength training twice per week and a separate mobility visit on another day. That is a schedule of named appointments, not one unlimited service. Each visit needs its participants, duration, address and access arrangement. A programme does not automatically guarantee the same professional for every discipline or every preferred time.
 

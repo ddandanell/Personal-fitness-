@@ -1,14 +1,10 @@
 import { PolicySummary } from '@/components/PolicyLines'
 import { TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { publicServices } from '@/data/publicOffer'
 import { useMemo } from 'react'
 import { useSearchParams } from 'react-router'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
-import { formatIdr } from '@/lib/money'
 import { guestMenuMessage, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
-import { partner } from '@/config/partner'
 
-const menuSlugs: Record<string, string> = { 'Private yoga': 'private-yoga', 'Private Strength Training': 'personal-training', 'Bodywork & Recovery': 'bodywork-recovery', 'Zumba & Dance Fitness': 'zumba-dance-fitness', 'Mat Pilates': 'mat-pilates', 'Mobility & stretching': 'mobility-coaching', 'Boxing fitness': 'boxing-fitness', 'Guided meditation': 'guided-meditation' }
 const lines = [
   ['Private yoga', 'up to 2 people'],
   ['Private Strength Training', '1 guest'],
@@ -30,7 +26,6 @@ const partnerCardId: Record<string, string> = {
   "Boxing fitness": "Kebugaran tinju",
   "Guided meditation": "Meditasi terpandu",
   "up to 2": "maks. 2 orang",
-  "Rp 1.300.000 single": "Rp 1.300.000 satu orang",
   "wellness hour": "jam pemulihan",
   "fun cardio": "kardio santai",
   "no reformer": "tanpa reformer",
@@ -55,12 +50,9 @@ export default function PartnerMenu() {
       <p className="large-copy">{lang === 'id' ? 'Instruktur untuk sesi Anda disebutkan pada kutipan tertulis.' : 'Instructors come to your villa.'}</p>
       <ul className="menu-rates">
         {lines.map(([title, note]) => (
-          <li key={String(title)}><strong>{lang === 'id' ? partnerCardId[String(title)] || title : title}</strong><span>{lang === 'id' ? 'mulai' : 'from'} {formatIdr(publicServices.find(service => service.slug === menuSlugs[title])!.prices.Bali!)} · {lang === 'id' ? partnerCardId[String(note)] || note : note}</span></li>
+          <li key={String(title)}><strong>{lang === 'id' ? partnerCardId[String(title)] || title : title}</strong><span>{lang === 'id' ? partnerCardId[String(note)] || note : note}</span></li>
         ))}
       </ul>
-      {partner.GROUP_YOGA_RATE_BALI && partner.GROUP_YOGA_MAX_PEOPLE && (
-        <p>Villa group yoga · up to {partner.GROUP_YOGA_MAX_PEOPLE} · from {formatIdr(partner.GROUP_YOGA_RATE_BALI)}</p>
-      )}
       <p>{lang === 'id'
         ? 'Contoh saja, tergantung ketersediaan: yoga privat Senin, latihan kekuatan privat Rabu, dan mat Pilates Jumat pukul 08:00. Tamu bisa meminta slot paling lambat pukul 18:00 sehari sebelumnya. Sesi baru terkunci setelah kutipan tertulis diterima.'
         : 'Example only, as supply allows: private yoga Monday, private strength training Wednesday and mat Pilates Friday at 08:00. Guests can request a slot by 18:00 the day before. A session is confirmed only after the written quote is accepted.'}</p>

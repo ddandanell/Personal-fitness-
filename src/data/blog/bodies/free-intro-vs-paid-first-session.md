@@ -1,6 +1,6 @@
-PersonalFitness.id does not sell a free introduction hour. The first session is a paid, quoted, confirmed hour at the published rate. If you want to test the service, buy 60 minutes. If you want a discount, buy a 3, 5 or 10 session block. There is no secret complimentary class behind a WhatsApp “hi”. Villa partners: guest first sessions are still paid. A one-off team demo is used only when that policy is published in the partner terms.
+PersonalFitness.id does not sell a free introduction hour. The first session is a paid, quoted, confirmed hour. If you want to test the service, buy 60 minutes. If you want a block, buy a 3, 5 or 10 session block. There is no secret complimentary class behind a WhatsApp “hi”. Villa partners: guest first sessions are still paid. A one-off team demo is used only when that policy is published in the partner terms.
 
-That is the whole policy. The rest of this article is why, how it compares to common Bali and Jakarta teaser models, and how to use a paid first session without feeling played. The [homepage](/) still holds the offer. [Pricing](/pricing) holds the numbers.
+That is the whole policy. The rest of this article is why, how it compares to common Bali and Jakarta teaser models, and how to use a paid first session without feeling played. The [homepage](/) still holds the offer. [Pricing](/pricing) explains how packages and quotes work.
 
 ## What a free intro usually is
 
@@ -20,7 +20,7 @@ None of those are a 60-minute private session with a named professional, travel,
 
 You get the real unit: 60 minutes, the cluster’s travel rule, the extra-person logic, the 24-hour line. You get a professional who is being paid for the diary slot. A backup instructor can be named where available if someone is unwell. You get a quote you can compare to the second quote, because the number did not change after the handshake.
 
-Bali and Jakarta private strength training starts at Rp 1.300.000. Yoga starts at Rp 1.050.000 in Bali with two people included. Mat Pilates starts at Rp 1.200.000 in Bali. Those are published single-session prices before any eligible pack reduction.
+Those are published single-session prices before any eligible pack reduction.
 
 If the hour is wrong, you stop. You are not trapped in a pack you bought because the intro was free.
 
@@ -42,7 +42,7 @@ If you are a villa host booking for guests, do not ask us to comp the first gues
 
 - How long is the intro, in minutes?
 - Is it private or a group already running?
-- What is the price of the next hour, in writing?
+- What does the next hour cost, in writing?
 - Who travels, and is travel in the next hour?
 - What happens if I say no after the intro?
 - Who is insured for that hour?
@@ -51,7 +51,7 @@ If they cannot answer, you already have the answer.
 
 ## How our first paid hour is quoted
 
-Estimator on [pricing](/pricing). Same lines as every other hour. WhatsApp with city, area, window and people. Written quote. Payment instructions on that quote. Confirmation with the name. Use the [contact page](/contact) to reach the coordinator about your first session.
+Quote request on [pricing](/pricing). Same lines as every other hour. WhatsApp with city, area, window and people. Written quote. Payment instructions on that quote. Confirmation with the name. Use the [contact page](/contact) to reach the coordinator about your first session.
 
 If you arrived from a search that promised free private strength training in Bali, you will not find it here. You will find a number that still exists on Friday.
 
@@ -63,24 +63,24 @@ If you need a clinician, do not buy a fitness hour to “see”. If you do not h
 
 The first 10 minutes are access, floor, and a short talk about the goal you already sent. They are not a sales deck. The middle 40 minutes are the work you paid for. The last 10 minutes are a close, a room reset, and a yes/no on a next window. If a “free intro” spends 40 minutes on packages, you did not get a session. You got a pitch.
 
-Our paid hour should feel like the tenth hour, minus the relationship. Same rate logic. Same safety limits. Same WhatsApp rules. If it does not, say so to the coordinator, not only to the coach.
+Our paid hour should feel like the tenth hour, minus the relationship. Same quoting logic. Same safety limits. Same WhatsApp rules. If it does not, say so to the coordinator, not only to the coach.
 
 ## Hosts, villas and “comp the first guest”
 
-Villa hosts sometimes want a complimentary first class to impress a arriving couple. We understand the hospitality instinct. We will still quote the hour. If the host wants to gift it, the host pays the published rate. The guest should still see a confirmation, because the guest is the person in the room. Hidden comps create hidden expectations: longer hours, extra friends, extra photos.
+Villa hosts sometimes want a complimentary first class to impress a arriving couple. We understand the hospitality instinct. We will still quote the hour. If the host wants to gift it, the host pays the written quote. The guest should still see a confirmation, because the guest is the person in the room. Hidden comps create hidden expectations: longer hours, extra friends, extra photos.
 
 If you are the guest, ask whether the session is already paid and what is included. If nobody can show a quote, it is not booked.
 
 ## How to budget the test without a teaser
 
-Pick the cheapest honest test: one person, 60 minutes, in-zone, standard service. Bali training Rp 1.300.000. Bali yoga Rp 1.050.000 for two. Bali mat Rp 1.200.000. Jakarta training Rp 1.300.000. That is the test budget. Not zero. Not a mystery pack.
+Pick the cheapest honest test: one person, 60 minutes, in-zone, standard service. That is the test budget. Not zero. Not a mystery pack.
 
-If Rp 1.050.000 is too much to learn whether you like private work in a villa, you will not like the tenth hour either. The free intro would only have delayed that fact.
+The free intro would only have delayed that fact.
 
 ## What we will still give you without charging
 
-We will still answer whether the cluster is in-zone. We will still tell you the published rate. We will still tell you that physiotherapy is held. We will still send this blog cluster. None of that is a session. None of that should be billed as one.
+We will still answer whether the cluster is in-zone. We will still tell you how we quote it. We will still tell you that physiotherapy is held. We will still send this blog cluster. None of that is a session. None of that should be billed as one.
 
 Open [contact](/contact) for WhatsApp and email. Open the [homepage](/) for the offer. Pay for the hour you want, at the number we already printed.
 
-The [homepage](/) is useful when you are still choosing the service. This article is useful when you are choosing whether to pay. The answer is yes, at the published rate, or not at all. That is the cleaner market. We will stay there.
+The [homepage](/) is useful when you are still choosing the service. This article is useful when you are choosing whether to pay. The answer is yes, as quoted in writing, or not at all. That is the cleaner market. We will stay there.

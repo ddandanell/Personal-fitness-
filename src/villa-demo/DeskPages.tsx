@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { PAYMENT_LINE, PAYMENT_SENT, baliISO, commissionRate, completedCount, earnedCommission, eligibleRevenue, formatBali, rp, sampleBookings, sampleQueue, services, sessionQuote, villa, type QueueStage } from './data'
+import { PAYMENT_LINE, PAYMENT_SENT, baliISO, commissionRate, completedCount, formatBali, sampleBookings, sampleQueue, services, villa, type QueueStage } from './data'
 import { useDemoState } from './demo-state'
 import { DemoLink } from './shell'
 
@@ -27,7 +27,6 @@ export function PartnerDesk() {
       email: '',
       note: 'Created from the villa desk in this demonstration.',
       preference: '',
-      total: sessionQuote(1, service.maxGuests, service.slug).total,
     })
     const saved = `${result.booking.reference}: ${result.booking.serviceName} on ${result.booking.date}`
     setMade(result.created ? `Saved ${saved}` : `Already saved as ${saved}`)
@@ -45,8 +44,7 @@ export function PartnerDesk() {
       {role === 'manager' && (
         <div className="stats">
           <article><span>Completed sessions</span><strong>{completedCount}</strong></article>
-          <article><span>Eligible service revenue</span><strong>{rp(eligibleRevenue)}</strong></article>
-          <article><span>Earned commission</span><strong>{rp(earnedCommission)}</strong></article>
+          <article><span>Commission rate</span><strong>{Math.round(commissionRate * 100)}%</strong></article>
         </div>
       )}
       <div className="actions">
@@ -78,7 +76,7 @@ export function PartnerDesk() {
       {role === 'manager' && (
         <>
           <h2>Commission</h2>
-          <p>A proposed 10% of eligible completed service revenue for this sample agreement. {rp(eligibleRevenue)} × {Math.round(commissionRate * 100)}% = {rp(earnedCommission)}. It is a demonstration figure, earned in the sample only after a completed session, and it is not a guest price or a profit figure.</p>
+          <p>A proposed {Math.round(commissionRate * 100)}% of eligible completed service revenue for this sample agreement. It is earned in the sample only after a completed session, and it is not a profit figure.</p>
         </>
       )}
       <h2 id="create-request">Create a request</h2>
@@ -135,15 +133,15 @@ export function OpsDesk() {
         <section>
           <h2>Written quotes</h2>
           <ul className="ledger payments">
-            <li><span>PF-20418</span><span>{PAYMENT_SENT} {rp(sessionQuote(1, 2, 'private-yoga').total)}</span></li>
-            <li><span>PF-20430</span><span>{PAYMENT_LINE} {rp(sessionQuote(1, 2, 'private-strength').total)}</span></li>
-            {booking && <li><span>{booking.reference}</span><span>{booking.payment === 'details-sent' ? PAYMENT_SENT : PAYMENT_LINE} {rp(booking.total)}</span></li>}
+            <li><span>PF-20418</span><span>{PAYMENT_SENT}</span></li>
+            <li><span>PF-20430</span><span>{PAYMENT_LINE}</span></li>
+            {booking && <li><span>{booking.reference}</span><span>{booking.payment === 'details-sent' ? PAYMENT_SENT : PAYMENT_LINE}</span></li>}
           </ul>
           <p className="quiet">This demonstration does not take a payment. The confirmation step reads: {PAYMENT_SENT}</p>
         </section>
         <section>
           <h2>Partner payout</h2>
-          <p>{villa.name} sample statement. Eligible completed revenue {rp(eligibleRevenue)}. Commission at 10% {rp(earnedCommission)}. An adjustment after a statement would be a separate line on the next one.</p>
+          <p>{villa.name} sample statement. Commission at {Math.round(commissionRate * 100)}% of eligible completed revenue. An adjustment after a statement would be a separate line on the next one.</p>
           <h2>Sample hours</h2>
           <p>Lena Ortiz, Private Yoga, {formatBali(sampleBookings()[0].iso)} at 08:00 Bali, as supply allows. Travel and setup sit outside the 60 minutes.</p>
         </section>

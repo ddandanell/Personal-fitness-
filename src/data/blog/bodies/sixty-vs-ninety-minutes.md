@@ -1,12 +1,10 @@
-Sixty minutes and ninety minutes are different commercial hours, not a vibe. PersonalFitness.id publishes 60-minute starting prices for the live sessions, including private strength training, bodywork and recovery, and Zumba and dance fitness. A 90-minute visit adds 45 percent of the city base rate. The commercial pages are [pricing](/pricing) and [how it works](/how-it-works). This article is the investigation layer: when to extend, when not to, and how the quote is built.
+Sixty minutes and ninety minutes are different commercial hours, not a vibe. PersonalFitness.id quotes 60 minutes as the standard session for the live services, including private strength training, bodywork and recovery, and Zumba and dance fitness. The commercial pages are [pricing](/pricing) and [how it works](/how-it-works). This article is the investigation layer: when to extend, when not to, and how the quote is built.
 
 If you searched whether a personal trainer at home should stay for 90 minutes, start with the floor and the goal, not a round number. Extra time does not fix a wet deck, a locked gate or a clinical request.
 
-## What the 45 percent line means
+The standard session is 60 minutes, quoted for in-zone addresses.
 
-The published rates are 60-minute in-zone starting prices. Private Strength Training is Rp 1.300.000. Private yoga is Rp 1.050.000 and Rp 1.125.000. Mat Pilates is Rp 1.200.000 and Rp 1.250.000. Mobility is Rp 1.050.000 and Rp 1.125.000. Boxing is Rp 1.250.000 and Rp 1.300.000. Guided meditation is Rp 1.050.000 and Rp 1.050.000.
-
-Ninety minutes adds 45 percent of the city base when the longer appointment is accepted. Bali private strength training is Rp 1.300.000 plus Rp 585.000, or Rp 1.885.000 for 90 minutes before an eligible second guest. Travel is included in the five named Bali areas. The [pricing page](/pricing) estimator uses the same duration rule.
+Travel is included in the five named Bali areas. The [pricing page](/pricing) explains how duration is quoted.
 
 Asking for “a long session” in WhatsApp is not a duration. Write 60 or 90.
 
@@ -22,9 +20,9 @@ Jakarta buildings often lose minutes in the lobby. A 60-minute session means 60 
 
 Two people on [private strength training](/personal-training) who actually share the hour, a longer mobility practice that is still fitness, or a villa guest who has a clear indoor floor and a morning without a driver waiting: 90 can make sense. It still needs supply. Paying for 90 minutes does not create a professional at 05:30.
 
-Yoga for two is already a pair at 60 minutes. Extending yoga to 90 adds 45 percent of the yoga base. It does not include a third person. Extra people are a different line. See [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
+Yoga for two is already a pair at 60 minutes. It does not include a third person. Extra people are a different line. See [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
 
-Programmes apply about 5, 10 and 20 percent to session charges, including the 90-minute uplift when that duration is on the quote. Travel in Ubud, Sanur or Uluwatu stays included on every visit. A 90-minute Ubud hour is priced on duration alone.
+Travel in Ubud, Sanur or Uluwatu stays included on every visit. A 90-minute Ubud hour is priced on duration alone.
 
 ## What we will not do with duration
 
@@ -42,23 +40,30 @@ The sequence sits on [how it works](/how-it-works). Email hello@personalfitness.
 
 1. Default to 60 minutes for the first visit.
 2. Write 90 only if the floor and the goal need it.
-3. Remember 45 percent of the base, not a round extra.
-4.
-5. Extra people are still extra people.
-6. Do not mix two sessions into one duration.
-7. Open [pricing](/pricing) and estimate.
-8. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
+3. Extra people are still extra people.
+4. Do not mix two sessions into one duration.
+5. Open [pricing](/pricing) to see how quotes work.
+6. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
 Duration is a line on the quote. PersonalFitness.id exists to write that line before you pay. If that is what you wanted when you typed the query, start on the [homepage](/) or [pricing](/pricing) and send 60 or 90 with the area.
 
-## Worked totals without pretending they are bookings
+## Examples without pretending they are bookings
 
-Bali private strength training, Canggu, 60 minutes, one person: Rp 1.300.000. The same session at 90 minutes is Rp 1.885.000 before an eligible second guest. Jakarta training in South Jakarta uses the same published Rp 1.300.000 base and Rp 1.885.000 duration total. Ubud training, 60 minutes, is also Rp 1.300.000 with travel included. Extending the session changes duration, not whether Ubud travel is included.
+Extending the session changes duration, not whether Ubud travel is included.
 
-These are estimator blocks, not reservations. Availability still needs a two-hour window and a written quote. If 90 minutes is a way of asking for two services, stop and name two sessions. PersonalFitness.id will not smuggle boxing into the last half of a yoga hour because the clock said 90.
+These are example blocks, not reservations. Availability still needs a two-hour window and a written quote. If 90 minutes is a way of asking for two services, stop and name two sessions. PersonalFitness.id will not smuggle boxing into the last half of a yoga hour because the clock said 90.
 
 ## When 90 minutes is a bad idea
 
 Heat, a first visit, a 2.5-metre ceiling, a neighbour below, a guest who has not trained in a year, a child in the room, a villa that only has 50 minutes of quiet before a driver arrives. Those are 60-minute facts. Extending the clock does not fix them.
 
 Ninety minutes is a good idea when two adults already share a practice, the floor is indoor and stable, the window is two hours, and nobody is trying to hide a second service inside the last block. Write that in the first message. PersonalFitness.id will quote 90 minutes or tell you to buy two sessions. WhatsApp +62 811-3803-488. [Pricing](/pricing) remains the live table.
+
+## How to decide on the day you write
+
+If you are still unsure after reading this, use a simple rule. Choose sixty minutes when this is your first visit, when you are new to the activity, when the room is small or when you have a call afterwards. Choose ninety minutes when you already know the room, the professional and your own energy, and when you have a specific goal that needs the extra time, such as a longer mobility sequence or a strength session with a proper warm-up and cool-down.
+
+Think about the rest of your day as well. A ninety-minute session in the middle of a hot Bali afternoon is a different proposition from the same session at seven in the morning. A ninety-minute session before a work meeting in Jakarta needs a shower and a buffer. Write the real constraint in your message, for example “I must leave by eleven”, and the coordinator will suggest a start time that works.
+
+Finally, remember that you can always add time later. A good sixty-minute session that leaves you wanting a little more is an easy reason to book ninety next time. A ninety-minute session that leaves you tired and late is harder to undo. When in doubt, start with sixty and adjust once you have met the professional and seen how your body responds. The quote will show whichever duration you choose, and the coordinator can revise it quickly if you change your mind before the day.
+

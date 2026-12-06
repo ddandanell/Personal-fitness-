@@ -2,13 +2,12 @@ import { ArrowUpRight, Check, MapPin } from 'lucide-react'
 import { Link, Navigate, useLocation, useParams } from 'react-router'
 import { Eyebrow, PageIntro, TextLink } from '@/components/Primitives'
 import { CtaBand } from '@/components/SiteBlocks'
-import QuoteEstimator from '@/components/QuoteEstimator'
-import { SESSION_ANCHOR, areaPockets, cities, getArea, getService, quoteAreas, type City } from '@/data/catalog'
+import QuoteRequest from '@/components/QuoteRequest'
+import { areaPockets, cities, getArea, getService, quoteAreas, type City } from '@/data/catalog'
 import { LocationClusters } from '@/components/SiteBlocks'
 import { blogPosts } from '@/data/blog'
 import { faqs } from '@/data/content'
 import { CITY_SERVICE_RELEASED, offerState, publicServices, sessionPhoto } from '@/data/publicOffer'
-import { formatIdr } from '@/lib/money'
 import StructuredData from '@/components/StructuredData'
 import { cityHubJsonLd, cityServiceJsonLd, faqJsonLd } from '@/lib/schema'
 import { getSeo } from '@/data/seo'
@@ -27,7 +26,7 @@ const citySpace: Record<string, Record<City, string>> = {
   },
   'private-yoga': {
     Bali: 'Indoor tile or wood beats a midday deck. Two people are included when there is sufficient clear space for both mats and the agreed movements.',
-    Jakarta: 'A quiet room with a door that can close matters more than a view. Two people share the published rate if the floor holds both.',
+    Jakarta: 'A quiet room with a door that can close matters more than a view. Two people can share a session if the floor holds both.',
   },
   'mat-pilates': {
     Bali: 'Mat work needs a level indoor floor. There is no reformer in the van, and a glossy pool deck is a poor substitute.',
@@ -67,7 +66,7 @@ export function CityPage({ city }: { city: City }) {
         <div className="cluster">
           <Link to={`/contact?city=${city}`} className="button button-primary">Check {city} availability<ArrowUpRight size={16} /></Link>
           <Link to={`/${cityPath}/personal-training`} className="button button-outline">{city} private strength training</Link>
-          <Link to="/pricing" className="button button-outline">See session prices</Link>
+          <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
         </div>
       </PageIntro>
       <section className="section">
@@ -76,7 +75,6 @@ export function CityPage({ city }: { city: City }) {
           <div className="city-copy">
             <p className="eyebrow"><MapPin size={14} />{city} clusters</p>
             <h2>Published areas we come to.</h2>
-            <p className="price-highlight">{`Starting price · private strength training ${formatIdr(SESSION_ANCHOR)} · 60 minutes · one guest`}</p>
             <ul className="check-list">{data.clusters.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
             <ul className="check-list" style={{ marginTop: 24 }}>{data.notes.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
           </div>
@@ -84,20 +82,20 @@ export function CityPage({ city }: { city: City }) {
       </section>
       <section className="section-compact section-light">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Jakarta municipalities and neighbourhood pages.'}</h2><p>{city === 'Bali' ? 'Area pages explain access. They point back to the Bali hub for booking and rates.' : 'South and Central pockets sit inside the published rate. North, West and East neighbourhoods are available by request. Each page stays a location note, not a separate city site.'}</p></div></div>
+          <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Jakarta municipalities and neighbourhood pages.'}</h2><p>{city === 'Bali' ? 'Area pages explain access. They point back to the Bali hub for booking.' : 'South and Central pockets are in-zone. North, West and East neighbourhoods are available by request. Each page stays a location note, not a separate city site.'}</p></div></div>
           <LocationClusters city={city} />
         </div>
       </section>
       <section className="section-compact">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>{city} sessions with a published starting price.</h2></div></div>
+          <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>{city} sessions, quoted for your request.</h2></div></div>
           <div className="service-card-grid">
             {publicServices.filter((item) => item.cities.includes(city)).map((service, index) => (
               <Link to={CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="service-card" key={service.slug}>
                 <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
                 <span className="service-index">0{index + 1}</span>
                 <h3>{service.title}</h3>
-                <p>{service.prices[city] ? `Starting price ${formatIdr(service.prices[city]!)} / ${service.durationMin} min` : service.short}</p>
+                <p>{service.short}</p>
                 <span className="text-link">{service.title} in {city}</span>
               </Link>
             ))}
@@ -111,7 +109,7 @@ export function CityPage({ city }: { city: City }) {
             <h2>{city === 'Bali' ? 'Villa guests, month-long stays and hosts.' : 'Residents, apartment routines and four-week blocks.'}</h2>
             <p className="large-copy">{city === 'Bali'
               ? 'The hour happens in your villa or home, not at a walk-in studio in Denpasar. Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request. Beach clubs and public sand are not default venues.'
-              : 'The hour happens in your apartment or house. South and Central Jakarta sit inside the published rate. North, West, East and BSD are available by request after an availability check. A building gym is optional and only useful if it is private.'}</p>
+              : 'The hour happens in your apartment or house. South and Central Jakarta are in-zone. North, West, East and BSD are available by request after an availability check. A building gym is optional and only useful if it is private.'}</p>
           </div>
           <ul className="check-list large-list">
             {data.audience.map((item) => <li key={item}><Check size={19} />{item}</li>)}
@@ -138,7 +136,7 @@ export function CityPage({ city }: { city: City }) {
       {pageFaqs.length > 0 && (
         <section className="section-compact">
           <div className="content-shell faq-list">
-            <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>{city} prices, clusters and confirmation.</h2></div></div>
+            <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>{city} quotes, clusters and confirmation.</h2></div></div>
             {pageFaqs.map(([question, answer]) => (
               <details className="faq-item" key={question}>
                 <summary><span>{question}</span></summary>
@@ -188,13 +186,13 @@ export function AreaPage() {
       </section>
       <section className="section-compact section-light">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>Private fitness sessions in {area.name}.</h2><p>Starting prices for this cluster follow the {area.city} session page for each service.</p></div></div>
+          <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>Private fitness sessions in {area.name}.</h2><p>Each session is quoted in writing for this cluster. See the {area.city} session page for each service.</p></div></div>
           <div className="area-grid">
             {publicServices.map((service) => (
               <Link to={CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="area-card" key={service.slug}>
                 <p className="eyebrow">{area.name}</p>
                 <h3>{service.title}</h3>
-                <p>{service.prices[city] ? `${formatIdr(service.prices[city]!)} starting price` : 'Written quote'}</p>
+                <p>Written quote</p>
               </Link>
             ))}
           </div>
@@ -227,12 +225,11 @@ export function CityServicePage() {
   const city = useCityFromPath()
   const service = slug ? getService(slug) : undefined
   if (!city || !service || !service.cities.includes(city)) return <NotFound />
-  const price = service.prices[city]
   const cityPath = city.toLowerCase()
   const seo = getSeo('/' + cityPath + '/' + service.slug)
   const access = city === 'Bali'
     ? 'Villa gates, staff briefings and a dry indoor floor matter more than a pin on a map. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request.'
-    : 'Lifts, visitor passes, parking and a usable indoor rectangle go on the quote. Kemang, Senopati, SCBD, Menteng and Thamrin sit inside the published rate. Kelapa Gading, PIK and other North, West and East neighbourhoods are available by request after an availability check. We do not claim Greater Jakarta coverage.'
+    : 'Lifts, visitor passes, parking and a usable indoor rectangle go on the quote. Kemang, Senopati, SCBD, Menteng and Thamrin are in-zone. Kelapa Gading, PIK and other North, West and East neighbourhoods are available by request after an availability check. We do not claim Greater Jakarta coverage.'
   const siblings = publicServices.filter((item) => item.slug !== service.slug && CITY_SERVICE_RELEASED.includes(item.slug as typeof CITY_SERVICE_RELEASED[number]))
   const articles = blogPosts.filter((post) =>
     post.landingPage === '/' + service.slug ||
@@ -247,10 +244,10 @@ export function CityServicePage() {
     <>
       <StructuredData data={cityServiceJsonLd(service, city, seo?.title, seo?.description)} />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
-      <PageIntro eyebrow={`${city} · ${service.title}`} title={seo?.title || `${service.title} in ${city}`} description={seo?.description || `${service.short} ${price ? `Starting price ${formatIdr(price)} for ${service.durationMin} minutes.` : 'Quoted after the operational checks.'}`}>
+      <PageIntro eyebrow={`${city} · ${service.title}`} title={seo?.title || `${service.title} in ${city}`} description={seo?.description || `${service.short}`}>
         <Link to={`/contact?city=${city}&service=${service.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
       </PageIntro>
-      <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + service.slug} eager /><p className="price-highlight">{price ? `Starting price ${formatIdr(price)} / ${service.durationMin} min in ${city}` : 'Written quote only'}</p></div></section>
+      <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + service.slug} eager /><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
       <DetailedServiceGuide service={service} city={city} />
       <section className="section-compact">
         <div className="shell split-feature">
@@ -262,15 +259,15 @@ export function CityServicePage() {
           </div>
           <ul className="check-list large-list">
             {service.includes.slice(0, 4).map((item) => <li key={item}><Check size={19} />{item}</li>)}
-            <li><Check size={19} />{price ? `${formatIdr(price)} starting ${city} price before extras.` : 'Written quote only.'}</li>
+            <li><Check size={19} />Written quote before you pay.</li>
             {cities[city].clusters.slice(0, 3).map((item) => <li key={item}><Check size={19} />{item}</li>)}
           </ul>
         </div>
       </section>
       <section className="section-compact section-light">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Estimator</Eyebrow><h2>Estimate {service.title.toLowerCase()} in {city}.</h2></div></div>
-          <QuoteEstimator compact initialService={service.slug} initialCity={city} />
+          <div className="section-title"><div><Eyebrow>Your quote</Eyebrow><h2>Request a quote for {service.title.toLowerCase()} in {city}.</h2></div></div>
+          <QuoteRequest compact initialService={service.slug} initialCity={city} />
         </div>
       </section>
       <section className="section-compact">
@@ -278,10 +275,10 @@ export function CityServicePage() {
           <div>
             <Eyebrow>Same city</Eyebrow>
             <h2>Other private sessions we can quote in {city}.</h2>
-            <p>Each session is a separate hour. Mix them on a programme only after the first paid visit.</p>
+            <p>Each session is a separate hour. Mix them in one package once your instructor is confirmed.</p>
             <div className="cluster" style={{ marginTop: 18 }}>
               <TextLink to={'/' + service.slug}>All {service.title.toLowerCase()} details</TextLink>
-              <TextLink to="/pricing">See session prices</TextLink>
+              <TextLink to="/pricing">Packages and quotes</TextLink>
               <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
             </div>
           </div>

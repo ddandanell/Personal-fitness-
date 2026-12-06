@@ -2,7 +2,6 @@ import { areas, services, type City } from './catalog'
 import { blogPosts } from './blog'
 import { resources } from './content'
 import { CITY_SERVICE_RELEASED, CORE_SERVICE_SLUGS, HELD_SERVICE_SLUGS } from './publicOffer'
-import { formatIdr } from '@/lib/money'
 import editorial from './location-editorial.json'
 import { seoOverride } from './seoOverrides'
 import keywordMap from './seo/keyword-map.json' with { type: 'json' }
@@ -21,15 +20,14 @@ export type SeoRecord = {
 
 const TODAY = '2026-11-14'
 
-function cityServiceDescription(slug: string, city: City, price: number | null | undefined) {
-  const start = price ? ' from ' + formatIdr(price) : ''
+function cityServiceDescription(slug: string, city: City) {
   const place = city === 'Bali' ? 'villa or home' : 'home or apartment'
-  if (slug === 'personal-training') return `Personal trainer at your ${place} in ${city}${start} for 60 minutes in published clusters. Written quote before payment.`
-  if (slug === 'private-yoga') return `Private yoga at your ${place} in ${city}${start}, for one or two people. Written quote before payment.`
-  if (slug === 'mat-pilates') return `Private mat Pilates at your ${place} in ${city}${start}. No reformer. Written quote before payment.`
-  if (slug === 'boxing-fitness') return `Pad-only boxing fitness at your ${place} in ${city}${start}. One guest, with a space check before the written quote.`
-  if (slug === 'guided-meditation') return `Private guided meditation at your ${place} in ${city}${start} for one or two people. A calm, guided hour.`
-  return `Private ${slug.replace(/-/g, ' ')} at your ${place} in ${city}${start}. Written quote before payment.`
+  if (slug === 'personal-training') return `Personal trainer at your ${place} in ${city} for 60 minutes in published clusters. Written quote before payment.`
+  if (slug === 'private-yoga') return `Private yoga at your ${place} in ${city}, for one or two people. Written quote before payment.`
+  if (slug === 'mat-pilates') return `Private mat Pilates at your ${place} in ${city}. No reformer. Written quote before payment.`
+  if (slug === 'boxing-fitness') return `Pad-only boxing fitness at your ${place} in ${city}. One guest, with a space check before the written quote.`
+  if (slug === 'guided-meditation') return `Private guided meditation at your ${place} in ${city} for one or two people. A calm, guided hour.`
+  return `Private ${slug.replace(/-/g, ' ')} at your ${place} in ${city}. Written quote before payment.`
 }
 /** Hand-picked supporting guides linked from a money page, with the locked anchor text. */
 const FEATURED_GUIDES: Record<string, SeoLink[]> = {
@@ -46,7 +44,7 @@ const hubs: SeoRecord[] = [
     path: '/',
     primaryKeyword: 'personal trainer at home Bali Jakarta',
     title: 'Personal Trainer at Home in Bali & Jakarta',
-    description: 'An instructor at your villa or home in Bali and Jakarta. Private strength training from Rp 1.300.000. Written quote before you pay.',
+    description: 'An instructor at your villa or home in Bali and Jakarta. Private strength training, yoga and Pilates. Written quote before you pay.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/personal-training', label: 'Private Strength Training at home' },
@@ -66,11 +64,11 @@ const hubs: SeoRecord[] = [
     path: '/id',
     primaryKeyword: 'personal trainer datang ke rumah',
     title: 'Personal Trainer Datang ke Rumah di Bali dan Jakarta',
-    description: 'Personal trainer datang ke villa atau rumah di Bali dan Jakarta dari Rp 1.300.000. Kutipan tertulis sebelum bayar.',
+    description: 'Personal trainer datang ke villa atau rumah di Bali dan Jakarta. Kutipan tertulis sebelum bayar.',
     group: 'page', lastmod: '2026-11-16',
     related: [
       { to: '/', label: 'English homepage' },
-      { to: '/pricing', label: 'Harga sesi' },
+      { to: '/pricing', label: 'Paket dan kutipan' },
       { to: '/bali', label: 'Personal trainer Bali' },
       { to: '/jakarta', label: 'Personal trainer Jakarta' },
       { to: '/contact', label: 'Cek ketersediaan' },
@@ -90,7 +88,7 @@ const hubs: SeoRecord[] = [
       { to: '/mobility-coaching', label: 'Mobility coaching' },
       { to: '/boxing-fitness', label: 'Boxing fitness' },
       { to: '/guided-meditation', label: 'Guided meditation' },
-      { to: '/pricing', label: 'Session prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
     ],
     crumbs: [HOME, SERVICES],
   },
@@ -98,7 +96,7 @@ const hubs: SeoRecord[] = [
     path: '/bali',
     primaryKeyword: 'personal trainer Bali',
     title: 'Personal Trainer Bali: Villa & Home Sessions',
-    description: 'In-villa private strength training from Rp 1.300.000 in Canggu and Seminyak, plus yoga, Pilates, boxing and meditation. Travel included for Ubud, Sanur and Uluwatu.',
+    description: 'In-villa private strength training in Canggu and Seminyak, plus yoga, Pilates, boxing and meditation. Travel included for Ubud, Sanur and Uluwatu.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/bali/personal-training', label: 'Private Strength Training in Bali' },
@@ -116,7 +114,7 @@ const hubs: SeoRecord[] = [
     path: '/jakarta',
     primaryKeyword: 'home personal training Jakarta',
     title: 'Home Personal Trainer Jakarta | PersonalFitness.id',
-    description: 'Home private strength training from Rp 1.300.000 in South and Central Jakarta. Yoga, Pilates, boxing and meditation at your apartment, with access on the quote.',
+    description: 'Home private strength training in South and Central Jakarta. Yoga, Pilates, boxing and meditation at your apartment, with access on the quote.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/jakarta/personal-training', label: 'Private Strength Training in Jakarta' },
@@ -142,7 +140,7 @@ const hubs: SeoRecord[] = [
       { to: '/bali/personal-training', label: 'Private Strength Training in Bali' },
       { to: '/jakarta/personal-training', label: 'Private Strength Training in Jakarta' },
       { to: '/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates', label: 'Personal trainer in Seminyak' },
-      { to: '/pricing', label: 'Session prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
       { to: '/contact', label: 'Check availability' },
     ],
     crumbs: [HOME, AREAS],
@@ -151,12 +149,12 @@ const hubs: SeoRecord[] = [
     path: '/pricing',
     primaryKeyword: 'personal trainer Bali prices',
     title: 'Personal Trainer Prices Bali & Jakarta',
-    description: 'Published 60-minute starting prices: private strength training Rp 1.300.000, plus yoga, Pilates, boxing and meditation.',
+    description: 'Personal trainer prices in Bali and Jakarta depend on the package, the place and the dates. See how packages work and get a written quote.',
     group: 'page', lastmod: TODAY,
     related: [
-      { to: '/personal-training', label: 'Private Strength Training rates' },
-      { to: '/boxing-fitness', label: 'Boxing fitness rates' },
-      { to: '/guided-meditation', label: 'Guided meditation rates' },
+      { to: '/personal-training', label: 'Private Strength Training' },
+      { to: '/boxing-fitness', label: 'Boxing fitness' },
+      { to: '/guided-meditation', label: 'Guided meditation' },
       { to: '/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like', label: 'Compare Bali trainer quotes' },
       { to: '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing', label: 'Extra people and pair pricing' },
       { to: '/programmes', label: '3, 5 and 10 session programmes' },
@@ -167,10 +165,10 @@ const hubs: SeoRecord[] = [
     path: '/programmes',
     primaryKeyword: 'two three four week fitness programme',
     title: '2, 3 and 4 Week Fitness Programmes',
-    description: 'Prepaid 3, 5 and 10 session blocks for Bali stays and Jakarta residents, with savings of about 5, 10 and 20 percent.',
+    description: 'Prepaid 3, 5 and 10 session blocks for Bali stays and Jakarta residents, quoted in writing before you pay.',
     group: 'page', lastmod: TODAY,
     related: [
-      { to: '/pricing', label: 'Estimate my price' },
+      { to: '/pricing', label: 'Request a quote' },
       { to: '/boxing-fitness', label: 'Add boxing fitness' },
       { to: '/guided-meditation', label: 'Add guided meditation' },
       { to: '/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay', label: 'Choose a 2, 3 or 4 week block' },
@@ -182,7 +180,7 @@ const hubs: SeoRecord[] = [
     path: '/wellness-plan',
     primaryKeyword: 'private wellness schedule at home',
     title: 'Build a Private Wellness Schedule',
-    description: 'Mix training, yoga, Pilates, boxing and meditation into one private schedule at your Bali villa or Jakarta home, then review programme savings.',
+    description: 'Mix training, yoga, Pilates, boxing and meditation into one private schedule at your Bali villa or Jakarta home, then ask for a programme quote.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/programmes', label: 'Prepaid programmes' },
@@ -199,7 +197,7 @@ const hubs: SeoRecord[] = [
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/contact', label: 'Check availability' },
-      { to: '/pricing', label: 'See session prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
       { to: '/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer', label: 'What to put in the WhatsApp' },
       { to: '/professional-standards', label: 'How we match professionals' },
     ],
@@ -222,14 +220,14 @@ const hubs: SeoRecord[] = [
     path: '/resources',
     primaryKeyword: 'personal trainer Bali guide',
     title: 'Bali & Jakarta Fitness Guides | PersonalFitness.id',
-    description: 'Guides to in-villa private strength training, Canggu access, Jakarta home yoga, mobility coaching, boxing, meditation, prices and programmes.',
+    description: 'Guides to in-villa private strength training, Canggu access, Jakarta home yoga, mobility coaching, boxing, meditation, quotes and programmes.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates', label: 'Personal trainer in Seminyak' },
       { to: '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing', label: 'Extra people and pair pricing' },
       { to: '/resources/mobility-coaching-at-home-what-it-is-and-is-not', label: 'Mobility coaching at home' },
       { to: '/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer', label: 'WhatsApp enquiry template' },
-      { to: '/pricing', label: 'Published prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
       { to: '/', label: 'Private fitness homepage' },
     ],
     crumbs: [HOME, BLOG],
@@ -241,7 +239,7 @@ const hubs: SeoRecord[] = [
     description: 'Book a private session at your villa or home in Bali or Jakarta. WhatsApp +62 811-3803-488 or hello@personalfitness.id.',
     group: 'page', lastmod: TODAY,
     related: [
-      { to: '/pricing', label: 'See prices first' },
+      { to: '/pricing', label: 'Packages and quotes' },
       { to: '/how-it-works', label: 'How booking works' },
       { to: '/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer', label: 'What to put in the WhatsApp' },
       { to: '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing', label: 'Extra people and pair pricing' },
@@ -262,9 +260,9 @@ const hubs: SeoRecord[] = [
     path: '/faq',
     primaryKeyword: 'personal trainer Bali FAQ',
     title: 'Personal Trainer Bali and Jakarta FAQ',
-    description: 'Prices, Canggu and Seminyak, South and Central Jakarta, extra people, cancellation and payment. Written quote before you pay.',
+    description: 'Quotes, Canggu and Seminyak, South and Central Jakarta, extra people, cancellation and payment. Written quote before you pay.',
     group: 'page', lastmod: TODAY,
-    related: [{ to: '/pricing', label: 'Prices' }, { to: '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing', label: 'Extra people and pair pricing' }, { to: '/contact', label: 'Ask a coordinator' }],
+    related: [{ to: '/pricing', label: 'Packages and quotes' }, { to: '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing', label: 'Extra people and pair pricing' }, { to: '/contact', label: 'Ask a coordinator' }],
     crumbs: [HOME, { to: '/faq', label: 'FAQ' }],
   },
   {
@@ -357,7 +355,7 @@ const hubs: SeoRecord[] = [
     path: '/editorial-policy',
     primaryKeyword: 'PersonalFitness.id editorial policy',
     title: 'Editorial Policy',
-    description: 'How PersonalFitness.id pages are written, reviewed and corrected, including prices, photographs and the difference between a quote and marketing copy.',
+    description: 'How PersonalFitness.id pages are written, reviewed and corrected, including quotes, photographs and the difference between a quote and marketing copy.',
     group: 'page', lastmod: TODAY, related: [{ to: '/resources', label: 'Blog' }],
     crumbs: [HOME, { to: '/editorial-policy', label: 'Editorial policy' }],
   },
@@ -367,22 +365,22 @@ const serviceKeyword: Record<string, { keyword: string; title: string; descripti
   'personal-training': {
     keyword: 'personal trainer at home',
     title: 'Private Strength Training at Home',
-    description: 'Private 60-minute strength training at your villa or home. From Rp 1.300.000 for one session. Packs of 3, 5 and 10 reduce the rate. Written quote, then payment.',
+    description: 'Private 60-minute strength training at your villa or home. Packs of 3, 5 and 10 sessions are available. Written quote, then payment.',
   },
   'private-yoga': {
     keyword: 'private yoga at home',
     title: 'Private Yoga at Your Villa or Home',
-    description: 'Private yoga for one or two people from Rp 1.050.000 in Bali and Rp 1.125.000 in Jakarta, in your own space.',
+    description: 'Private yoga for one or two people in Bali and Jakarta, in your own space. Written quote before payment.',
   },
   'mat-pilates': {
     keyword: 'mat pilates at home',
     title: 'Private Mat Pilates at Home',
-    description: 'Mat-based Pilates from Rp 1.200.000 in Bali and Rp 1.250.000 in Jakarta. No reformer. Private living-room sessions.',
+    description: 'Mat-based Pilates in Bali and Jakarta. No reformer. Private living-room sessions.',
   },
   'mobility-coaching': {
     keyword: 'mobility coaching at home',
     title: 'Private Mobility Coaching at Home',
-    description: 'Non-clinical mobility and assisted stretching from Rp 1.050.000 in Bali and Rp 1.125.000 in Jakarta, at your home or villa.',
+    description: 'Non-clinical mobility and assisted stretching in Bali and Jakarta, at your home or villa.',
   },
   'massage-and-bodywork': {
     keyword: 'private massage at home Bali',
@@ -392,27 +390,27 @@ const serviceKeyword: Record<string, { keyword: string; title: string; descripti
   'boxing-fitness': {
     keyword: 'private boxing fitness at home',
     title: 'Pad-Only Boxing Fitness at Home',
-    description: 'Pad-only boxing fitness from Rp 1.250.000 in Bali and Rp 1.300.000 in Jakarta, after a space check. No sparring.',
+    description: 'Pad-only boxing fitness in Bali and Jakarta, after a space check. No sparring.',
   },
   swimming: {
     keyword: 'private swimming lessons Bali',
     title: 'Private Swimming Lessons in Bali',
-    description: '45-minute private swim coaching in a pool you have permission to use, from Rp 1.050.000 in Bali.',
+    description: '45-minute private swim coaching in a pool you have permission to use, in Bali.',
   },
   'guided-meditation': {
     keyword: 'private guided meditation at home',
     title: 'Private Guided Meditation at Home',
-    description: 'A quiet 60-minute guided sit for one or two people from Rp 1.050.000 in Bali and Rp 1.050.000 in Jakarta. A calm, guided hour.',
+    description: 'A quiet 60-minute guided sit for one or two people in Bali and Jakarta. A calm, guided hour.',
   },
   'bodywork-recovery': {
     keyword: 'bodywork and recovery at the villa',
     title: 'Bodywork and Recovery at Your Villa',
-    description: 'Assisted stretching, myofascial release and relaxation at your villa or home. Wellness only, from Rp 1.300.000 for 60 minutes.',
+    description: 'Assisted stretching, myofascial release and relaxation at your villa or home. Wellness only, 60 minutes.',
   },
   'zumba-dance-fitness': {
     keyword: 'zumba and dance fitness at the villa',
     title: 'Zumba and Dance Fitness at Your Villa',
-    description: 'High-energy dance fitness at your villa or home, from Rp 1.300.000 for 60 minutes. A fun cardio hour, confirmed in writing.',
+    description: 'High-energy dance fitness at your villa or home, 60 minutes. A fun cardio hour, confirmed in writing.',
   },
 }
 
@@ -535,7 +533,7 @@ const areaKeyword: Record<string, { keyword: string; title: string; description:
   pik: {
     keyword: 'personal trainer PIK',
     title: 'Personal Trainer in Pantai Indah Kapuk',
-    description: 'Home training enquiries in PIK, North Jakarta. Estate access is confirmed. Not an in-zone South Jakarta rate.',
+    description: 'Home training enquiries in PIK, North Jakarta. Estate access is confirmed. Not in-zone South Jakarta.',
   },
   'puri-indah': {
     keyword: 'personal trainer Puri Indah',
@@ -545,7 +543,7 @@ const areaKeyword: Record<string, { keyword: string; title: string; description:
   'kebon-jeruk': {
     keyword: 'personal trainer Kebon Jeruk',
     title: 'Personal Trainer in Kebon Jeruk',
-    description: 'Private training enquiries in Kebon Jeruk, West Jakarta. No in-zone rate is assumed.',
+    description: 'Private training enquiries in Kebon Jeruk, West Jakarta. No in-zone coverage is assumed.',
   },
   rawamangun: {
     keyword: 'personal trainer Rawamangun',
@@ -577,7 +575,7 @@ function serviceRecords(): SeoRecord[] {
       ...siblings.map((item) => ({ to: '/' + item.slug, label: item.title })),
       ...service.cities.map((city) => ({ to: '/' + city.toLowerCase(), label: city + ' private sessions' })),
       ...posts.map((post) => ({ to: '/resources/' + post.slug, label: post.primaryQuery })),
-      { to: '/pricing', label: 'Compare session prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
       { to: '/programmes', label: 'Plan my sessions' },
     ]
     return {
@@ -614,7 +612,7 @@ function cityServiceRecords(): SeoRecord[] {
         path: '/' + city + '/' + slug,
         primaryKeyword: (locked?.keyword || slug.replace(/-/g, ' ')) + ' ' + label,
         title: cityTitles[slug] || (service?.title || slug) + ' in ' + label,
-        description: cityServiceDescription(slug, label, service?.prices[label]),
+        description: cityServiceDescription(slug, label),
         group: 'page' as const,
         lastmod: TODAY,
         related: uniqueLinks([
@@ -626,7 +624,7 @@ function cityServiceRecords(): SeoRecord[] {
             const sibling = services.find((row) => row.slug === item)
             return { to: '/' + city + '/' + item, label: (sibling?.title || item) + ' in ' + label }
           }),
-          { to: '/pricing', label: 'See session prices' },
+          { to: '/pricing', label: 'Packages and quotes' },
           { to: '/contact', label: 'Check availability' },
         ]).slice(0, 8),
         crumbs: [HOME, { to: '/' + city, label }, { to: '/' + city + '/' + slug, label: service?.title || slug }],
@@ -684,7 +682,7 @@ const GUIDE_TITLES: Record<string, string> = {
   '/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes': 'Personal Trainer in Bali: In-Villa Sessions',
   '/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like': 'Personal Trainer Bali Prices Compared',
   '/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates': 'Personal Trainer Seminyak & Petitenget Villas',
-  '/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates': 'Personal Trainer in Ubud: Travel & Rates',
+  '/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates': 'Personal Trainer in Ubud: Travel & Access',
   '/resources/private-yoga-prices-in-bali-duration-travel-and-group-size': 'Private Yoga Prices in Bali',
   '/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates': 'Personal Trainer in Canggu: Villa Sessions',
   '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing': 'Pair & Group Pricing: Yoga, Training, Boxing',
@@ -708,7 +706,7 @@ function postRecords(): SeoRecord[] {
       { to: landing, label: post.service },
       ...(cityPath ? [{ to: cityPath, label: post.city + ' sessions' }] : []),
       { to: '/', label: 'Private fitness homepage' },
-      { to: '/pricing', label: 'See prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
       ...blogPosts.filter((item) => item.slug !== post.slug && (item.service === post.service || item.city === post.city || item.service === 'Booking')).slice(0, 3).map((item) => ({ to: '/resources/' + item.slug, label: item.primaryQuery })),
     ]
     return {
@@ -734,7 +732,7 @@ function postRecords(): SeoRecord[] {
       { to: '/', label: 'Homepage' },
       { to: '/contact', label: 'Use this in an enquiry' },
       { to: '/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer', label: 'WhatsApp enquiry template' },
-      { to: '/pricing', label: 'See session prices' },
+      { to: '/pricing', label: 'Packages and quotes' },
     ],
     crumbs: [HOME, BLOG, { to: '/resources/' + item.slug, label: item.title }],
   }))

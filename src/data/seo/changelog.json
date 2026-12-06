@@ -1240,6 +1240,1131 @@
     "position": 8.9
    },
    "evaluateOn": "2026-12-23"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali",
+   "primary": "fitness trainer bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Your fitness trainer in Bali: private training, yoga, mat Pilates and more at your villa, in five areas. From Rp 1.050.000. Book on WhatsApp.",
+    "new": "Your fitness trainer in Bali: private training, yoga, mat Pilates and more at your villa, in five areas. Book on WhatsApp."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 5
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/boxing-fitness",
+   "primary": "private boxing bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private boxing class at your Bali villa in Seminyak, Canggu, Sanur, Ubud or Uluwatu: pad work only, one person, from Rp 1.250.000 for 60 min. WhatsApp us.",
+    "new": "Private boxing class at your Bali villa in Seminyak, Canggu, Sanur, Ubud or Uluwatu: pad work only, one person. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 15,
+    "clicks": 0,
+    "position": 21.4
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/canggu",
+   "primary": "personal trainer canggu",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Canggu villa. Travel included. Training from Rp 1.300.000, yoga from Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, private yoga or mat Pilates at your Canggu villa. Travel included. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/guided-meditation",
+   "primary": "guided meditation bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private guided meditation at your Bali villa from Rp 1.050.000 for 60 min for one or two people. Travel included in five areas. WhatsApp us.",
+    "new": "Private guided meditation at your Bali villa for one or two people. Travel included in five areas. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/mat-pilates",
+   "primary": "private pilates bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private mat Pilates at your Bali villa from Rp 1.200.000 for 60 min for one person. Travel included in five areas. WhatsApp us.",
+    "new": "Private mat Pilates at your Bali villa for one person, no reformer needed. Travel included in five areas. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/personal-training",
+   "primary": "personal trainer bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer at your Bali villa from Rp 1.300.000 for 60 min. Travel included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Written quote first.",
+    "new": "Personal trainer at your Bali villa or home. Travel included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Written quote first, then WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 13,
+    "clicks": 0,
+    "position": 5.4
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/private-yoga",
+   "primary": "private yoga bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private yoga at your Bali villa for one or two people from Rp 1.050.000 for 60 min. Travel included in five areas. Written quote, then WhatsApp to book.",
+    "new": "Private yoga at your Bali villa for one or two people. Travel included in five areas. Written quote, then WhatsApp to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 50
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/sanur",
+   "primary": "personal trainer sanur",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Sanur villa. Travel included. Training from Rp 1.300.000, yoga from Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, private yoga or mat Pilates at your Sanur villa. Travel included. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/seminyak",
+   "primary": "personal trainer seminyak",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Seminyak villa. Travel included. Training from Rp 1.300.000, yoga from Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, private yoga or mat Pilates at your Seminyak villa. Travel included. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/ubud",
+   "primary": "personal trainer ubud",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Ubud villa. Travel included. Training from Rp 1.300.000, yoga from Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, private yoga or mat Pilates at your Ubud villa. Travel included. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bali/uluwatu",
+   "primary": "personal trainer uluwatu",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Uluwatu villa. Travel included. Training from Rp 1.300.000, yoga from Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, private yoga or mat Pilates at your Uluwatu villa. Travel included. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/bodywork-recovery",
+   "primary": "bodywork and recovery at your villa",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Bodywork and recovery at your villa or home: assisted stretching, myofascial release and relaxation. From Rp 1.300.000 for 60 min. WhatsApp us.",
+    "new": "Bodywork and recovery at your villa or home: assisted stretching, myofascial release and relaxation. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/boxing-fitness",
+   "primary": "private boxing lessons at home",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private boxing lessons at home or at your villa: pad work only, no sparring. From Rp 1.250.000 in Bali and Rp 1.300.000 in Jakarta, after a space check.",
+    "new": "Private boxing lessons at home or at your villa: pad work only, no sparring, after a space check. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/editorial-policy",
+   "primary": "PersonalFitness.id editorial policy",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "How PersonalFitness.id pages are written, reviewed and corrected, including prices, photographs and the difference between a quote and marketing copy.",
+    "new": "How PersonalFitness.id pages are written, reviewed and corrected, including quotes, photographs and the difference between a quote and marketing copy."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/faq",
+   "primary": "personal trainer bali jakarta faq",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer FAQ for Bali and Jakarta: prices, areas, extra people, cancellation and payment for sessions at your villa or home. Written quote first.",
+    "new": "Personal trainer FAQ for Bali and Jakarta: quotes, areas, extra people, cancellation and payment for sessions at your villa or home. Written quote first."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/guided-meditation",
+   "primary": "private meditation sessions at home",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private meditation sessions at home or at your villa: a quiet, guided 60 minutes for one or two people. From Rp 1.050.000 in Bali and Jakarta. WhatsApp us.",
+    "new": "Private meditation sessions at home or at your villa: a quiet, guided 60 minutes for one or two people and Jakarta. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 5
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/id",
+   "primary": "personal trainer datang ke rumah",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer datang ke villa atau rumah Anda di Bali dan Jakarta. Mulai Rp 1.300.000 per 60 menit. Kutipan tertulis sebelum bayar. Chat WhatsApp.",
+    "new": "Personal trainer datang ke villa atau rumah Anda di Bali dan Jakarta. Kutipan tertulis sebelum bayar. Chat WhatsApp untuk cek ketersediaan jadwal Anda."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/id/mitra-villa",
+   "primary": "program mitra villa bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Program mitra villa di Bali: tambahkan yoga, private training dan Pilates untuk tamu Anda. Tamu bayar ke kami, Anda dapat komisi 10%. Pilot 30 hari.",
+    "new": "Program mitra villa di Bali: tambahkan yoga, private training dan Pilates untuk tamu Anda. Tamu bayar ke kami, Anda dapat komisi. Mulai pilot 30 hari."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/",
+   "primary": "personal trainer at your villa or home Bali Jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer at your villa or home in Bali and Jakarta. Strength training, yoga, Pilates and more from Rp 1.050.000. Written quote first. WhatsApp us.",
+    "new": "Personal trainer at your villa or home in Bali and Jakarta. Strength training, yoga, Pilates and more. Written quote first. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 26,
+    "clicks": 1,
+    "position": 15.4
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta",
+   "primary": "home fitness trainer jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Home fitness trainer in Jakarta: private training, yoga, mat Pilates and more at your home or apartment. South and Central in-zone. From Rp 1.050.000.",
+    "new": "Home fitness trainer in Jakarta: private training, yoga, mat Pilates and more at your home or apartment. South and Central in-zone."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/boxing-fitness",
+   "primary": "private boxing jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private pad-only boxing fitness at your Jakarta home from Rp 1.300.000 for 60 min for one person. South & Central Jakarta in-zone. WhatsApp us.",
+    "new": "Private pad-only boxing fitness at your Jakarta home for one person. South & Central Jakarta in-zone. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/central-jakarta",
+   "primary": "personal trainer jakarta pusat",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer in Jakarta Pusat: private training, yoga or mat Pilates at your Central Jakarta home or apartment. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer in Jakarta Pusat: private training, yoga or mat Pilates at your Central Jakarta home or apartment. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/cilandak",
+   "primary": "personal trainer cilandak",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Cilandak home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Cilandak home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/gondangdia",
+   "primary": "personal trainer gondangdia",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Gondangdia home or apartment. Central Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Gondangdia home or apartment. Central Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 9
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/guided-meditation",
+   "primary": "guided meditation jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private guided meditation at your Jakarta home from Rp 1.050.000 for 60 min for one or two people. South & Central Jakarta in-zone. WhatsApp us.",
+    "new": "Private guided meditation at your Jakarta home for one or two people. South & Central Jakarta in-zone. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/kebayoran",
+   "primary": "personal trainer kebayoran",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kebayoran home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Kebayoran home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 3,
+    "clicks": 0,
+    "position": 85.7
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/kemang",
+   "primary": "personal trainer kemang",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kemang home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Kemang home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 71
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/kuningan",
+   "primary": "personal trainer kuningan",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kuningan home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Kuningan home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/mat-pilates",
+   "primary": "private pilates jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private mat Pilates classes at your Jakarta home or apartment from Rp 1.250.000 for 60 min, one person. South and Central Jakarta in-zone. WhatsApp us.",
+    "new": "Private mat Pilates classes at your Jakarta home or apartment, one person. South and Central Jakarta in-zone. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 5,
+    "clicks": 0,
+    "position": 34
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/menteng",
+   "primary": "personal trainer menteng",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Menteng home or apartment. Central Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Menteng home or apartment. Central Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 4,
+    "clicks": 0,
+    "position": 4
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/personal-training",
+   "primary": "personal trainer jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer at your Jakarta home or apartment from Rp 1.300.000 for 60 min. South and Central Jakarta in-zone; other areas quoted. WhatsApp us.",
+    "new": "Personal trainer at your Jakarta home or apartment. South and Central Jakarta in-zone; other areas quoted in writing. Written quote first. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/pondok-indah",
+   "primary": "personal trainer pondok indah",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Pondok Indah home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Pondok Indah home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/private-yoga",
+   "primary": "private yoga jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private yoga classes at your Jakarta home or apartment for one or two people, from Rp 1.125.000 for 60 min. South and Central Jakarta in-zone. WhatsApp us.",
+    "new": "Private yoga classes at your Jakarta home or apartment for one or two people. South and Central Jakarta in-zone. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/scbd",
+   "primary": "personal trainer scbd",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your SCBD home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your SCBD home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/senopati",
+   "primary": "personal trainer senopati",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Senopati home or apartment. South Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Senopati home or apartment. South Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/south-jakarta",
+   "primary": "personal trainer jakarta selatan",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer in Jakarta Selatan: private training, yoga or mat Pilates at your South Jakarta home or apartment. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer in Jakarta Selatan: private training, yoga or mat Pilates at your South Jakarta home or apartment. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 34
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/jakarta/thamrin",
+   "primary": "personal trainer thamrin",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Thamrin home or apartment. Central Jakarta in-zone, travel included. From Rp 1.050.000. WhatsApp us.",
+    "new": "Personal trainer, yoga or mat Pilates at your Thamrin home or apartment. Central Jakarta in-zone, travel included. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/mat-pilates",
+   "primary": "private mat pilates at home",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private mat Pilates at your home or villa, no reformer needed. From Rp 1.200.000 in Bali and Rp 1.250.000 in Jakarta for 60 min. WhatsApp us.",
+    "new": "Private mat Pilates at your home or villa in Bali and Jakarta, no reformer needed. Written quote first, then WhatsApp us to check your dates."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 5,
+    "clicks": 0,
+    "position": 3.8
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/mobility-coaching",
+   "primary": "assisted stretching at home",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Non-clinical mobility coaching and assisted stretching at your villa or home. From Rp 1.050.000 in Bali, Rp 1.125.000 in Jakarta.",
+    "new": "Non-clinical mobility coaching and assisted stretching at your villa or home in Bali and Jakarta. Written quote first, then WhatsApp us to book."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/personal-training",
+   "primary": "private strength training at home",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private strength training at your villa or home from Rp 1.300.000 for 60 min. Packs of 3, 5 and 10 lower the rate. Written quote first.",
+    "new": "Private strength training at your villa or home in Bali and Jakarta. Packs of 3, 5 and 10 sessions are available. Written quote first, then WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 23,
+    "clicks": 0,
+    "position": 50.5
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/pricing",
+   "primary": "personal trainer bali price",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged. Title also loses the 'From Rp' amount.",
+   "description": {
+    "old": "Personal trainer price in Bali and Jakarta: Rp 1.300.000 for 60 min, yoga from Rp 1.050.000, packs down to Rp 1.050.000 a session. Travel included.",
+    "new": "Personal trainer prices in Bali and Jakarta depend on the package, the place and the dates. See how packages work and get a written quote on WhatsApp."
+   },
+   "title": {
+    "old": "Personal Trainer Prices Bali & Jakarta: From Rp 1.050.000",
+    "new": "Personal Trainer Prices Bali & Jakarta | PersonalFitness.id"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 30,
+    "clicks": 0,
+    "position": 20.3
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/private-yoga",
+   "primary": "private yoga at home",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "A private yoga teacher at your home or villa for one or two people. From Rp 1.050.000 in Bali and Rp 1.125.000 in Jakarta. Written quote first.",
+    "new": "A private yoga teacher at your home or villa for one or two people in Bali and Jakarta. Written quote first, then WhatsApp us to check availability."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 7,
+    "clicks": 0,
+    "position": 22.1
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/programmes",
+   "primary": "personal training packages bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Personal training packages in Bali and Jakarta: prepaid packs of 3, 5 or 10 sessions, from Rp 1.225.000 down to Rp 1.050.000 a session. WhatsApp us.",
+    "new": "Personal training packages in Bali and Jakarta: packs of 3, 5 or 10 sessions for your stay, quoted in writing before you pay. WhatsApp us to start."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources",
+   "primary": "bali jakarta fitness guides",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Guides to in-villa private strength training, Canggu access, Jakarta home yoga, mobility coaching, boxing, meditation, prices and programmes.",
+    "new": "Guides to in-villa private strength training, Canggu access, Jakarta home yoga, mobility coaching, boxing, meditation, quotes and programmes."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 31,
+    "clicks": 0,
+    "position": 29.4
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/can-a-yoga-teacher-come-to-my-villa-bali",
+   "primary": "can a yoga teacher come to my villa in bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Can a yoga teacher come to my villa in Bali? Yes: private yoga for two from Rp 1.050.000 in Canggu, Seminyak, Sanur, Ubud or Uluwatu. Ask on WhatsApp.",
+    "new": "Can a yoga teacher come to my villa in Bali? Yes: private yoga for two in Canggu, Seminyak, Sanur, Ubud or Uluwatu. Ask for a quote on WhatsApp."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+   "primary": "can I get a personal trainer to my villa in Bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Can you get a personal trainer to your villa in Bali? Yes. A private coach comes to Canggu, Seminyak, Sanur, Ubud or Uluwatu. From Rp 1.300.000. WhatsApp us.",
+    "new": "Can you get a personal trainer to your villa in Bali? Yes. A private coach comes to Canggu, Seminyak, Sanur, Ubud or Uluwatu. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/couples-private-yoga",
+   "primary": "couples yoga at your villa",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Couples yoga at your villa or home: how private yoga for two is priced in Bali and Jakarta, the floor you need, and when a third guest needs a group quote.",
+    "new": "Couples yoga at your villa or home: how private yoga for two works in Bali and Jakarta, the floor you need, and when a third guest needs a group quote."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
+   "primary": "extra-person pair pricing",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Extra-person and pair pricing: when a second guest is included, when it adds Rp 250.000, and how pairs book private yoga, training and boxing at home.",
+    "new": "Extra-person and pair pricing: when a second guest is included, when to ask us about one, and how pairs book private yoga, training and boxing at home."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "primary": "berapa harga personal trainer ke rumah di jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Berapa harga personal trainer ke rumah di Jakarta? Mulai Rp 1.300.000 per 60 menit, transport termasuk di Jakarta Selatan dan Pusat. Pesan via WhatsApp.",
+    "new": "Berapa harga personal trainer ke rumah di Jakarta? Harga bergantung pada paket, area dan durasi. Minta penawaran tertulis lewat WhatsApp."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
+   "primary": "mat vs reformer pilates price",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Mat vs reformer Pilates price: why mat, reformer, studio class and home sessions are priced differently, and which one fits your stay in Bali or Jakarta.",
+    "new": "Mat vs reformer Pilates price: why mat, reformer, studio class and home sessions are quoted differently, and which one fits your stay in Bali or Jakarta."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 8
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
+   "primary": "how to compare personal trainer quotes bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "How to compare personal trainer quotes in Bali: a cash rate versus a managed in-villa quote, and what to check line by line before you pay anyone.",
+    "new": "How to compare personal trainer quotes in Bali: a cash quote versus a managed in-villa quote, and what to check line by line before you pay anyone."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
+   "primary": "uluwatu bukit trainer",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "A trainer in Uluwatu and the Bukit: private strength training from Rp 1.300.000, with Bingin, Pecatu, indoor floors and what we will not sell on a cliff.",
+    "new": "A trainer in Uluwatu and the Bukit: private strength training, with Bingin, Pecatu, indoor floors and what we will not sell on a cliff."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
+   "primary": "home personal trainer cost jakarta",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Home personal trainer cost in Jakarta: how gym, studio and home training prices compare, and what a managed home visit includes in its price.",
+    "new": "Home personal trainer cost in Jakarta: how gym, studio and home training compare, and what a managed home visit includes in its written quote."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+   "primary": "yoga in a jakarta apartment",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Yoga in a Jakarta apartment: how much floor you need, what the lobby needs to know, and why a pair costs the same as one person for private yoga.",
+    "new": "Yoga in a Jakarta apartment: how much floor you need, what the lobby needs to know, and how a pair books private yoga with a second person included."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 4,
+    "clicks": 1,
+    "position": 6
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
+   "primary": "private yoga or mat pilates",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private yoga or mat Pilates at home? How the two private sessions differ in focus, floor space and price, and how to choose the one that suits your stay.",
+    "new": "Private yoga or mat Pilates at home? How the two private sessions differ in focus and floor space, and how to choose the one that suits your stay."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+   "primary": "what changes the price of private yoga",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "What changes the price of private yoga in Bali: 60 or 90 minutes, area and headcount, with the published starting rate and a written quote first.",
+    "new": "What changes the price of private yoga in Bali: 60 or 90 minutes, area and headcount, with a written quote first and no list price."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted",
+   "primary": "60 or 90 minute session",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "60 or 90 minute session? When a 90-minute home session is worth the extra 45%, when 60 minutes is the better buy, and how the written quote shows it.",
+    "new": "60 or 90 minute session? When a 90-minute home session is worth the extra time, when 60 minutes is the better fit, and how the written quote shows it."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/villa-hotel-partners",
+   "primary": "villa wellness partner programme bali",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Villa wellness partner programme in Bali: add yoga, training and Pilates for your guests. The guest pays us and you earn 10%. Start a 30-day pilot.",
+    "new": "Villa wellness partner programme in Bali: add yoga, training and Pilates for your guests. The guest pays us and you earn a commission. Start a 30-day pilot."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 3,
+    "clicks": 0,
+    "position": 3.7
+   },
+   "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-06",
+   "page": "/zumba-dance-fitness",
+   "primary": "zumba and dance fitness at your villa",
+   "kind": "no-public-prices",
+   "reason": "Owner decision 2026-12-06: the business sells packages for villas and retreats with written quotes, so no prices are published. Price amounts removed from the meta description; locked H1 and primary keyword unchanged.",
+   "description": {
+    "old": "Private Zumba classes and dance fitness at your villa or home: a fun cardio hour with simple steps for one or two guests. From Rp 1.300.000. WhatsApp us.",
+    "new": "Private Zumba classes and dance fitness at your villa or home: a fun cardio hour with simple steps for one or two guests. WhatsApp us."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull, before 2026-12-06)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-03"
   }
  ]
 }

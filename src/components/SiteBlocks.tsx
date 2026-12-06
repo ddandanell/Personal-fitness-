@@ -1,9 +1,8 @@
 import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router'
 import { type ReactNode } from 'react'
-import { areaPockets, areas, extraPersonFee, programmes, quoteAreas, services, SESSION_ANCHOR, type City } from '@/data/catalog'
+import { areaPockets, areas, programmes, quoteAreas, type City } from '@/data/catalog'
 import { professionals, type Professional } from '@/data/professionals'
-import { formatIdr } from '@/lib/money'
 import { Eyebrow } from './Primitives'
 import { pageImage, responsiveSource } from './EditorialPhoto'
 
@@ -39,24 +38,6 @@ export function CtaBand({
   )
 }
 
-export function PricePills({ slug }: { slug: string }) {
-  const service = services.find((item) => item.slug === slug)
-  if (!service) return null
-  return (
-    <div className="price-pills">
-      {(['Bali', 'Jakarta'] as City[]).map((city) => {
-        const price = service.prices[city]
-        return (
-          <div key={city} className="price-pill">
-            <span>{city}</span>
-            <strong>{price ? `Starting ${formatIdr(price)} / ${service.durationMin} min` : 'Quote only'}</strong>
-          </div>
-        )
-      })}
-    </div>
-  )
-}
-
 export function ProfessionalCard({ person }: { person: Professional }) {
   return (
     <Link to={`/professionals/${person.slug}`} className="pro-card">
@@ -82,7 +63,7 @@ export function ProfessionalGrid({ people = professionals, limit }: { people?: P
 }
 
 function travelLabel(area: (typeof areas)[number]) {
-  return area.travelQuote ? 'Confirmed after a timing check' : 'Travel included in the published session price'
+  return area.travelQuote ? 'Confirmed after a timing check' : 'Travel included'
 }
 
 export function AreaCard({ area }: { area: (typeof areas)[number] }) {
@@ -133,22 +114,11 @@ export function ProgrammeGrid() {
         <article className="programme-card" key={item.slug}>
           <p className="eyebrow">{item.sessions} {item.sessions === 1 ? 'session' : 'sessions'}</p>
           <h3>{item.title}</h3>
-          <p className="programme-save">{item.sessions === 1 ? 'Anchor rate' : `Save ${formatIdr((SESSION_ANCHOR - item.perSession) * item.sessions)}`}</p>
           <p>{item.blurb}</p>
           <ul className="check-mini">{item.includes.map((line) => <li key={line}>{line}</li>)}</ul>
           <Link to="/programmes#schedule-builder" className="text-link">Plan my sessions<ArrowUpRight size={15} /></Link>
         </article>
       ))}
-    </div>
-  )
-}
-
-export function ExtraFees() {
-  return (
-    <div className="meta-table">
-      <div><span>Second guest</span><strong>{formatIdr(extraPersonFee.Bali)} per session</strong></div>
-      <div><span>90-minute session</span><strong>+45% of the session rate</strong></div>
-      <div><span>Private yoga pair</span><strong>Second guest included</strong></div>
     </div>
   )
 }

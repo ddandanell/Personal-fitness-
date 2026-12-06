@@ -2,8 +2,7 @@ import { PolicySummary } from '@/components/PolicyLines'
 import { ArrowUpRight, Check } from 'lucide-react'
 import { Link, useParams } from 'react-router'
 import { Eyebrow, PageIntro, ParallaxImage, TextLink } from '@/components/Primitives'
-import { CtaBand, PricePills } from '@/components/SiteBlocks'
-import QuoteEstimator from '@/components/QuoteEstimator'
+import { CtaBand } from '@/components/SiteBlocks'
 import { getService } from '@/data/catalog'
 import { getSeo } from '@/data/seo'
 import { blogPosts } from '@/data/blog'
@@ -36,7 +35,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
       <PageIntro eyebrow="Private session" title={seo?.title || service.title} description={seo?.description || service.description}>
         <div className="cluster" style={{ marginTop: 22 }}>
           <Link to={request} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
-          <Link to="/pricing" className="button button-outline">See session prices</Link>
+          <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
         </div>
       </PageIntro>
       <section className="section-compact">
@@ -46,7 +45,6 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
             <Eyebrow>At your location</Eyebrow>
             <h2>A private {service.title.toLowerCase().replace(/^private /, '')} visit at your villa or home.</h2>
             <p className="large-copy">{service.short}</p>
-            <PricePills slug={service.slug} />
             <ul className="check-list">{service.includes.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
           </div>
         </div>
@@ -86,7 +84,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
             <div>
               <Eyebrow>Cities</Eyebrow>
               <h2>Open the {service.title.toLowerCase()} page for Bali or Jakarta.</h2>
-              <p className="large-copy">Each city page uses that city’s starting price, in-zone clusters and travel rules. The hour is the same session. The logistics are not.</p>
+              <p className="large-copy">Each city page covers that city’s in-zone clusters and travel rules. The hour is the same session. The logistics are not.</p>
             </div>
             <div className="cluster">
               <Link to={'/bali/' + service.slug} className="button button-dark">Bali {service.title.toLowerCase()}</Link>
@@ -97,8 +95,8 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
       )}
       <section className="section-compact">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Estimator</Eyebrow><h2>Estimate my price for this session.</h2></div></div>
-          <QuoteEstimator compact initialService={service.slug} /><PolicySummary />
+          <div className="section-title"><div><Eyebrow>Your quote</Eyebrow><h2>Ask for a quote for this session.</h2><p>Message us on WhatsApp with the city, the area and your dates. We reply with a written quote that fits your stay or group.</p></div></div>
+          <Link to={request} className="button button-primary">Request a quote<ArrowUpRight size={16} /></Link><PolicySummary />
         </div>
       </section>
       {(articles.length > 0 || siblings.length > 0) && (
@@ -107,9 +105,9 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
             <div>
               <Eyebrow>Keep reading</Eyebrow>
               <h2>Related sessions and how this hour is quoted.</h2>
-              <p>Prices, travel and programmes live on their own pages. Use them before you send the first WhatsApp.</p>
+              <p>Packages, travel and programmes live on their own pages. Use them before you send the first WhatsApp.</p>
               <div className="cluster" style={{ marginTop: 18 }}>
-                <TextLink to="/pricing">See session prices</TextLink>
+                <TextLink to="/pricing">Packages and quotes</TextLink>
                 <TextLink to="/programmes">Plan a programme</TextLink>
                 <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
               </div>

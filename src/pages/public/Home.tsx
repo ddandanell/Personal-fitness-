@@ -1,33 +1,30 @@
-import { SESSION_ANCHOR, programmes } from '@/data/catalog'
 import { PolicySummary } from '@/components/PolicyLines'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import { ArrowUpRight, Check, MapPin, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, IntroText, ParallaxImage, SectionTitle, TextLink } from '@/components/Primitives'
 import TrainerProfiles from '@/components/TrainerProfiles'
-import QuoteEstimator from '@/components/QuoteEstimator'
-import WhyTheRate from '@/components/WhyTheRate'
+import QuoteRequest from '@/components/QuoteRequest'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { publicServices, sessionPhoto } from '@/data/publicOffer'
 import { blogPosts } from '@/data/blog'
 import { faqs } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
-import { formatIdr } from '@/lib/money'
 import { seoOverride } from '@/data/seoOverrides'
 
 const HOME_SEO = seoOverride('/')
 
 const steps = [
   ['01', 'Check availability', 'Send the city, area, session and a two-hour window. We confirm whether that visit is available, as supply allows.'],
-  ['02', 'See the starting price', 'Published rates, a second guest and session packs sit on the estimator. The written quote is the payable total.'],
-  ['03', 'Continue in WhatsApp', `The draft carries the numbers. Email ${COMPANY_EMAIL} if you prefer. Nothing is booked until you accept the written quote.`],
+  ['02', 'Get your written quote', 'We reply with a written quote for your package or session. The written quote is the payable total.'],
+  ['03', 'Continue in WhatsApp', `The draft carries your details. Email ${COMPANY_EMAIL} if you prefer. Nothing is booked until you accept the written quote.`],
 ]
 
 const homeFaqs = [
   faqs.find((pair) => pair[0].includes('book a personal trainer')),
   faqs.find((pair) => pair[0] === 'How much does a session cost?'),
-  faqs.find((pair) => pair[0].includes('more expensive')),
+  faqs.find((pair) => pair[0].includes('different from other Bali')),
   faqs.find((pair) => pair[0].includes('enquiry reserve')),
   faqs.find((pair) => pair[0].includes('Bali areas')),
   faqs.find((pair) => pair[0].includes('boxing at a villa')),
@@ -46,7 +43,7 @@ export default function Home() {
             <p className="hero-lede">{HOME_SEO?.intro ? <IntroText text={HOME_SEO.intro} /> : 'Private strength training, yoga, Pilates and more, brought to villas, homes and hotels in Bali and Jakarta. Book on WhatsApp and get a written quote.'}</p>
             <div className="cluster">
               <Link to="/contact" className="button button-primary">Check availability<ArrowUpRight size={17} /></Link>
-              <Link to="/pricing" className="button button-outline-light">See session prices</Link>
+              <Link to="/pricing" className="button button-outline-light">Packages and quotes</Link>
               <Link to="/bali/personal-training" className="button button-outline-light">Bali sessions</Link>
             </div>
             <p className="hero-micro"><ShieldCheck size={16} />You get a clear written quote before you pay.</p>
@@ -62,19 +59,14 @@ export default function Home() {
 
       <section className="section">
         <div className="shell">
-          <SectionTitle eyebrow="Sessions" title="Private sessions at your villa, home or hotel." copy="Choose strength training, yoga, mat Pilates, bodywork and recovery, dance fitness, mobility coaching, boxing fitness or guided meditation. A second guest adds Rp 250.000 per session when the rate is for one person. Yoga and meditation already include a pair. Boxing is for one guest." action={<TextLink to="/pricing">See session prices</TextLink>} />
-          <div className="price-pills home-price-pills">
-            <div className="price-pill"><span>Private strength training · 60 min · one guest</span><strong>{formatIdr(SESSION_ANCHOR)}</strong></div>
-            <div className="price-pill"><span>5-session pack · per session</span><strong>{formatIdr(programmes.find(pack => pack.sessions === 5)!.perSession)}</strong></div>
-            <div className="price-pill"><span>Second guest · per session</span><strong>Rp 250.000</strong></div>
-          </div>
+          <SectionTitle eyebrow="Sessions" title="Private sessions at your villa, home or hotel." copy="Choose strength training, yoga, mat Pilates, bodywork and recovery, dance fitness, mobility coaching, boxing fitness or guided meditation. Yoga and meditation already include a pair. Boxing is for one guest." action={<TextLink to="/pricing">Packages and quotes</TextLink>} />
           <div className="service-card-grid">
             {publicServices.map((service, index) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
                 <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
                 <span className="service-index">0{index + 1}</span>
                 <h3>{service.title}</h3>
-                <p>Starting price · Bali {formatIdr(service.prices.Bali!)} · Jakarta {formatIdr(service.prices.Jakarta!)}</p>
+                <p>Bali · Jakarta · {service.durationMin} min</p>
                 <span className="text-link">Open {service.title.toLowerCase()}<ArrowUpRight size={15} /></span>
               </Link>
             ))}
@@ -93,7 +85,7 @@ export default function Home() {
             <p>The instructor is named on the written quote. A backup is named where available. Read <TextLink to="/professional-standards">how we match instructors</TextLink> or <TextLink to="/id">Bahasa Indonesia</TextLink>.</p>
           </div>
           <ul className="check-list large-list">
-            {['An instructor named on the written quote', 'A backup named where available', 'You get the price in writing before you pay', `WhatsApp +62 811-3803-488 and ${COMPANY_EMAIL}`].map((item) => (
+            {['An instructor named on the written quote', 'A backup named where available', 'You get a written quote before you pay', `WhatsApp +62 811-3803-488 and ${COMPANY_EMAIL}`].map((item) => (
               <li key={item}><Check size={19} />{item}</li>
             ))}
           </ul>
@@ -120,7 +112,7 @@ export default function Home() {
           </div>
           <div className="statement-copy">
             <p className="large-copy">Bali travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Jakarta in-zone is South and Central Jakarta, including Kemang, Senopati, Menteng and Thamrin.</p>
-            <p>Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. North, West and East Jakarta neighbourhoods are quoted after a timing check. See <TextLink to="/service-areas">travel and clusters</TextLink>, <TextLink to="/jakarta">Jakarta locations</TextLink>, <TextLink to="/jakarta/kemang">Kemang</TextLink>, <TextLink to="/jakarta/menteng">Menteng</TextLink>, <TextLink to="/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates">personal trainer in Canggu</TextLink> or <TextLink to="/bali/seminyak">Seminyak</TextLink>, and <TextLink to="/pricing">every starting rate</TextLink>. Sessions are subject to instructor availability and location confirmation.</p>
+            <p>Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. North, West and East Jakarta neighbourhoods are quoted after a timing check. See <TextLink to="/service-areas">travel and clusters</TextLink>, <TextLink to="/jakarta">Jakarta locations</TextLink>, <TextLink to="/jakarta/kemang">Kemang</TextLink>, <TextLink to="/jakarta/menteng">Menteng</TextLink>, <TextLink to="/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates">personal trainer in Canggu</TextLink> or <TextLink to="/bali/seminyak">Seminyak</TextLink>, and <TextLink to="/pricing">how packages and quotes work</TextLink>. Sessions are subject to instructor availability and location confirmation.</p>
             <div className="cluster">
               <Link to="/bali" className="button button-dark">Bali<MapPin size={16} /></Link>
               <Link to="/jakarta" className="button button-outline">Jakarta<MapPin size={16} /></Link>
@@ -131,17 +123,15 @@ export default function Home() {
 
       <section className="section section-light">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Your price</Eyebrow><h2>See a starting price, then send the request.</h2><p>Use the estimator for your session. Email it or continue on WhatsApp. Nothing is booked until you accept the written quote.</p></div></div>
-          <QuoteEstimator />
+          <div className="section-title"><div><Eyebrow>Your quote</Eyebrow><h2>Tell us what you need, and we send a quote.</h2><p>Fill in the request, then email it or continue on WhatsApp. Nothing is booked until you accept the written quote.</p></div></div>
+          <QuoteRequest />
         </div>
       </section>
 
-      <WhyTheRate />
-
-      <section className="section">
+            <section className="section">
         <StructuredData data={faqJsonLd(homeFaqs)} />
         <div className="content-shell faq-list">
-          <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>Prices, areas and confirmation.</h2></div></div>
+          <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>Quotes, areas and confirmation.</h2></div></div>
           {homeFaqs.map(([q, a]) => (
             <details className="faq-item" key={q}>
               <summary><span>{q}</span></summary>
@@ -156,15 +146,15 @@ export default function Home() {
         <div className="shell split-feature">
           <div>
             <Eyebrow>Before you pay</Eyebrow>
-            <h2>The starting price, the extras, the cancellation line.</h2><PolicySummary />
+            <h2>The quote, the extras, the cancellation line.</h2><PolicySummary />
           </div>
           <div>
             <ul className="check-list large-list">
-              {['City starting price for the session and duration', 'Eligible extra guests and any separately agreed external costs', 'Programme count and the reduction', 'A written quote before payment'].map((item) => (
+              {['The session, duration and package you asked for', 'Eligible extra guests and any separately agreed external costs', 'The programme count', 'A written quote before payment'].map((item) => (
                 <li key={item}><Check size={19} />{item}</li>
               ))}
             </ul>
-            <TextLink to="/pricing">See session prices</TextLink>
+            <TextLink to="/pricing">Packages and quotes</TextLink>
           </div>
         </div>
       </section>

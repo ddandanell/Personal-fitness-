@@ -1,4 +1,4 @@
-**Yes, you can get a personal trainer to your villa in Bali.** A [personal trainer in Bali](/bali/personal-training) can set up on your terrace or in your living room and coach you for a full hour while the rest of the house is still having breakfast. With PersonalFitness.id, a 60-minute private strength session at your villa starts from Rp 1.300.000 for one guest, and travel is included in all five areas we cover: Canggu, Seminyak, Sanur, Ubud and Uluwatu. You send one WhatsApp message, we check who is free for your dates, and you get a written quote naming your professional before you pay anything.
+**Yes, you can get a personal trainer to your villa in Bali.** A [personal trainer in Bali](/bali/personal-training) can set up on your terrace or in your living room and coach you for a full hour while the rest of the house is still having breakfast. You send one WhatsApp message, we check who is free for your dates, and you get a written quote naming your professional before you pay anything.
 
 [Ask about a trainer for your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20trainer%20come%20to%20my%20villa%20in%20Bali%3F%20Area%3A%20%0ADates%3A%20%0ARef%3A%20blog-can-i-get-a-personal-trainer-to-my-villa-bali)
 
@@ -17,27 +17,18 @@ We built the process around one idea: you should never have to chase five traine
 1. **Send a WhatsApp message.** Tell us your area (for example Canggu, Seminyak or Ubud), your dates, a two-hour window that suits you, how many people are training and a one-line goal such as "keep fit on holiday" or "get back into training".
 2. **We check supply and access.** A coordinator matches a suitable professional who is free for your window and checks your villa's access and space.
 3. **You get a written quote.** It shows the session, the number of people, the duration, the complete total and the name of your professional. A backup is named where available.
-4. **Pay the deposit.** A 50% deposit confirms the booking, using the payment details on your quote. Session packs are paid in full upfront. We never ask for card or bank details in WhatsApp.
+Payment terms for a pack are set out in your written quote. We never ask for card or bank details in WhatsApp.
 5. **Train.** Your coach arrives, checks the space, talks through your goal and gets to work.
 
 You can request English or Bahasa Indonesia. We reply between 08:00 and 20:00 Bali time.
 
-## What does a trainer at your Bali villa cost?
+## How is a trainer at your Bali villa priced?
 
-Prices are published, so you know where you stand before you message us. These are the starting rates for a 60-minute session at a villa in Bali:
+There is no public rate card. Every session is quoted in writing, so you know exactly where you stand before you pay. The quote depends on the service, the number of people, the duration and whether you choose a package. Travel in Canggu, Seminyak, Sanur, Ubud or Uluwatu is included.
 
-- Private strength training, 1 person: Rp 1.300.000
-- Private yoga, up to 2 people: Rp 1.050.000
-- Mat Pilates, 1 person: Rp 1.200.000
-- Extra guest on a one-person session: + Rp 250.000
-- 90 minutes instead of 60: + 45% of the 60-minute rate
-- Travel in Canggu, Seminyak, Sanur, Ubud or Uluwatu: Included
+Staying for a week or longer? Ask about a package. See all [personal trainer prices in Bali and Jakarta](/pricing), or compare [personal training packages](/programmes) if you're planning a longer stay.
 
-So a couple doing strength training together starts at Rp 1.550.000 for the hour, while a couple doing private yoga pays Rp 1.050.000, because yoga already includes the second person.
-
-Staying for a week or longer? Session packs lower the per-session price. For private strength training, a 3-session pack is Rp 1.225.000 per session, a 5-session pack is Rp 1.175.000, and a 10-session pack is Rp 1.050.000, which saves Rp 2.500.000 compared with ten single sessions. See all [personal trainer prices in Bali and Jakarta](/pricing), or compare [personal training packages](/programmes) if you're planning a longer stay.
-
-There is no free intro session. The first visit uses the published rate, so the quote and the hour match.
+There is no free intro session. The first visit is quoted in writing, so the quote and the hour match.
 
 ## Where in Bali can a trainer come to your villa?
 

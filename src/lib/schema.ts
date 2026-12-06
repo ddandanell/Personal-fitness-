@@ -2,28 +2,12 @@ import { COMPANY_EMAIL, SITE_ORIGIN } from '@/data/company'
 import { founderReady, partner } from '@/config/partner'
 import { CITY_SERVICE_RELEASED, publicServices, sessionPhoto } from '@/data/publicOffer'
 import { pageImage } from '@/components/EditorialPhoto'
-import { MINIMUM_SESSION_RATE, type Service } from '@/data/catalog'
+import { type Service } from '@/data/catalog'
 
 const BUSINESS_ID = SITE_ORIGIN + '/#business'
 const WEBSITE_ID = SITE_ORIGIN + '/#website'
 const LOGO = SITE_ORIGIN + '/brand/personalfitness-logo.png'
 const HERO = SITE_ORIGIN + '/images/editorial/home.webp'
-
-function cityOffer(service: Service, city: 'Bali' | 'Jakarta', offerPath?: string) {
-  const price = service.prices[city]
-  if (price == null) return null
-  return {
-    '@type': 'Offer',
-    url: SITE_ORIGIN + (offerPath || '/' + service.slug),
-    name: service.title + ' in ' + city,
-    description: service.short,
-    price: String(price),
-    priceCurrency: 'IDR',
-    availability: 'https://schema.org/LimitedAvailability',
-    eligibleDuration: { '@type': 'QuantitativeValue', value: service.durationMin, unitCode: 'MIN' },
-    areaServed: { '@type': 'AdministrativeArea', name: city },
-  }
-}
 
 function cityServicePath(service: Service, city: 'Bali' | 'Jakarta') {
   return CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number])
@@ -107,14 +91,6 @@ export function cityHubJsonLd(city: 'Bali' | 'Jakarta', title: string, descripti
     serviceType: 'Private fitness at home',
     provider: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: 'PersonalFitness.id', url: SITE_ORIGIN },
     areaServed: { '@type': 'AdministrativeArea', name: city },
-    hasOfferCatalog: {
-      '@type': 'OfferCatalog',
-      name: 'Private fitness sessions in ' + city,
-      itemListElement: publicServices
-        .filter((service) => service.cities.includes(city))
-        .map((service) => cityOffer(service, city, cityServicePath(service, city)))
-        .filter(Boolean),
-    },
   }
 }
 
@@ -136,8 +112,6 @@ export function siteGraph() {
         },
         telephone: '+628113803488',
         email: COMPANY_EMAIL,
-        priceRange: 'From IDR ' + MINIMUM_SESSION_RATE + ' per session with a pack',
-        currenciesAccepted: 'IDR',
         paymentAccepted: 'Payment details in the written quote',
         availableLanguage: ['English', 'Indonesian'],
         ...(partner.COORDINATION_HOURS ? { openingHoursSpecification: { '@type': 'OpeningHoursSpecification', opens: partner.COORDINATION_HOURS.split('-')[0], closes: partner.COORDINATION_HOURS.split('-')[1] } } : {}),
@@ -160,31 +134,6 @@ export function siteGraph() {
           name,
         })),
         knowsAbout: publicServices.map((item) => item.title),
-        hasOfferCatalog: {
-          '@type': 'OfferCatalog',
-          name: 'Private fitness sessions at home',
-          itemListElement: [
-            ...publicServices.map((service) => ({
-              '@type': 'OfferCatalog',
-              name: service.title,
-              itemListElement: [cityOffer(service, 'Bali'), cityOffer(service, 'Jakarta')].filter(Boolean),
-            })),
-            ...(partner.GROUP_YOGA_RATE_BALI && partner.GROUP_YOGA_MAX_PEOPLE
-              ? [{
-                  '@type': 'OfferCatalog',
-                  name: 'Villa group yoga',
-                  itemListElement: [{
-                    '@type': 'Offer',
-                    name: `Villa group yoga up to ${partner.GROUP_YOGA_MAX_PEOPLE}`,
-                    price: String(partner.GROUP_YOGA_RATE_BALI),
-                    priceCurrency: 'IDR',
-                    availability: 'https://schema.org/InStock',
-                    areaServed: { '@type': 'AdministrativeArea', name: 'Bali' },
-                  }],
-                }]
-              : []),
-          ],
-        },
       },
       {
         '@type': 'WebSite',
@@ -210,7 +159,6 @@ export function serviceJsonLd(service: Service, title?: string, description?: st
     serviceType: service.title,
     provider: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: 'PersonalFitness.id', url: SITE_ORIGIN },
     areaServed: service.cities.map((city) => ({ '@type': 'AdministrativeArea', name: city })),
-    offers: [cityOffer(service, 'Bali'), cityOffer(service, 'Jakarta')].filter(Boolean),
   }
 }
 
@@ -226,6 +174,5 @@ export function cityServiceJsonLd(service: Service, city: 'Bali' | 'Jakarta', ti
     serviceType: service.title,
     provider: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: 'PersonalFitness.id', url: SITE_ORIGIN },
     areaServed: [{ '@type': 'AdministrativeArea', name: city }],
-    offers: [cityOffer(service, city, path)].filter(Boolean),
   }
 }

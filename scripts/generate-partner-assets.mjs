@@ -84,10 +84,9 @@ if (refreshPng) {
 
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' })
 const { getService, programmes } = await server.ssrLoadModule('/src/data/catalog.ts')
-const { formatIdr } = await server.ssrLoadModule('/src/lib/money.ts')
 await server.close()
-const menuPrices = Object.fromEntries(['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'].map(slug => [slug, formatIdr(getService(slug).prices.Bali)]))
-const sourceHash = createHash('sha256').update(JSON.stringify([menuPrices, programmes])).update(await fs.readFile(sourcePath)).update(await fs.readFile(photoPath)).update(await fs.readFile(jpgPath)).digest('hex')
+const menuServices = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'].map(slug => getService(slug).title)
+const sourceHash = createHash('sha256').update(JSON.stringify([menuServices, programmes])).update(await fs.readFile(sourcePath)).update(await fs.readFile(photoPath)).update(await fs.readFile(jpgPath)).digest('hex')
 const doc = await PDFDocument.create()
 doc.setTitle('Personal Fitness Bali Villa Wellness Partner Menu')
 doc.setAuthor('PersonalFitness.id')
@@ -177,17 +176,17 @@ text(first, 'The villa wellness menu', M, 394, 18, serif, C.forest)
 text(first, '60-MINUTE SESSIONS', 446, 396, 6.8, bold, C.muted)
 rect(first, M, 363, W, 20, C.sage)
 text(first, 'SERVICE', M + 11, 370, 7.3, bold, C.forest)
-text(first, 'STARTING RATE', 273, 370, 7.3, bold, C.forest)
+text(first, 'FORMAT', 273, 370, 7.3, bold, C.forest)
 text(first, 'GUESTS', 385, 370, 7.3, bold, C.forest)
 const rows = [
-  ['Private strength training', menuPrices['personal-training'], '1 guest; +Rp 250.000 for 2'],
-  ['Private yoga', menuPrices['private-yoga'], 'Up to 2 guests'],
-  ['Mat Pilates', menuPrices['mat-pilates'], '1 guest; +Rp 250.000 for 2'],
-  ['Mobility coaching', menuPrices['mobility-coaching'], '1 guest; +Rp 250.000 for 2'],
-  ['Boxing fitness', menuPrices['boxing-fitness'], '1 guest only'],
-  ['Guided meditation', menuPrices['guided-meditation'], 'Up to 2 guests'],
-  ['Bodywork & recovery', menuPrices['bodywork-recovery'], '1 guest; +Rp 250.000 for 2'],
-  ['Zumba & dance fitness', menuPrices['zumba-dance-fitness'], '1 guest; +Rp 250.000 for 2'],
+  ['Private strength training', '60 minutes', '1 guest'],
+  ['Private yoga', '60 minutes', 'Up to 2 guests'],
+  ['Mat Pilates', '60 minutes', '1 guest'],
+  ['Mobility coaching', '60 minutes', '1 guest'],
+  ['Boxing fitness', '60 minutes', '1 guest only'],
+  ['Guided meditation', '60 minutes', 'Up to 2 guests'],
+  ['Bodywork & recovery', '60 minutes', '1 guest'],
+  ['Zumba & dance fitness', '60 minutes', '1 guest'],
 ]
 rows.forEach(([name, rate, guests], index) => {
   const y = 334 - index * 28
@@ -199,7 +198,7 @@ rows.forEach(([name, rate, guests], index) => {
 })
 text(first, 'Travel included: Canggu, Seminyak, Sanur, Ubud and Uluwatu.', M, 116, 8.2, bold)
 text(first, 'Other areas on request. Shared group sessions are quoted after a space check.', M, 103, 8.2)
-text(first, '50% deposit confirms each booking. Packs are paid in full upfront.', M, 92, 7.8)
+text(first, 'A deposit confirms each booking, as set out in the written quote.', M, 92, 7.8)
 text(first, 'Reschedule up to 24h before if supply allows. Changes inside 24h are charged.', M, 81, 7.6)
 rect(first, M, 34, W, 42, C.sage)
 link(first, 'WhatsApp +62 811-3803-488', 'https://wa.me/628113803488', M + 12, 57, 10.3)
@@ -210,7 +209,7 @@ text(first, 'Replies 08:00-20:00 Bali time', 333, 43, 8)
 // Page two holds the commercial and operating details.
 const second = pageBase(2)
 text(second, 'Your guests book. We coordinate.', M, 753, 27, serif, C.forest)
-text(second, 'A simple arrangement, with clear prices and monthly commission.', M, 732, 10.1)
+text(second, 'A simple arrangement, with a written quote for every package and monthly commission.', M, 732, 10.1)
 const steps = [
   ['1', 'Share your villa menu', 'Place the menu in the villa or share the booking link.'],
   ['2', 'Guests contact the team', 'Include the villa name or partner reference in the request.'],
@@ -225,13 +224,13 @@ steps.forEach(([number, title, detail], index) => {
   text(second, title, xx + 34, yy + 15, 10.2, bold)
   wrap(second, detail, xx + 34, yy + 1, 205, 8.4, 11, regular, C.muted)
 })
-text(second, 'Strength training packs', M, 574, 19, serif, C.forest)
-text(second, 'Other disciplines receive their own quote. Packs are paid in full upfront.', M, 556, 9)
+text(second, 'Packages', M, 574, 19, serif, C.forest)
+text(second, 'Every package is quoted in writing for your villa, guests and dates.', M, 556, 9)
 rect(second, M, 525, W, 21, C.forest)
 text(second, 'PACK', M + 12, 532, 7.5, bold, C.white)
-text(second, 'PER SESSION', 235, 532, 7.5, bold, C.white)
-text(second, 'PACK TOTAL', 419, 532, 7.5, bold, C.white)
-const packs = programmes.filter(pack => pack.sessions > 1).map(pack => [pack.sessions + ' sessions', formatIdr(pack.perSession), formatIdr(pack.perSession * pack.sessions)])
+text(second, 'BEST FOR', 235, 532, 7.5, bold, C.white)
+text(second, 'QUOTE', 419, 532, 7.5, bold, C.white)
+const packs = programmes.filter(pack => pack.sessions > 1).map(pack => [pack.sessions + ' sessions', pack.sessions === 3 ? 'Short stay' : pack.sessions === 5 ? 'Most popular' : 'Extended stay', 'Written quote'])
 packs.forEach(([name, rate, total], index) => {
   const yy = 501 - index * 25
   rect(second, M, yy - 6, W, 25, index % 2 === 0 ? C.white : C.pale)
@@ -240,12 +239,12 @@ packs.forEach(([name, rate, total], index) => {
   text(second, total, 419, yy + 2, 10, bold, C.forest)
   line(second, M, yy - 6, PW - M)
 })
-wrap(second, 'Training pack rates are for one guest. A second guest adds Rp 250.000 per session. Other disciplines keep their own participant limits and quote.', M, 427, W, 8.5, 11.5, regular, C.muted)
+wrap(second, 'Each discipline keeps its own participant limits. Larger villa and retreat packages are quoted together after a short conversation.', M, 427, W, 8.5, 11.5, regular, C.muted)
 function policy(title, body, x, y, width = 242) {
   text(second, title, x, y, 11.2, bold, C.forest)
   return wrap(second, body, x, y - 18, width, 9.1, 13.1)
 }
-policy('Booking and payment', 'A 50% deposit confirms each booking. Packs are paid in full upfront. Payment instructions are included in the written quote. Do not send card or bank details over WhatsApp.', M, 382)
+policy('Booking and payment', 'A deposit confirms each booking, as set out in the written quote. Payment instructions are included in the written quote. Do not send card or bank details over WhatsApp.', M, 382)
 policy('Changes and availability', 'Reschedule up to 24 hours before the session if supply allows. Changes inside 24 hours are charged. All services depend on professional availability. Shared groups are quoted after a space check.', 313, 382)
 policy('Commission and settlement', 'You earn 10% of what the guest paid. We settle monthly by bank transfer with a statement. Refunded sessions earn no commission.', M, 268)
 policy('Travel and professional details', 'Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. The professional for the hour is named on the written quote. Insurance and liability notes are shared at onboarding.', 313, 268)

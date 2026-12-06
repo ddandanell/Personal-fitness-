@@ -30,7 +30,7 @@
     "slug": "boxing-fitness-in-a-jakarta-apartment-pads-noise-and-one-person",
     "briefId": "B025",
     "title": "Boxing fitness in a Jakarta apartment: pads, noise and one person",
-    "description": "Jakarta boxing fitness from Rp 1.300.000 is pad-only, one person, after a ceiling and neighbour check. No sparring and no second person in the rate.",
+    "description": "Jakarta boxing fitness is pad-only, one person, after a ceiling and neighbour check. No sparring and no second person in the session.",
     "primaryQuery": "boxing fitness in a jakarta apartment: pads, noise and one person",
     "service": "Boxing fitness",
     "city": "Jakarta",
@@ -57,7 +57,7 @@
     "slug": "private-yoga-for-beginners-at-home-in-bali-and-jakarta",
     "briefId": "B026",
     "title": "Private yoga for beginners at home in Bali and Jakarta",
-    "description": "Beginner private yoga from Rp 1.050.000 in Bali and Rp 1.125.000 in Jakarta, with two people included when the floor holds both mats.",
+    "description": "Beginner private yoga at home in Bali and Jakarta, with two people included when the floor holds both mats. Ask for a written quote.",
     "primaryQuery": "private yoga for beginners at home in bali and jakarta",
     "service": "Private yoga",
     "city": "Bali & Jakarta",
@@ -165,7 +165,7 @@
     "slug": "single-session-deposit-or-full-upfront-pack-how-payment-confirmation-works",
     "briefId": "B031",
     "title": "Single-session deposit or full upfront pack: how payment confirms your booking",
-    "description": "See when a 50% deposit confirms one private fitness session and why eligible 3, 5 and 10-session packs are paid in full upfront.",
+    "description": "See how a deposit or full upfront pack payment confirms a private fitness session, as set out on your written quote, and what to check first.",
     "primaryQuery": "single session deposit or full upfront fitness pack payment",
     "service": "Booking",
     "city": "Bali & Jakarta",
@@ -175,10 +175,10 @@
     "faqs": [
       {
         "q": "How much confirms one private fitness session?",
-        "a": "A 50% deposit of the complete written quote confirms one accepted booking. The remaining payment follows the timing on that quote."
+        "a": "A deposit set out on the written quote confirms one accepted booking. The remaining payment follows the timing on that quote."
       },
       {
-        "q": "Can I pay 50% of a 3, 5 or 10-session pack?",
+        "q": "Can I pay a pack in instalments?",
         "a": "No. Eligible packs are paid in full upfront because the reduced per-session calculation applies to the complete counted pack."
       },
       {
@@ -210,7 +210,7 @@
       },
       {
         "q": "How much is a 60-minute bodywork and recovery session?",
-        "a": "The guide price is Rp 1.300.000 for one adult in Bali or Jakarta. A second adult adds Rp 250.000. The written quote confirms the accepted address, professional and complete total."
+        "a": "A second adult is quoted separately where the format allows it. The written quote confirms the accepted address, professional and complete total."
       }
     ],
     "imageAlt": "Indonesian female bodywork instructor guiding an adult foreign male guest through a seated hamstring stretch on a mat in a Bali villa living room"

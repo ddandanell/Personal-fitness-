@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
-import { ArrowUpRight, CalendarDays, Check, Plus, Trash2 } from 'lucide-react'
+import { ArrowUpRight, CalendarDays, Plus, Trash2 } from 'lucide-react'
 import { getService, quoteAreas, type City } from '@/data/catalog'
 import { EnquiryNote, HoneypotField } from './EnquiryFields'
 import { CopyButton, Eyebrow, Field } from './Primitives'
 import { defaultVisits, estimateWellnessPlan, planServices, weekDays, wellnessPlanMessage, type PlanVisit } from '@/lib/wellnessPlan'
 import { RESCHEDULE_NOTE } from '@/data/offerCopy'
-import { formatIdr } from '@/lib/money'
 import { trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { whatsappDraftUrl } from '@/lib/whatsapp'
@@ -85,13 +84,11 @@ export default function WellnessSchedule() {
     <aside className="plan-summary" aria-label="Your plan summary">
       <Eyebrow light>Your plan, together</Eyebrow><h3>{estimate.totalVisits} visits.<br />One conversation.</h3>
       <div className="plan-week-preview">{[...visits].sort((a, b) => weekDays.indexOf(a.day as typeof weekDays[number]) - weekDays.indexOf(b.day as typeof weekDays[number]) || a.time.localeCompare(b.time)).map((visit) => <div key={visit.id}><span>{visit.day.slice(0, 3)}<small>{visit.time}</small></span><p>{getService(visit.service)?.title}<small>{visit.participants} {visit.participants === 1 ? 'person' : 'people'} · weekly</small></p></div>)}</div>
-      <dl className="plan-totals"><div><dt>Priced sessions</dt><dd>{formatIdr(estimate.sessionTotal)}</dd></div><div><dt>Travel</dt><dd>{city === 'Bali' ? 'Included in all five named Bali areas' : 'South and Central included; other areas by quote'}</dd></div><div><dt>Package savings</dt><dd>{estimate.saving ? '- ' + formatIdr(estimate.saving) : 'No pack yet'}</dd></div></dl>
-      <p className="plan-total-label">{estimate.requiresQuote ? 'Priced items subtotal' : 'Starting price for your block'}</p><p className="plan-total">{estimate.pricedVisits ? formatIdr(estimate.total) : 'Written quote'}</p>
-      {estimate.requiresQuote && <p className="plan-warning" role="status">{estimate.collisions ? 'Some visits overlap. Choose different times to review your plan.' : estimate.invalid ? 'Check your area, visit time and whole participant count.' : 'A complete quote is required. Some services or group sizes are not included in this subtotal.'}</p>}
-      {estimate.discountRate > 0 && <p className="plan-saving"><Check size={16} />{Math.round(estimate.discountRate * 100)}% saving on eligible fitness visits</p>}
-      <p className="plan-small">Each visit uses its service and city pack rate. Any second-guest charge is added per visit. Dates are subject to instructor availability and location confirmation.</p>
+      <dl className="plan-totals"><div><dt>Travel</dt><dd>{city === 'Bali' ? 'Included in all five named Bali areas' : 'South and Central included; other areas by quote'}</dd></div><div><dt>Quote</dt><dd>Written quote for your schedule</dd></div></dl>
+      {estimate.invalid && <p className="plan-warning" role="status">{estimate.collisions ? 'Some visits overlap. Choose different times to review your plan.' : 'Check your area, visit time and whole participant count.'}</p>}
+      <p className="plan-small">We confirm the package and the total in your written quote. Dates are subject to instructor availability and location confirmation.</p>
       <button type="button" className="button button-light" disabled={estimate.invalid} onClick={() => setReview(true)}>Review my schedule<ArrowUpRight size={16} /></button>
-      <p className="plan-small">A 50% deposit confirms a single-session booking. Packs are paid in full upfront after you accept the written quote. No automatic renewal.</p>
+      <p className="plan-small">Payment details are in the written quote. No automatic renewal.</p>
     </aside>
     {review && <section className="plan-review" aria-label="Review schedule enquiry">
       <Eyebrow>Ready for your coordinator</Eyebrow><h2 ref={reviewHeading} tabIndex={-1}>Your schedule enquiry.</h2><p>Review the details, then email them or open WhatsApp. This planner does not process payment, save a health record or confirm a booking.</p><pre>{message}</pre>

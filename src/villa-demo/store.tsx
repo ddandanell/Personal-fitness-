@@ -68,7 +68,6 @@ export function DemoStateProvider({ children }: { children: ReactNode }) {
           token,
           reference: referenceFor(token),
           participants: quote.guests,
-          total: quote.total,
           status: 'received',
           payment: 'quote',
           createdAt: new Date().toISOString(),

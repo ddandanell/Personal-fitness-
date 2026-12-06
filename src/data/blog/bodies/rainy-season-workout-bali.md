@@ -67,27 +67,21 @@ The sessions with a coach are the anchor. What you do between them keeps the hab
 
 Keep it realistic. A routine you can repeat in a small, dry space is worth far more than an ambitious plan that depends on sunshine. Write your session times down like meetings, and protect them.
 
-## What it costs
+## How it is priced
 
-These are the live starting prices for a 60-minute session in Bali. Your written quote shows the final total before you pay.
+There is no public rate card. The quote depends on the service, the number of people, the duration and whether you choose a package. Your written quote shows the final total before you pay.
 
-- **Private strength training:** Rp 1.300.000 for one person. A second person adds Rp 250.000 per session.
-- **Private yoga:** Rp 1.050.000, with up to two people included.
-- **Mat Pilates:** Rp 1.200.000 for one person.
-- **90 minutes:** adds 45% to the 60-minute rate.
-- **Strength-training packs (price per session):** 3 sessions at Rp 1.225.000, 5 sessions at Rp 1.175.000, 10 sessions at Rp 1.050.000.
-
-There is no free first session; the first visit uses the published rate, so the quote and the hour match. You can compare every format on our page of [personal trainer prices in Bali and Jakarta](/pricing).
+There is no free first session; the first visit is quoted in writing, so the quote and the hour match. You can see how packages and quotes work on our page of [personal trainer prices in Bali and Jakarta](/pricing).
 
 ## Packs make the wet months easier to stick with
 
 If you are in Bali for a few weeks or living here through the season, a pack keeps the routine steady and lowers the price per session. Packs are paid in full upfront, so it helps to agree the days and times at the start. Free rescheduling is possible up to 24 hours before a session, if supply allows; inside 24 hours, the session is charged. Because the session happens under cover, a rainy forecast is rarely a reason to move it.
 
-You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather stay flexible, single sessions are always available at the published rate, and you can book a [private coach for your villa in Bali](/bali/personal-training) whenever your dates firm up.
+You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather stay flexible, single sessions are always available as quoted in writing, and you can book a [private coach for your villa in Bali](/bali/personal-training) whenever your dates firm up.
 
 ## Which areas we cover
 
-Travel is included in the published Bali price in five areas: Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are available by request; send your address and the coordinator confirms whether a professional can cover it before you pay anything.
+Travel is included in five areas: Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are available by request; send your address and the coordinator confirms whether a professional can cover it before you pay anything.
 
 Spending the rainy season in Jakarta instead? The same in-house model works for homes and apartments there, with South and Central Jakarta in-zone. See our page for a [personal trainer in Jakarta](/jakarta/personal-training).
 
@@ -111,7 +105,7 @@ Free rescheduling is possible up to 24 hours before a session, if supply allows.
 
 ### How much does a rainy season workout with a trainer cost in Bali?
 
-Private strength training starts at Rp 1.300.000 for 60 minutes for one person, with Rp 250.000 added for a second person. Private yoga starts at Rp 1.050.000 for up to two people. Packs of 3, 5 or 10 strength sessions lower the price per session. Your written quote shows the final total before you pay.
+Packs of 3, 5 or 10 strength sessions lower the price per session. Your written quote shows the final total before you pay.
 
 ## Make this wet season your strongest
 

@@ -19,7 +19,6 @@ export type GuestBooking = {
   preference: string
   status: BookingStatus
   payment: 'quote' | 'details-sent'
-  total: number
   createdAt: string
   offerExpiresAt: string | null
 }
@@ -38,7 +37,6 @@ export type RequestInput = {
   email: string
   note: string
   preference: string
-  total: number
 }
 
 export type DemoStateValue = {

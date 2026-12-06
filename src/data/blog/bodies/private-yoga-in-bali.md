@@ -1,10 +1,10 @@
-Private yoga in Bali is a 60-minute session for one person or two people practising together in a villa or house you already control. It is not a beach class, not a retreat package, and not a public studio drop-in. PersonalFitness.id prices the pair inside the published rate because that is the teaching load we actually staff.
+Private yoga in Bali is a 60-minute session for one person or two people practising together in a villa or house you already control. It is not a beach class, not a retreat package, and not a public studio drop-in. PersonalFitness.id prices the pair inside the written quote because that is the teaching load we actually staff.
 
 The commercial page is [private yoga in Bali](/bali/private-yoga). The [homepage](/) is the whole offer. This article explains one-to-one, couples and villa groups so you do not buy the wrong shape of hour.
 
 ## One person, two people, or a group
 
-One person gets the whole cue stream. Two people share it. The published Bali private yoga rate is Rp 1.050.000 for 60 minutes, up to two people, in-zone. A third person needs a separate group request and a space check. Tell the coordinator how many people will join and whether everyone has room to practise side by side.
+One person gets the whole cue stream. Two people share it. A third person needs a separate group request and a space check. Tell the coordinator how many people will join and whether everyone has room to practise side by side.
 
 Villa groups above that need a space check. Mixed levels are possible. Two private classes in one hour are not. If one of you is new and the other is not, say so. The session can still run. The cues change. What we will not do is pretend a six-person terrace is a private class at a pair price.
 
@@ -28,7 +28,7 @@ Permission still applies. Hotel yoga on a public lawn needs written venue permis
 
 ## How the quote moves
 
-In-zone travel for Canggu and Seminyak is inside the Rp 1.050.000 rate. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Ninety minutes add 45 percent of the base. Extra people beyond two add Rp 250.000 each. Jakarta private yoga starts at Rp 1.125.000 if you also keep a home practice there.
+Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
 
 Price it on [pricing](/pricing). Programme discounts apply if you want 3, 5 or 10 sessions. A three-night stay usually wants one or two hours, not a four-week block.
 
@@ -72,3 +72,8 @@ If your stay is two nights, book one hour well, not three hours badly. If your s
 If the session is an apartment in Jakarta, use [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing). The pair rule is the same. The lobby is not.
 
 Private yoga in Bali is useful when the room is quiet and the quote is complete. PersonalFitness.id exists to keep those two facts in the same document. Start at the [homepage](/) if you are still choosing a service, or go straight to [Bali yoga](/bali/private-yoga) if the decision is already yoga.
+
+## One last tip
+
+Eat lightly beforehand and keep water close. A short walk before you start can also help you settle into the hour.
+

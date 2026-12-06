@@ -1,10 +1,10 @@
-Private yoga in a Jakarta apartment is a 60-minute session at home for one or two people, not a studio class and not a rooftop photoshoot. PersonalFitness.id publishes the hour from Rp 1.125.000 in South and Central Jakarta. Two people are included in that rate when the floor holds both mats. The commercial pages are [private yoga](/private-yoga) and [private yoga in Jakarta](/jakarta/private-yoga). This article is the investigation layer: space, building access, pair pricing and how the quote is built.
+Private yoga in a Jakarta apartment is a 60-minute session at home for one or two people, not a studio class and not a rooftop photoshoot. Two people are included in that rate when the floor holds both mats. The commercial pages are [private yoga](/private-yoga) and [private yoga in Jakarta](/jakarta/private-yoga). This article is the investigation layer: space, building access, pair pricing and how the quote is built.
 
 If you searched for private yoga at home in Jakarta because a studio commute ate the morning, start with the lobby. Lifts, visitor passes and a room that can close matter more than a view. The [Jakarta home training setup](/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session) covers the building. This page covers the yoga hour.
 
 ## What the hour includes
 
-The published Jakarta yoga rate is Rp 1.125.000 for 60 minutes, one or two people, in-zone. In-zone is South Jakarta and Central Jakarta. The teaching load is one professional, not two private classes glued together. If one of you is new and the other is not, say so. The cues change. The rate does not split into two products.
+In-zone is South Jakarta and Central Jakarta. The teaching load is one professional, not two private classes glued together. If one of you is new and the other is not, say so. The cues change. The rate does not split into two products.
 
 A third person is not “just another mat”. Extra people are quoted if the floor allows. Larger groups need space approval. We will not run a living-room class of six at the pair price.
 
@@ -30,7 +30,7 @@ Your instructor brings the session to your Jakarta home.
 
 ## How the quote is built
 
-The [pricing page](/pricing) uses the same blocks operations uses. Jakarta private yoga starts at Rp 1.125.000 for 60 minutes, up to two people, in-zone. Extra people are billed. Ninety minutes add 45 percent of the base rate. Bali yoga is a different city rate: Rp 1.050.000, covered in [private yoga prices in Bali](/resources/private-yoga-prices-in-bali-duration-travel-and-group-size). Do not mix the two quotes.
+The [pricing page](/pricing) uses the same blocks operations uses. Extra people are quoted. Do not mix the two quotes.
 
 There is no sunrise premium. There is no view premium. There is no “apartment yoga tax” beyond the published Jakarta rate plus access reality. Compare studio packs using [personal trainer Jakarta prices](/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs) if you are mixing yoga with training costs. They are different products.
 
@@ -38,7 +38,7 @@ Pay securely using the payment details in your written quote. Never send card nu
 
 ## Pair yoga versus training for two
 
-Yoga includes the second person. [Private Strength Training](/jakarta/personal-training) does not: Jakarta extra-person fee is Rp 250.000. [Mat Pilates](/jakarta/mat-pilates) bills extra people. [Mobility coaching](/mobility-coaching) bills extra people. If you wanted two people stretching, yoga is usually the cleaner quote. If you wanted two people lifting, training is the cleaner quote. Say which hour you want.
+Yoga includes the second person. [Mat Pilates](/jakarta/mat-pilates) bills extra people. [Mobility coaching](/mobility-coaching) bills extra people. If you wanted two people stretching, yoga is usually the cleaner quote. If you wanted two people lifting, training is the cleaner quote. Say which hour you want.
 
 Photographs are off by default. Many buildings and many guests do not want a content shoot. Ask early if you do.
 
@@ -59,7 +59,14 @@ The sequence is on [how it works](/how-it-works). The city hub is [home personal
 3. Clear a rectangle for one or two mats.
 4. Close a door if you can.
 5. Write mixed levels in one line if that is the truth.
-6. Open [Jakarta private yoga](/jakarta/private-yoga) for the rate.
+6. Open [Jakarta private yoga](/jakarta/private-yoga) for the details.
 7. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
 Private yoga at home in Jakarta is useful when the room, the pair and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [private yoga](/private-yoga) and send the building.
+
+## Practical notes for apartment towers
+
+Apartment towers usually have rules that a villa does not. Ask the building office whether visiting professionals need to be registered in advance, which lift they should use and whether there is a time limit on visitors. Send the tower name, the unit number and the lobby instructions in your first message, and tell us if the concierge needs a name or a phone number to let the teacher up.
+
+Think about noise as well. Yoga is quiet, but music and footsteps can carry through floors. A rug or mat helps, and a quiet playlist at low volume is usually fine. If you have neighbours below who are sensitive to sound, mention it so the teacher can choose a gentler flow.
+

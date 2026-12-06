@@ -1,12 +1,10 @@
-import { SESSION_ANCHOR, programmes } from '@/data/catalog'
 import { serviceNameId } from '@/data/offerCopy'
 import { ArrowUpRight, Check, MapPin } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, IntroText, SectionTitle, TextLink } from '@/components/Primitives'
-import QuoteEstimator from '@/components/QuoteEstimator'
+import QuoteRequest from '@/components/QuoteRequest'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
-import { formatIdr } from '@/lib/money'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import { publicServices } from '@/data/publicOffer'
@@ -16,9 +14,9 @@ const ID_SEO = seoOverride('/id')
 
 const faqs = [
   ['Apa itu personal trainer datang ke rumah?', 'PersonalFitness.id mengirim pelatih ke villa atau rumah Anda di klaster Bali dan Jakarta yang kami terbitkan. Sesi berlangsung di ruang Anda, bukan di studio walk-in Denpasar.'],
-  ['Berapa harganya?', 'Harga mulai private strength training Rp 1.300.000 untuk 60 menit di zona. Yoga dan meditasi termasuk dua orang. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan. Total ada di kutipan tertulis.'],
+  ['Berapa harganya?', 'Harga tergantung paket, layanan, lokasi, durasi, dan jumlah tamu. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Yoga dan meditasi termasuk dua orang. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
   ['Mengapa lebih mahal dari pelatih lepas?', 'Ini layanan terkelola: koordinator mencocokkan sesi, lokasi dan jam, lalu menamai instruktur di kutipan. Cadangan disebut jika tersedia. Tarif WhatsApp lepas tanpa kutipan adalah produk lain.'],
-  ['Apakah ada sesi perkenalan gratis?', 'Tidak. Kunjungan pertama memakai tarif terbit. Kami tidak menjual intro gratis yang kemudian ditarik di chat.'],
+  ['Apakah ada sesi perkenalan gratis?', 'Tidak. Kunjungan pertama juga dikutip secara tertulis. Kami tidak menjual intro gratis yang kemudian ditarik di chat.'],
   ['Wilayah Jakarta mana yang masuk zona?', 'Jakarta Selatan (Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah, Kuningan) dan Jakarta Pusat (Menteng, Gondangdia, Thamrin) masuk zona. Utara, Barat, Timur, dan PIK tersedia atas permintaan; kami konfirmasi ketersediaan instruktur untuk alamat Anda.'],
 ] as const
 
@@ -55,14 +53,10 @@ export default function IndonesianHome() {
             <Eyebrow>Untuk jam Anda</Eyebrow>
             <h2>Anda berlatih di villa, rumah, atau hotel, dengan instruktur privat.</h2>
             <p className="large-copy">Jamnya privat: strength training, yoga, Pilates, mobilitas, boxing, bodywork, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan paket kelas atau diagnosis klinis.</p>
-            <div className="price-pills home-price-pills">
-              <div className="price-pill"><span>Private strength training · 60 menit · satu tamu</span><strong>{formatIdr(SESSION_ANCHOR)}</strong></div>
-              <div className="price-pill"><span>Paket 5 sesi · per sesi</span><strong>{formatIdr(programmes.find(pack => pack.sessions === 5)!.perSession)}</strong></div>
-            </div>
             <p>Instruktur disebut di kutipan tertulis. Cadangan disebut jika tersedia. Sesi tergantung ketersediaan instruktur dan konfirmasi lokasi.</p>
           </div>
           <ul className="check-list large-list">
-            {['Instruktur privat profesional, namanya di kutipan', 'Cadangan disebut jika tersedia', 'Harga tertulis sebelum Anda bayar', `WhatsApp ${WHATSAPP_DISPLAY} dan ${COMPANY_EMAIL}`].map((item) => (
+            {['Instruktur privat profesional, namanya di kutipan', 'Cadangan disebut jika tersedia', 'Kutipan tertulis sebelum Anda bayar', `WhatsApp ${WHATSAPP_DISPLAY} dan ${COMPANY_EMAIL}`].map((item) => (
               <li key={item}><Check size={19} />{item}</li>
             ))}
           </ul>
@@ -71,13 +65,12 @@ export default function IndonesianHome() {
 
       <section className="section section-light" lang="id">
         <div className="shell">
-          <SectionTitle eyebrow="Sesi" title="Sesi privat di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, bodywork, tari kebugaran, atau meditasi terpandu. Yoga dan meditasi termasuk dua orang jika lantai muat. Orang kedua menambah Rp 250.000 per sesi jika tarif untuk satu orang. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
+          <SectionTitle eyebrow="Sesi" title="Sesi privat di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, bodywork, tari kebugaran, atau meditasi terpandu. Yoga dan meditasi termasuk dua orang jika lantai muat. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
           <div className="service-card-grid">
             {publicServices.map((service) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
-                <span className="eyebrow">{serviceNameId(service.slug, service.title)}</span>
-                <h3>Bali {formatIdr(service.prices.Bali!)}</h3>
-                <p>Jakarta {formatIdr(service.prices.Jakarta!)} · {service.durationMin} menit</p>
+                <h3>{serviceNameId(service.slug, service.title)}</h3>
+                <p>Bali · Jakarta · {service.durationMin} menit</p>
                 <span className="text-link">Buka {serviceNameId(service.slug, service.title).toLowerCase()}</span>
               </Link>
             ))}
@@ -107,14 +100,14 @@ export default function IndonesianHome() {
 
       <section className="section section-light" lang="id">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Perkiraan</Eyebrow><h2>Hitung harga mulai, lalu lanjut di WhatsApp.</h2></div></div>
-          <QuoteEstimator />
+          <div className="section-title"><div><Eyebrow>Kutipan</Eyebrow><h2>Minta kutipan, lalu lanjut di WhatsApp.</h2></div></div>
+          <QuoteRequest />
         </div>
       </section>
 
       <section className="section" lang="id">
         <div className="content-shell faq-list">
-          <div className="section-title"><div><Eyebrow>Pertanyaan</Eyebrow><h2>Harga, zona, dan konfirmasi.</h2></div></div>
+          <div className="section-title"><div><Eyebrow>Pertanyaan</Eyebrow><h2>Kutipan, zona, dan konfirmasi.</h2></div></div>
           {faqs.map(([question, answer]) => (
             <details className="faq-item" key={question}>
               <summary><span>{question}</span></summary>

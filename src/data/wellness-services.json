@@ -3,7 +3,7 @@
     "slug": "personal-training",
     "title": "Private Strength Training",
     "short": "A private hour for strength, a return to exercise, or a routine kept for the length of a stay. Delivered by an instructor.",
-    "description": "Private strength training at your villa or home. One 60-minute session is Rp 1.300.000. Packs of 3, 5 and 10 lower the rate. The instructor, the address and the total are confirmed in writing.",
+    "description": "Private strength training at your villa or home. Packages of 3, 5 and 10 sessions are available. The instructor, the address and the total are confirmed in writing.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 2,
@@ -42,10 +42,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1300000,
-      "Jakarta": 1300000
-    },
     "categoryId": "A",
     "category": "Private strength training",
     "categoryIds": [
@@ -64,7 +60,6 @@
         "requirement": "General fitness only; ordinary portable kit.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -79,7 +74,6 @@
         "requirement": "Adapt load and pace to experience.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -94,7 +88,6 @@
         "requirement": "Confirm adequate resistance equipment before quoting.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -109,7 +102,6 @@
         "requirement": "No promised body change.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -124,7 +116,6 @@
         "requirement": "Stop if something feels wrong and tell the instructor.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -139,7 +130,6 @@
         "requirement": "Confirm safe floor space and equipment.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -154,7 +144,6 @@
         "requirement": "Not a default recommendation for every customer.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -169,7 +158,6 @@
         "requirement": "Check any bars or anchor points before use.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -184,7 +172,6 @@
         "requirement": "Agree bell weights, transport and floor protection.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -199,7 +186,6 @@
         "requirement": "Two compatible adults; no automatic addition beyond two.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1550000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -214,7 +200,6 @@
         "requirement": "Non-diagnostic coaching assessment; specify written deliverable.",
         "durationMin": 90,
         "participants": 1,
-        "guidePrice": 1700000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -227,12 +212,12 @@
     "slug": "small-group-training",
     "title": "Small group villa training",
     "short": "A private visit to share a motivating workout with friends without joining a public class, coordinated around your own space.",
-    "description": "Small group villa training at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Small group villa training at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 6,
     "maxParticipants": 8,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -265,10 +250,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "A",
     "category": "Private Strength Training and strength",
     "categoryIds": [
@@ -285,10 +266,9 @@
         "slug": "small-group-villa-training",
         "name": "Small group villa training",
         "description": "A private group workout arranged at your villa.",
-        "requirement": "Maximum six at this planning price; space and ratio checked.",
+        "requirement": "Maximum six; space and ratio checked.",
         "durationMin": 60,
         "participants": 6,
-        "guidePrice": 2100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -303,7 +283,6 @@
         "requirement": "Quote includes appropriate staffing; ratio and space approved first.",
         "durationMin": 60,
         "participants": 8,
-        "guidePrice": 2600000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -316,7 +295,7 @@
     "slug": "mat-pilates",
     "title": "Mat Pilates",
     "short": "A private visit to develop strength and movement control with focused instruction, coordinated around your own space.",
-    "description": "Mat Pilates at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Mat Pilates at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 4,
@@ -355,10 +334,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1200000,
-      "Jakarta": 1250000
-    },
     "categoryId": "B",
     "category": "Pilates and barre",
     "categoryIds": [
@@ -378,7 +353,6 @@
         "requirement": "Mat instruction only; no reformer promised.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -393,7 +367,6 @@
         "requirement": "A format variant on the main Pilates page.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -408,7 +381,6 @@
         "requirement": "Experience and readiness confirmed by instructor.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -423,7 +395,6 @@
         "requirement": "Only agreed portable props are included.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -438,7 +409,6 @@
         "requirement": "Two mats and adequate space required.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1700000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -453,7 +423,6 @@
         "requirement": "Up to four; instructor can reduce the group if needed.",
         "durationMin": 60,
         "participants": 4,
-        "guidePrice": 2250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -468,7 +437,6 @@
         "requirement": "Clinical pelvic floor or abdominal concerns go to a clinician.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1375000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -481,12 +449,12 @@
     "slug": "barre",
     "title": "Private barre fitness",
     "short": "A private visit to enjoy a dance-inspired strength class without needing dance experience, coordinated around your own space.",
-    "description": "Private barre fitness at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private barre fitness at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -519,10 +487,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "B",
     "category": "Pilates and barre",
     "categoryIds": [
@@ -541,7 +505,6 @@
         "requirement": "Needs a stable support surface approved by the instructor.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 950000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -554,7 +517,7 @@
     "slug": "reformer-pilates",
     "title": "Reformer Pilates at your property",
     "short": "A private visit to receive private instruction on equipment already available at the property, coordinated around your own space.",
-    "description": "Reformer Pilates at your property at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Reformer Pilates at your property at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -592,10 +555,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "B",
     "category": "Pilates and barre",
     "categoryIds": [
@@ -614,7 +573,6 @@
         "requirement": "Approved reformer and suitably qualified instructor required.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": true,
         "deliveryMode": "existing-equipment",
         "priceUnit": "per_booking",
@@ -627,7 +585,7 @@
     "slug": "private-yoga",
     "title": "Private yoga",
     "short": "A private visit to choose a private practice that reflects your experience, energy and preferences, coordinated around your own space.",
-    "description": "Private yoga at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private yoga at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 2,
     "maxParticipants": 2,
@@ -666,10 +624,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1050000,
-      "Jakarta": 1125000
-    },
     "categoryId": "C",
     "category": "Yoga and private practice",
     "categoryIds": [
@@ -690,7 +644,6 @@
         "requirement": "One or two compatible adults; mats and basic props.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -705,7 +658,6 @@
         "requirement": "Style variant on the existing private yoga page.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -720,7 +672,6 @@
         "requirement": "Instructor agrees positioning and suitable props.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -735,7 +686,6 @@
         "requirement": "Bolsters, blankets and setup included in the approved quote.",
         "durationMin": 75,
         "participants": 2,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -750,7 +700,6 @@
         "requirement": "Match the teacher to the requested level.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -765,7 +714,6 @@
         "requirement": "Do not create a duplicate generic SEO page.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -780,7 +728,6 @@
         "requirement": "Needs stable seating and a teacher competent in this format.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -792,10 +739,9 @@
         "slug": "private-small-group-yoga",
         "name": "Private small group yoga",
         "description": "A private yoga class for a small household or group.",
-        "requirement": "For five or six adults add IDR 250,000 each, if approved.",
+        "requirement": "For five or six adults, ask us to confirm.",
         "durationMin": 60,
         "participants": 4,
-        "guidePrice": 1875000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -810,7 +756,6 @@
         "requirement": "Educational content; no spiritual or medical outcomes promised.",
         "durationMin": 90,
         "participants": 2,
-        "guidePrice": 1375000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -825,7 +770,6 @@
         "requirement": "Specialist qualification and individual suitability required.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -840,7 +784,6 @@
         "requirement": "Up to six; staffing, mats and timing agreed.",
         "durationMin": 60,
         "participants": 6,
-        "guidePrice": 2500000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -853,12 +796,12 @@
     "slug": "yoga-and-sound",
     "title": "Yin yoga and sound relaxation",
     "short": "A private visit to combine movement and a period of unhurried relaxation in one private visit, coordinated around your own space.",
-    "description": "Yin yoga and sound relaxation at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Yin yoga and sound relaxation at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 90,
     "includedParticipants": 2,
     "maxParticipants": 2,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -891,10 +834,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "C",
     "category": "Yoga and private practice",
     "categoryIds": [
@@ -913,7 +852,6 @@
         "requirement": "Sound equipment, noise permission and practitioner roles agreed.",
         "durationMin": 90,
         "participants": 2,
-        "guidePrice": 1500000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -926,7 +864,7 @@
     "slug": "mobility-coaching",
     "title": "Mobility and assisted stretching",
     "short": "A private visit to build a useful movement routine around desk work, travel or training, coordinated around your own space.",
-    "description": "Mobility and assisted stretching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Mobility and assisted stretching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 2,
@@ -965,10 +903,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1050000,
-      "Jakarta": 1125000
-    },
     "categoryId": "D",
     "category": "Mobility, stretching and ergonomics",
     "categoryIds": [
@@ -987,7 +921,6 @@
         "requirement": "Permission for touch; no forceful manipulation.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1002,7 +935,6 @@
         "requirement": "General movement coaching, kept to guided movement.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1017,7 +949,6 @@
         "requirement": "Do not promise splits or a fixed flexibility result.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1032,7 +963,6 @@
         "requirement": "Not a rehabilitation or pain treatment service.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1045,12 +975,12 @@
     "slug": "posture-and-ergonomics",
     "title": "Posture and workstation coaching",
     "short": "A private visit to make a home or office working routine easier to organise, coordinated around your own space.",
-    "description": "Posture and workstation coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Posture and workstation coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 6,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1083,10 +1013,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "D",
     "category": "Mobility, stretching and ergonomics",
     "categoryIds": [
@@ -1107,7 +1033,6 @@
         "requirement": "No promise to correct structural abnormalities.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1122,7 +1047,6 @@
         "requirement": "Non-clinical review; clinical findings are not produced by this fitness service.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1137,7 +1061,6 @@
         "requirement": "A written setup summary; furniture purchases excluded.",
         "durationMin": 90,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1152,7 +1075,6 @@
         "requirement": "Office visit; no medical diagnosis or furniture included.",
         "durationMin": 180,
         "participants": 6,
-        "guidePrice": 4500000,
         "quoteOnly": false,
         "deliveryMode": "workplace",
         "priceUnit": "per_booking",
@@ -1165,12 +1087,12 @@
     "slug": "balance-and-mobility",
     "title": "Balance and coordination coaching",
     "short": "A private visit to practice steadier movement with a coach who can adapt the task, coordinated around your own space.",
-    "description": "Balance and coordination coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Balance and coordination coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1203,10 +1125,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "D",
     "category": "Mobility, stretching and ergonomics",
     "categoryIds": [
@@ -1225,7 +1143,6 @@
         "requirement": "Practitioner checks support, surface and suitability.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1277,10 +1194,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1250000,
-      "Jakarta": 1300000
-    },
     "categoryId": "E",
     "category": "Boxing, dance and movement skills",
     "categoryIds": [
@@ -1299,7 +1212,6 @@
         "requirement": "Non-contact; approved gloves, pads and clear space.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1314,7 +1226,6 @@
         "requirement": "No sparring or uncontrolled contact.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1329,7 +1240,6 @@
         "requirement": "Qualified coach, safe clearance and equipment.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1342,12 +1252,12 @@
     "slug": "self-defence-coaching",
     "title": "Personal safety skills coaching",
     "short": "A private visit to explore practical personal safety skills in a respectful private setting, coordinated around your own space.",
-    "description": "Personal safety skills coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Personal safety skills coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1380,10 +1290,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "E",
     "category": "Boxing, dance and movement skills",
     "categoryIds": [
@@ -1402,7 +1308,6 @@
         "requirement": "No guaranteed protection; no weapons or forceful contact.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1415,12 +1320,12 @@
     "slug": "dance-and-movement",
     "title": "Dance and movement",
     "short": "A private visit to enjoy private movement instruction with music you like, coordinated around your own space.",
-    "description": "Dance and movement at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Dance and movement at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 4,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1453,10 +1358,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "E",
     "category": "Boxing, dance and movement skills",
     "categoryIds": [
@@ -1475,7 +1376,6 @@
         "requirement": "Agree music, flooring, space and neighbours' noise limits.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 900000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1490,7 +1390,6 @@
         "requirement": "Use protected brand names only with appropriate instructor rights.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 900000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1505,7 +1404,6 @@
         "requirement": "A dance lesson, with music and comfortable floor space.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1520,7 +1418,6 @@
         "requirement": "Qualified child instructor; guardian present; age ratios approved.",
         "durationMin": 60,
         "participants": 4,
-        "guidePrice": 950000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1533,12 +1430,12 @@
     "slug": "swimming",
     "title": "Private swimming lessons",
     "short": "A private visit to learn or practise swimming in the pool at your property, coordinated around your own space.",
-    "description": "Private swimming lessons at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private swimming lessons at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 45,
     "includedParticipants": 1,
     "maxParticipants": 2,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1571,10 +1468,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": 1050000,
-      "Jakarta": null
-    },
     "categoryId": "F",
     "category": "Swimming and sport conditioning",
     "categoryIds": [
@@ -1593,7 +1486,6 @@
         "requirement": "Suitable private pool, permission and qualified swim coach.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "pool",
         "priceUnit": "per_booking",
@@ -1608,7 +1500,6 @@
         "requirement": "Guardian present; pool safety and rescue competence checked.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 900000,
         "quoteOnly": false,
         "deliveryMode": "pool",
         "priceUnit": "per_booking",
@@ -1623,7 +1514,6 @@
         "requirement": "Specialist infant instructor; one child plus caregiver; not survival assurance.",
         "durationMin": 30,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "pool",
         "priceUnit": "per_booking",
@@ -1638,7 +1528,6 @@
         "requirement": "Age and format agreed; distinguish teaching from lifeguarding.",
         "durationMin": 30,
         "participants": 2,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "pool",
         "priceUnit": "per_booking",
@@ -1651,12 +1540,12 @@
     "slug": "aqua-fitness",
     "title": "Private aqua fitness",
     "short": "A private visit to explore an alternative exercise format in an approved pool, coordinated around your own space.",
-    "description": "Private aqua fitness at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private aqua fitness at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 45,
     "includedParticipants": 2,
     "maxParticipants": 2,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1689,10 +1578,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "F",
     "category": "Swimming and sport conditioning",
     "categoryIds": [
@@ -1711,7 +1596,6 @@
         "requirement": "Water depth, access, group ability and supervision approved.",
         "durationMin": 45,
         "participants": 2,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "pool",
         "priceUnit": "per_booking",
@@ -1724,12 +1608,12 @@
     "slug": "running-coaching",
     "title": "Running coaching",
     "short": "A private visit to build confidence with running or keep a practical training routine during your stay, coordinated around your own space.",
-    "description": "Running coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Running coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1762,10 +1646,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "F",
     "category": "Swimming and sport conditioning",
     "categoryIds": [
@@ -1784,7 +1664,6 @@
         "requirement": "A safe route or space near home; no clinical gait diagnosis.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "doorstep-route",
         "priceUnit": "per_booking",
@@ -1799,7 +1678,6 @@
         "requirement": "Route, weather, lighting and pace agreed in advance.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "doorstep-route",
         "priceUnit": "per_booking",
@@ -1812,12 +1690,12 @@
     "slug": "sports-conditioning",
     "title": "Private sport conditioning",
     "short": "A private visit to add general fitness work that complements a sport you enjoy, coordinated around your own space.",
-    "description": "Private sport conditioning at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private sport conditioning at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1850,10 +1728,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "F",
     "category": "Swimming and sport conditioning",
     "categoryIds": [
@@ -1873,7 +1747,6 @@
         "requirement": "At home conditioning; no ocean lesson or surf supervision included.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1888,7 +1761,6 @@
         "requirement": "No technical golf instruction, ball striking or simulator included.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1903,7 +1775,6 @@
         "requirement": "Customer has an approved bike or trainer; rentals excluded.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": true,
         "deliveryMode": "existing-equipment",
         "priceUnit": "per_booking",
@@ -1918,12 +1789,12 @@
     "slug": "massage-and-bodywork",
     "title": "Private massage and bodywork",
     "short": "A private visit to arrange a comfortable private massage at home or in your villa, coordinated around your own space.",
-    "description": "Private massage and bodywork at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private massage and bodywork at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 2,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -1956,10 +1827,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "G",
     "category": "Massage and bodywork",
     "categoryIds": [
@@ -1979,7 +1846,6 @@
         "requirement": "Non-clinical massage; table, clean linens and agreed products.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 650000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -1994,7 +1860,6 @@
         "requirement": "Consent for touch; pressure and suitability reviewed by practitioner.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 750000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2009,7 +1874,6 @@
         "requirement": "Qualified format practitioner; suitable floor mat.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2024,7 +1888,6 @@
         "requirement": "Product allergies and preferences checked privately.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 700000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2039,7 +1902,6 @@
         "requirement": "Not a treatment for headache or neck injury.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 650000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2054,7 +1916,6 @@
         "requirement": "Two therapists and tables; enough private space.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2069,7 +1930,6 @@
         "requirement": "Verify training and explain touch and draping arrangements.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2084,7 +1944,6 @@
         "requirement": "Two trained therapists; consent and setup agreed.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1400000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2099,7 +1958,6 @@
         "requirement": "Pregnancy competent practitioner, screening and positioning.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 950000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2112,12 +1970,12 @@
     "slug": "sports-massage",
     "title": "Sports massage",
     "short": "A private visit to schedule a massage around an active holiday or regular exercise routine, coordinated around your own space.",
-    "description": "Sports massage at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Sports massage at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2150,10 +2008,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "G",
     "category": "Massage and bodywork",
     "categoryIds": [
@@ -2172,7 +2026,6 @@
         "requirement": "No injury diagnosis, guaranteed recovery or prevention claims.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 750000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2185,12 +2038,12 @@
     "slug": "reflexology",
     "title": "Foot reflexology relaxation",
     "short": "A private visit to enjoy a shorter private relaxation visit focused on the feet, coordinated around your own space.",
-    "description": "Foot reflexology relaxation at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Foot reflexology relaxation at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 45,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2223,10 +2076,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "G",
     "category": "Massage and bodywork",
     "categoryIds": [
@@ -2245,7 +2094,6 @@
         "requirement": "No organ diagnosis or disease treatment claims.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 550000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2258,12 +2106,12 @@
     "slug": "recovery-sessions",
     "title": "Private recovery sessions",
     "short": "A private visit to learn practical recovery habits and understand a selected session format, coordinated around your own space.",
-    "description": "Private recovery sessions at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private recovery sessions at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 45,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2296,10 +2144,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "H",
     "category": "Recovery sessions and equipment",
     "categoryIds": [
@@ -2318,7 +2162,6 @@
         "requirement": "Qualified operator; manufacturer instructions and suitability review.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 600000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2333,7 +2176,6 @@
         "requirement": "No disease or circulation treatment claims.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2348,7 +2190,6 @@
         "requirement": "Qualified operator, consent and device instructions.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 650000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2361,7 +2202,7 @@
     "slug": "cold-plunge-coaching",
     "title": "Cold plunge orientation and supervision",
     "short": "A private visit to understand a cold plunge setup already available at your property, coordinated around your own space.",
-    "description": "Cold plunge orientation and supervision at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Cold plunge orientation and supervision at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -2399,10 +2240,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "H",
     "category": "Recovery sessions and equipment",
     "categoryIds": [
@@ -2421,7 +2258,6 @@
         "requirement": "Specialist screening, hygiene and emergency arrangements; no underwater breath holding.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1250000,
         "quoteOnly": true,
         "deliveryMode": "existing-equipment",
         "priceUnit": "per_booking",
@@ -2434,7 +2270,7 @@
     "slug": "wellness-equipment-rental",
     "title": "Wellness equipment rental",
     "short": "A private visit to arrange suitable ice bath or portable sauna equipment without buying it, coordinated around your own space.",
-    "description": "Wellness equipment rental at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Wellness equipment rental at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -2472,10 +2308,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "H",
     "category": "Recovery sessions and equipment",
     "categoryIds": [
@@ -2494,7 +2326,6 @@
         "requirement": "Supplier quote; delivery, rental period, power, water and collection itemised.",
         "durationMin": null,
         "participants": null,
-        "guidePrice": null,
         "quoteOnly": true,
         "deliveryMode": "rental",
         "priceUnit": "per_booking",
@@ -2509,7 +2340,6 @@
         "requirement": "Supplier quote; property permission, electrical safety and installation checked.",
         "durationMin": null,
         "participants": null,
-        "guidePrice": null,
         "quoteOnly": true,
         "deliveryMode": "rental",
         "priceUnit": "per_booking",
@@ -2561,10 +2391,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1050000,
-      "Jakarta": 1050000
-    },
     "categoryId": "I",
     "category": "Mindfulness, sleep routines and relaxation",
     "categoryIds": [
@@ -2583,7 +2409,6 @@
         "requirement": "Up to two adults; a quiet private space.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2598,7 +2423,6 @@
         "requirement": "A relaxation practice, not a sleep disorder treatment.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2613,7 +2437,6 @@
         "requirement": "Suitable positioning and voluntary participation.",
         "durationMin": 45,
         "participants": 2,
-        "guidePrice": 1050000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2626,12 +2449,12 @@
     "slug": "breathwork",
     "title": "Gentle breathwork",
     "short": "A private visit to learn an approachable breathing practice without an intensive ceremony, coordinated around your own space.",
-    "description": "Gentle breathwork at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Gentle breathwork at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 2,
     "maxParticipants": 2,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2664,10 +2487,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "I",
     "category": "Mindfulness, sleep routines and relaxation",
     "categoryIds": [
@@ -2686,7 +2505,6 @@
         "requirement": "No intense hyperventilation or underwater breath holding.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2699,12 +2517,12 @@
     "slug": "sound-baths",
     "title": "Private sound baths",
     "short": "A private visit to enjoy a private relaxation experience with a partner or small group, coordinated around your own space.",
-    "description": "Private sound baths at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private sound baths at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 2,
     "maxParticipants": 6,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2737,10 +2555,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "I",
     "category": "Mindfulness, sleep routines and relaxation",
     "categoryIds": [
@@ -2760,7 +2574,6 @@
         "requirement": "Agree volume, sensitivities, space and neighbourhood permission.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1500000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2775,7 +2588,6 @@
         "requirement": "Up to six; instruments, quiet space and noise permission.",
         "durationMin": 60,
         "participants": 6,
-        "guidePrice": 2800000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2788,12 +2600,12 @@
     "slug": "wellbeing-coaching",
     "title": "Wellbeing habits coaching",
     "short": "A private visit to organise activity, rest and personal routines around everyday commitments, coordinated around your own space.",
-    "description": "Wellbeing habits coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Wellbeing habits coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2826,10 +2638,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "I",
     "category": "Mindfulness, sleep routines and relaxation",
     "categoryIds": [
@@ -2848,7 +2656,6 @@
         "requirement": "Coaching only; no psychotherapy or trauma processing.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2863,7 +2670,6 @@
         "requirement": "Refer clinical mental health concerns to an appropriate practitioner.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2876,12 +2682,12 @@
     "slug": "sleep-routine-coaching",
     "title": "Sleep and travel routine coaching",
     "short": "A private visit to organise rest habits around work, travel or a temporary stay, coordinated around your own space.",
-    "description": "Sleep and travel routine coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Sleep and travel routine coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -2914,10 +2720,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "I",
     "category": "Mindfulness, sleep routines and relaxation",
     "categoryIds": [
@@ -2936,7 +2738,6 @@
         "requirement": "No insomnia, sleep apnoea diagnosis or medical treatment.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2951,7 +2752,6 @@
         "requirement": "No medication advice or guaranteed adaptation time.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -2964,12 +2764,12 @@
     "slug": "reiki-relaxation",
     "title": "Reiki relaxation experience",
     "short": "A private visit to choose an optional quiet experience based on personal preference, coordinated around your own space.",
-    "description": "Reiki relaxation experience at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Reiki relaxation experience at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3002,10 +2802,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "I",
     "category": "Mindfulness, sleep routines and relaxation",
     "categoryIds": [
@@ -3024,7 +2820,6 @@
         "requirement": "No energy field, healing or health efficacy claims; lower priority.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3037,7 +2832,7 @@
     "slug": "nutrition-consultation",
     "title": "Qualified nutrition consultation",
     "short": "A private visit to get appropriate professional support for everyday food or sports nutrition goals, coordinated around your own space.",
-    "description": "Qualified nutrition consultation at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Qualified nutrition consultation at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 4,
@@ -3075,10 +2870,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "J",
     "category": "Nutrition, cooking and food routines",
     "categoryIds": [
@@ -3097,7 +2888,6 @@
         "requirement": "Practitioner qualifications and lawful scope verified; health intake kept secure.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3112,7 +2902,6 @@
         "requirement": "Appropriately qualified practitioner; no supplement sales requirement.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 1500000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3127,7 +2916,6 @@
         "requirement": "Up to four household members; clinical diets require appropriate scope.",
         "durationMin": 90,
         "participants": 4,
-        "guidePrice": 1500000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3142,7 +2930,6 @@
         "requirement": "Qualified practitioner; no disease reversal claims.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3155,12 +2942,12 @@
     "slug": "food-and-kitchen-coaching",
     "title": "Food and kitchen coaching",
     "short": "A private visit to make everyday food routines easier to plan and manage, coordinated around your own space.",
-    "description": "Food and kitchen coaching at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Food and kitchen coaching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 90,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3193,10 +2980,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "J",
     "category": "Nutrition, cooking and food routines",
     "categoryIds": [
@@ -3216,7 +2999,6 @@
         "requirement": "Transport and groceries excluded unless explicitly included.",
         "durationMin": 90,
         "participants": 1,
-        "guidePrice": 1500000,
         "quoteOnly": false,
         "deliveryMode": "doorstep-route",
         "priceUnit": "per_booking",
@@ -3231,7 +3013,6 @@
         "requirement": "Written practical suggestions; no disposal without permission.",
         "durationMin": 90,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3246,7 +3027,6 @@
         "requirement": "Coordination allowance only; groceries, shopping labour and delivery itemised.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3259,12 +3039,12 @@
     "slug": "healthy-cooking-classes",
     "title": "Private healthy cooking classes",
     "short": "A private visit to learn practical recipes in the kitchen you will actually use, coordinated around your own space.",
-    "description": "Private healthy cooking classes at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private healthy cooking classes at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 120,
     "includedParticipants": 4,
     "maxParticipants": 4,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3297,10 +3077,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "J",
     "category": "Nutrition, cooking and food routines",
     "categoryIds": [
@@ -3319,7 +3095,6 @@
         "requirement": "Working kitchen; ingredients and unusual equipment quoted separately.",
         "durationMin": 120,
         "participants": 4,
-        "guidePrice": 2800000,
         "quoteOnly": false,
         "deliveryMode": "kitchen",
         "priceUnit": "per_booking",
@@ -3332,7 +3107,7 @@
     "slug": "private-chef",
     "title": "Private chef and meal preparation",
     "short": "A private visit to arrange chef-prepared meals or recurring preparation through myCHEF, coordinated around your own space.",
-    "description": "Private chef and meal preparation at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private chef and meal preparation at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -3370,10 +3145,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "J",
     "category": "Nutrition, cooking and food routines",
     "categoryIds": [
@@ -3392,7 +3163,6 @@
         "requirement": "Use myCHEF's current written quote; ingredients and service scope itemised.",
         "durationMin": null,
         "participants": null,
-        "guidePrice": null,
         "quoteOnly": true,
         "deliveryMode": "kitchen",
         "priceUnit": "per_booking",
@@ -3407,7 +3177,6 @@
         "requirement": "Quote visits, portions, storage, ingredients and food handling separately.",
         "durationMin": null,
         "participants": null,
-        "guidePrice": null,
         "quoteOnly": true,
         "deliveryMode": "kitchen",
         "priceUnit": "per_booking",
@@ -3420,12 +3189,12 @@
     "slug": "womens-fitness",
     "title": "Women's fitness through life stages",
     "short": "A private visit to request exercise support appropriate to pregnancy, postnatal return or menopause stage, coordinated around your own space.",
-    "description": "Women's fitness through life stages at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Women's fitness through life stages at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3458,10 +3227,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "K",
     "category": "Women's life stages and postpartum support",
     "categoryIds": [
@@ -3480,7 +3245,6 @@
         "requirement": "Individual readiness review and clinician guidance where indicated.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3495,7 +3259,6 @@
         "requirement": "Postnatal specialist; appropriate clearance and symptoms review.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3510,7 +3273,6 @@
         "requirement": "No hormone balancing or treatment claims.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1100000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3525,7 +3287,6 @@
         "requirement": "No treatment claims for menstrual or gynaecological conditions.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 950000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3538,7 +3299,7 @@
     "slug": "lactation-support",
     "title": "Lactation support at home",
     "short": "A private visit to ask an appropriate specialist about feeding support after childbirth, coordinated around your own space.",
-    "description": "Lactation support at home at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Lactation support at home at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -3576,10 +3337,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "K",
     "category": "Women's life stages and postpartum support",
     "categoryIds": [
@@ -3598,7 +3355,6 @@
         "requirement": "Verified lactation qualification, home visit scope and referral pathway.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1500000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3611,7 +3367,7 @@
     "slug": "birth-and-postpartum-support",
     "title": "Birth preparation and postpartum support",
     "short": "A private visit to organise support around a new household stage without mixing different professional roles, coordinated around your own space.",
-    "description": "Birth preparation and postpartum support at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Birth preparation and postpartum support at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 90,
     "includedParticipants": 2,
     "maxParticipants": 2,
@@ -3649,10 +3405,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "K",
     "category": "Women's life stages and postpartum support",
     "categoryIds": [
@@ -3671,7 +3423,6 @@
         "requirement": "Appropriate professional; education only, no birth attendance included.",
         "durationMin": 90,
         "participants": 2,
-        "guidePrice": 1800000,
         "quoteOnly": true,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3686,7 +3437,6 @@
         "requirement": "Non-clinical duties agreed; no newborn medical care or unsupervised childcare.",
         "durationMin": 240,
         "participants": 1,
-        "guidePrice": 1800000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3699,12 +3449,12 @@
     "slug": "family-fitness",
     "title": "Family and youth fitness",
     "short": "A private visit to make movement enjoyable for children, teenagers or a household together, coordinated around your own space.",
-    "description": "Family and youth fitness at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Family and youth fitness at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 4,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3737,10 +3487,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "L",
     "category": "Children, families, older adults and adaptive fitness",
     "categoryIds": [
@@ -3759,7 +3505,6 @@
         "requirement": "Qualified youth coach; guardian consent and safeguarding.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 950000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3774,7 +3519,6 @@
         "requirement": "Child competent instructor; guardian present; approved age ratios.",
         "durationMin": 60,
         "participants": 4,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3789,7 +3533,6 @@
         "requirement": "Match activities, ages and ratios; no general childcare promise.",
         "durationMin": 60,
         "participants": 4,
-        "guidePrice": 1500000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3802,12 +3545,12 @@
     "slug": "senior-and-adaptive-fitness",
     "title": "Senior and adaptive fitness",
     "short": "A private visit to build an appropriate general activity routine with individual access needs considered, coordinated around your own space.",
-    "description": "Senior and adaptive fitness at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Senior and adaptive fitness at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3840,10 +3583,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "L",
     "category": "Children, families, older adults and adaptive fitness",
     "categoryIds": [
@@ -3863,7 +3602,6 @@
         "requirement": "Qualified older adult specialist and individual readiness review.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3878,7 +3616,6 @@
         "requirement": "No guarantee of preventing falls; clinical concerns referred.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3893,7 +3630,6 @@
         "requirement": "Stable chair, appropriate resistance and specialist competence.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 900000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3908,7 +3644,6 @@
         "requirement": "Specialist scope, accessibility check and relevant clinician plan if needed.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1200000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -3923,7 +3658,6 @@
         "requirement": "Non-medical service; no personal care and no promise about unaided walking.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 750000,
         "quoteOnly": false,
         "deliveryMode": "doorstep-route",
         "priceUnit": "per_booking",
@@ -3936,12 +3670,12 @@
     "slug": "facial-and-skincare",
     "title": "Private facials and skincare",
     "short": "A private visit to arrange a quiet cosmetic spa experience without leaving the property, coordinated around your own space.",
-    "description": "Private facials and skincare at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private facials and skincare at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -3974,10 +3708,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "M",
     "category": "Beauty, grooming and private spa",
     "categoryIds": [
@@ -3996,7 +3726,6 @@
         "requirement": "Qualified beauty practitioner; product checks and hygienic setup.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4011,7 +3740,6 @@
         "requirement": "No injectables, medical peels or disease treatment.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 650000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4024,12 +3752,12 @@
     "slug": "body-spa",
     "title": "Private body spa",
     "short": "A private visit to enjoy a private spa-style visit with clear products and timing, coordinated around your own space.",
-    "description": "Private body spa at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private body spa at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -4062,10 +3790,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "M",
     "category": "Beauty, grooming and private spa",
     "categoryIds": [
@@ -4084,7 +3808,6 @@
         "requirement": "Suitable shower and privacy; no sunburn or broken skin treatment claims.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 650000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4099,7 +3822,6 @@
         "requirement": "No detoxification, fat reduction or medical claims.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4112,12 +3834,12 @@
     "slug": "scalp-spa",
     "title": "Private scalp and head spa",
     "short": "A private visit to arrange a specialist grooming and relaxation experience at your property, coordinated around your own space.",
-    "description": "Private scalp and head spa at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private scalp and head spa at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 75,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -4150,10 +3872,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "M",
     "category": "Beauty, grooming and private spa",
     "categoryIds": [
@@ -4172,7 +3890,6 @@
         "requirement": "Water, drainage, power and equipment plan confirmed first.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 950000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4185,12 +3902,12 @@
     "slug": "nail-care",
     "title": "Private manicure and pedicure",
     "short": "A private visit to schedule a private grooming visit around a holiday or workday, coordinated around your own space.",
-    "description": "Private manicure and pedicure at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private manicure and pedicure at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -4223,10 +3940,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "M",
     "category": "Beauty, grooming and private spa",
     "categoryIds": [
@@ -4245,7 +3958,6 @@
         "requirement": "Sanitised tools; no treatment of nail disease.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 650000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4260,7 +3972,6 @@
         "requirement": "No invasive foot care; clinical concerns referred.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 700000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4275,7 +3986,6 @@
         "requirement": "Product sensitisation review and appropriate lamp; removal priced clearly.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4290,7 +4000,6 @@
         "requirement": "Hygienic tools; removal and nail art excluded unless quoted.",
         "durationMin": 75,
         "participants": 1,
-        "guidePrice": 850000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4303,12 +4012,12 @@
     "slug": "hair-styling",
     "title": "Private hair styling",
     "short": "A private visit to get ready for a dinner, event or ordinary day without visiting a salon, coordinated around your own space.",
-    "description": "Private hair styling at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private hair styling at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -4341,10 +4050,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "M",
     "category": "Beauty, grooming and private spa",
     "categoryIds": [
@@ -4363,7 +4068,6 @@
         "requirement": "Hair length, products, washing and electrical access checked.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 900000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4376,7 +4080,7 @@
     "slug": "physiotherapy",
     "title": "Home visit physiotherapy",
     "short": "A private visit to ask a properly authorised clinician about an appropriate home consultation, coordinated around your own space.",
-    "description": "Home visit physiotherapy at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Home visit physiotherapy at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -4414,10 +4118,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "N",
     "category": "Clinical and specialist partner services",
     "categoryIds": [
@@ -4436,7 +4136,6 @@
         "requirement": "Clinical partner, relevant registration, practice permissions and confidential records.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1600000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4451,7 +4150,6 @@
         "requirement": "A separate clinical service; appropriate prior assessment required.",
         "durationMin": 45,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4466,7 +4164,6 @@
         "requirement": "Clinical assessment owns diagnosis, progression and referral.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1800000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4481,7 +4178,6 @@
         "requirement": "Surgical instructions, home suitability and clinician approval.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1800000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4496,7 +4192,6 @@
         "requirement": "Specialist credentials, consent, privacy and examination setting approved.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1800000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4511,7 +4206,6 @@
         "requirement": "Clinical plan, equipment, caregiver needs and home setting reviewed.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 2000000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4524,7 +4218,7 @@
     "slug": "occupational-therapy",
     "title": "Occupational therapy home visits",
     "short": "A private visit to ask a qualified occupational therapist about individual daily activity needs, coordinated around your own space.",
-    "description": "Occupational therapy home visits at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Occupational therapy home visits at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -4562,10 +4256,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "N",
     "category": "Clinical and specialist partner services",
     "categoryIds": [
@@ -4584,7 +4274,6 @@
         "requirement": "Appropriate clinical credentials and home visit authority verified.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1800000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4597,7 +4286,7 @@
     "slug": "speech-therapy",
     "title": "Speech and language home visits",
     "short": "A private visit to ask a suitable speech and language professional about a home consultation, coordinated around your own space.",
-    "description": "Speech and language home visits at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Speech and language home visits at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -4635,10 +4324,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "N",
     "category": "Clinical and specialist partner services",
     "categoryIds": [
@@ -4657,7 +4342,6 @@
         "requirement": "Age appropriate professional, consent, records and local scope verified.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1600000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4670,7 +4354,7 @@
     "slug": "psychology",
     "title": "Private psychology consultation",
     "short": "A private visit to explore an appropriate private mental healthcare route, coordinated around your own space.",
-    "description": "Private psychology consultation at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private psychology consultation at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -4708,10 +4392,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "N",
     "category": "Clinical and specialist partner services",
     "categoryIds": [
@@ -4730,7 +4410,6 @@
         "requirement": "Home confidentiality, professional permissions and clinical escalation process.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1800000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4743,7 +4422,7 @@
     "slug": "acupuncture",
     "title": "Acupuncture specialist requests",
     "short": "A private visit to ask about a qualified specialist without assuming every request is suitable for a home visit, coordinated around your own space.",
-    "description": "Acupuncture specialist requests at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Acupuncture specialist requests at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
@@ -4781,10 +4460,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "N",
     "category": "Clinical and specialist partner services",
     "categoryIds": [
@@ -4803,7 +4478,6 @@
         "requirement": "Specific legal scope, sterile supplies, sharps handling and home suitability.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1600000,
         "quoteOnly": true,
         "deliveryMode": "clinical-home",
         "priceUnit": "per_booking",
@@ -4816,12 +4490,12 @@
     "slug": "corporate-wellness",
     "title": "Workplace wellness",
     "short": "A private visit to organise a useful activity for a team without opening a permanent studio, coordinated around your own space.",
-    "description": "Workplace wellness at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Workplace wellness at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 45,
     "includedParticipants": 10,
     "maxParticipants": 20,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -4854,10 +4528,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "O",
     "category": "Villa groups, workplaces and programmes",
     "categoryIds": [
@@ -4876,7 +4546,6 @@
         "requirement": "Up to ten; venue access, space and staff competence checked.",
         "durationMin": 45,
         "participants": 10,
-        "guidePrice": 2800000,
         "quoteOnly": false,
         "deliveryMode": "workplace",
         "priceUnit": "per_booking",
@@ -4891,7 +4560,6 @@
         "requirement": "Up to twenty; educational, with agreed topic and materials.",
         "durationMin": 60,
         "participants": 20,
-        "guidePrice": 3500000,
         "quoteOnly": false,
         "deliveryMode": "workplace",
         "priceUnit": "per_booking",
@@ -4904,12 +4572,12 @@
     "slug": "villa-wellness-days",
     "title": "Private villa wellness mornings",
     "short": "A private visit to organise a thoughtful group morning for friends or a celebration, coordinated around your own space.",
-    "description": "Private villa wellness mornings at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private villa wellness mornings at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 180,
     "includedParticipants": 6,
     "maxParticipants": 6,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -4942,10 +4610,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "O",
     "category": "Villa groups, workplaces and programmes",
     "categoryIds": [
@@ -4964,7 +4628,6 @@
         "requirement": "Six guests: one yoga class plus six 30 minute massages; staffing itemised.",
         "durationMin": 180,
         "participants": 6,
-        "guidePrice": 8000000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -4977,12 +4640,12 @@
     "slug": "retreat-wellness",
     "title": "Retreat wellness coordination",
     "short": "A private visit to bring several appropriate wellness services together during an organised retreat, coordinated around your own space.",
-    "description": "Retreat wellness coordination at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Retreat wellness coordination at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 480,
     "includedParticipants": 10,
     "maxParticipants": 10,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -5015,10 +4678,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "O",
     "category": "Villa groups, workplaces and programmes",
     "categoryIds": [
@@ -5037,7 +4696,6 @@
         "requirement": "Up to ten; exact sessions and practitioner hours quoted; food and venue excluded.",
         "durationMin": 480,
         "participants": 10,
-        "guidePrice": 12000000,
         "quoteOnly": false,
         "deliveryMode": "event",
         "priceUnit": "per_day_programme",
@@ -5050,12 +4708,12 @@
     "slug": "fitness-programmes",
     "title": "Private fitness programmes",
     "short": "A private visit to build a consistent two, three or four week exercise routine, coordinated around your own space.",
-    "description": "Private fitness programmes at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Private fitness programmes at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 720,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -5088,10 +4746,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "O",
     "category": "Villa groups, workplaces and programmes",
     "categoryIds": [
@@ -5110,7 +4764,6 @@
         "requirement": "Use the established two, three or four week programme and its agreed session count; no second discount is stacked.",
         "durationMin": 720,
         "participants": 1,
-        "guidePrice": null,
         "quoteOnly": true,
         "deliveryMode": "programme",
         "priceUnit": "per_12_visit_programme",
@@ -5123,12 +4776,12 @@
     "slug": "wellness-concierge",
     "title": "Personal wellness concierge",
     "short": "A private visit to coordinate several wellness bookings through one point of contact, coordinated around your own space.",
-    "description": "Personal wellness concierge at your home, villa or suitable private setting. Explore the formats, preparation and guide prices below, then confirm the professional, venue and complete quote for your dates.",
+    "description": "Personal wellness concierge at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 1,
     "status": "request",
-    "statusNote": "By request. Format prices are indicative; the final quote confirms supply, inclusions and total.",
+    "statusNote": "By request. The final quote confirms supply, inclusions and total.",
     "includes": [
       "An agreed service format and practical preparation notes",
       "Professional and venue suitability checked before confirmation",
@@ -5161,10 +4814,6 @@
     "cities": [
       "Bali"
     ],
-    "prices": {
-      "Bali": null,
-      "Jakarta": null
-    },
     "categoryId": "O",
     "category": "Villa groups, workplaces and programmes",
     "categoryIds": [
@@ -5183,7 +4832,6 @@
         "requirement": "Coordination fee only; sessions extra; stated support hours; no automatic renewal.",
         "durationMin": null,
         "participants": 1,
-        "guidePrice": 1500000,
         "quoteOnly": false,
         "deliveryMode": "coordination",
         "priceUnit": "per_7_days_coordination_only",
@@ -5196,7 +4844,7 @@
     "slug": "bodywork-recovery",
     "title": "Bodywork & Recovery",
     "short": "Assisted stretching, myofascial release and relaxation at the villa. A wellness hour, delivered by an instructor.",
-    "description": "Bodywork and recovery at your villa or home. Assisted stretching, myofascial release and a quiet finish. One 60-minute session is Rp 1.300.000. The instructor and the total are confirmed in writing.",
+    "description": "Bodywork and recovery at your villa or home. Assisted stretching, myofascial release and a quiet finish. The instructor and the total are confirmed in writing.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 2,
@@ -5235,10 +4883,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1300000,
-      "Jakarta": 1300000
-    },
     "categoryId": "D",
     "category": "Bodywork and recovery",
     "categoryIds": [
@@ -5254,10 +4898,9 @@
         "slug": "bodywork-recovery",
         "name": "Bodywork and recovery",
         "description": "Assisted stretching, light myofascial release and time to relax.",
-        "requirement": "Wellness only. One guest is included. A second guest is Rp 250.000.",
+        "requirement": "Wellness only. One guest is included. Ask us about a second guest.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -5269,10 +4912,9 @@
         "slug": "bodywork-recovery-pair",
         "name": "Bodywork and recovery for two",
         "description": "The same hour with a second guest in the room.",
-        "requirement": "Two adults. The second guest adds Rp 250.000 to the session rate.",
+        "requirement": "Two adults.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1550000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -5285,7 +4927,7 @@
     "slug": "zumba-dance-fitness",
     "title": "Zumba & Dance Fitness",
     "short": "High-energy, fun cardio at the villa. Simple dance steps for one or two guests, led by an instructor.",
-    "description": "Zumba and dance fitness at your villa or home. A high-energy hour of simple steps and music. One 60-minute session is Rp 1.300.000. The instructor and the total are confirmed in writing.",
+    "description": "Zumba and dance fitness at your villa or home. A high-energy hour of simple steps and music. The instructor and the total are confirmed in writing.",
     "durationMin": 60,
     "includedParticipants": 1,
     "maxParticipants": 2,
@@ -5324,10 +4966,6 @@
       "Bali",
       "Jakarta"
     ],
-    "prices": {
-      "Bali": 1300000,
-      "Jakarta": 1300000
-    },
     "categoryId": "A",
     "category": "Zumba & Dance Fitness",
     "categoryIds": [
@@ -5343,10 +4981,9 @@
         "slug": "zumba-dance-fitness",
         "name": "Zumba and dance fitness",
         "description": "Simple dance steps, a steady rhythm and a fun cardio hour.",
-        "requirement": "Wellness only. One guest is included. A second guest is Rp 250.000.",
+        "requirement": "Wellness only. One guest is included. Ask us about a second guest.",
         "durationMin": 60,
         "participants": 1,
-        "guidePrice": 1300000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",
@@ -5358,10 +4995,9 @@
         "slug": "zumba-dance-fitness-pair",
         "name": "Zumba and dance fitness for two",
         "description": "The same hour with a second guest in the room.",
-        "requirement": "Two adults. The second guest adds Rp 250.000 to the session rate.",
+        "requirement": "Two adults.",
         "durationMin": 60,
         "participants": 2,
-        "guidePrice": 1550000,
         "quoteOnly": false,
         "deliveryMode": "home",
         "priceUnit": "per_booking",

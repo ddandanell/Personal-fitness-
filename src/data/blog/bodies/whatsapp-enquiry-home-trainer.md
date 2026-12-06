@@ -22,11 +22,11 @@ Do not paste a clinic letter and ask us to build rehab. We do not diagnose, trea
 
 Do not send five preferred trainers from Instagram. You can name an approach, a language and a returning professional after a previous visit. Confirmation still waits on the diary.
 
-## How the estimator and WhatsApp fit together
+## How the quote request and WhatsApp fit together
 
-Use the [contact](/contact) estimator or [pricing](/pricing) page to see the starting price for the service, city, area, people and duration. It shows eligible participant additions, 90-minute pricing and packs. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. Then send the draft on WhatsApp for a written quote.
+Use the [contact](/contact) form or the [pricing](/pricing) page to request a quote for the service, city, area, people and duration. The quote shows participant additions, duration and packs. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. Then send the draft on WhatsApp for a written quote.
 
-The number on the website is the starting price. The written quote is the payable total. A screenshot of a transfer is not settlement. A “yes” in chat is not confirmation.
+The written quote is the payable total. A screenshot of a transfer is not settlement. A “yes” in chat is not confirmation.
 
 In-zone Bali is Canggu and Seminyak. In-zone Jakarta is South and Central Jakarta. If you are in Canggu, the longer access note is [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates). If you are in Seminyak or Petitenget, use [personal trainer in Seminyak](/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates). If two of you want to share the hour, read [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing) before you promise a second mat. If you are in an apartment, use [home private strength training in Jakarta](/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session) or [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing).
 
@@ -52,7 +52,7 @@ If the window is not available, we say so. That is cheaper than a professional s
 
 ## Programmes and first visits
 
-Do not ask for a free intro in the first message. We do not run one. The first session is the published rate. Discounts live on 3, 5 and 10 session [programmes](/programmes) after you know the hour fitted. Mixing six different session types in week one is a bad first message. Pick one hour. Add a block later.
+Do not ask for a free intro in the first message. We do not run one. The first session is quoted in writing. Packages live on 3, 5 and 10 session [programmes](/programmes) after you know the hour fitted. Mixing six different session types in week one is a bad first message. Pick one hour. Add a block later.
 
 If you are a villa manager booking for a guest, say so. Include the guest-facing contact, the entrance instruction and whether the guest will be present. Do not put personal session notes on a public reception timetable. Partner enquiries can start on [villa and hotel partnerships](/villa-hotel-partners) and still use the same five-line WhatsApp once the session is named.
 
@@ -60,7 +60,7 @@ If two households want two hours, send two windows. Do not hide a second address
 
 ## A checklist you can actually use
 
-1. Open [pricing](/pricing) and estimate the starting price.
+1. Open [pricing](/pricing) and request a quote.
 2. Write the five lines: session, city, area, window, headcount.
 3. Add venue type and access notes.
 4. Delete anything that looks like a card, ID or clinic letter.

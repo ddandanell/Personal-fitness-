@@ -1,8 +1,8 @@
-import { programmes, packSessionRate, SESSION_ANCHOR } from '@/data/catalog'
+import { programmes } from '@/data/catalog'
 import { publicServices } from '@/data/publicOffer'
 import { RESCHEDULE_NOTE } from '@/data/offerCopy'
 /** Villa Sora guest demonstration. Session requests remain in this tab.
- * Rates and guest limits preserve the existing demo offer.
+ * Guest limits preserve the existing demo offer. No prices are shown; every session is quoted in writing.
  * New asset prompts and provenance: docs/villa-demo-image-prompts.md.
  */
 
@@ -13,16 +13,13 @@ export const BACKUP_LINE = 'A backup instructor is named only where available.'
 export const PAYMENT_LINE = 'Payment details are shared in your written quote.'
 export const PAYMENT_SENT = 'Payment details sent with confirmation.'
 export const LEAD_LINE = 'Requests are for a future Bali date, as supply allows. The preferred time is not reserved until an instructor is offered.'
-export const SINGLE_SESSION = SESSION_ANCHOR
-export const SECOND_GUEST = 250_000
 export const WHATSAPP_DISPLAY = '+62 811-3803-488'
 export const WHATSAPP_URL = 'https://wa.me/628113803488'
 export const HELP_EMAIL = 'hello@personalfitness.id'
 
-export function packsForService(singleRate: number) {
+export function packsForService() {
   return programmes.filter(pack => pack.sessions > 1).map(pack => {
-    const perSession = packSessionRate(singleRate, pack.pricePercent)
-    return { id: pack.slug, sessions: pack.sessions, perSession, total: perSession * pack.sessions, popular: pack.sessions === 5 }
+    return { id: pack.slug, sessions: pack.sessions, popular: pack.sessions === 5 }
   })
 }
 
@@ -48,7 +45,6 @@ export type Service = {
   slug: string
   name: string
   featured: boolean
-  basePrice?: number
   includedGuests?: number
   sentence: string
   duration: string
@@ -78,7 +74,7 @@ export const services: Service[] = [
     minutes: 60,
     participants: '1 or 2 guests',
     maxGuests: 2,
-    priceBasis: 'Rp 1.050.000 for one guest. A second guest adds Rp 250.000.',
+    priceBasis: 'Quoted in writing for one guest. A second guest is quoted separately.',
     included: 'Your private session, an instructor and mats for your group.',
     brought: 'Mats for the guests on the request.',
     guestProvides: 'A shaded, clear floor and drinking water.',
@@ -99,7 +95,7 @@ export const services: Service[] = [
     minutes: 60,
     participants: '1 or 2 guests',
     maxGuests: 2,
-    priceBasis: 'Rp 1.050.000 for one guest. A second guest adds Rp 250.000.',
+    priceBasis: 'Quoted in writing for one guest. A second guest is quoted separately.',
     included: 'The session and an instructor.',
     brought: 'A few bands and a mat when the villa does not have them.',
     guestProvides: 'Clear floor space. Dumbbells if the villa already keeps them.',
@@ -120,7 +116,7 @@ export const services: Service[] = [
     minutes: 60,
     participants: '1 or 2 guests',
     maxGuests: 2,
-    priceBasis: 'Rp 1.050.000 for one guest. A second guest adds Rp 250.000.',
+    priceBasis: 'Quoted in writing for one guest. A second guest is quoted separately.',
     included: 'Your private session, an instructor and mats for your group.',
     brought: 'Mats.',
     guestProvides: 'A clear floor. A firm surface is easier than a thick rug.',
@@ -141,7 +137,7 @@ export const services: Service[] = [
     minutes: 60,
     participants: '1 guest',
     maxGuests: 1,
-    priceBasis: 'Rp 1.050.000 for one guest. This session is arranged for one person.',
+    priceBasis: 'Quoted in writing for one guest. This session is arranged for one person.',
     included: 'The session and an instructor.',
     brought: 'Oil and linen for the hour.',
     guestProvides: 'A private room, a firm bed or a clear floor, and towels.',
@@ -162,7 +158,7 @@ export const services: Service[] = [
     minutes: 60,
     participants: '1 or 2 guests',
     maxGuests: 2,
-    priceBasis: 'Rp 1.050.000 for one guest. A second guest adds Rp 250.000.',
+    priceBasis: 'Quoted in writing for one guest. A second guest is quoted separately.',
     included: 'The session and an instructor.',
     brought: 'A small speaker if the villa prefers not to use its own.',
     guestProvides: 'A clear terrace or living room, and a way to play music at a neighbourly volume.',
@@ -183,7 +179,7 @@ export const services: Service[] = [
     minutes: 60,
     participants: '1 or 2 guests',
     maxGuests: 2,
-    priceBasis: 'Rp 1.050.000 for one guest. A second guest adds Rp 250.000.',
+    priceBasis: 'Quoted in writing for one guest. A second guest is quoted separately.',
     included: 'The session and an instructor.',
     brought: 'Nothing that needs installing.',
     guestProvides: 'A quiet room or a shaded deck, and cushions if you have them.',
@@ -224,11 +220,10 @@ const liveSlugs: Record<string, string> = { 'private-strength': 'personal-traini
 for (const service of services) {
   const live = publicServices.find(item => item.slug === liveSlugs[service.slug])
   if (!live) continue
-  service.basePrice = live.prices.Bali ?? SINGLE_SESSION
   service.includedGuests = live.includedParticipants
   service.maxGuests = service.slug === 'boxing' || service.slug === 'bodywork' ? 1 : 2
   service.participants = service.maxGuests === 1 ? '1 guest' : '1 or 2 guests'
-  service.priceBasis = rp(service.basePrice) + (service.includedGuests === 2 ? ' for up to two guests.' : service.maxGuests === 1 ? ' for one guest.' : ' for one guest. A second guest adds Rp 250.000.')
+  service.priceBasis = 'Quoted in writing' + (service.includedGuests === 2 ? ' for up to two guests.' : service.maxGuests === 1 ? ' for one guest.' : ' for one guest. A second guest is quoted separately.')
 }
 
 export function getService(slug: string | undefined) {
@@ -239,17 +234,12 @@ export function featuredServices() {
   return services.filter((item) => item.featured)
 }
 
-export function rp(amount: number) {
-  return 'Rp ' + amount.toLocaleString('id-ID')
-}
-
 export function sessionQuote(people: number, maxGuests = 2, serviceSlug?: string) {
   const selected = getService(serviceSlug)
-  const base = selected?.basePrice ?? SINGLE_SESSION
   const included = selected?.includedGuests ?? 1
   const guests = Math.min(maxGuests, Math.max(1, people))
-  const extra = Math.max(0, guests - included) * SECOND_GUEST
-  return { guests, session: base, extra, travel: 0, total: base + extra }
+  const extraGuests = Math.max(0, guests - included)
+  return { guests, extraGuests }
 }
 
 export function baliISO(offsetDays = 0) {
@@ -280,23 +270,20 @@ export type SampleBooking = {
   time: string
   status: SampleStatus
   people: number
-  total: number
   payment: string
 }
 
 export function sampleBookings(): SampleBooking[] {
   return [
-    { reference: 'PF-20418', guest: 'Lena Ortiz', service: 'Private Yoga', iso: baliISO(1), time: '08:00', status: 'Confirmed, as supply allows', people: 1, total: sessionQuote(1, 2, 'private-yoga').total, payment: PAYMENT_SENT },
-    { reference: 'PF-20422', guest: 'Jonah Hale', service: 'Mat Pilates & Mobility', iso: baliISO(3), time: '10:00', status: 'Checking availability', people: 2, total: sessionQuote(2, 2, 'mat-pilates').total, payment: PAYMENT_LINE },
-    { reference: 'PF-20430', guest: 'Mira Chen', service: 'Private Strength Training', iso: baliISO(4), time: '07:00', status: 'Offer ready', people: 1, total: sessionQuote(1, 2, 'private-strength').total, payment: PAYMENT_LINE },
-    { reference: 'PF-20390', guest: 'Sam Keller', service: 'Bodywork & Recovery', iso: baliISO(-2), time: '16:00', status: 'Confirmed, as supply allows', people: 1, total: sessionQuote(1, 2, 'bodywork').total, payment: PAYMENT_SENT },
+    { reference: 'PF-20418', guest: 'Lena Ortiz', service: 'Private Yoga', iso: baliISO(1), time: '08:00', status: 'Confirmed, as supply allows', people: 1, payment: PAYMENT_SENT },
+    { reference: 'PF-20422', guest: 'Jonah Hale', service: 'Mat Pilates & Mobility', iso: baliISO(3), time: '10:00', status: 'Checking availability', people: 2, payment: PAYMENT_LINE },
+    { reference: 'PF-20430', guest: 'Mira Chen', service: 'Private Strength Training', iso: baliISO(4), time: '07:00', status: 'Offer ready', people: 1, payment: PAYMENT_LINE },
+    { reference: 'PF-20390', guest: 'Sam Keller', service: 'Bodywork & Recovery', iso: baliISO(-2), time: '16:00', status: 'Confirmed, as supply allows', people: 1, payment: PAYMENT_SENT },
   ]
 }
 
 export const completedCount = 12
-export const eligibleRevenue = 12 * SINGLE_SESSION
 export const commissionRate = 0.1
-export const earnedCommission = Math.round(eligibleRevenue * commissionRate)
 
 export type QueueStage = 'New' | 'Matching' | 'Offered' | 'Confirmed' | 'Exceptions'
 
@@ -304,7 +291,7 @@ export function sampleQueue(): { reference: string; villa: string; service: stri
   const rows = sampleBookings()
   return [
     { reference: rows[1].reference, villa: villa.name, service: rows[1].service, when: `${formatBali(rows[1].iso)} · ${rows[1].time} Bali`, age: '26 min', owner: 'Dewi', stage: 'Matching', next: 'Ask an instructor in Canggu' },
-    { reference: rows[2].reference, villa: villa.name, service: rows[2].service, when: `${formatBali(rows[2].iso)} · ${rows[2].time} Bali`, age: '1 h', owner: 'Dewi', stage: 'Offered', next: 'Wait for the guest to accept the total' },
+    { reference: rows[2].reference, villa: villa.name, service: rows[2].service, when: `${formatBali(rows[2].iso)} · ${rows[2].time} Bali`, age: '1 h', owner: 'Dewi', stage: 'Offered', next: 'Wait for the guest to accept the quote' },
     { reference: rows[0].reference, villa: villa.name, service: rows[0].service, when: `${formatBali(rows[0].iso)} · ${rows[0].time} Bali`, age: '1 day', owner: 'Dewi', stage: 'Confirmed', next: 'Share the arrival note, as supply allows' },
     { reference: 'PF-20311', villa: villa.name, service: 'Private Yoga', when: `${formatBali(baliISO(2))} · 06:30 Bali`, age: '3 h', owner: 'Unassigned', stage: 'Exceptions', next: 'Preferred time is before the usual window. Offer 07:00.' },
     { reference: 'PF-20440', villa: villa.name, service: 'Zumba & Dance Fitness', when: `${formatBali(baliISO(5))} · 17:00 Bali`, age: '12 min', owner: 'Unassigned', stage: 'New', next: 'Check the guest’s WhatsApp and the terrace note' },

@@ -1,6 +1,6 @@
-Personal trainer Jakarta prices split into three products people keep mixing: a studio package, a building gym add-on, and a managed home visit. They are not the same hour. PersonalFitness.id sells the third. The published rate is Rp 1.300.000 for 60 minutes, one person, in South or Central Jakarta.
+Personal trainer Jakarta prices split into three products people keep mixing: a studio package, a building gym add-on, and a managed home visit. They are not the same hour. PersonalFitness.id sells the third.
 
-Compare those three on paper before you call anything expensive. The estimator is on [pricing](/pricing). The city page is [Jakarta private strength training](/jakarta/personal-training). The [homepage](/) still carries Bali if you split your month.
+Compare those three on paper before you call anything expensive. How quotes work is on [pricing](/pricing). The city page is [Jakarta private strength training](/jakarta/personal-training). The [homepage](/) still carries Bali if you split your month.
 
 ## Studio, home, managed
 
@@ -10,7 +10,7 @@ A building gym sells you access you already pay for in maintenance fees, plus a 
 
 A managed home visit sells you 60 minutes in the unit, plus the coordination of access, backup and a written quote. You do not drive. The coach does. Traffic is our problem inside the clusters we publish, and your problem if you live outside them.
 
-Rp 1.300.000 is the managed in-zone unit. Extra people Rp 250.000. Ninety minutes plus 45 percent. Outer municipalities are available by request. That is the whole calculation.
+Outer municipalities are available by request. That is the whole calculation.
 
 ## What a Jakarta quote must show
 
@@ -30,11 +30,11 @@ Missing tower information is how 06:30 sessions die. We will ask for it. Other o
 
 Parking. Overtime if the lobby holds the coach. A second person who “just joins”. A 90-minute request that was priced as 60. A travel fee for BSD that appeared after the “Jakarta rate”. A package that expires while you are in Singapore for work.
 
-Our programmes reduce 3, 5 or 10 sessions by about 5, 10 or 20 percent. They also expire on a validity window. That is not hidden if you read the quote. It is hidden if you only read the percentage on a social post.
+They also expire on a validity window. That is not hidden if you read the quote. It is hidden if you only read the percentage on a social post.
 
 ## How to compare a studio package to us
 
-Take the studio’s 10-session pack. Divide by 10. Add your travel time as money if you care about mornings. Add parking. Ask how many people share the coach. Then put our Rp 1.300.000 single-session rate next to that number with one person and no commute.
+Take the studio’s 10-session pack. Divide by 10. Add your travel time as money if you care about mornings. Add parking. Ask how many people share the coach.
 
 If the studio still wins, take the studio. If the commute is the reason you do not train, the home visit wins even when the sticker is higher. The product is the hour you will actually do.
 
@@ -54,21 +54,21 @@ Pay securely using the payment details in your written quote. Never send card nu
 
 ## Requesting the comparable number
 
-Use the estimator: private strength training, Jakarta, South or Central, 60 minutes, one person. Then add your real extras. Send that draft to WhatsApp. We will not undercut a studio class to win a comparison we cannot honour.
+Send us the facts: private strength training, Jakarta, South or Central, 60 minutes, one person, plus your real extras, on WhatsApp. We will not undercut a studio class to win a comparison we cannot honour.
 
-If you also keep a Bali villa month, price both cities. The [homepage](/) is the only page that holds both without pretending they share traffic.
+If you also keep a Bali villa month, ask for a quote for both cities. The [homepage](/) is the only page that holds both without pretending they share traffic.
 
 ## Worked examples
 
-Example A. One person, 60 minutes, Senopati apartment, in-zone. Planning estimate: Rp 1.300.000.
+Example A. One person, 60 minutes, Senopati apartment, in-zone.
 
-Example B. Two people, 60 minutes, Menteng house. Rp 1.300.000 plus Rp 250.000 equals Rp 1.550.000. The living room still has to fit two movement paths.
+Example B. Two people, 60 minutes, Menteng house. The living room still has to fit two movement paths.
 
-Example C. One person, 90 minutes, Kemang. Base Rp 1.300.000 plus 45 percent (Rp 585.000) equals Rp 1.885.000. Only useful if you can actually stay in the room for 90 minutes before a call.
+Example C. One person, 90 minutes, Kemang. Only useful if you can actually stay in the room for 90 minutes before a call.
 
-Example D. Three private strength training sessions, one person, South Jakarta. The pack is Rp 3.675.000, or Rp 1.225.000 per session, compared with Rp 3.900.000 for three Rp 1.300.000 single visits. The saving is Rp 225.000. The quote confirms dates, access and the validity window; it remains private training at home.
+Example D. Three private strength training sessions, one person, South Jakarta. The quote confirms dates, access and the validity window; it remains private training at home.
 
-Example E. BSD. There is no published in-zone rate. You get a confirmation or a decline after a timing check. A South or Central Jakarta starting rate is not automatically a BSD offer.
+Example E. BSD. There is no in-zone coverage. You get a confirmation or a decline after a timing check. A South or Central Jakarta starting rate is not automatically a BSD offer.
 
 ## Peak traffic and why 06:30 is a price in disguise
 
@@ -78,6 +78,11 @@ Evening sessions collide with rain, office overrun and kids’ homework. They ar
 
 ## What to do with this article
 
-Save the table method. Open [pricing](/pricing) and fill your real extras. Open the [homepage](/) if Bali is also in the month. Send WhatsApp with tower and visitor rule included. That last sentence is worth more than a coupon.
+Save the table method. Open [pricing](/pricing) to see how packages and quotes work. Open the [homepage](/) if Bali is also in the month. Send WhatsApp with tower and visitor rule included. That last sentence is worth more than a coupon.
 
 Jakarta private strength training is expensive when it includes a commute you hate and a class you skip. It is priced honestly when it is 60 minutes in your unit with the access already solved. Start there.
+
+## One more comparison to make
+
+When you compare managed home training with a studio, include your own time. A studio session means getting there, parking and getting back, and in Jakarta that can double the real length of the evening. A home session starts when the professional arrives and ends when you close the door, which is why many busy people value it.
+

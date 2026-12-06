@@ -4,7 +4,7 @@ If you searched how to arrange a personal trainer for villa guests, start with p
 
 ## What the property is buying
 
-The property is buying a coordinated private hour at a villa, home or other suitable lawful space the guest already has permission to use. Starting prices sit on [pricing](/pricing). City clusters sit on [Bali](/bali) and [Jakarta](/jakarta). The eight steps sit on [how it works](/how-it-works).
+The property is buying a coordinated private hour at a villa, home or other suitable lawful space the guest already has permission to use. How packages and quotes work sits on [pricing](/pricing). City clusters sit on [Bali](/bali) and [Jakarta](/jakarta). The eight steps sit on [how it works](/how-it-works).
 
 The product is the sequence: enquiry, match, quote, payment, confirmation, delivery, aftercare. It is not a public trainer directory in your lobby. Agree on the meeting point with your guest before the instructor arrives.
 
@@ -30,7 +30,7 @@ A property can enquire about a repeating guest menu: sunrise yoga two mornings a
 
 In-zone Canggu and Seminyak include travel on core sessions. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Jakarta buildings need lobby rules on the quote. We do not claim island-wide or city-wide coverage.
 
-The first guest visit is still a paid hour. There is no free intro for a “VIP arrival”. The host can pay the published rate. We will not hide a complimentary hour.
+The first guest visit is still a paid hour. There is no free intro for a “VIP arrival”. The host can pay the written quote. We will not hide a complimentary hour.
 
 ## What we will not do for a property
 

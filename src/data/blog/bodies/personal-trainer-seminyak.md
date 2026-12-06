@@ -1,12 +1,12 @@
-A personal trainer in Seminyak is an in-villa hour in the same in-zone Bali cluster as Canggu, not a beach-club class and not a walk-in studio. PersonalFitness.id coordinates 60-minute private strength training from Rp 1.300.000 when the address sits in Seminyak or nearby Petitenget. Travel for that cluster is already inside the published Bali rate. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: compact villas, one-way streets and how the quote is built.
+A personal trainer in Seminyak is an in-villa hour in the same in-zone Bali cluster as Canggu, not a beach-club class and not a walk-in studio. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: compact villas, one-way streets and how the quote is built.
 
 If you searched for a personal trainer in Seminyak because you are staying near Petitenget, start with the usable indoor space, not the listing size. Many villas here look large from the pool and still have a small living-room rectangle. The [Seminyak cluster page](/bali/seminyak) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
 
 ## What in-zone means in Seminyak
 
-In-zone means the published 60-minute private strength training rate already includes travel for this cluster. It does not mean every lane is easy. One-way streets, villa-staff rules and parking restrictions can delay a professional even when the fee is already inside the rate. Name Seminyak or Petitenget, not only “Bali”.
+In-zone means a private strength training session already includes travel for this cluster. It does not mean every lane is easy. One-way streets, villa-staff rules and parking restrictions can delay a professional even when the fee is already included. Name Seminyak or Petitenget, not only “Bali”.
 
-The hour is one person at Rp 1.300.000. Extra people add Rp 250.000 each. Ninety minutes add 45 percent of the base rate. Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) includes two people in the published rate. Do not mix those rules in one WhatsApp sentence.
+Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) includes two people. Do not mix those rules in one WhatsApp sentence.
 
 A villa Instagram that says “we can arrange a trainer” is not this service. PersonalFitness.id matches, quotes and confirms. There is no public trainer directory.
 
@@ -22,11 +22,11 @@ You train at the villa you already have permission to use.
 
 ## How the quote is built
 
-The [pricing page](/pricing) uses the same blocks as the written quote. Seminyak private strength training starts at Rp 1.300.000 for 60 minutes and one person. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, including the Petitenget addresses discussed here. Other areas are on request. Changing villas still needs the coordinator to check access and instructor timing, even when the new address has included travel.
+The [pricing page](/pricing) explains how the written quote is built. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, including the Petitenget addresses discussed here. Other areas are on request. Changing villas still needs the coordinator to check access and instructor timing, even when the new address has included travel.
 
-A longer stay in Seminyak can use a 3, 5 or 10-session pack when that many appointments fit the calendar. Private strength training packs are Rp 3.675.000, Rp 5.875.000 and Rp 10.500.000 respectively for one guest. Travel is already included across the five named Bali areas. Unused sessions follow the validity window on the quote. Read [two, three or four weeks](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay) to plan the count around your stay.
+A longer stay in Seminyak can use a 3, 5 or 10-session pack when that many appointments fit the calendar. Travel is already included across the five named Bali areas. Unused sessions follow the validity window on the quote. Read [two, three or four weeks](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay) to plan the count around your stay.
 
-There is no free intro hour. The first visit is the published rate, quoted in writing. Compare quotes like for like using [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like).
+There is no free intro hour. The first visit is quoted in writing like any other. Compare quotes like for like using [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like).
 
 If the stay is actually Canggu, use [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates). Honest geography is cheaper than a wasted visit.
 
@@ -55,11 +55,18 @@ The sequence sits on [how it works](/how-it-works). Pay securely using the payme
 3. Tell the host a professional is coming.
 4. Pick a two-hour window.
 5. Decide one person or extra people.
-6. Open [Bali private strength training](/bali/personal-training) for the rate.
+6. Open [Bali private strength training](/bali/personal-training) for the details.
 7. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
 A Seminyak personal trainer is useful when the villa, the window and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [Bali private strength training](/bali/personal-training) and send the area.
 
-## Seminyak versus Canggu on the same rate
+## Seminyak versus Canggu on the same terms
 
-The rate is the same. The lanes are not. Canggu often means scooters, compounds and a longer unload. Seminyak often means a tighter indoor rectangle and a one-way street. Send the pocket. Do not send “Bali, somewhere nice”. If you are between Petitenget and Oberoi, say which side of the one-way you are on. That single line saves the first ten minutes of the hour.
+The terms are the same. The lanes are not. Canggu often means scooters, compounds and a longer unload. Seminyak often means a tighter indoor rectangle and a one-way street. Send the pocket. Do not send “Bali, somewhere nice”. If you are between Petitenget and Oberoi, say which side of the one-way you are on. That single line saves the first ten minutes of the hour.
+
+## Practical notes for Seminyak and Petitenget
+
+Seminyak addresses are often tucked into narrow lanes, and the same villa may be reached from two different streets. Share a pin rather than only a name, and add a short instruction for the gate or the staff. If the villa is close to a beach club or busy restaurant, tell us the quietest hour, because noise and traffic can change which time works best.
+
+Many Seminyak villas have compact living areas, so check where the furniture can move before the session. A cleared rectangle of floor is usually all a strength or mobility session needs. If the only free space is outdoors, tell us what shade and flooring it has so we can plan for heat.
+

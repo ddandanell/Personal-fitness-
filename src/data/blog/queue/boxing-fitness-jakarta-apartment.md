@@ -1,4 +1,4 @@
-Private boxing fitness in a Jakarta apartment is pad-only work for one person, after a space and neighbour check. PersonalFitness.id publishes the hour from Rp 1.300.000 in South and Central Jakarta. There is no sparring, no ring, no kickboxing, and no second person hidden in the rate. The commercial pages are [boxing fitness](/boxing-fitness) and [boxing in Jakarta](/jakarta/boxing-fitness). This article is the investigation layer: thin walls, ceilings, lobbies and how the quote is built.
+Private boxing fitness in a Jakarta apartment is pad-only work for one person, after a space and neighbour check. There is no sparring, no ring, no kickboxing, and no second person hidden in the session. The commercial pages are [boxing fitness](/boxing-fitness) and [boxing in Jakarta](/jakarta/boxing-fitness). This article is the investigation layer: thin walls, ceilings, lobbies and how the quote is built.
 
 If you searched for boxing at home in Jakarta because a gym class felt public, start with the floor and the building rules, not the gloves. The Bali villa version of this hour is [what pad-only means](/resources/private-boxing-fitness-at-home-what-pad-only-means). This page is the tower.
 
@@ -6,7 +6,7 @@ If you searched for boxing at home in Jakarta because a gym class felt public, s
 
 Pad-only means the professional holds pads and you hit them with an agreed pattern. It is fitness. It is not a bout. Beginners are welcome if you say so. People who already box are welcome if they accept house rules: one person, no sparring, no clinical treatment.
 
-The published Jakarta rate is Rp 1.300.000 for 60 minutes, one participant, in-zone. Extra people are not a casual add-on. If two of you want to train, that is two quotes or [private strength training](/jakarta/personal-training) where an extra person can be billed. Read [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
+Extra people are not a casual add-on. If two of you want to train, that is two quotes or [private strength training](/jakarta/personal-training) where an extra person can be billed. Read [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
 
 A photo of gloves is not a space check.
 
@@ -20,7 +20,7 @@ The lobby is still the Jakarta product. Put the building, tower, parking and vis
 
 ## How the quote is built
 
-The [pricing page](/pricing) uses the same blocks operations uses. Jakarta boxing starts at Rp 1.300.000. Ninety minutes add 45 percent of the base when the space and neighbours allow an extension. Programme reductions of about 5, 10 and 20 percent apply to session charges, not to a building fee.
+The [pricing page](/pricing) uses the same blocks operations uses.
 
 There is no free intro. Pay securely using the payment details in your written quote. WhatsApp +62 811-3803-488 carries the request. Email hello@personalfitness.id if that is easier.
 
@@ -66,3 +66,8 @@ A second person is billed as an extra person, not as a pair gift. Yoga is the pa
 If the first pad hour fitted and an eligible recurring format is confirmed, compare the current 3, 5 and 10-session packs. Pack reductions apply to eligible session charges, not to a building fee. If the first hour was too loud, do not buy a programme to “get used to it”. Switch to [private strength training](/jakarta/personal-training) or [mobility coaching](/mobility-coaching).
 
 Keep the same building note on the record so the professional is not renegotiating the lobby every Tuesday. WhatsApp +62 811-3803-488. The [Jakarta hub](/jakarta) stays the city page. This article stays the apartment investigation.
+
+## Practical notes for apartment boxing
+
+Boxing in an apartment needs a little extra thought about neighbours. Pad work is far quieter than a heavy bag, but footwork and impact can still carry. Choose a room with a rug or mat, avoid the floor above a sleeping household and tell the coordinator about any quiet hours in the building. A clear space of about three metres by three is enough, and the professional will bring the pads and adapt the pace to the room.
+

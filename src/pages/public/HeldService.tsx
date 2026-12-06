@@ -17,7 +17,7 @@ export default function HeldService({ slug: slugProp }: { slug?: string }) {
       >
         <div className="cluster">
           <Link to="/contact" className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
-          <Link to="/services" className="button button-outline">See session prices<ArrowUpRight size={16} /></Link>
+          <Link to="/services" className="button button-outline">See our services<ArrowUpRight size={16} /></Link>
         </div>
       </PageIntro>
     </>

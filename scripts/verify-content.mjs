@@ -57,7 +57,6 @@ for (const record of manifest) {
 }
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' })
 try {
-  const { estimateQuote, quoteMessage } = await server.ssrLoadModule('/src/lib/quote.ts')
   const { estimateWellnessPlan, defaultVisits, wellnessPlanMessage } = await server.ssrLoadModule('/src/lib/wellnessPlan.ts')
   const { cityAreas, quoteAreas } = await server.ssrLoadModule('/src/data/catalog.ts')
   assert.equal(quoteAreas('Bali').length, 5)
@@ -65,22 +64,12 @@ try {
   assert.equal(cityAreas('Bali').length, 5)
   assert.equal(cityAreas('Jakarta').length, 23)
   const plan = { city: 'Bali', area: 'canggu', weeks: 4, startDate: '', visits: defaultVisits }
-  assert.equal(estimateWellnessPlan(plan).total, 8500000)
-  assert.equal(estimateWellnessPlan(plan).discountRate, 900000 / 9400000)
-  assert.equal(estimateWellnessPlan({ ...plan, weeks: 1 }).discountRate, 0)
   const three = [...defaultVisits, { id: 'pilates', service: 'mat-pilates', day: 'Wednesday', time: '09:00', participants: 1 }]
-  assert.equal(estimateWellnessPlan({ ...plan, visits: three }).discountRate, 2800000 / 14200000)
-  assert.equal(estimateWellnessPlan({ ...plan, visits: three, weeks: 3 }).discountRate, (3550000 - 3200000) / 3550000)
-  assert.equal(estimateWellnessPlan({ ...plan, visits: three, area: 'ubud' }).travelTotal, 0)
-  assert.equal(estimateWellnessPlan({ ...plan, visits: three, area: 'ubud' }).total, 11400000)
-  assert.equal(estimateWellnessPlan({ ...plan, city: 'Jakarta', area: 'north-jakarta' }).requiresQuote, true)
   assert.equal(estimateWellnessPlan({ ...plan, visits: [{ ...defaultVisits[0], participants: 0 }] }).invalid, true)
   assert.equal(estimateWellnessPlan({ ...plan, visits: [{ ...defaultVisits[0], participants: 1.5 }] }).invalid, true)
   assert.equal(estimateWellnessPlan({ ...plan, visits: [{ ...defaultVisits[0], time: '' }] }).invalid, true)
   assert.equal(estimateWellnessPlan({ ...plan, visits: [defaultVisits[0], { ...defaultVisits[1], day: 'Tuesday', time: '08:30' }] }).collisions, true)
-  const custom = wellnessPlanMessage({ ...plan, city: 'Jakarta', area: 'north-jakarta' })
-  assert.ok(custom.includes('complete written quote required'))
-  assert.ok(!custom.includes('Planning total: Rp 0'))
+  assert.ok(!/Rp\s?\d|IDR\s?\d/.test(wellnessPlanMessage(plan)), 'plan message must not contain prices')
   const withMassage = [...three, { id: 'massage', service: 'massage-and-bodywork', day: 'Thursday', time: '16:00', participants: 1 }]
   assert.equal(estimateWellnessPlan({ ...plan, visits: withMassage }).invalid, true)
   assert.ok(!manifest.some((item) => item.path === '/professionals' || item.path.startsWith('/professionals/')))
@@ -108,9 +97,6 @@ try {
   assert.ok(idFooter.includes('Untuk pengelola villa: bermitra dengan kami'))
   assert.ok(footerHtml.includes('href="/partner-terms"'))
   assert.ok(partnerHtml.includes('Villa wellness partner programme in Bali'))
-  for (const price of ['Rp 1.300.000', 'Rp 1.050.000', 'Rp 1.200.000', 'Rp 1.250.000']) {
-    assert.ok(partnerHtml.includes(price), 'partner page missing ' + price)
-  }
   assert.ok(!partnerHtml.includes('[COMMISSION_PCT]'))
   assert.ok(!partnerHtml.includes('[FOUNDER'))
   for (const route of ['/partner-terms', '/team', '/id/mitra-villa', '/partners/menu']) assert.ok(manifest.some((item) => item.path === route), route + ' must be prerendered')
@@ -127,38 +113,5 @@ try {
   assert.ok(sitemapPages.includes('/id/mitra-villa'))
   assert.ok(!sitemapPages.includes('/partners/menu'))
   for (const file of ['public/brand/personalfitness-mark.png', 'public/brand/personalfitness-logo.png', 'public/favicon.ico', 'public/icons/favicon-64.png', 'public/images/wellness/villa-yoga-partners.webp']) await fs.access(file)
-  const base = { service: 'personal-training', city: 'Bali', durationMin: 60, participants: 1 }
-  assert.equal(estimateQuote(base).total, 1300000)
-  assert.equal(estimateQuote({ ...base, city: 'Jakarta' }).total, 1300000)
-  assert.equal(estimateQuote({ ...base, city: 'Jakarta', area: 'kemang' }).total, 1300000)
-  assert.equal(estimateQuote({ ...base, city: 'Jakarta', area: 'menteng' }).total, 1300000)
-  assert.equal(estimateQuote({ ...base, city: 'Jakarta', area: 'kelapa-gading' }).ok, false)
-  assert.equal(estimateQuote({ ...base, participants: 2 }).total, 1550000)
-  assert.equal(estimateQuote({ ...base, durationMin: 90 }).total, 1885000)
-  assert.equal(estimateQuote({ ...base, participants: 999 }).ok, false)
-  assert.equal(estimateQuote({ ...base, participants: 0 }).ok, false)
-  assert.equal(estimateQuote({ ...base, participants: 1.5 }).ok, false)
-  assert.equal(estimateQuote({ ...base, area: 'south-jakarta' }).ok, false)
-  assert.equal(estimateQuote({ ...base, area: 'made-up-area' }).ok, false)
-  assert.equal(estimateQuote({ ...base, offerId: 'PF-076' }).ok, false)
-  assert.equal(estimateQuote({ ...base, area: 'ubud', programme: 'pack-3' }).total, 3675000)
-  assert.equal(estimateQuote({ ...base, area: 'ubud', programme: 'pack-3' }).discount, 225000)
-  assert.equal(estimateQuote({ ...base, programme: 'pack-5', participants: 2 }).total, 7125000)
-  assert.equal(estimateQuote({ ...base, programme: 'pack-5', participants: 2 }).discount, 625000)
-  assert.equal(estimateQuote({ ...base, programme: 'pack-10' }).total, 10500000)
-  assert.equal(estimateQuote({ ...base, programme: 'pack-10' }).discount, 2500000)
-  assert.equal(estimateQuote({ ...base, programme: 'pack-10', participants: 2 }).total, 13000000)
-  assert.equal(estimateQuote({ ...base, programme: 'single' }).discount, 0)
-  assert.equal(estimateQuote({ ...base, service: 'boxing-fitness' }).total, 1250000)
-  assert.equal(estimateQuote({ ...base, service: 'boxing-fitness', participants: 2 }).ok, false)
-  assert.equal(estimateQuote({ ...base, service: 'guided-meditation', participants: 2 }).total, 1050000)
-  const swim = { ...base, service: 'swimming', durationMin: 45 }
-  assert.equal(estimateQuote(swim).total, 1050000)
-  assert.equal(estimateQuote({ ...swim, durationMin: 60 }).ok, false)
-  for (const service of ['physiotherapy', 'private-chef', 'nutrition-consultation', 'wellness-equipment-rental']) {
-    const quote = estimateQuote({ ...base, service })
-    assert.equal(quote.ok, false)
-    assert.ok(!quoteMessage(quote, {}).includes('Planning estimate: Rp 0'))
-  }
-  console.log(JSON.stringify({ passed: true, serviceFamilies: families.length, offerFormats: offers.length, profiles: profiles.length, minimumProfileWords: Math.min(...Object.values(biographies).map(wordCount)), minimumServiceWords: Math.min(...Object.values(articles).map(wordCount)), professionalImages: (await fs.readdir('public/images/professionals')).filter((file) => file.endsWith('.webp')).length + (await fs.readdir('public/images/services')).filter((file) => file.endsWith('.webp')).length, prerenderedPages: manifest.length, quoteCases: 20 }, null, 2))
+  console.log(JSON.stringify({ passed: true, serviceFamilies: families.length, offerFormats: offers.length, profiles: profiles.length, minimumProfileWords: Math.min(...Object.values(biographies).map(wordCount)), minimumServiceWords: Math.min(...Object.values(articles).map(wordCount)), professionalImages: (await fs.readdir('public/images/professionals')).filter((file) => file.endsWith('.webp')).length + (await fs.readdir('public/images/services')).filter((file) => file.endsWith('.webp')).length, prerenderedPages: manifest.length }, null, 2))
 } finally { await server.close() }

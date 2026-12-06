@@ -9,15 +9,15 @@ export default function PartnerTerms() {
   const liability = partner.LIABILITY_TEXT || 'We share our insurance and liability note during partner onboarding.'
   return (
     <>
-      <PageIntro eyebrow="Partners" title="Villa partner terms." description="Plain-English terms for villa managers, agencies and boutique hosts. Guests still pay the published website price." />
+      <PageIntro eyebrow="Partners" title="Villa partner terms." description="Plain-English terms for villa managers, agencies and boutique hosts. Guests pay the amount on their written quote." />
       <section className="section">
         <div className="content-shell privacy-prose">
           <h2>1. Commission</h2>
           <p>You earn a 10% commission of what the guest paid, on every session paid by a guest who booked with your partner code.</p>
           <h2>2. Payout</h2>
           <p>{payout} Refunded sessions earn no commission.</p>
-          <h2>3. Prices</h2>
-          <p>Guests pay the published website price. Partners do not resell above it unless agreed in writing.</p>
+          <h2>3. Quotes</h2>
+          <p>Guests pay the amount on their written quote. Partners do not resell above it unless agreed in writing.</p>
           <h2>4. Attribution</h2>
           <p>A booking counts for you if the guest’s first WhatsApp message carries your partner code, or your team sends the request.</p>
           <h2>5. Materials</h2>

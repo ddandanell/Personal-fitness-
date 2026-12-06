@@ -1,4 +1,4 @@
-A written quote is the document you accept. A website number is a starting price. A WhatsApp “ok” is not settlement. PersonalFitness.id confirms private sessions at villas and homes in published Bali and Jakarta clusters only after you accept the quote and payment is confirmed using the details in the written quote. The commercial pages are [contact](/contact), [pricing](/pricing) and [how it works](/how-it-works). This article is the investigation layer: what the quote must name, what it never hides, and how to read it before you pay.
+A written quote is the document you accept. A WhatsApp “ok” is not settlement. PersonalFitness.id confirms private sessions at villas and homes in published Bali and Jakarta clusters only after you accept the quote and payment is confirmed using the details in the written quote. The commercial pages are [contact](/contact), [pricing](/pricing) and [how it works](/how-it-works). This article is the investigation layer: what the quote must name, what it never hides, and how to read it before you pay.
 
 If you searched what you actually pay for a personal trainer at home, start here, not on a screenshot of a rate card.
 
@@ -6,7 +6,7 @@ If you searched what you actually pay for a personal trainer at home, start here
 
 The quote names the session, the city, the cluster, the duration, the headcount, the session charge, extra-person fees if they apply, programme reduction if it applies, exclusions, and cancellation. It names that payment details are in the written quote. It does not name a card number for you to type into WhatsApp.
 
-Starting prices live on [pricing](/pricing): private strength training from Rp 1.300.000, yoga from Rp 1.050.000 and Rp 1.125.000 with two people included, and the other four live sessions at their published lines. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Extra people are Rp 250.000 in Bali and Rp 250.000 in Jakarta when the session bills them. Ninety minutes add 45 percent of the base.
+Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
 
 If a line is not on the quote, it is not assumed. Venue hire, parking and unusual equipment appear only when written.
 
@@ -38,7 +38,7 @@ Use the payment instructions in your written quote. When the coordinator confirm
 
 ## How to ask for a quote
 
-Send session, city, area, two-hour window and headcount. Use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer). Run the estimator on [contact](/contact) first if you want the draft numbers in the same message.
+Send session, city, area, two-hour window and headcount. Use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer). Use the form on [contact](/contact) if you want the draft details in the same message.
 
 Keep ID photos, clinic letters and bank details out. If you need a clinician, stop. We will not write treatment into a fitness quote.
 
@@ -70,3 +70,10 @@ If the quote is wrong, reply. If the cluster is wrong, reply. If you need 90 min
 Reply in the same thread. Name the field that changed: people, minutes, cluster, service, window. Do not send a new “hi” from a second number. Do not ask us to guess whether the extra person is a child watching or a second body in the work. Children watching still need a parent. Extra bodies in the work are billed.
 
 If you are a villa sending the same quote template to twelve rooms, stop. Each stay is a visit. Each visit needs a window. A template without dates is a brochure, and we already published [pricing](/pricing). WhatsApp +62 811-3803-488.
+
+## Keeping the quote useful
+
+Save the written quote somewhere you can find it, such as a screenshot in your photos or a starred message. If anything changes before the day, reply in the same thread so the record stays in one place. If you notice a detail that looks wrong, such as the wrong address, the wrong number of people or the wrong date, say so before you accept, because it is much easier to correct a quote than a booking.
+
+A quote is also a good moment to ask your remaining questions. If you are unsure about the room, the equipment or the rescheduling window, ask now. The coordinator would rather answer a question in writing than resolve a misunderstanding at the door.
+

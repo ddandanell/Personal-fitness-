@@ -7,8 +7,6 @@ import { EnquiryNote, HoneypotField } from '@/components/EnquiryFields'
 import { Eyebrow, Field, IntroText, TextLink } from '@/components/Primitives'
 import { seoOverride } from '@/data/seoOverrides'
 import StructuredData from '@/components/StructuredData'
-import { publicServices } from '@/data/publicOffer'
-import { formatIdr } from '@/lib/money'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF, SITE_ORIGIN } from '@/data/company'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { trackEvent, trackWhatsApp } from '@/lib/analytics'
@@ -16,17 +14,14 @@ import { PARTNER_ENQUIRY_MESSAGE, PARTNER_ENQUIRY_MESSAGE_ID, WHATSAPP_DISPLAY, 
 import {
   PARTNER_MENU_PDF,
   commissionSentence,
-  exampleCommission,
   partner,
-  EXAMPLE_MONTHLY_SESSION_VALUE,
-  EXAMPLE_MONTHLY_SESSIONS,
 } from '@/config/partner'
 
 const AREAS = ['Canggu', 'Seminyak', 'Ubud', 'Sanur', 'Uluwatu', 'Jakarta', 'Other'] as const
 
 const guestCards = [
   { to: '/private-yoga', title: 'Private yoga', note: 'up to 2' },
-  { to: '/personal-training', title: 'Private Strength Training', note: 'Rp 1.300.000 single' },
+  { to: '/personal-training', title: 'Private Strength Training', note: '1 guest' },
   { to: '/bodywork-recovery', title: 'Bodywork & Recovery', note: 'wellness hour' },
   { to: '/zumba-dance-fitness', title: 'Zumba & Dance Fitness', note: 'fun cardio' },
   { to: '/mat-pilates', title: 'Mat Pilates', note: 'no reformer' },
@@ -45,7 +40,6 @@ const partnerCardId: Record<string, string> = {
   "Boxing fitness": "Kebugaran tinju",
   "Guided meditation": "Meditasi terpandu",
   "up to 2": "maks. 2 orang",
-  "Rp 1.300.000 single": "Rp 1.300.000 satu orang",
   "wellness hour": "jam pemulihan",
   "fun cardio": "kardio santai",
   "no reformer": "tanpa reformer",
@@ -73,7 +67,7 @@ const copy = {
       `You earn a ${partner.COMMISSION_PCT}% commission of what the guest paid, paid monthly by bank transfer with a statement.`,
     ],
     guestsTitle: 'What your guests can book',
-    priceNote: 'Bali prices, 60 minutes. Private strength training is Rp 1.300.000 for one session; a 5-session pack is Rp 1.175.000 per session. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.',
+    priceNote: 'Every guest session is quoted in writing for your villa and dates. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.',
     calendarTitle: 'Set a week across the villas you manage.',
     calendar: 'Example only, as supply allows: private yoga Monday, private strength training Wednesday and mat Pilates Friday at 08:00, each in that guest’s villa. Guests can request a slot by 18:00 the day before. A session is confirmed only after the written quote is accepted.',
     getTitle: 'What you get',
@@ -131,7 +125,7 @@ const copy = {
       `Anda mendapat komisi ${partner.COMMISSION_PCT}% dari yang dibayar tamu, dibayar setiap bulan lewat transfer bank beserta laporan.`,
     ],
     guestsTitle: 'Yang bisa dipesan tamu',
-    priceNote: 'Harga Bali, 60 menit. Private strength training Rp 1.300.000 untuk satu sesi; paket 5 sesi Rp 1.175.000 per sesi. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan.',
+    priceNote: 'Setiap sesi tamu dikutip secara tertulis untuk villa dan tanggal Anda. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan.',
     calendarTitle: 'Atur minggu untuk villa yang Anda kelola.',
     calendar: 'Contoh saja, tergantung ketersediaan: yoga privat Senin, private strength training Rabu, dan mat Pilates Jumat pukul 08:00, masing-masing di villa tamu. Tamu bisa meminta slot paling lambat pukul 18:00 sehari sebelumnya. Sesi baru terkunci setelah kutipan tertulis diterima.',
     getTitle: 'Yang Anda dapat',
@@ -292,16 +286,11 @@ function PartnerForm({ lang }: { lang: 'en' | 'id' }) {
 export default function PartnerProgramme({ lang }: { lang: 'en' | 'id' }) {
   const text = copy[lang]
   const partnerSeo = seoOverride(lang === 'id' ? '/id/mitra-villa' : '/villa-hotel-partners')
-  const commission = exampleCommission()
   const faqs = [...text.faqs]
   if (partner.DEMO_POLICY === 'on' && lang === 'en') faqs.push(['Can our team try it first?', 'Yes. Once you accept the partner terms, we run one free 60-minute session for your team at a pilot villa.'])
   if (partner.DEMO_POLICY === 'on' && lang === 'id') faqs.push(['Boleh tim kami coba dulu?', 'Ya. Setelah syarat partner diterima, kami jalankan satu sesi 60 menit gratis untuk tim Anda di villa percontohan.'])
   const heroMessage = lang === 'id' ? PARTNER_ENQUIRY_MESSAGE_ID : PARTNER_ENQUIRY_MESSAGE
-  const groupLine = partner.GROUP_YOGA_RATE_BALI && partner.GROUP_YOGA_MAX_PEOPLE
-    ? lang === 'id'
-      ? `Punya teras atau studio besar? Kelas villa bersama hingga ${partner.GROUP_YOGA_MAX_PEOPLE} tamu mulai ${formatIdr(partner.GROUP_YOGA_RATE_BALI)}.`
-      : `Have a big terrace or studio? Run a shared villa class for up to ${partner.GROUP_YOGA_MAX_PEOPLE} guests from ${formatIdr(partner.GROUP_YOGA_RATE_BALI)}.`
-    : null
+  const groupLine: string | null = null
   return (
     <>
       <StructuredData data={{
@@ -312,12 +301,6 @@ export default function PartnerProgramme({ lang }: { lang: 'en' | 'id' }) {
         provider: { '@id': SITE_ORIGIN + '/#business' },
         areaServed: { '@type': 'AdministrativeArea', name: 'Bali' },
         url: SITE_ORIGIN + (lang === 'id' ? '/id/mitra-villa' : '/villa-hotel-partners'),
-        offers: publicServices.map((service) => ({
-          '@type': 'Offer',
-          name: service.title,
-          price: String(service.prices.Bali),
-          priceCurrency: 'IDR',
-        })),
       }} />
       <section className="partner-hero" lang={lang}>
         <div className="shell partner-hero-top">
@@ -362,7 +345,7 @@ export default function PartnerProgramme({ lang }: { lang: 'en' | 'id' }) {
               <Link to={card.to} className="partner-service-card" key={card.to}>
                 <div>
                   <h3>{lang === 'id' ? partnerCardId[card.title] || card.title : card.title}</h3>
-                  <p>{lang === 'id' ? 'Mulai' : 'From'} {formatIdr(publicServices.find(service => service.slug === card.to.slice(1))!.prices.Bali!)} · {lang === 'id' ? partnerCardId[card.note] || card.note : card.note}</p>
+                  <p>{lang === 'id' ? partnerCardId[card.note] || card.note : card.note}</p>
                   <span className="text-link">{lang === 'id' ? 'Buka sesi' : 'Open session'}</span>
                 </div>
               </Link>
@@ -385,16 +368,6 @@ export default function PartnerProgramme({ lang }: { lang: 'en' | 'id' }) {
           </ul>
         </div>
       </section>
-
-      {commission != null && (
-        <section className="section section-light" lang={lang}>
-          <div className="content-shell">
-            <Eyebrow>{lang === 'id' ? 'Contoh penghasilan' : 'Earnings example'}</Eyebrow>
-            <h2>{lang === 'id' ? 'Contoh saja, bukan jaminan.' : 'Example only, not a guarantee.'}</h2>
-            <p>{lang === 'id' ? `Contoh saja: 8 villa, tingkat hunian 70%, masa tinggal 5 malam, dan 1 dari 5 masa tinggal memesan dua sesi Rp 1.050.000 menghasilkan sekitar ${EXAMPLE_MONTHLY_SESSIONS} sesi dan ${formatIdr(EXAMPLE_MONTHLY_SESSION_VALUE)} per bulan. Dengan komisi ${partner.COMMISSION_PCT}% dari yang dibayar tamu, penghasilan sekitar ${formatIdr(commission)} per bulan.` : `Example only: 8 villas, 70% occupancy, 5-night stays, 1 in 5 stays booking two Rp 1.050.000 sessions = about ${EXAMPLE_MONTHLY_SESSIONS} sessions and ${formatIdr(EXAMPLE_MONTHLY_SESSION_VALUE)} a month in sessions. At ${partner.COMMISSION_PCT}% of what the guest paid, you would earn about ${formatIdr(commission)} a month.`}</p>
-          </div>
-        </section>
-      )}
 
       <section className="section" lang={lang}>
         <div className="shell split-feature">

@@ -12,7 +12,7 @@ A click on a website is not a booking. Tentative trainer interest is not supply.
 
 ## What the 60 minutes actually include
 
-The published Bali private strength training rate is Rp 1.300.000 for 60 minutes, one person, in-zone. In-zone here means the Canggu–Seminyak cluster, including Berawa, Pererenan and Petitenget. The hour covers a session matched to the goal you approved, a professional approved for private strength training in that cluster, and travel that is already inside the rate when you are in-zone.
+In-zone here means the Canggu–Seminyak cluster, including Berawa, Pererenan and Petitenget. The hour covers a session matched to the goal you approved, a professional approved for private strength training in that cluster, and travel that is already included when you are in-zone.
 
 Simple kit on site can be used: a mat, a band, a pair of dumbbells if they exist. We do not assume a villa gym. We also do not pretend a glossy pool deck at 13:00 is a studio. Indoor tile or wood with a mat is the default. Outdoor work is possible when shade, heat and neighbours allow it. Say so in the first message.
 
@@ -28,9 +28,9 @@ If children, dogs or a video call will share the space, say so. A good coach can
 
 ## How the quote is built
 
-The [pricing page](/pricing) uses the same blocks operations uses. Bali private strength training starts at Rp 1.300.000. Extra people add Rp 250.000 each. Ninety minutes add 45 percent of the base rate. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Venue hire, parking and villa-staff fees stay extra if they exist.
+The [pricing page](/pricing) uses the same blocks operations uses. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Venue hire, parking and villa-staff fees stay extra if they exist.
 
-A longer stay can use an eligible 3, 5 or 10-session pack. For one guest’s private strength training, the totals are Rp 3.675.000, Rp 5.875.000 and Rp 10.500.000 respectively, saving Rp 225.000, Rp 625.000 or Rp 2.500.000 compared with the same number of Rp 1.300.000 single sessions. The written quote states the dates and validity window; unused sessions follow those terms.
+A longer stay can use an eligible 3, 5 or 10-session pack. The written quote states the dates and validity window; unused sessions follow those terms.
 
 If you want a named professional, say so in WhatsApp. Preference is allowed. Instant assignment is not. If that person is already booked, we offer a second match for the same service and cluster.
 
@@ -44,7 +44,7 @@ Public sand, temples and busy bars need written venue permission and a usable pr
 
 Open the [homepage](/) if you still need the whole offer. Then message WhatsApp with four lines: private strength training, Bali, the area and venue type, and a two-hour window. Add headcount. Add a one-line goal such as beginner strength or keep my routine. Keep health files, ID photos and card numbers out.
 
-We reply with a starting price or a request for one missing fact. The written quote is the document you accept. The confirmation is the document that names who is coming.
+We reply with a written quote or a request for one missing fact. The written quote is the document you accept. The confirmation is the document that names who is coming.
 
 If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If you already know you want a programme, read [two, three and four-week blocks](/programmes) before you prepay a count you cannot use. Pad-only [boxing fitness](/bali/boxing-fitness) and a quiet [guided meditation](/bali/guided-meditation) sit are separate published hours, not add-ons hidden inside private strength training.
 
@@ -57,7 +57,7 @@ If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If you alre
 5. List kit that already exists. Empty list is fine.
 6. Pick a two-hour window, not a single minute.
 7. Write beginner, returning, or already training.
-8. Decide one person or extra people, because the rate changes.
+8. Decide one person or extra people, because the quote changes.
 9. Open [how it works](/how-it-works) if you want the eight steps in order.
 10. Send the message. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 

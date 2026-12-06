@@ -1,6 +1,6 @@
 Mat Pilates at home is a 60-minute private session on the floor you already have. You need a clear rectangle, a mat, and an honest sentence about experience. You do not need a reformer machine, a studio membership, or a medical story pasted into WhatsApp.
 
-PersonalFitness.id sells mat work only. The commercial page is [mat Pilates](/mat-pilates). Bali starts at Rp 1.200.000. Jakarta starts at Rp 1.250.000. This article is the equipment and expectation filter so you do not buy the wrong format.
+PersonalFitness.id sells mat work only. The commercial page is [mat Pilates](/mat-pilates). This article is the equipment and expectation filter so you do not buy the wrong format.
 
 If you still need the whole offer, the [homepage](/) is the map. If you already know you want control work in a living room, stay here.
 
@@ -20,7 +20,7 @@ You do not need a home gym. You do not need reformer springs. You do not need to
 
 You do not need to book physiotherapy under a Pilates label. If you have back pain that is new, sharp, radiating, or post-surgical, stop and speak to a clinician. Mat Pilates can be a later fitness session. It is not the clinical appointment.
 
-You do not need a group. One person is the published rate. Extra people add Rp 250.000 in Bali and Rp 250.000 in Jakarta, and they need floor. Small-group mat work fails when four people share a rug meant for one sofa.
+You do not need a group. One person is the standard format. Small-group mat work fails when four people share a rug meant for one sofa.
 
 ## Mat versus reformer, said plainly
 
@@ -32,7 +32,7 @@ Mat Pilates uses the body, the floor and simple props. It travels. It fits a vil
 
 Arrive window, floor check, a short settle, then coached work. Cues are the product. If you wanted to follow a muted Instagram video, you would not be paying for a person in the room. Expect form stops. Expect fewer moves than a class. Expect to finish with the room usable again.
 
-The session is 60 minutes unless you buy 90 at plus 45 percent of the base. Travel is included in Canggu–Seminyak and South/Central Jakarta. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
+Travel is included in Canggu–Seminyak and South/Central Jakarta. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
 
 Name a coach preference in WhatsApp if you have one. Confirmation waits on the diary and a written quote.
 
@@ -47,11 +47,11 @@ Name a coach preference in WhatsApp if you have one. Confirmation waits on the d
 7. Have water. Have a towel if you want one.
 8. Keep medical history out of the chat. Ask for a slower pace in one sentence instead.
 
-## Price, programmes and the first message
+## Quotes, programmes and the first message
 
-Open [pricing](/pricing) and run the estimator: mat Pilates, city, area, people, duration, programme. Then send WhatsApp with those same facts. The [homepage](/) can wait if this is the only service you want. It should not wait if you also want training or yoga in the same stay. Those are different professionals and different rates.
+Open [pricing](/pricing) to see how quotes work, then send WhatsApp with the facts: mat Pilates, city, area, people, duration, programme. The [homepage](/) can wait if this is the only service you want. It should not wait if you also want training or yoga in the same stay. Those are different professionals and different quotes.
 
-A longer routine should use the eligible 3, 5 or 10-session pack shown on the pricing page, with the mat Pilates rate and validity confirmed on the written quote. A 10-session pack may be useful for a resident and excessive for a five-night stay. Match the count to the calendar before comparing savings.
+A longer routine should use the eligible 3, 5 or 10-session pack shown on the pricing page, with the validity confirmed on the written quote. A 10-session pack may be useful for a resident and excessive for a five-night stay. Match the count to the calendar before comparing options.
 
 ## Limits
 
@@ -65,7 +65,7 @@ If you are returning after a long gap, the first home session is a map, not a pu
 
 ## Jakarta versus Bali floors
 
-Jakarta apartments often have less continuous floor and more rules. Bali villas often have more floor and more heat. The rate difference (Rp 50.000 on the base) is not a quality claim. It is a city cost. Access in Jakarta is the harder problem. Heat in Bali is the harder problem. Tell us which one you have.
+Jakarta apartments often have less continuous floor and more rules. Bali villas often have more floor and more heat. It is a city cost. Access in Jakarta is the harder problem. Heat in Bali is the harder problem. Tell us which one you have.
 
 If you wanted stretching rather than mat work, that hour is [mobility coaching at home](/resources/mobility-coaching-at-home-what-it-is-and-is-not). It is still not physiotherapy.
 

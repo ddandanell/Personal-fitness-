@@ -1,6 +1,6 @@
 Preparing a quiet room for guided meditation at home is mostly a practical job. You need a private place where voices can be heard, phones can stay out of reach and everyone can sit comfortably for the agreed hour. You do not need to turn a Bali villa or Jakarta apartment into a retreat. You also do not need incense, special furniture or a perfect view.
 
-PersonalFitness.id offers [guided meditation at home](/guided-meditation) as a 60-minute guided session for one or two adults. The published starting price is Rp 1.050.000 in Bali and Rp 1.050.000 in Jakarta for an accepted in-zone visit. The service is a guided sit, not therapy, medical care or a treatment for a diagnosed condition. The written quote confirms the actual address, time, participants and total before you pay.
+PersonalFitness.id offers [guided meditation at home](/guided-meditation) as a 60-minute guided session for one or two adults. The service is a guided sit, not therapy, medical care or a treatment for a diagnosed condition. The written quote confirms the actual address, time, participants and total before you pay.
 
 This guide answers a narrower question: what should you change in the room before the instructor arrives? It protects the commercial [guided meditation service page](/guided-meditation) by focusing on setup rather than trying to sell a separate meditation product.
 
@@ -10,7 +10,7 @@ A room can look calm in a property photograph and still be difficult for a guide
 
 The best room is usually the one you can control for the full appointment. It should have a stable floor, comfortable temperature and enough privacy for the instructor and participants. It does not need to be silent. Normal city or household sounds are expected. The useful question is whether you can reduce avoidable interruptions without asking everyone around you to disappear.
 
-If you are staying in a villa, tell the host which room you plan to use. If you live in an apartment, confirm that the visiting instructor can enter the building and that your selected room is private. The [Bali guided meditation page](/bali/guided-meditation) and [Jakarta guided meditation page](/jakarta/guided-meditation) explain the city formats and starting prices. The property still needs its own access check.
+If you are staying in a villa, tell the host which room you plan to use. If you live in an apartment, confirm that the visiting instructor can enter the building and that your selected room is private. The [Bali guided meditation page](/bali/guided-meditation) and [Jakarta guided meditation page](/jakarta/guided-meditation) explain the city formats. The property still needs its own access check.
 
 ## Make a place for each adult to sit
 
@@ -18,7 +18,7 @@ The published guided meditation format includes one or two adults. Each person n
 
 Place chairs or cushions far enough apart that nobody needs to twist around furniture. Keep a simple line of sight to the instructor. Remove low tables, bags and loose objects from the walkway. You should be able to enter, sit and leave without stepping over another person. If two people are joining, decide that before the quote so the instructor receives the correct brief.
 
-Do not arrange a bed as the default place for the session. Lying down may encourage sleep and can make spoken interaction less clear. If a chair or upright position is not suitable for you, say so before booking. The coordinator can check whether the request remains within the published session format. Do not send detailed medical records in a general enquiry.
+Do not arrange a bed as the default place for the session. Lying down may encourage sleep and can make spoken interaction less clear. If a chair or upright position is not suitable for you, say so before booking. The coordinator can check whether the request remains within the standard session format. Do not send detailed medical records in a general enquiry.
 
 ## Control phones, doorbells and household traffic
 
@@ -58,7 +58,7 @@ Two adults are included in the published meditation format when the room works f
 
 Imagine two adults staying in Canggu. The open pavilion faces the pool, breakfast staff cross it regularly and construction can be heard from the road. A smaller air-conditioned media room has a door, three chairs and curtains. The media room is the better option even though it is less photogenic.
 
-The guests can move one table, place two chairs with clear space, silence their phones and tell the villa host that the room is reserved. Canggu is within the published Bali in-zone cluster for an accepted visit. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, whichever room you choose.
+The guests can move one table, place two chairs with clear space, silence their phones and tell the villa host that the room is reserved. Canggu is within the Bali in-zone cluster for an accepted visit. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, whichever room you choose.
 
 The [Bali service area guide](/bali) explains the current location rules. Give the exact villa address and two realistic time windows. Do not assume that an image of a meditation instructor confirms a particular person or time.
 
@@ -68,7 +68,7 @@ Imagine a couple in a South Jakarta apartment. The building gym is shared and ou
 
 South and Central Jakarta include named in-zone pockets for accepted visits. North, West and East Jakarta remain by request. A location page does not guarantee that a professional can reach every building at every time. Use the [Jakarta service area guide](/jakarta) to identify the correct cluster, then wait for the written quote.
 
-The published Jakarta guided meditation starting price is Rp 1.050.000 for 60 minutes and one or two adults. Any access cost for a by-request address must be confirmed rather than guessed.
+Any access cost for a by-request address must be confirmed rather than guessed.
 
 ## The five-minute check before the instructor arrives
 

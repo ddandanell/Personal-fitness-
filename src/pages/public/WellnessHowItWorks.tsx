@@ -8,10 +8,10 @@ import { faqJsonLd, howToJsonLd } from '@/lib/schema'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 
 const steps = [
-  { id: '01', name: 'Enquiry', text: 'Send the service, city, area, two-hour window, headcount and a non-sensitive goal. WhatsApp +62 811-3803-488 or the contact estimator is enough.' },
+  { id: '01', name: 'Enquiry', text: 'Send the service, city, area, two-hour window, headcount and a non-sensitive goal. WhatsApp +62 811-3803-488 or the contact form is enough.' },
   { id: '02', name: 'Qualification', text: 'We check that the request is in scope: a published fitness session, a usable private space, a cluster we publish, and no clinical work hiding in the brief.' },
   { id: '03', name: 'Supply check', text: 'A suitable professional accepts the window and cost ceiling where supply allows. A backup is named where available. An enquiry does not reserve 07:00.' },
-  { id: '04', name: 'Written quote', text: 'You receive the total, extras, exclusions and cancellation terms. The website estimator shows the starting price for this step. The quote is what you pay.' },
+  { id: '04', name: 'Written quote', text: 'You receive the total, extras, exclusions and cancellation terms. The quote is what you pay.' },
   { id: '05', name: 'Payment', text: 'You pay securely using the payment details in your written quote. Nothing is booked on a screenshot, a chat “ok”, or a card number sent in WhatsApp.' },
   { id: '06', name: 'Confirmation', text: 'You get the professional, arrival window, access note and preparation list. That is the booking, not the first message.' },
   { id: '07', name: 'Delivery', text: 'The session runs as confirmed at your villa or home. Deviations and incidents are recorded. Safety issues leave the normal queue.' },
@@ -56,7 +56,7 @@ export default function WellnessHowItWorks() {
             <h2>Know exactly what is included.</h2>
             <p className="large-copy">The quote names the session, the people, the travel and the cancellation line. If a cost is not written there, it is not assumed.</p>
             <div className="cluster" style={{ marginTop: 18 }}>
-              <TextLink to="/pricing">Published starting prices</TextLink>
+              <TextLink to="/pricing">Packages and quotes</TextLink>
               <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
               <TextLink to="/faq">Common questions</TextLink>
             </div>
@@ -81,7 +81,7 @@ export default function WellnessHowItWorks() {
           </div>
         </section>
       )}
-      <CtaBand dark title="Put the details in one message." copy="The estimator builds the numbers. WhatsApp carries the request. The quote closes the loop." to="/contact" label="Check availability" />
+      <CtaBand dark title="Put the details in one message." copy="The form or WhatsApp carries the request. The quote closes the loop." to="/contact" label="Check availability" />
     </>
   )
 }

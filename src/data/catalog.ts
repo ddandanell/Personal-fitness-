@@ -1,4 +1,3 @@
-import { formatIdr } from '../lib/money'
 import wellnessServiceData from './wellness-services.json'
 
 export type City = 'Bali' | 'Jakarta'
@@ -22,7 +21,6 @@ export type Service = {
   image: string
   imageAlt: string
   cities: City[]
-  prices: Record<City, number | null>
   categoryId: string
   category: string
   categoryIds: string[]
@@ -42,7 +40,6 @@ export type WellnessOffer = {
   requirement: string
   durationMin: number | null
   participants: number | null
-  guidePrice: number | null
   quoteOnly: boolean
   deliveryMode: string
   priceUnit: string
@@ -70,52 +67,21 @@ export type Programme = {
   slug: string
   title: string
   sessions: number
-  pricePercent: number
-  /** Per-session price for the strength training example. */
-  perSession: number
   blurb: string
   includes: string[]
 }
-
-/** Second guest on a one-person session rate. The same amount in Bali and Jakarta. */
-export const extraPersonFee: Record<City, number> = {
-  Bali: 250_000,
-  Jakarta: 250_000,
-}
-
-export const durationUplift = {
-  60: 0,
-  90: 0.45,
-} as const
 
 export const services = wellnessServiceData as Service[]
 
 export const coreServices = services.filter((item) => item.status === 'core')
 export const listedServices = services.filter((item) => item.status !== 'held')
 
-export const SESSION_ANCHOR = wellnessServiceData.find(service => service.slug === 'personal-training')!.prices.Bali!
-export const MINIMUM_SESSION_RATE = 850_000
-
-export function packSessionRate(singleRate: number, pricePercent: number) {
-  if (pricePercent === 100) return Math.max(MINIMUM_SESSION_RATE, singleRate)
-  const step = 25_000
-  return Math.max(MINIMUM_SESSION_RATE, Math.round(singleRate * pricePercent / (100 * step)) * step)
-}
-
 export const programmes: Programme[] = [
-  { slug: 'single', title: 'Single Session', sessions: 1, pricePercent: 100 },
-  { slug: 'pack-3', title: '3-Session Pack (Short Stay)', sessions: 3, pricePercent: 95 },
-  { slug: 'pack-5', title: '5-Session Pack (Most Popular)', sessions: 5, pricePercent: 90 },
-  { slug: 'pack-10', title: '10-Session Pack (Extended Stay)', sessions: 10, pricePercent: 80 },
-].map(pack => {
-  const perSession = packSessionRate(SESSION_ANCHOR, pack.pricePercent)
-  return {
-    ...pack,
-    perSession,
-    blurb: 'Private strength training for one guest at ' + formatIdr(perSession) + ' per session.',
-    includes: [formatIdr(perSession * pack.sessions) + ' total', '60 minutes per visit'],
-  }
-})
+  { slug: 'single', title: 'Single Session', sessions: 1, blurb: 'One private session, arranged as part of your package or request.', includes: ['60 minutes per visit'] },
+  { slug: 'pack-3', title: '3-Session Pack (Short Stay)', sessions: 3, blurb: 'Three private strength training sessions for a short stay.', includes: ['60 minutes per visit'] },
+  { slug: 'pack-5', title: '5-Session Pack (Most Popular)', sessions: 5, blurb: 'Five private strength training sessions for a week or two on the island.', includes: ['60 minutes per visit'] },
+  { slug: 'pack-10', title: '10-Session Pack (Extended Stay)', sessions: 10, blurb: 'Ten private strength training sessions for an extended stay.', includes: ['60 minutes per visit'] },
+]
 
 const JAKARTA_LIVE = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness']
 
@@ -127,7 +93,7 @@ const jakartaPockets: Area[] = [
     cluster: 'South Jakarta cluster',
     parent: 'south-jakarta',
     travelFee: 0,
-    driveNote: 'In-zone South Jakarta. Travel is inside the published Jakarta session price.',
+    driveNote: 'In-zone South Jakarta. Travel is included.',
     copy: 'Kemang houses and low-rise compounds are a common South Jakarta setup: parking, a dog, and a living-room rectangle. Name the street, not “Kemang-ish”. The hour runs at your home after access is on the quote.',
     venues: ['Landed houses with a clear indoor floor', 'Townhouse living rooms', 'Private courtyards that can take a mat'],
     bestFor: ['Weekend private strength training', 'Private yoga for two', 'A four-week resident block'],
@@ -154,7 +120,7 @@ const jakartaPockets: Area[] = [
     parent: 'south-jakarta',
     travelFee: 0,
     driveNote: 'In-zone South Jakarta. Weekday morning crush still needs a two-hour window.',
-    copy: 'SCBD residences sit inside the published Jakarta rate when we can time the visit. A 06:30 weekday is a lift and a security script, not a studio class. Name the tower. A rooftop gym is only useful if it is private and permitted.',
+    copy: 'SCBD residences are in-zone when we can time the visit. A 06:30 weekday is a lift and a security script, not a studio class. Name the tower. A rooftop gym is only useful if it is private and permitted.',
     venues: ['Residential towers with visitor process', 'Serviced apartments', 'Private indoor rectangles, not lobby gyms'],
     bestFor: ['Weekday private strength training', 'Pad-only boxing after a neighbour check', 'A standing resident programme'],
     services: JAKARTA_LIVE,
@@ -180,7 +146,7 @@ const jakartaPockets: Area[] = [
     parent: 'south-jakarta',
     travelFee: 0,
     driveNote: 'In-zone South Jakarta. Traffic windows still belong on the quote.',
-    copy: 'Cilandak landed houses and compounds sit inside the published Jakarta rate when we can time the visit. A helper in the kitchen is fine if you say so. A child watching still needs a parent in the room. The hour is one session, not a family circuit class.',
+    copy: 'Cilandak landed houses and compounds are in-zone when we can time the visit. A helper in the kitchen is fine if you say so. A child watching still needs a parent in the room. The hour is one session, not a family circuit class.',
     venues: ['Landed-house living rooms', 'Compound gym rooms with permission', 'Clear indoor tile or wood'],
     bestFor: ['Resident private strength training', 'Private yoga for two', 'A three- or four-week block'],
     services: JAKARTA_LIVE,
@@ -259,7 +225,7 @@ const jakartaPockets: Area[] = [
     travelFee: 0,
     travelQuote: true,
     driveNote: 'North Jakarta by request. Instructor availability is confirmed for the exact address.',
-    copy: 'Kelapa Gading apartments and houses are a North Jakarta timing check, not an in-zone rate. We either find a professional who can reach you or decline. An enquiry does not mean we cover the whole neighbourhood.',
+    copy: 'Kelapa Gading apartments and houses are a North Jakarta timing check, not in-zone. We either find a professional who can reach you or decline. An enquiry does not mean we cover the whole neighbourhood.',
     venues: ['Apartments with visiting-professional permission', 'Landed houses with a clear floor', 'Hotel rooms only with management approval'],
     bestFor: ['A resident training enquiry', 'Private yoga', 'A recurring household window if supply exists'],
     services: JAKARTA_LIVE,
@@ -273,7 +239,7 @@ const jakartaPockets: Area[] = [
     travelFee: 0,
     travelQuote: true,
     driveNote: 'North Jakarta by request. The written quote is the only coverage claim.',
-    copy: 'Sunter homes are quoted after a local supply and access check. Do not assume the South Jakarta rate. Send the exact area, the session and two windows. We confirm or decline.',
+    copy: 'Sunter homes are quoted after a local supply and access check. Do not assume South Jakarta coverage. Send the exact area, the session and two windows. We confirm or decline.',
     venues: ['Private houses', 'Apartments with a visitor process', 'Indoor rectangles that can hold a mat'],
     bestFor: ['A home training enquiry', 'A family yoga request', 'A realistic evening window'],
     services: JAKARTA_LIVE,
@@ -300,8 +266,8 @@ const jakartaPockets: Area[] = [
     parent: 'north-jakarta',
     travelFee: 0,
     travelQuote: true,
-    driveNote: 'North Jakarta by request. PIK is not an in-zone South Jakarta rate.',
-    copy: 'Pantai Indah Kapuk is available by request after a North Jakarta timing check. Estate gates, weekend traffic and a long unload are why we quote each address instead of publishing a flat area rate. Send the cluster inside PIK, not only “PIK”.',
+    driveNote: 'North Jakarta by request. PIK is not in-zone South Jakarta.',
+    copy: 'Pantai Indah Kapuk is available by request after a North Jakarta timing check. Estate gates, weekend traffic and a long unload are why we quote each address instead of treating the whole area the same. Send the cluster inside PIK, not only “PIK”.',
     venues: ['Estate houses with indoor floors', 'Apartments with visitor permission', 'Private gym rooms already in the house'],
     bestFor: ['A weekend training enquiry', 'Private yoga for two if supply exists', 'A written quote before you plan a block'],
     services: JAKARTA_LIVE,
@@ -315,7 +281,7 @@ const jakartaPockets: Area[] = [
     travelFee: 0,
     travelQuote: true,
     driveNote: 'West Jakarta by request. Availability and access are confirmed.',
-    copy: 'Puri Indah homes are reviewed individually. We do not publish a West Jakarta in-zone rate. Landed houses with a clear indoor floor are easier than a tower with no visitor process. Wait for the written quote.',
+    copy: 'Puri Indah homes are reviewed individually. West Jakarta is not an in-zone area. Landed houses with a clear indoor floor are easier than a tower with no visitor process. Wait for the written quote.',
     venues: ['Landed homes with suitable indoor floors', 'Apartments with lift and security agreed', 'Private gyms approved for an outside professional'],
     bestFor: ['A before-work fitness enquiry', 'Private yoga at home', 'A multi-week plan if a professional can reach you'],
     services: JAKARTA_LIVE,
@@ -357,7 +323,7 @@ const jakartaPockets: Area[] = [
     travelFee: 0,
     travelQuote: true,
     driveNote: 'East Jakarta by request. An enquiry is not guaranteed coverage.',
-    copy: 'Pulomas and surrounding East Jakarta addresses follow the same timing check as Rawamangun. Send two windows. We confirm or decline. The South Jakarta starting price is not this page’s rate.',
+    copy: 'Pulomas and surrounding East Jakarta addresses follow the same timing check as Rawamangun. Send two windows. We confirm or decline. South Jakarta coverage does not apply to this page.',
     venues: ['Family houses', 'Apartment living rooms', 'Approved residential fitness rooms'],
     bestFor: ['A home training enquiry', 'Private yoga', 'A written quote before a programme'],
     services: JAKARTA_LIVE,
@@ -371,7 +337,7 @@ export const areas: Area[] = [
     city: 'Bali',
     cluster: 'Canggu to Seminyak cluster',
     travelFee: 0,
-    driveNote: 'In-zone. Travel is inside the published session price for core services.',
+    driveNote: 'In-zone. Travel is included for core services.',
     copy: 'Canggu is the first Bali cluster we coordinate: villas, compounds and rented homes around Berawa, Batu Bolong, Pererenan and Echo Beach. Sessions run in private spaces with permission, not on packed beach clubs.',
     venues: ['Private villas', 'Rented homes with a clear indoor floor', 'Compound gym rooms', 'Shaded decks with neighbour-aware noise'],
     bestFor: ['Sunrise private strength training', 'Couple yoga before the heat', 'Mat Pilates in a living room'],
@@ -383,7 +349,7 @@ export const areas: Area[] = [
     city: 'Bali',
     cluster: 'Canggu to Seminyak cluster',
     travelFee: 0,
-    driveNote: 'In-zone. Travel is inside the published session price for core services.',
+    driveNote: 'In-zone. Travel is included for core services.',
     copy: 'Seminyak and nearby Petitenget work for guests who want a private session without leaving the villa. Access, one-way streets and villa-staff rules are checked before we send a professional.',
     venues: ['Villa living rooms', 'Upper-floor suites with lift access', 'Private gardens with shade'],
     bestFor: ['Private yoga for two', 'Short-stay private strength training', 'Evening mobility after dinner plans'],
@@ -502,7 +468,7 @@ export const cities: Record<City, {
   Jakarta: {
     slug: 'jakarta',
     headline: 'Home personal trainer in Jakarta.',
-    lede: 'Private private strength training, yoga, mat Pilates, mobility coaching, boxing fitness and guided meditation at your apartment or house. South Jakarta pockets such as Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan, plus Central Jakarta pockets such as Menteng, Gondangdia and Thamrin, sit inside the published rate. North, West and East neighbourhoods are available by request.',
+    lede: 'Private private strength training, yoga, mat Pilates, mobility coaching, boxing fitness and guided meditation at your apartment or house. South Jakarta pockets such as Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan, plus Central Jakarta pockets such as Menteng, Gondangdia and Thamrin, are in-zone. North, West and East neighbourhoods are available by request.',
     audience: ['Professionals training before or after work', 'Beginners starting at home', 'Households sharing one coach', 'People who want a four-week block, not a one-off class'],
     clusters: ['South Jakarta in-zone, including Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan', 'Central Jakarta in-zone, including Menteng, Gondangdia and Thamrin', 'North, West, East and BSD by request'],
     notes: [
@@ -538,12 +504,8 @@ export function areaPockets(parentSlug: string) {
   return areas.filter((item) => item.parent === parentSlug)
 }
 
-export function servicePrice(slug: string, city: City) {
-  return getService(slug)?.prices[city] ?? null
-}
-
 export const cancellationRules = [
-  ['More than 24 hours', 'Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. A 50% deposit confirms each booking; packs are paid in full upfront.'],
+  ['More than 24 hours', 'Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. A deposit confirms each booking, as set out in your written quote.'],
   ['Inside 24 hours', 'The session is charged. Another time depends on instructor availability.'],
   ['Instructor late or unable to attend', 'The session is not charged. Another window is offered when an instructor is available.'],
   ['Unsafe space, weather or access failure', 'We stop the session, record the reason and re-quote or refund per the written terms.'],

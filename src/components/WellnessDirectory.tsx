@@ -3,7 +3,6 @@ import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { services } from '@/data/catalog'
 import categoryData from '@/data/wellness-categories.json'
-import { formatIdr } from '@/lib/money'
 import { Eyebrow, PageIntro } from './Primitives'
 
 const wellnessCategories = categoryData
@@ -27,7 +26,7 @@ export default function WellnessDirectory() {
     return (!category || service.categoryIds.includes(category)) && (!setting || service.deliveryModes.includes(setting)) && (!search || text.includes(search.trim().toLowerCase()))
   }), [category, search, setting])
   return <>
-    <PageIntro eyebrow="Private sessions" title="Fitness at your villa or home." description="Private Strength Training, private yoga, mat Pilates, mobility, boxing fitness, guided meditation, bodywork and dance fitness in Bali and Jakarta. Choose a session, see the starting price and check availability."><Link to="/contact" className="button button-primary">Check availability<ArrowUpRight size={16} /></Link></PageIntro>
+    <PageIntro eyebrow="Private sessions" title="Fitness at your villa or home." description="Private Strength Training, private yoga, mat Pilates, mobility, boxing fitness, guided meditation, bodywork and dance fitness in Bali and Jakarta. Choose a session and check availability."><Link to="/contact" className="button button-primary">Check availability<ArrowUpRight size={16} /></Link></PageIntro>
     <section className="section-compact wellness-directory-section"><div className="shell">
       <div className="directory-toolbar">
         <label className="directory-search"><Search size={19} aria-hidden="true" /><span className="sr-only">Search services</span><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Try boxing, yoga, meditation..." type="search" /></label>
@@ -36,22 +35,11 @@ export default function WellnessDirectory() {
       </div>
       <div className="directory-result-line"><p aria-live="polite"><SlidersHorizontal size={15} />{filtered.length} service {filtered.length === 1 ? 'family' : 'families'} to explore</p><p>Exact professional and availability confirmed by quote.</p></div>
       {filtered.length ? <div className="wellness-service-grid">{filtered.map((service) => {
-        const prices = service.offers.map((offer) => offer.guidePrice).filter((price): price is number => price !== null)
-        const base = service.prices.Bali
         return <article className="wellness-service-card" key={service.slug}>
           <Link to={`/${service.slug}`} className="wellness-card-photo" tabIndex={-1} aria-hidden="true"><img src={service.image} alt="" loading="lazy" width="1200" height="800" />{service.status !== 'core' && <span>{service.status === 'partner' ? 'Specialist request' : 'By request'}</span>}</Link>
-          <div className="wellness-card-copy"><p className="eyebrow">{service.category}</p><h2><Link to={`/${service.slug}`}>{service.title}</Link></h2><p>{service.short}</p><div className="service-format-tags">{service.offers.slice(0, 3).map((offer) => <span key={offer.id}>{offer.name}</span>)}{service.offers.length > 3 && <span>+{service.offers.length - 3} formats</span>}</div><p className="wellness-card-price">{base ? <><strong>{formatIdr(base)}</strong><span> published Bali starting rate</span></> : service.status === 'partner' ? <strong>Personal quote</strong> : prices.length ? <><strong>{formatIdr(Math.min(...prices))}</strong><span> indicative format price</span></> : <strong>Personal quote</strong>}</p><Link to={`/${service.slug}`} className="text-link">Explore the service<ArrowUpRight size={16} /></Link></div>
+          <div className="wellness-card-copy"><p className="eyebrow">{service.category}</p><h2><Link to={`/${service.slug}`}>{service.title}</Link></h2><p>{service.short}</p><div className="service-format-tags">{service.offers.slice(0, 3).map((offer) => <span key={offer.id}>{offer.name}</span>)}{service.offers.length > 3 && <span>+{service.offers.length - 3} formats</span>}</div><p className="wellness-card-price"><strong>Personal quote</strong></p><Link to={`/${service.slug}`} className="text-link">Explore the service<ArrowUpRight size={16} /></Link></div>
         </article>
       })}</div> : <div className="directory-empty"><Eyebrow>A different combination</Eyebrow><h2>Tell us what you have in mind.</h2><p>No service matches these filters. Try a broader category or let the coordinator help you choose.</p><button className="button button-outline" onClick={() => { setSearch(''); setSetting(''); setParams({}) }}>Clear filters</button><Link to="/contact" className="text-link">Ask about a service<ArrowUpRight size={16} /></Link></div>}
     </div></section>
   </>
-}
-
-export function WellnessPriceGuide() {
-  return <section className="section-compact section-light"><div className="shell"><div className="section-title"><div><Eyebrow>Explore the wider menu</Eyebrow><h2>A guide to every service format.</h2><p>Indicative Bali prices for planning. A written quote confirms scope, actual supply, travel, equipment and the total payable. Clinical, equipment and chef services require individual confirmation.</p></div></div>
-    <div className="price-guide-groups">{wellnessCategories.map((category) => {
-      const matching = services.flatMap((service) => service.offers.filter((offer) => offer.categoryId === category.id).map((offer) => ({ service, offer })))
-      return <details key={category.id} className="price-guide-group"><summary><span>{category.title}</span><span>{matching.length} formats</span></summary><div className="table-scroll"><table className="wellness-price-table"><thead><tr><th>Format</th><th>Visit</th><th>People included</th><th>Planning guide</th></tr></thead><tbody>{matching.map(({ service, offer }) => <tr key={offer.id}><td><Link to={`/${service.slug}#${offer.slug}`}>{offer.name}</Link></td><td>{offer.durationMin ? (offer.priceUnit === 'per_12_visit_programme' ? '12 visits' : `${offer.durationMin} min`) : offer.priceUnit === 'per_7_days_coordination_only' ? '7 days coordination' : 'Agreed in quote'}</td><td>{offer.participants || 'By quote'}</td><td>{offer.guidePrice ? <>{formatIdr(offer.guidePrice)}{offer.quoteOnly && <small>Specialist quote required</small>}</> : 'Written quote'}</td></tr>)}</tbody></table></div></details>
-    })}</div>
-  </div></section>
 }

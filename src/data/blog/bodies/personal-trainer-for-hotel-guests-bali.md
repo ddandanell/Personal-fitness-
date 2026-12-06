@@ -22,7 +22,7 @@ The steps are the same as any home or villa visit, with one extra check: the hot
 2. The coordinator checks that the session is in scope and that a professional is free in that window.
 3. You ask the hotel for written permission for an outside professional, and for the space you would like to use. We tell you exactly what to ask for.
 4. You receive a written quote with the session, the people, the professional's name, the total and the cancellation line.
-5. A 50% deposit confirms a single session. Packs are paid in full upfront.
+5. Payment terms for a pack are set out in your written quote.
 6. The coach arrives at the agreed entrance, and the hour starts on time.
 
 If you want to see the booking flow in more detail, read [how to book a personal trainer at home](/how-it-works). The process is identical for a hotel; only the access step changes.
@@ -61,22 +61,17 @@ Personal training here is general fitness coaching. It is not medical treatment.
 
 ![Indonesian trainer correcting a hotel guest's dumbbell row in a small resort gym in Bali with garden views](/images/editorial/hotel-gym-personal-training-bali.webp)
 
-## What it costs
+## How it is priced
 
-These are the live starting prices for a 60-minute session. Your written quote shows the final total before you pay.
+There is no public rate card. The quote depends on the service, the number of people, the duration and whether you choose a package. Your written quote shows the final total before you pay.
 
-- **Private strength training:** Rp 1.300.000 for one guest. A second guest adds Rp 250.000 per session.
-- **Private yoga:** Rp 1.050.000, with up to two people included.
-- **90 minutes:** adds 45% to the 60-minute rate.
-- **Strength-training packs (price per session):** 3 sessions at Rp 1.225.000, 5 sessions at Rp 1.175.000, 10 sessions at Rp 1.050.000.
+There is no free first session. The first visit is quoted in writing, so the quote and the hour match. You can see how packages and quotes work on our page of [personal trainer prices in Bali and Jakarta](/pricing).
 
-There is no free first session. The first visit uses the published rate, so the quote and the hour match. You can compare every format on our page of [personal trainer prices in Bali and Jakarta](/pricing).
-
-The rate covers more than an hour of exercise. A coordinator matches the professional, checks access, confirms the time and puts everything in writing, which matters even more when a hotel front desk is involved.
+The session covers more than an hour of exercise. A coordinator matches the professional, checks access, confirms the time and puts everything in writing, which matters even more when a hotel front desk is involved.
 
 ## Which Bali areas we cover
 
-Travel is included in the published Bali session price in five areas: Canggu, Seminyak, Sanur, Ubud and Uluwatu. Many hotels and resorts sit in or near these areas, from beach hotels in Seminyak and Sanur to quieter retreats around Ubud and the Bukit.
+Travel is included in five areas: Canggu, Seminyak, Sanur, Ubud and Uluwatu. Many hotels and resorts sit in or near these areas, from beach hotels in Seminyak and Sanur to quieter retreats around Ubud and the Bukit.
 
 Other Bali areas, such as Nusa Dua or Jimbaran, are available by request. Send your hotel address, and the coordinator confirms whether a professional can cover it before you pay anything.
 
@@ -102,7 +97,7 @@ Some guests stay one night. Others stay two or three weeks for work, a long holi
 
 A common plan is two or three strength sessions a week with the same professional where availability allows, plus one private yoga morning to recover. Because packs are paid in full upfront, it helps to agree the dates at the start. Free rescheduling is possible up to 24 hours before a session, if supply allows; inside 24 hours, the session is charged.
 
-You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather keep things flexible, single sessions are always available at the published rate, and you can still ask for your regular [personal trainer in Bali](/bali/personal-training) whenever your dates firm up.
+You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather keep things flexible, single sessions are always available as quoted in writing, and you can still ask for your regular [personal trainer in Bali](/bali/personal-training) whenever your dates firm up.
 
 ## Questions people ask
 
@@ -120,15 +115,15 @@ Often, yes, if the hotel allows an outside coach in its gym. Tell us what equipm
 
 ### How much does a personal trainer for hotel guests in Bali cost?
 
-Private strength training starts at Rp 1.300.000 for 60 minutes for one guest, with Rp 250.000 added for a second guest. Private yoga starts at Rp 1.050.000 for up to two people. Packs of 3, 5 or 10 strength sessions lower the price per session. Your written quote shows the final total, including any hotel fee.
+Packs of 3, 5 or 10 strength sessions lower the price per session. Your written quote shows the final total, including any hotel fee.
 
 ### Which hotel areas do you cover in Bali?
 
-Travel is included in the published price for hotels in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas, such as Nusa Dua or Jimbaran, are available by request after we confirm that a professional can cover the address. Send the hotel name and we will check before you pay anything.
+Travel is included for hotels in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas, such as Nusa Dua or Jimbaran, are available by request after we confirm that a professional can cover the address. Send the hotel name and we will check before you pay anything.
 
 ### How do I book and pay?
 
-Send your hotel, area, dates, time window and number of people on WhatsApp or by email. You receive a written quote that names the professional. A 50% deposit confirms a single session, and packs are paid in full upfront. We never ask for card or bank details in WhatsApp; payment instructions are on the quote.
+Send your hotel, area, dates, time window and number of people on WhatsApp or by email. You receive a written quote that names the professional. We never ask for card or bank details in WhatsApp; payment instructions are on the quote.
 
 ## Keep your routine going at the hotel
 
