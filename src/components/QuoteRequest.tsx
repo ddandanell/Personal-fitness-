@@ -27,7 +27,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
   const [city, setCity] = useState<City>(initialCity || (params.get('city') === 'Jakarta' ? 'Jakarta' : 'Bali'))
   const [area, setArea] = useState(params.get('area') || '')
   const [participants, setParticipants] = useState(first.slug !== 'boxing-fitness' && params.get('participants') === '2' ? '2' : '1')
-  const [programme, setProgramme] = useState(programmes.some((item) => item.slug === params.get('programme')) ? params.get('programme') || 'single' : 'single')
+  const [programme, setProgramme] = useState(programmes.some((item) => item.slug === params.get('programme')) ? params.get('programme') || programmes[0].slug : programmes[0].slug)
   const [timing, setTiming] = useState('')
   const [goals, setGoals] = useState('')
   const [senderName, setSenderName] = useState('')
@@ -40,7 +40,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
   const cityHubs = useMemo(() => quoteAreas(city), [city])
   const areaName = cityHubs.flatMap((hub) => [hub, ...areaPockets(hub.slug)]).find((item) => item.slug === area)?.name
   const serviceName = isId ? serviceNameId(service, selected.title) : selected.title
-  const packTitle = programmes.find((item) => item.slug === programme)?.title || 'Single Session'
+  const packTitle = programmes.find((item) => item.slug === programme)?.title || programmes[0].title
   const message = isId
     ? [
         `Halo PersonalFitness.id, saya ingin meminta kutipan untuk ${serviceName} di ${areaName || city}${timing ? ' pada ' + timing : ''}.`,

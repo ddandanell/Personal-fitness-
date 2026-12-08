@@ -97,7 +97,7 @@ try {
   assert.ok(idFooter.includes('Untuk pengelola villa: bermitra dengan kami'))
   assert.ok(footerHtml.includes('href="/partner-terms"'))
   assert.ok(partnerHtml.includes('Villa wellness partner programme in Bali'))
-  assert.ok(!partnerHtml.includes('[COMMISSION_PCT]'))
+  assert.ok(!/commission|komisi|10 ?%/i.test(partnerHtml.replace(/<script\b[^>]*src=[^>]*><\/script>/g, ' ')), 'partner page must not state a commission')
   assert.ok(!partnerHtml.includes('[FOUNDER'))
   for (const route of ['/partner-terms', '/team', '/id/mitra-villa', '/partners/menu']) assert.ok(manifest.some((item) => item.path === route), route + ' must be prerendered')
   const menu = manifest.find((item) => item.path === '/partners/menu')

@@ -12,7 +12,7 @@ Unused sessions follow the quote. They do not become cash in the villa safe. The
 
 ## Two weeks and a realistic session count
 
-A fortnight in Canggu or Seminyak can be long enough to settle into a rhythm, but that does not mean every other day must become a prepaid appointment. Mark the mornings that remain after arrival, excursions and checkout. Compare that count with the available 3, 5 and 10-session options, and use a single session when the diary is still uncertain.
+A fortnight in Canggu or Seminyak can be long enough to settle into a rhythm, but that does not mean every other day must become a prepaid appointment. Mark the mornings that remain after arrival, excursions and checkout. Compare that count with the available 3, 5 and 10-session options, and choose the smaller pack when the diary is still uncertain.
 
 It is a poor fit if your first four days are still jet-lagged and you also booked sunrise boats. Leave space. Fitness is not the holiday. The holiday will cancel the 07:00 if you stack both.
 
@@ -63,12 +63,12 @@ Write: service, city, area, preferred count (3, 5 or 10), typical window and hea
 
 ## A simple arithmetic check before you pay
 
-Write the number of mornings you can attend, then compare the relevant service’s eligible 3, 5 or 10-session quote with that many single sessions. Check the participant rule and validity window before payment.
+Write the number of mornings you can attend, then compare the relevant service’s eligible 3, 5 or 10-session quotes against that count. Check the participant rule and validity window before payment.
 
-If your honest count is ten, the published 10-session pack is directly comparable with ten single visits. If the honest count is four, compare four singles with a suitable smaller pack plus a single appointment. Do not buy unused sessions only because a percentage appears larger. The quote should make that comparison clear.
+If your honest count is ten, the 10-session pack is the natural fit. If the honest count is four, compare the 3-session and 5-session packs and pick the one you will actually use. Do not buy unused sessions only because a percentage appears larger. The quote should make that comparison clear.
 
 ## Switching cities mid-block
 
-A Bali block does not teleport to Jakarta. Rates differ. Professionals differ. Travel rules differ. If you split a month across both, you want two quotes, or a drop-in in the second city. The [homepage](/) exists so you can see both without pretending they are one membership.
+A Bali block does not teleport to Jakarta. Rates differ. Professionals differ. Travel rules differ. If you split a month across both, you want two quotes, one for each city. The [homepage](/) exists so you can see both without pretending they are one membership.
 
 Two, three or four weeks remains a calendar decision. PersonalFitness.id confirms the actual session count, service and dates on the written quote. Start with one session when the diary is uncertain. If you already know the pattern, choose an eligible 3, 5 or 10-session pack and include the property access note with the schedule.

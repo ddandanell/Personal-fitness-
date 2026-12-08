@@ -201,7 +201,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           </div>
         </div>
         <div className="shell footer-bottom">
-          <p>{isId ? TRAVEL_DISCLAIMER_ID : TRAVEL_DISCLAIMER}</p><p>{isId ? 'Mitra villa mendapat komisi 10% dari yang dibayar tamu, dibayar setiap bulan lewat transfer bank beserta laporan.' : 'Villa partners earn 10% of what the guest paid, paid monthly by bank transfer with a statement.'}</p>
+          <p>{isId ? TRAVEL_DISCLAIMER_ID : TRAVEL_DISCLAIMER}</p>
           <PolicySummary lang={isId ? 'id' : 'en'} />
           <p>{isId ? 'WhatsApp' : 'WhatsApp'} {WHATSAPP_DISPLAY}. Email {COMPANY_EMAIL}. {isId ? 'Jangan kirim data kartu, rekening bank, identitas pribadi, atau informasi kesehatan terperinci melalui chat.' : 'Never send payment-card, bank, personal-ID or detailed health information in chat.'}</p>
         </div>

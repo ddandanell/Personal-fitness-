@@ -164,9 +164,9 @@
   {
     "slug": "single-session-deposit-or-full-upfront-pack-how-payment-confirmation-works",
     "briefId": "B031",
-    "title": "Single-session deposit or full upfront pack: how payment confirms your booking",
-    "description": "See how a deposit or full upfront pack payment confirms a private fitness session, as set out on your written quote, and what to check first.",
-    "primaryQuery": "single session deposit or full upfront fitness pack payment",
+    "title": "Deposit or full upfront pack: how payment confirms your booking",
+    "description": "See how a deposit or full upfront pack payment confirms a private fitness booking, as set out on your written quote, and what to check first.",
+    "primaryQuery": "deposit or full upfront fitness pack payment",
     "service": "Booking",
     "city": "Bali & Jakarta",
     "landingPage": "/pricing",
@@ -174,8 +174,8 @@
     "bodyFile": "single-session-deposit-or-full-upfront-pack-payment.md",
     "faqs": [
       {
-        "q": "How much confirms one private fitness session?",
-        "a": "A deposit set out on the written quote confirms one accepted booking. The remaining payment follows the timing on that quote."
+        "q": "What confirms my first private fitness booking?",
+        "a": "A deposit set out on the written quote can confirm an accepted booking. The remaining payment follows the timing on that quote."
       },
       {
         "q": "Can I pay a pack in instalments?",

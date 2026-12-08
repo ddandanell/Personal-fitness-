@@ -20,7 +20,7 @@ None of those are a 60-minute private session with a named professional, travel,
 
 You get the real unit: 60 minutes, the cluster’s travel rule, the extra-person logic, the 24-hour line. You get a professional who is being paid for the diary slot. A backup instructor can be named where available if someone is unwell. You get a quote you can compare to the second quote, because the number did not change after the handshake.
 
-Those are published single-session prices before any eligible pack reduction.
+Those are the terms on the written quote, before any eligible pack reduction.
 
 If the hour is wrong, you stop. You are not trapped in a pack you bought because the intro was free.
 
@@ -32,9 +32,9 @@ A teaser also wrecks supply. Professionals who work for us are not asked to dona
 
 ## How to test us without a freebie
 
-Buy one session. Pick a normal window, not a theatrical sunrise. Use the real room. Send the real headcount. Read [how it works](/how-it-works) so you know confirmation is the only reserved slot.
+Start with the 3-session pack. Pick a normal window, not a theatrical sunrise. Use the real room. Send the real headcount. Read [how it works](/how-it-works) so you know confirmation is the only reserved slot.
 
-After the hour, decide: stop, buy another drop-in, or buy a block. The block is where the percentage lives. It is honest about being a volume rate, not a gift.
+After the hour, decide: stop, or carry on with a bigger pack. The block is where the percentage lives. It is honest about being a volume rate, not a gift.
 
 If you are a villa host booking for guests, do not ask us to comp the first guest so the fifth pays. Quote per session or buy a block for the stay.
 

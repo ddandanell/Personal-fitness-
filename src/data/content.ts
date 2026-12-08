@@ -87,7 +87,7 @@ export const resources = [
     title: 'When a four-week block is the better buy',
     eyebrow: 'Programmes',
     minutes: 7,
-    summary: 'When a 3, 5 or 10 session block suits a Bali stay or Jakarta week, and when a single session is the better first step.',
+    summary: 'When a 3, 5 or 10 session block suits a Bali stay or Jakarta week, and how to match the count to your dates.',
     body: resourceBodies['programmes-versus-drop-in'],
     faqs: resourceFaqs['programmes-versus-drop-in'],
   },
@@ -98,10 +98,10 @@ export function getResource(slug: string) {
 }
 
 export const pageMeta: Record<string, [string, string]> = {
-  '/villa-hotel-partners': ['Villa Wellness Partner Programme Bali', 'Add yoga, private strength training and Pilates to every villa you manage. Guests book on WhatsApp, you earn a commission on every session.'],
-  '/partner-terms': ['Villa Partner Terms | PersonalFitness.id', 'Commission, payout, attribution and guest privacy for villa managers.'],
+  '/villa-hotel-partners': ['Villa Wellness Partner Programme Bali', 'Add yoga, private strength training and Pilates to every villa you manage. Guests book on WhatsApp. Start with a 30-day pilot.'],
+  '/partner-terms': ['Villa Partner Terms | PersonalFitness.id', 'Attribution, pilot and guest privacy for villa managers.'],
   '/team': ['Team | PersonalFitness.id', 'Company-managed matching. The coach who arrives is named on your quote.'],
-  '/id/mitra-villa': ['Program Mitra Wellness Villa di Bali', 'Tambahkan yoga, private strength training dan Pilates di setiap villa Anda. Tamu pesan lewat WhatsApp, Anda dapat komisi dari setiap sesi.'],
+  '/id/mitra-villa': ['Program Mitra Wellness Villa di Bali', 'Tambahkan yoga, private strength training dan Pilates di setiap villa Anda. Tamu pesan lewat WhatsApp. Mulai pilot 30 hari.'],
   '/partners/menu': ['Villa wellness menu card', 'Printable A5 guest menu for villa partners.'],
   '/wellness-plan': ['2, 3 and 4 Week Fitness Programmes', 'Prepaid 3, 5 and 10 session blocks with published reductions.'],
   '/': ['Personal Trainer at Home in Bali and Jakarta', 'Personal trainer at your villa or home in Bali and Jakarta. Private yoga, mat Pilates, boxing fitness and guided meditation. Written quote before payment.'],

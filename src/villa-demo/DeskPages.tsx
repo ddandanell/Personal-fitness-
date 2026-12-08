@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { PAYMENT_LINE, PAYMENT_SENT, baliISO, commissionRate, completedCount, formatBali, sampleBookings, sampleQueue, services, villa, type QueueStage } from './data'
+import { PAYMENT_LINE, PAYMENT_SENT, baliISO, completedCount, formatBali, sampleBookings, sampleQueue, services, villa, type QueueStage } from './data'
 import { useDemoState } from './demo-state'
 import { DemoLink } from './shell'
 
@@ -36,7 +36,7 @@ export function PartnerDesk() {
     <div className="pad">
       <p className="eyebrow">Demo data · {villa.name}</p>
       <h1>Villa desk</h1>
-      <p className="lede">Built for villa managers. Reception sees upcoming sessions. A manager also sees the sample commission. This switch stays in this browser.</p>
+      <p className="lede">Built for villa managers. Reception sees upcoming sessions. A manager also sees completed sessions. This switch stays in this browser.</p>
       <div className="role-switch" role="group" aria-label="Sample role">
         <button type="button" className={role === 'reception' ? 'is-on' : undefined} onClick={() => setRole('reception')}>Reception</button>
         <button type="button" className={role === 'manager' ? 'is-on' : undefined} onClick={() => setRole('manager')}>Manager</button>
@@ -44,7 +44,6 @@ export function PartnerDesk() {
       {role === 'manager' && (
         <div className="stats">
           <article><span>Completed sessions</span><strong>{completedCount}</strong></article>
-          <article><span>Commission rate</span><strong>{Math.round(commissionRate * 100)}%</strong></article>
         </div>
       )}
       <div className="actions">
@@ -73,12 +72,6 @@ export function PartnerDesk() {
         ))}
       </ul>
       <p className="quiet">Sample guests are fictional. Their references do not open a private booking from the villa QR.</p>
-      {role === 'manager' && (
-        <>
-          <h2>Commission</h2>
-          <p>A proposed {Math.round(commissionRate * 100)}% of eligible completed service revenue for this sample agreement. It is earned in the sample only after a completed session, and it is not a profit figure.</p>
-        </>
-      )}
       <h2 id="create-request">Create a request</h2>
       <form onSubmit={createForGuest}>
         <label className="field"><span>Guest name</span><input name="name" required /></label>
@@ -140,8 +133,6 @@ export function OpsDesk() {
           <p className="quiet">This demonstration does not take a payment. The confirmation step reads: {PAYMENT_SENT}</p>
         </section>
         <section>
-          <h2>Partner payout</h2>
-          <p>{villa.name} sample statement. Commission at {Math.round(commissionRate * 100)}% of eligible completed revenue. An adjustment after a statement would be a separate line on the next one.</p>
           <h2>Sample hours</h2>
           <p>Lena Ortiz, Private Yoga, {formatBali(sampleBookings()[0].iso)} at 08:00 Bali, as supply allows. Travel and setup sit outside the 60 minutes.</p>
         </section>

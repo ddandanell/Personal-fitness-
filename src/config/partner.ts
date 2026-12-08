@@ -18,9 +18,6 @@ export type CoachCard = {
 }
 
 export type PartnerConfig = {
-  COMMISSION_PCT: number | null
-  COMMISSION_BASE: 'session' | 'session-excluding-travel-and-extras' | 'guest-payment' | null
-  COMMISSION_PAYOUT_DAY: string | null
   GROUP_YOGA_MAX_PEOPLE: number | null
   DEMO_POLICY: 'on' | 'off'
   LIABILITY_TEXT: string | null
@@ -33,9 +30,6 @@ export type PartnerConfig = {
 }
 
 export const partner: PartnerConfig = {
-  COMMISSION_PCT: 10,
-  COMMISSION_BASE: 'guest-payment',
-  COMMISSION_PAYOUT_DAY: 'Monthly by bank transfer, with a statement',
   GROUP_YOGA_MAX_PEOPLE: null,
   DEMO_POLICY: 'off',
   LIABILITY_TEXT: null,
@@ -49,24 +43,10 @@ export const partner: PartnerConfig = {
 
 export const PARTNER_MENU_PDF = '/partners/villa-wellness-menu.pdf'
 
-export function commissionShare(lang: 'en' | 'id' = 'en') {
-  if (partner.COMMISSION_PCT != null) {
-    return lang === 'id'
-      ? `${partner.COMMISSION_PCT}% dari yang dibayar tamu`
-      : `${partner.COMMISSION_PCT}% of what the guest paid`
-  }
-  return lang === 'id' ? 'komisi dari setiap sesi' : 'a commission on every session'
-}
-
-export function commissionSentence(lang: 'en' | 'id' = 'en') {
-  if (partner.COMMISSION_PCT != null) {
-    return lang === 'id'
-      ? `Anda mendapat komisi ${partner.COMMISSION_PCT}% dari yang dibayar tamu.`
-      : `You earn a ${partner.COMMISSION_PCT}% commission of what the guest paid.`
-  }
+export function partnerSentence(lang: 'en' | 'id' = 'en') {
   return lang === 'id'
-    ? 'Anda dapat komisi dari setiap sesi.'
-    : 'You earn a commission on every session.'
+    ? 'Syarat partner singkat dan tertulis.'
+    : 'Partner terms are short and in writing.'
 }
 
 export const visibleCoaches = partner.COACHES.filter((coach) => coach.photo && coach.certification)

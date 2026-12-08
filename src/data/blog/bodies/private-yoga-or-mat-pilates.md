@@ -16,7 +16,7 @@ Private yoga’s published core format includes one or two people, subject to an
 
 Mat Pilates has its own participant rules and extra-person calculation. Compare the quote for the exact people who will attend rather than treating the entire household as one booking. A useful message says, for example, that one adult wants Pilates on Tuesday and two adults want yoga on Friday. It does not ask for a family wellness price while leaving the actual attendance undecided.
 
-If your group has different preferences, separate appointments may provide a clearer plan. The coordinator can discuss the options without promising that two different private classes will happen simultaneously within a single session.
+If your group has different preferences, separate appointments may provide a clearer plan. The coordinator can discuss the options without promising that two different private classes will happen simultaneously within one session.
 
 ## Check the room for the actual activity
 
@@ -44,7 +44,7 @@ Do not choose a prepaid programme only because it looks attractive. First check 
 
 ## Decide whether you want one visit or a routine
 
-A paid single session is a reasonable starting request if you are trying a private format for the first time. Explain what you would like to experience and which dates could work. After the appointment, you can discuss a regular pattern if it fits your plans and repeat professional availability can be confirmed.
+The 3-session pack is a reasonable starting request if you are trying a private format for the first time. Explain what you would like to experience and which dates could work. After the appointment, you can discuss a regular pattern if it fits your plans and repeat professional availability can be confirmed.
 
 The written quote confirms which service and session charges are eligible, along with any separately agreed external costs. Bali travel is included across the five named areas. Each pack names its dates, count and validity period; it is not an automatically renewing subscription.
 

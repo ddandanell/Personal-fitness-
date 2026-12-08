@@ -77,7 +77,7 @@ There is no free first session; the first visit is quoted in writing, so the quo
 
 If you are in Bali for a few weeks or living here through the season, a pack keeps the routine steady and lowers the price per session. Packs are paid in full upfront, so it helps to agree the days and times at the start. Free rescheduling is possible up to 24 hours before a session, if supply allows; inside 24 hours, the session is charged. Because the session happens under cover, a rainy forecast is rarely a reason to move it.
 
-You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather stay flexible, single sessions are always available as quoted in writing, and you can book a [private coach for your villa in Bali](/bali/personal-training) whenever your dates firm up.
+You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather stay flexible, start with the 3-session pack, quoted in writing, and you can book a [private coach for your villa in Bali](/bali/personal-training) whenever your dates firm up.
 
 ## Which areas we cover
 

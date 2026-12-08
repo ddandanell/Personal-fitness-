@@ -283,7 +283,6 @@ export function sampleBookings(): SampleBooking[] {
 }
 
 export const completedCount = 12
-export const commissionRate = 0.1
 
 export type QueueStage = 'New' | 'Matching' | 'Offered' | 'Confirmed' | 'Exceptions'
 

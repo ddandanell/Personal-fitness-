@@ -362,7 +362,6 @@
    "secondary": [
     "kerja sama villa wellness bali",
     "layanan yoga untuk tamu villa",
-    "komisi villa bali",
     "wellness untuk villa"
    ],
    "anchor": "program mitra villa di Bali"
@@ -1213,7 +1212,7 @@
    "money": false,
    "status": "live",
    "priority": "P3",
-   "primary": "session pack vs single session",
+   "primary": "3, 5 or 10 session pack",
    "secondary": [],
    "target": "/programmes"
   },
@@ -1502,7 +1501,6 @@
    "secondary": [
     "villa ancillary revenue bali",
     "villa upsell ideas bali",
-    "wellness commission for villa managers",
     "in-villa yoga for guests revenue"
    ],
    "target": "/villa-hotel-partners"

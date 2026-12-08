@@ -90,7 +90,7 @@ const sourceHash = createHash('sha256').update(JSON.stringify([menuServices, pro
 const doc = await PDFDocument.create()
 doc.setTitle('Personal Fitness Bali Villa Wellness Partner Menu')
 doc.setAuthor('PersonalFitness.id')
-doc.setSubject('Villa wellness services, partner commission and booking terms')
+doc.setSubject('Villa wellness services, partner terms and booking terms')
 doc.setKeywords(['Bali', 'villa wellness', 'personal training', 'private yoga', 'partner menu'])
 doc.setCreationDate(new Date('2026-11-18T00:00:00Z'))
 doc.setModificationDate(new Date('2026-11-18T00:00:00Z'))
@@ -169,9 +169,8 @@ first.pushOperators(popGraphicsState())
 text(first, 'Photos are illustrative. The professional for your hour is named on the quote.', M, 485, 7.2, regular, C.muted)
 
 rect(first, M, 419, W, 53, C.forest)
-text(first, '10%', M + 15, 430, 32, serif, C.white)
-text(first, 'Commission on what the guest paid.', M + 102, 450, 12, bold, C.white)
-wrap(first, 'Monthly bank transfer with a statement. Refunded sessions earn no commission.', M + 102, 435, W - 119, 8.5, 11, regular, C.white)
+text(first, 'Simple for your team.', M + 15, 450, 14, serif, C.white)
+wrap(first, 'Guests pay us from the written quote. Your team never handles payments.', M + 15, 435, W - 30, 8.5, 11, regular, C.white)
 text(first, 'The villa wellness menu', M, 394, 18, serif, C.forest)
 text(first, '60-MINUTE SESSIONS', 446, 396, 6.8, bold, C.muted)
 rect(first, M, 363, W, 20, C.sage)
@@ -209,12 +208,12 @@ text(first, 'Replies 08:00-20:00 Bali time', 333, 43, 8)
 // Page two holds the commercial and operating details.
 const second = pageBase(2)
 text(second, 'Your guests book. We coordinate.', M, 753, 27, serif, C.forest)
-text(second, 'A simple arrangement, with a written quote for every package and monthly commission.', M, 732, 10.1)
+text(second, 'A simple arrangement, with a written quote for every package.', M, 732, 10.1)
 const steps = [
   ['1', 'Share your villa menu', 'Place the menu in the villa or share the booking link.'],
   ['2', 'Guests contact the team', 'Include the villa name or partner reference in the request.'],
   ['3', 'Agree the session', 'The written quote names the professional and confirms the total.'],
-  ['4', 'Receive your commission', 'You earn 10% of what the guest paid, settled monthly.'],
+  ['4', 'Keep the week running', 'Your coordinator checks in with your team.'],
 ]
 steps.forEach(([number, title, detail], index) => {
   const xx = M + (index % 2) * 265
@@ -246,7 +245,7 @@ function policy(title, body, x, y, width = 242) {
 }
 policy('Booking and payment', 'A deposit confirms each booking, as set out in the written quote. Payment instructions are included in the written quote. Do not send card or bank details over WhatsApp.', M, 382)
 policy('Changes and availability', 'Reschedule up to 24 hours before the session if supply allows. Changes inside 24 hours are charged. All services depend on professional availability. Shared groups are quoted after a space check.', 313, 382)
-policy('Commission and settlement', 'You earn 10% of what the guest paid. We settle monthly by bank transfer with a statement. Refunded sessions earn no commission.', M, 268)
+policy('Pilot and partner terms', 'Start with a 30-day pilot at one or two villas. Either side can stop with 14 days notice by email or WhatsApp. Our short partner terms are online.', M, 268)
 policy('Travel and professional details', 'Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. The professional for the hour is named on the written quote. Insurance and liability notes are shared at onboarding.', 313, 268)
 rect(second, M, 91, W, 61, C.sage)
 text(second, 'Let us set up your villa wellness menu.', M + 13, 132, 14, serif, C.forest)

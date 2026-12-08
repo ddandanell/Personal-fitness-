@@ -14,10 +14,10 @@ for (const page of manifest) {
     const paragraph = textOf(match[1])
     assert.ok(!/travel (?:is|of|charge(?: is)?|fee(?: is)?) Rp (?:50|100|150|200)\.000/i.test(paragraph), page.path + ': old guest travel amount')
   }
+  assert.doesNotMatch(html.replace(/<script\b[^>]*src=[^>]*><\/script>/g, ' '), /\b10 ?%|ten percent|\bcommission\b|\bkomisi\b|single[ \u00a0-]sessions?|sesi tunggal/i, page.path + ': commission or single-session wording is not public')
   assert.doesNotMatch(html, /\[company legal name\]|Tukad Barito|Denpasar office|Kantor Denpasar|request-status/i, page.path + ': retired public copy')
   if (!page.path.startsWith('/villademo')) {
     assert.ok(/24 (?:hours|jam)/.test(text), page.path + ': 24-hour policy absent')
-    assert.ok(/10%/.test(text), page.path + ': partner commission absent')
   }
   checked++
 }
@@ -28,8 +28,7 @@ const server = await createServer({server:{middlewareMode:true},appType:'custom'
 try {
   const {partner} = await server.ssrLoadModule('/src/config/partner.ts')
   const {getService,sessionQuote} = await server.ssrLoadModule('/src/villa-demo/data.ts')
-  assert.equal(partner.COMMISSION_PCT,10)
-  assert.equal(partner.COMMISSION_BASE,'guest-payment')
+  assert.equal('COMMISSION_PCT' in partner, false)
   const yoga=getService('private-yoga')
   assert.equal(sessionQuote(2,yoga.maxGuests,yoga.slug).extraGuests,0)
   assert.equal(sessionQuote(2,getService('private-strength').maxGuests,'private-strength').extraGuests,1)
@@ -40,9 +39,10 @@ try {
     assert.equal(service.status, 'core', service.slug + ': published service availability')
     assert.doesNotMatch(service.statusNote, /(?:on|by) request/i)
   }
-  assert.ok(programmes.length >= 4)
+  assert.ok(programmes.length >= 3)
+  assert.equal(programmes.some((item) => item.sessions < 2), false, 'no single-session programme')
   assert.equal(getService('boxing').maxGuests,1)
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.pdf')).size>100000,true)
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.png')).size>100000,true)
 } finally {await server.close()}
-console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'10% of guest payment',designedPartnerAssets:2}))
+console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'none public',designedPartnerAssets:2}))

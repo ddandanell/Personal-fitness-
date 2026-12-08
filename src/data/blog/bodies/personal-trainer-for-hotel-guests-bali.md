@@ -97,7 +97,7 @@ Some guests stay one night. Others stay two or three weeks for work, a long holi
 
 A common plan is two or three strength sessions a week with the same professional where availability allows, plus one private yoga morning to recover. Because packs are paid in full upfront, it helps to agree the dates at the start. Free rescheduling is possible up to 24 hours before a session, if supply allows; inside 24 hours, the session is charged.
 
-You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather keep things flexible, single sessions are always available as quoted in writing, and you can still ask for your regular [personal trainer in Bali](/bali/personal-training) whenever your dates firm up.
+You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather keep things flexible, start with the 3-session pack, quoted in writing, and you can still ask for your regular [personal trainer in Bali](/bali/personal-training) whenever your dates firm up.
 
 ## Questions people ask
 

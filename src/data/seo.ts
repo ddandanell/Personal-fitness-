@@ -278,7 +278,7 @@ const hubs: SeoRecord[] = [
     path: '/villa-hotel-partners',
     primaryKeyword: 'villa wellness partner Bali',
     title: 'Villa Wellness Partner Programme Bali',
-    description: 'Add yoga, private strength training and Pilates across the villas you manage. A coordinator sets the week. Guests book by email or WhatsApp. You earn a commission.',
+    description: 'Add yoga, private strength training and Pilates across the villas you manage. A coordinator sets the week. Guests book by email or WhatsApp. Start with a 30-day pilot.',
     group: 'page', lastmod: '2026-11-16',
     related: [{ to: '/partner-terms', label: 'Partner terms' }, { to: '/id/mitra-villa', label: 'Program mitra villa' }, { to: '/private-yoga', label: 'Private yoga' }, { to: '/personal-training', label: 'Private Strength Training' }, { to: '/contact', label: 'Guest booking' }],
     crumbs: [HOME, { to: '/villa-hotel-partners', label: 'Partners' }],
@@ -287,7 +287,7 @@ const hubs: SeoRecord[] = [
     path: '/partner-terms',
     primaryKeyword: 'villa partner terms Bali',
     title: 'Villa Partner Terms | PersonalFitness.id',
-    description: 'Commission, payout, attribution, pilot and guest privacy for villa managers working with PersonalFitness.id.',
+    description: 'Attribution, pilot and guest privacy for villa managers working with PersonalFitness.id.',
     group: 'page', lastmod: '2026-11-16',
     related: [{ to: '/villa-hotel-partners', label: 'Partner programme' }, { to: '/id/mitra-villa', label: 'Program mitra' }, { to: '/contact', label: 'Contact' }],
     crumbs: [HOME, { to: '/villa-hotel-partners', label: 'Partners' }, { to: '/partner-terms', label: 'Terms' }],
@@ -305,7 +305,7 @@ const hubs: SeoRecord[] = [
     path: '/id/mitra-villa',
     primaryKeyword: 'program mitra wellness villa bali',
     title: 'Program Mitra Wellness Villa di Bali',
-    description: 'Tambahkan yoga, private strength training dan Pilates di setiap villa Anda. Kami kirim coach, tamu pesan lewat WhatsApp, Anda dapat komisi dari setiap sesi.',
+    description: 'Tambahkan yoga, private strength training dan Pilates di setiap villa Anda. Kami kirim coach, tamu pesan lewat WhatsApp. Mulai pilot 30 hari.',
     group: 'page', lastmod: '2026-11-16',
     related: [{ to: '/villa-hotel-partners', label: 'English partner page' }, { to: '/partner-terms', label: 'Syarat partner' }, { to: '/id', label: 'Beranda Indonesia' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/mitra-villa', label: 'Mitra villa' }],
@@ -695,7 +695,7 @@ const GUIDE_TITLES: Record<string, string> = {
   '/resources/mobility-coaching-at-home-what-it-is-and-is-not': 'Mobility Coaching at Home: What to Expect',
   '/resources/what-your-quote-contains': 'What Your Quote Contains | PersonalFitness.id',
   '/resources/train-in-a-bali-villa': 'How to Set Up a Villa for a Session',
-  '/resources/programmes-versus-drop-in': '4-Week Block vs Drop-in Sessions',
+  '/resources/programmes-versus-drop-in': 'Session Packs: Which Is Better Value?',
 }
 
 function postRecords(): SeoRecord[] {

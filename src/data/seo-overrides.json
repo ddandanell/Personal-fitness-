@@ -103,9 +103,9 @@
  },
  "/villa-hotel-partners": {
   "title": "Villa Wellness Partner Programme Bali | PersonalFitness.id",
-  "description": "Villa wellness partner programme in Bali: add yoga, training and Pilates for your guests. The guest pays us and you earn a commission. Start a 30-day pilot.",
-  "h1": "Villa wellness partner programme in Bali: you earn on every session",
-  "intro": "We work with villa and hotel managers in Bali. Guests book private sessions at the villa, pay us, and you earn commission on what they paid."
+  "description": "Villa wellness partner programme in Bali: add yoga, training and Pilates for your guests. The guest pays us and we coordinate. Start a 30-day pilot.",
+  "h1": "Villa wellness partner programme in Bali: wellness for every villa",
+  "intro": "We work with villa and hotel managers in Bali. Guests book private sessions at the villa and pay us, and a coordinator handles the rest."
  },
  "/bali/boxing-fitness": {
   "title": "Private Boxing Class Bali: Pad Work at Your Villa",
@@ -115,9 +115,9 @@
  },
  "/id/mitra-villa": {
   "title": "Program Mitra Wellness Villa di Bali | PersonalFitness.id",
-  "description": "Program mitra villa di Bali: tambahkan yoga, private training dan Pilates untuk tamu Anda. Tamu bayar ke kami, Anda dapat komisi. Mulai pilot 30 hari.",
+  "description": "Program mitra villa di Bali: tambahkan yoga, private training dan Pilates untuk tamu Anda. Tamu bayar ke kami dan kami yang atur. Mulai pilot 30 hari.",
   "h1": "Program mitra villa di Bali: wellness untuk setiap villa Anda",
-  "intro": "Kami bekerja sama dengan pengelola villa dan hotel di Bali. Tamu memesan sesi privat di villa, membayar ke kami, dan Anda mendapat komisi dari pembayaran tersebut."
+  "intro": "Kami bekerja sama dengan pengelola villa dan hotel di Bali. Tamu memesan sesi privat di villa, membayar ke kami, dan koordinator kami mengurus sisanya."
  },
  "/how-it-works": {
   "title": "How to Book a Personal Trainer at Home | PersonalFitness.id",
@@ -480,10 +480,10 @@
   "intro": "How couples yoga at your villa or home works, including the floor space two people need and when a third guest needs a written quote."
  },
  "/resources/programmes-versus-drop-in": {
-  "title": "Session Pack or Single Session: Which Is Better Value?",
-  "description": "When a 3, 5 or 10-session pack beats a single session for a Bali stay or Jakarta week, and when one paid hour is the better first step.",
-  "h1": "When a session pack beats a single session",
-  "intro": "When a session pack is the better buy than a single visit, and when a first paid hour is still the clearer place to start."
+  "title": "3, 5 or 10 Session Pack: Which Is Better Value?",
+  "description": "How to choose a 3, 5 or 10-session pack for a Bali stay or Jakarta week, and how to match the count to the dates you really have.",
+  "h1": "How to choose a 3, 5 or 10 session pack",
+  "intro": "How to match a session pack to your dates, so you only buy the sessions you will use."
  },
  "/jakarta/kelapa-gading": {
   "title": "Personal Trainer Kelapa Gading: Home Sessions",

@@ -77,7 +77,6 @@ export const coreServices = services.filter((item) => item.status === 'core')
 export const listedServices = services.filter((item) => item.status !== 'held')
 
 export const programmes: Programme[] = [
-  { slug: 'single', title: 'Single Session', sessions: 1, blurb: 'One private session, arranged as part of your package or request.', includes: ['60 minutes per visit'] },
   { slug: 'pack-3', title: '3-Session Pack (Short Stay)', sessions: 3, blurb: 'Three private strength training sessions for a short stay.', includes: ['60 minutes per visit'] },
   { slug: 'pack-5', title: '5-Session Pack (Most Popular)', sessions: 5, blurb: 'Five private strength training sessions for a week or two on the island.', includes: ['60 minutes per visit'] },
   { slug: 'pack-10', title: '10-Session Pack (Extended Stay)', sessions: 10, blurb: 'Ten private strength training sessions for an extended stay.', includes: ['60 minutes per visit'] },

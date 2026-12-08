@@ -13,7 +13,7 @@ import { trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { PARTNER_ENQUIRY_MESSAGE, PARTNER_ENQUIRY_MESSAGE_ID, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
 import {
   PARTNER_MENU_PDF,
-  commissionSentence,
+  partnerSentence,
   partner,
 } from '@/config/partner'
 
@@ -53,8 +53,8 @@ const partnerCardId: Record<string, string> = {
 const copy = {
   en: {
     eyebrow: 'For villa managers',
-    h1: 'Wellness for every villa you manage. You earn on every session.',
-    sub: `Built for villa managers and hospitality teams. Put yoga, private strength training, Pilates, stretching, boxing and meditation on the menu in the villas you manage. A coordinator can plan the week, as supply allows. An instructor comes to the guest, and the guest pays us. ${commissionSentence('en')}`,
+    h1: 'Wellness for every villa you manage.',
+    sub: `Built for villa managers and hospitality teams. Put yoga, private strength training, Pilates, stretching, boxing and meditation on the menu in the villas you manage. A coordinator can plan the week, as supply allows. An instructor comes to the guest, and the guest pays us. ${partnerSentence('en')}`,
     primary: 'Talk to us',
     secondary: 'Open the partner menu (PDF)',
     switch: 'Bahasa Indonesia',
@@ -64,7 +64,7 @@ const copy = {
       'Tell your coordinator which villas, areas and days you want covered.',
       'Guests request the session by email or WhatsApp. The request carries your partner code.',
       'An instructor comes to the villa. The guest pays us.',
-      `You earn a ${partner.COMMISSION_PCT}% commission of what the guest paid, paid monthly by bank transfer with a statement.`,
+      'Your coordinator keeps the week on track and checks in with your team.',
     ],
     guestsTitle: 'What your guests can book',
     priceNote: 'Every guest session is quoted in writing for your villa and dates. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.',
@@ -76,7 +76,6 @@ const copy = {
       'A printed menu card for each villa',
       'Booking by email or WhatsApp, with your partner code',
       'A weekly rhythm you can offer your guests',
-      'A simple monthly statement from our team',
       '30-day pilot at 1–2 villas first',
     ],
     spaceTitle: 'Have a space?',
@@ -89,7 +88,7 @@ const copy = {
     replyHours: 'We reply between 08:00 and 20:00 Bali time.',
     terms: 'Partner terms',
     faqs: [
-      ['Who pays?', 'The guest pays us. We pay you 10% of what the guest paid, monthly by bank transfer, with a statement.'],
+      ['Who pays?', 'The guest pays us, using the written quote. Your team never handles payments.'],
       ['Do we need a contract?', 'Only our short partner terms.'],
       ['What if a coach can’t come?', 'We tell the guest straight away and offer a new time or a full refund.'],
       ['Privacy?', 'Your team gets the time and villa only. Guest health notes stay with the coach.'],
@@ -111,8 +110,8 @@ const copy = {
   },
   id: {
     eyebrow: 'Untuk pengelola villa',
-    h1: 'Wellness untuk setiap villa Anda. Anda dapat komisi dari setiap sesi.',
-    sub: `Dibangun untuk pengelola villa dan tim hospitality. Letakkan yoga, private strength training, Pilates, stretching, boxing dan meditasi di menu villa yang Anda kelola. Koordinator dapat mengatur minggu, tergantung ketersediaan instruktur. Instruktur yang disebutkan pada kutipan tertulis datang ke tamu, dan tamu membayar ke kami. ${commissionSentence('id')}`,
+    h1: 'Wellness untuk setiap villa Anda.',
+    sub: `Dibangun untuk pengelola villa dan tim hospitality. Letakkan yoga, private strength training, Pilates, stretching, boxing dan meditasi di menu villa yang Anda kelola. Koordinator dapat mengatur minggu, tergantung ketersediaan instruktur. Instruktur yang disebutkan pada kutipan tertulis datang ke tamu, dan tamu membayar ke kami. ${partnerSentence('id')}`,
     primary: 'Bicara dengan kami',
     secondary: 'Buka menu partner (PDF)',
     switch: 'English',
@@ -122,7 +121,7 @@ const copy = {
       'Beritahu koordinator villa, area, dan hari yang ingin dicakup.',
       'Tamu meminta sesi lewat email atau WhatsApp. Pesanan membawa kode partner Anda.',
       'Instruktur privat profesional datang ke villa. Tamu membayar ke kami.',
-      `Anda mendapat komisi ${partner.COMMISSION_PCT}% dari yang dibayar tamu, dibayar setiap bulan lewat transfer bank beserta laporan.`,
+      'Koordinator Anda menjaga jadwal minggu berjalan dan berkomunikasi dengan tim Anda.',
     ],
     guestsTitle: 'Yang bisa dipesan tamu',
     priceNote: 'Setiap sesi tamu dikutip secara tertulis untuk villa dan tanggal Anda. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan.',
@@ -134,7 +133,6 @@ const copy = {
       'Kartu menu cetak untuk setiap villa',
       'Pemesanan lewat email atau WhatsApp, dengan kode partner Anda',
       'Ritme mingguan yang bisa Anda tawarkan ke tamu',
-      'Laporan bulanan sederhana dari tim kami',
       'Pilot 30 hari di 1–2 villa dulu',
     ],
     spaceTitle: 'Ada ruang bersama?',
@@ -147,7 +145,7 @@ const copy = {
     replyHours: 'Kami membalas pukul 08:00-20:00 waktu Bali.',
     terms: 'Syarat partner',
     faqs: [
-      ['Siapa yang membayar?', 'Tamu membayar ke kami. Kami bayar 10% dari yang dibayar tamu, setiap bulan lewat transfer bank, beserta laporan.'],
+      ['Siapa yang membayar?', 'Tamu membayar ke kami, sesuai kutipan tertulis. Tim Anda tidak menangani pembayaran.'],
       ['Perlu kontrak?', 'Hanya syarat partner singkat kami.'],
       ['Kalau coach berhalangan?', 'Kami langsung kabari tamu dan tawarkan waktu baru atau pengembalian dana penuh.'],
       ['Privasi tamu?', 'Tim Anda hanya menerima jadwal dan villa. Catatan kesehatan tamu hanya untuk coach.'],

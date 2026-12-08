@@ -115,7 +115,7 @@
     "slug": "two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
     "briefId": "B005",
     "title": "Two, three or four weeks: choosing a fitness programme for your stay",
-    "description": "How 3, 5 and 10 session blocks work, who they are for, and when a single session is the better buy.",
+    "description": "How 3, 5 and 10 session blocks work, who they are for, and how to match the count to your dates.",
     "date": "2026-11-14",
     "primaryQuery": "two, three or four weeks: choosing a fitness programme for your stay",
     "service": "Programmes",
@@ -527,7 +527,7 @@
       },
       {
         "q": "Can I start with one visit?",
-        "a": "Yes. Request a paid single visit, then discuss a longer programme if the format and confirmed dates fit your plans."
+        "a": "Yes. Start with the 3-session pack, then discuss a longer programme if the format and confirmed dates fit your plans."
       }
     ]
   },
@@ -553,7 +553,7 @@
       },
       {
         "q": "Does travel apply once for a whole stay?",
-        "a": "Travel is included in every accepted Ubud visit. There is no separate guest travel fee for a single session or pack visit."
+        "a": "Travel is included in every accepted Ubud visit. There is no separate guest travel fee for a pack visit."
       }
     ],
     "imageAlt": "Indonesian male trainer coaching an adult European woman through a light dumbbell curl",
@@ -745,7 +745,7 @@
       },
       {
         "q": "Does travel apply once for the stay?",
-        "a": "Travel is included in every accepted Uluwatu visit. There is no separate guest travel fee for a single session or pack visit."
+        "a": "Travel is included in every accepted Uluwatu visit. There is no separate guest travel fee for a pack visit."
       }
     ],
     "imageAlt": "Indonesian male trainer guiding an adult Australian woman through a controlled resistance band movement",
@@ -856,7 +856,7 @@
       },
       {
         "q": "Apakah ada sesi percobaan gratis?",
-        "a": "Tidak. Kunjungan pertama dituliskan dalam penawaran seperti kunjungan lainnya, supaya sesi yang Anda terima sama persis dengan penawaran. Jika Anda ingin mencoba dulu sebelum berkomitmen, mulai dengan satu sesi, lalu pilih paket 3, 5 atau 10 sesi setelahnya jika cocok."
+        "a": "Tidak. Kunjungan pertama dituliskan dalam penawaran seperti kunjungan lainnya, supaya sesi yang Anda terima sama persis dengan penawaran. Jika Anda ingin mencoba dulu sebelum berkomitmen, mulai dengan paket 3 sesi, lalu pilih paket 5 atau 10 sesi setelahnya jika cocok."
       },
       {
         "q": "Bagaimana cara membayar dan mengubah jadwal?",
@@ -868,7 +868,7 @@
     "slug": "how-villa-managers-add-wellness-revenue",
     "briefId": "B038",
     "title": "How Villa Managers Add Wellness Revenue in Bali",
-    "description": "How villa managers add wellness revenue in Bali: guests book private sessions at the villa and you earn 10% of what they paid. Ask on WhatsApp.",
+    "description": "How villa managers add wellness revenue in Bali: guests book private sessions at the villa and a coordinator handles the rest. Ask on WhatsApp.",
     "date": "2026-12-06",
     "primaryQuery": "how villa managers add wellness revenue",
     "service": "Booking",
@@ -879,8 +879,8 @@
     "bodyFile": "how-villa-managers-add-wellness-revenue.md",
     "faqs": [
       {
-        "q": "How much commission do villa managers earn?",
-        "a": "You earn 10% of what the guest paid on every session booked with your partner code or sent by your team. It is paid monthly by bank transfer with a statement. Guests pay the amount on their written quote, so the commission does not raise the guest's bill. Refunded sessions earn no commission."
+        "q": "How does the partner programme work for villa managers?",
+        "a": "Your guests book private sessions at the villa, by email or WhatsApp, with your partner code or through your team. The guest pays PersonalFitness.id the amount on their written quote, and a coordinator handles the rest."
       },
       {
         "q": "Do we need staff or equipment to offer wellness sessions?",
@@ -896,7 +896,7 @@
       },
       {
         "q": "Can we try it before signing up all our villas?",
-        "a": "Yes. The partner terms begin with a 30-day pilot at one or two villas. Either side can stop with 14 days' notice by email or WhatsApp, and any commission already earned is still paid. Only our short partner terms apply; there is no long contract."
+        "a": "Yes. The partner terms begin with a 30-day pilot at one or two villas. Either side can stop with 14 days' notice by email or WhatsApp. Only our short partner terms apply; there is no long contract."
       }
     ]
   }

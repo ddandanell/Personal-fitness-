@@ -65,7 +65,7 @@ The villa can place the session menu in a welcome book, guest folder or private 
 4. A preferred two-hour window and an alternative.
 5. A one-line description of the room.
 
-The property contact can add the gate, reception or parking instructions. The coordinator then checks the request and sends a written quote. The guest pays PersonalFitness.id through the confirmed payment route. The property earns a commission on attributed paid sessions under the partner terms.
+The property contact can add the gate, reception or parking instructions. The coordinator then checks the request and sends a written quote. The guest pays PersonalFitness.id through the confirmed payment route. Bookings made with the property's partner code are linked to the property under the partner terms.
 
 Read [how villa managers book guest fitness sessions](/resources/how-villa-managers-book-guest-fitness-sessions) for the full handoff between property, guest and coordinator. The [WhatsApp enquiry guide](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer) shows the useful first-message fields.
 

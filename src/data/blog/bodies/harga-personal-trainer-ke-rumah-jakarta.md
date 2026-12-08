@@ -14,7 +14,7 @@ Harga sesi privat di rumah atau apartemen berbeda dari kelas umum, karena Anda m
 - **Jumlah orang:** yoga privat dan meditasi terpandu sudah mencakup hingga dua orang. Sesi lain dihitung untuk satu orang, lalu orang tambahan dituliskan di penawaran bila formatnya memungkinkan.
 - **Durasi:** sesi standar berlangsung 60 menit. Durasi 90 menit dituliskan sebagai perpanjangan di penawaran.
 - **Area dan gedung:** akses lobi, tower dan aturan tamu menentukan seberapa cepat jadwal bisa dikonfirmasi.
-- **Paket atau sesi tunggal:** rutinitas mingguan biasanya lebih cocok dengan paket 3, 5 atau 10 sesi.
+- **Pilihan paket:** rutinitas mingguan biasanya lebih cocok dengan paket 3, 5 atau 10 sesi.
 
 Perhatikan bagian "sudah mencakup". Pasangan atau dua anggota keluarga bisa berlatih bersama dalam yoga privat atau meditasi terpandu tanpa tambahan, sedangkan format lain perlu dijelaskan sejak awal agar penawaran akurat.
 
@@ -113,7 +113,7 @@ Yoga privat dan meditasi terpandu sudah mencakup dua orang. Untuk latihan kekuat
 
 ### Apakah ada sesi percobaan gratis?
 
-Tidak. Kunjungan pertama dituliskan dalam penawaran seperti kunjungan lainnya, supaya sesi yang Anda terima sama persis dengan penawaran. Jika Anda ingin mencoba dulu sebelum berkomitmen, mulai dengan satu sesi, lalu pilih paket 3, 5 atau 10 sesi setelahnya jika cocok.
+Tidak. Kunjungan pertama dituliskan dalam penawaran seperti kunjungan lainnya, supaya sesi yang Anda terima sama persis dengan penawaran. Jika Anda ingin mencoba dulu sebelum berkomitmen, mulai dengan paket 3 sesi, lalu pilih paket 5 atau 10 sesi setelahnya jika cocok.
 
 ### Bagaimana cara membayar dan mengubah jadwal?
 

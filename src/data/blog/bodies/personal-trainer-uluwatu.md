@@ -66,7 +66,7 @@ Evening sessions on the Bukit compete with traffic the other way. A 16:00–18:0
 
 We will not run a circuit on a cliff edge. We will not sell a sunrise photoshoot. We will not treat a villa Instagram as a booking. We will not add swimming because the infinity pool is in the brief. Swimming stays held. The live hours are training, yoga, Pilates, mobility, boxing fitness and meditation. Pick one. Send the floor. Send the window.
 
-If the stay is two nights, a single visit may fit best. For two weeks in Pecatu, compare an eligible 3, 5 or 10-session training pack with the actual mornings you can attend. Travel is included on each accepted Uluwatu visit. WhatsApp +62 811-3803-488 starts the request, and the [Uluwatu area page](/bali/uluwatu) gives local access guidance.
+If the stay is two nights, the 3-session pack may fit best. For two weeks in Pecatu, compare an eligible 3, 5 or 10-session training pack with the actual mornings you can attend. Travel is included on each accepted Uluwatu visit. WhatsApp +62 811-3803-488 starts the request, and the [Uluwatu area page](/bali/uluwatu) gives local access guidance.
 
 ## Confirm the session format
 

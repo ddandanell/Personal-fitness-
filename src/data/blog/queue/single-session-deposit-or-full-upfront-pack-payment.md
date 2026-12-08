@@ -1,4 +1,4 @@
-A single private fitness session and a prepaid pack are confirmed in different ways. For an eligible 3, 5 or 10-session pack, the full pack total is paid upfront. The written quote names the service, location, participants, dates or scheduling scope, price and payment instructions before either rule applies.
+A deposit and a full upfront payment confirm a booking in different ways. For an eligible 3, 5 or 10-session pack, the full pack total is paid upfront. The written quote names the service, location, participants, dates or scheduling scope, price and payment instructions before either rule applies.
 
 This guide answers the payment-timing question. It does not replace the [pricing page](/pricing), which owns the written quotes, or the [written quote guide](/resources/what-a-written-quote-includes-before-you-pay), which explains every field to check before paying. Use it when you already understand the proposed session and want to know what payment actually confirms.
 
@@ -10,7 +10,7 @@ The next useful document is the written quote. It should describe the appointmen
 
 Once the quote is accurate, follow the payment instructions on that document. PersonalFitness.id does not ask for card or bank details in WhatsApp. A screenshot of the [pricing page](/pricing) is not a payment instruction, and a verbal estimate is not a confirmed appointment.
 
-For one accepted session, a deposit confirms the appointment described on the quote. The amount and the timing of any remaining payment are stated on the same written quote.
+For an accepted first appointment, a deposit can confirm the booking described on the quote. The amount and the timing of any remaining payment are stated on the same written quote.
 
 If an accepted second guest, a longer duration or another separately agreed cost changes the complete total, the deposit follows the revised written quote rather than the earlier one.
 
@@ -22,13 +22,13 @@ The [programmes](/programmes) use a counted number of eligible sessions, such as
 
 The quote should still make the useful operating details clear. Check the number of visits, eligible session format, participants, location, dates or scheduling process, and validity window. A ten-session payment does not create an open-ended membership or guarantee any time you ask for. It confirms the agreed pack under the written scheduling rules.
 
-## A single visit can be the sensible first choice
+## The 3-session pack can be the sensible first choice
 
-You do not need to buy a pack before trying the service. A paid single visit is useful when you have only one suitable date, have not tested the room, or do not yet know whether your travel or work schedule can support repeated appointments.
+You do not need a long pack before trying the service. The 3-session pack is useful for a short stay, when you have not tested the room, or when you do not yet know whether your travel or work schedule can support repeated appointments.
 
-Consider a short Bali stay with one free morning. A Jakarta resident with a stable weekly window may find a pack more practical, but the actual appointment count and building access still need to work.
+Consider a short Bali stay with a few free mornings. A Jakarta resident with a stable weekly window may find a larger pack more practical, but the actual appointment count and building access still need to work.
 
-Compare the decision through the [single session and programme options](/programmes). Choose the product that matches real available dates, not only the lowest cost.
+Compare the decision through the [programme options](/programmes). Choose the pack that matches real available dates.
 
 ## Travel and location still belong on the quote
 
@@ -48,7 +48,7 @@ This matters for the deposit calculation. A deposit worked out on a one-person q
 
 ## What rescheduling does to a confirmed payment
 
-Free rescheduling is available up to 24 hours before the session when supply allows. Inside 24 hours, the session is charged. This rule applies to confirmed single visits and scheduled pack visits.
+Free rescheduling is available up to 24 hours before the session when supply allows. Inside 24 hours, the session is charged. This rule applies to every confirmed and scheduled pack visit.
 
 Rescheduling is not the same as cancelling a pack validity window. A prepaid pack still follows the dates and validity terms on its quote. If your accommodation, flights or work schedule may change, read [refunds and rescheduling](/refunds-rescheduling) before paying and ask about anything that is unclear.
 
@@ -60,14 +60,14 @@ Suppose one adult wants private strength training at an accepted Seminyak villa.
 
 Now suppose the same guest has five confirmed dates and wants an eligible five-session pack. Travel is included for each accepted Seminyak visit, and the quote should show the dates or scheduling scope and validity.
 
-These are two different purchases. Ask the coordinator to issue the correct written quote for the option you want.
+These are two different quotes. Ask the coordinator to issue the correct written quote for the option you want.
 
 ## Check these details before paying
 
 Use this short review:
 
 1. Is the service named correctly?
-2. Is this a single session or an eligible 3, 5 or 10-session pack?
+2. Is this an eligible 3, 5 or 10-session pack?
 3. Are the city, area and actual property correct?
 4. Is the participant count correct for the chosen format?
 5. Are the duration and dates or scheduling scope clear?
@@ -78,6 +78,6 @@ For a pack, confirm that the full upfront total matches the stated session count
 
 ## Request the right quote
 
-Open [how booking works](/how-it-works) if you need the full sequence from enquiry to delivery. When you are ready, use the [availability enquiry](/contact) and send the city, area, session, participant count, preferred window and an alternative. Mention whether you want one paid visit or an eligible pack.
+Open [how booking works](/how-it-works) if you need the full sequence from enquiry to delivery. When you are ready, use the [availability enquiry](/contact) and send the city, area, session, participant count, preferred window and an alternative. Mention which eligible pack you want.
 
 The coordinator will check the actual professional and location, then provide a written quote with payment instructions. A person replies between 08:00 and 20:00 Bali time. Do not send card or bank details in WhatsApp, and do not treat an enquiry as a reserved appointment before the required payment is received.

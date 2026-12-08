@@ -25,7 +25,7 @@ If you already train reformer at a Jakarta studio, keep that studio. Add home ma
 - People: the second person is not free on mat, unlike yoga.
 - Area: travel included in Canggu, Seminyak, Sanur, Ubud and Uluwatu; other areas on request.
 - Duration.
-- Programme: a single visit or a 3, 5 or 10 session pack.
+- Programme: a 3, 5 or 10 session pack.
 - Props you want us to bring versus props you have. We do not haul a reformer. We may plan around a band.
 
 A villa that wants four people on a narrow landing will get a no, not a discount.
