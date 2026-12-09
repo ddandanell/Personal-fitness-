@@ -49,7 +49,7 @@ If a visitor wants a longer personal programme, compare the actual available dat
 
 The weekly idea must match the villa’s actual address. The [Bali service hub](/bali) explains the published areas. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. The exact property, guest setup and professional’s diary still need confirmation before a recurring slot can be agreed.
 
-Travel is included on every accepted visit within the five named Bali areas. Three Ubud appointments therefore carry three session charges and no guest travel fees. Any eligible pack reduction is applied to the session price as published and confirmed on the written quote.
+Travel is included on every accepted visit within the five named Bali areas. Three Ubud appointments therefore carry three session charges, with travel included. Any eligible pack reduction is applied to the session price as published and confirmed on the written quote.
 
 For Jakarta properties, use the [Jakarta service hub](/jakarta). Accepted South and Central Jakarta pockets use the in-zone coverage. North, West and East Jakarta remain by request. Building access, tower details and visitor rules need to be included before the appointment is confirmed.
 

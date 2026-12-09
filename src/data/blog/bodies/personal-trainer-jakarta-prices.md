@@ -28,7 +28,7 @@ Missing tower information is how 06:30 sessions die. We will ask for it. Other o
 
 ## Hidden costs people forget
 
-Parking. Overtime if the lobby holds the coach. A second person who “just joins”. A 90-minute request that was priced as 60. A travel fee for BSD that appeared after the “Jakarta rate”. A package that expires while you are in Singapore for work.
+Parking. Overtime if the lobby holds the coach. A second person who “just joins”. A 90-minute request that was priced as 60. A BSD add-on that appeared after the “Jakarta rate”. A package that expires while you are in Singapore for work.
 
 They also expire on a validity window. That is not hidden if you read the quote. It is hidden if you only read the percentage on a social post.
 

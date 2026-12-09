@@ -311,6 +311,7 @@ export function PricingPage() {
           </div>
           <div className="cluster" style={{ marginTop: 28 }}>
             <Link to="/programmes" className="text-link">How session blocks work<ArrowUpRight size={15} /></Link>
+            <Link to="/resources/what-your-quote-contains" className="text-link">What your written quote contains<ArrowUpRight size={15} /></Link>
             <Link to="/villa-hotel-partners" className="text-link">Villa partner page<ArrowUpRight size={15} /></Link>
           </div>
         </div>
@@ -400,6 +401,7 @@ export function ContactPage() {
           <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
           <Link to="/faq" className="button button-outline">Read the FAQ</Link>
           <Link to="/how-it-works" className="button button-outline">How it works</Link>
+          <Link to="/resources/what-your-quote-contains" className="button button-outline">What a quote contains</Link>
           <Link to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer" className="button button-outline">WhatsApp template</Link>
         </div>
       </PageIntro>

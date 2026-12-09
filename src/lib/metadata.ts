@@ -116,8 +116,9 @@ export function hreflangFor(pathname: string) {
     ]
   }
   const canonical = SITE_ORIGIN + (seoCanonical(pathname) === '/' ? '/' : seoCanonical(pathname))
+  const lang = pageMetadata(pathname).htmlLang === 'id' ? 'id-ID' : 'en-ID'
   return [
-    { hreflang: 'en-ID', href: canonical },
+    { hreflang: lang, href: canonical },
     { hreflang: 'x-default', href: canonical },
   ]
 }

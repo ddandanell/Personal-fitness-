@@ -33,7 +33,7 @@ export default function WellnessHowItWorks() {
       <PageIntro eyebrow="How it works" title="From your first message to a coach at your door." description="Eight steps from the first message to aftercare. We match a professional, send a written quote, then confirm the hour at your villa or home after payment is verified.">
         <div className="cluster">
           <Link to="/contact" className="button button-primary">Start at step one<ArrowUpRight size={16} /></Link>
-          <Link to="/pricing" className="button button-outline">See session prices</Link>
+          <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
         </div>
       </PageIntro>
       <section className="section">
@@ -57,6 +57,7 @@ export default function WellnessHowItWorks() {
             <p className="large-copy">The quote names the session, the people, the travel and the cancellation line. If a cost is not written there, it is not assumed.</p>
             <div className="cluster" style={{ marginTop: 18 }}>
               <TextLink to="/pricing">Packages and quotes</TextLink>
+              <TextLink to="/resources/what-your-quote-contains">What your written quote contains</TextLink>
               <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
               <TextLink to="/faq">Common questions</TextLink>
             </div>

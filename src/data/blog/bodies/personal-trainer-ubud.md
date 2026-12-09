@@ -24,7 +24,7 @@ You train at the house you already have permission to use.
 
 The [pricing page](/pricing) explains how the written quote is built. Compare like for like with [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like): the same service, duration and participant count have the same Bali coverage across the five included areas.
 
-A two-week stay can use a 3, 5 or 10-session pack if the actual appointment count and validity window fit. There is no separate Ubud travel fee on each visit. Unused sessions follow the validity window on the quote.
+A two-week stay can use a 3, 5 or 10-session pack if the actual appointment count and validity window fit. Travel is included on each Ubud visit. Unused sessions follow the validity window on the quote.
 
 There is no free intro hour. There is no jungle premium. There is no sunrise tax. There is duration and headcount.
 

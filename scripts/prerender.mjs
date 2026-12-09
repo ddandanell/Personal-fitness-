@@ -42,7 +42,22 @@ try {
     html = html.replace(/\s*<link rel="alternate"[^>]*>/g, '')
     html = html.replace('<link rel="canonical"', hreflangFor(record.path).map((tag) => '<link rel="alternate" hreflang="' + tag.hreflang + '" href="' + escape(tag.href) + '" />\n    ').join('') + '<link rel="canonical"')
     if (body.includes('src="' + record.image + '"')) {
-      html = html.replace('<link rel="canonical"', '<link rel="preload" as="image" href="' + escape(record.image) + '" fetchpriority="high" />\n    <link rel="canonical"')
+      // React already emits a responsive preload (imageSrcSet) for an eager hero image inside the body. Copy that hint into
+      // <head> instead of adding a second, full-size preload. Otherwise preload with the same srcset/sizes as the <img>,
+      // so mobile browsers fetch the small candidate rather than the 1440px file.
+      const stem = record.image.replace(/\.webp$/, '')
+      const marker = body.indexOf('<link rel="preload" as="image" imageSrcSet="' + stem)
+      if (marker >= 0) {
+        const reactPreload = body.slice(marker, body.indexOf('>', marker) + 1)
+        html = html.replace('<link rel="canonical"', () => reactPreload + '\n    <link rel="canonical"')
+      } else {
+        const at = body.indexOf('src="' + record.image + '"')
+        const tag = body.slice(body.lastIndexOf('<img', at), body.indexOf('>', at) + 1)
+        const srcset = (tag.match(/srcSet="([^"]+)"/) || [])[1]
+        const sizes = (tag.match(/sizes="([^"]+)"/) || [])[1]
+        const responsive = srcset ? ' imagesrcset="' + srcset + '"' + (sizes ? ' imagesizes="' + sizes + '"' : '') : ''
+        html = html.replace('<link rel="canonical"', () => '<link rel="preload" as="image" href="' + escape(record.image) + '"' + responsive + ' fetchpriority="high" />\n    <link rel="canonical"')
+      }
     }
     const filename = record.path === '/' ? path.join(dist, 'index.html') : path.join(dist, record.path.slice(1) + '.html')
     await fs.mkdir(path.dirname(filename), { recursive: true })

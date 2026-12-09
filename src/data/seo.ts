@@ -295,8 +295,8 @@ const hubs: SeoRecord[] = [
   {
     path: '/team',
     primaryKeyword: 'PersonalFitness.id team',
-    title: 'Team | PersonalFitness.id',
-    description: 'Company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote.',
+    title: 'PersonalFitness.id Team: How Coaches Are Matched',
+    description: 'PersonalFitness.id team: company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote.',
     group: 'page', lastmod: '2026-11-16',
     related: [{ to: '/about', label: 'About' }, { to: '/professional-standards', label: 'Standards' }, { to: '/villa-hotel-partners', label: 'Partners' }],
     crumbs: [HOME, { to: '/team', label: 'Team' }],

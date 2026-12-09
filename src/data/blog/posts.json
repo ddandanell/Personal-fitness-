@@ -545,7 +545,7 @@
     "faqs": [
       {
         "q": "Is Ubud in-zone?",
-        "a": "Yes. Travel is included for Ubud. There is no added guest travel fee."
+        "a": "Yes. Travel is included for Ubud."
       },
       {
         "q": "Is the valley view the venue?",
@@ -553,7 +553,7 @@
       },
       {
         "q": "Does travel apply once for a whole stay?",
-        "a": "Travel is included in every accepted Ubud visit. There is no separate guest travel fee for a pack visit."
+        "a": "Travel is included in every accepted Ubud visit, including each visit in a pack."
       }
     ],
     "imageAlt": "Indonesian male trainer coaching an adult European woman through a light dumbbell curl",
@@ -745,7 +745,7 @@
       },
       {
         "q": "Does travel apply once for the stay?",
-        "a": "Travel is included in every accepted Uluwatu visit. There is no separate guest travel fee for a pack visit."
+        "a": "Travel is included in every accepted Uluwatu visit, including each visit in a pack."
       }
     ],
     "imageAlt": "Indonesian male trainer guiding an adult Australian woman through a controlled resistance band movement",

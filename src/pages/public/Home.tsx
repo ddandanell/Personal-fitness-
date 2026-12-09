@@ -32,6 +32,18 @@ const homeFaqs = [
   faqs.find((pair) => pair[0].includes('Canggu in-zone')),
 ].filter((pair): pair is (typeof faqs)[number] => Boolean(pair))
 
+function ServiceCard({ service, index }: { service: (typeof publicServices)[number]; index: number }) {
+  return (
+    <Link to={`/${service.slug}`} className="service-card">
+      <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div>
+      <span className="service-index">0{index + 1}</span>
+      <h3>{service.title}</h3>
+      <p>Bali · Jakarta · {service.durationMin} min</p>
+      <span className="text-link">Open {service.title.toLowerCase()}<ArrowUpRight size={15} /></span>
+    </Link>
+  )
+}
+
 export default function Home() {
   return (
     <>
@@ -42,11 +54,10 @@ export default function Home() {
             <h1>{HOME_SEO?.h1 || 'Personal trainer at your villa or home in Bali and Jakarta'}</h1>
             <p className="hero-lede">{HOME_SEO?.intro ? <IntroText text={HOME_SEO.intro} /> : 'Private strength training, yoga, Pilates and more, brought to villas, homes and hotels in Bali and Jakarta. Book on WhatsApp and get a written quote.'}</p>
             <div className="cluster">
-              <Link to="/contact" className="button button-primary">Check availability<ArrowUpRight size={17} /></Link>
+              <Link to="/contact" className="button button-primary">Get my written quote<ArrowUpRight size={17} /></Link>
               <Link to="/pricing" className="button button-outline-light">Packages and quotes</Link>
-              <Link to="/bali/personal-training" className="button button-outline-light">Bali sessions</Link>
             </div>
-            <p className="hero-micro"><ShieldCheck size={16} />You get a clear written quote before you pay.</p>
+            <p className="hero-micro"><ShieldCheck size={16} />Written quote before you pay · access checked first · no card details in WhatsApp</p>
           </div>
           <ParallaxImage src="/images/editorial/home.webp" alt="Instructor coaching an adult client through a private villa workout" eager className="hero-session-image" />
         </div>
@@ -61,16 +72,15 @@ export default function Home() {
         <div className="shell">
           <SectionTitle eyebrow="Sessions" title="Private sessions at your villa, home or hotel." copy="Choose strength training, yoga, mat Pilates, bodywork and recovery, dance fitness, mobility coaching, boxing fitness or guided meditation. Yoga and meditation already include a pair. Boxing is for one guest." action={<TextLink to="/pricing">Packages and quotes</TextLink>} />
           <div className="service-card-grid">
-            {publicServices.map((service, index) => (
-              <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
-                <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
-                <span className="service-index">0{index + 1}</span>
-                <h3>{service.title}</h3>
-                <p>Bali · Jakarta · {service.durationMin} min</p>
-                <span className="text-link">Open {service.title.toLowerCase()}<ArrowUpRight size={15} /></span>
-              </Link>
-            ))}
+            {publicServices.slice(0, 3).map((service, index) => <ServiceCard service={service} index={index} key={service.slug} />)}
           </div>
+          <details className="home-more-services">
+            <summary>View the other {publicServices.length - 3} services</summary>
+            <div className="service-card-grid">
+              {publicServices.slice(3).map((service, index) => <ServiceCard service={service} index={index + 3} key={service.slug} />)}
+            </div>
+          </details>
+          <p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
         </div>
       </section>
 
@@ -203,3 +213,4 @@ export default function Home() {
     </>
   )
 }
+

@@ -16,7 +16,7 @@ A fortnight in Canggu or Seminyak can be long enough to settle into a rhythm, bu
 
 It is a poor fit if your first four days are still jet-lagged and you also booked sunrise boats. Leave space. Fitness is not the holiday. The holiday will cancel the 07:00 if you stack both.
 
-The address still matters. If you move from Canggu to Uluwatu mid-stay, tell the coordinator before the next appointment so access and timing can be checked. Travel is included across both areas, as well as Seminyak, Sanur and Ubud. The change is an operational review, not an added guest travel fee within these five areas.
+The address still matters. If you move from Canggu to Uluwatu mid-stay, tell the coordinator before the next appointment so access and timing can be checked. Travel is included across both areas, as well as Seminyak, Sanur and Ubud. The change is an operational review; travel stays included in these five areas.
 
 ## Three weeks and a sustainable routine
 

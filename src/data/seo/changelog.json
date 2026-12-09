@@ -2365,6 +2365,52 @@
     "position": null
    },
    "evaluateOn": "2027-01-03"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/pricing",
+   "primary": "personal trainer bali price",
+   "kind": "title-meta",
+   "reason": "Blueprint 2026-12-09 (pricing intent): title said 'prices' while the page is a packages-and-written-quote page. Title now says how quotes work and the meta states there is no public price list. Locked primary keyword and locked H1 unchanged; no numbers shown (owner decision: no public prices).",
+   "title": {
+    "old": "Personal Trainer Prices Bali & Jakarta",
+    "new": "Personal Trainer Prices Bali & Jakarta: How Quotes Work"
+   },
+   "description": {
+    "old": "Personal trainer prices in Bali and Jakarta depend on the package, the place and the dates. See how packages work and get a written quote on WhatsApp.",
+    "new": "How personal trainer prices work in Bali and Jakarta: packages of 3, 5 or 10 sessions, each quoted in writing before you pay. No public price list."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": 30,
+    "clicks": 0,
+    "position": 20.3
+   },
+   "evaluateOn": "2027-01-06"
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/team",
+   "primary": "PersonalFitness.id team",
+   "kind": "title-meta",
+   "reason": "Blueprint 2026-12-09 matrix: replace the generic 'Team' title and add the locked primary keyword to the meta description (was 119 chars). Locked primary keyword and H1 unchanged.",
+   "title": {
+    "old": "Team | PersonalFitness.id",
+    "new": "PersonalFitness.id Team: How Coaches Are Matched"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-06",
+   "description": {
+    "old": "Company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote.",
+    "new": "PersonalFitness.id team: company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote."
+   }
   }
  ]
 }

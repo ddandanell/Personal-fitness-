@@ -11,6 +11,9 @@ import { whatsappDraftUrl } from '@/lib/whatsapp'
 import { EnquiryNote, HoneypotField } from './EnquiryFields'
 import { CopyButton, Field } from './Primitives'
 
+const NOT_SURE = 'not-sure'
+const NOT_SURE_LABEL = 'Not sure, please recommend an option'
+
 type Props = { compact?: boolean; initialService?: string; initialCity?: City }
 
 /** A quote request form. It collects the practical details and sends them by email or WhatsApp. It never shows a price. */
@@ -27,7 +30,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
   const [city, setCity] = useState<City>(initialCity || (params.get('city') === 'Jakarta' ? 'Jakarta' : 'Bali'))
   const [area, setArea] = useState(params.get('area') || '')
   const [participants, setParticipants] = useState(first.slug !== 'boxing-fitness' && params.get('participants') === '2' ? '2' : '1')
-  const [programme, setProgramme] = useState(programmes.some((item) => item.slug === params.get('programme')) ? params.get('programme') || programmes[0].slug : programmes[0].slug)
+  const [programme, setProgramme] = useState(programmes.some((item) => item.slug === params.get('programme')) ? params.get('programme') || NOT_SURE : NOT_SURE)
   const [timing, setTiming] = useState('')
   const [goals, setGoals] = useState('')
   const [senderName, setSenderName] = useState('')
@@ -40,7 +43,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
   const cityHubs = useMemo(() => quoteAreas(city), [city])
   const areaName = cityHubs.flatMap((hub) => [hub, ...areaPockets(hub.slug)]).find((item) => item.slug === area)?.name
   const serviceName = isId ? serviceNameId(service, selected.title) : selected.title
-  const packTitle = programmes.find((item) => item.slug === programme)?.title || programmes[0].title
+  const packTitle = programmes.find((item) => item.slug === programme)?.title || NOT_SURE_LABEL
   const message = isId
     ? [
         `Halo PersonalFitness.id, saya ingin meminta kutipan untuk ${serviceName} di ${areaName || city}${timing ? ' pada ' + timing : ''}.`,
@@ -126,6 +129,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
           {!isId && (
             <Field label={t.pack}>
               <select value={programme} onChange={(event) => setProgramme(event.target.value)}>
+                <option value={NOT_SURE}>{NOT_SURE_LABEL}</option>
                 {programmes.map((item) => <option value={item.slug} key={item.slug}>{item.title}</option>)}
               </select>
             </Field>

@@ -4,6 +4,11 @@
   "outputDirectory": "dist",
   "routes": [
     {
+      "src": "^/partners/villa-wellness-menu\\.pdf$",
+      "headers": { "X-Robots-Tag": "noindex" },
+      "continue": true
+    },
+    {
       "src": "^/(?:villademo/)?(?:partner|ops|how-it-works|walkthrough|setup|portal)(?:/.*)?$",
       "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
       "dest": "/villademo",
