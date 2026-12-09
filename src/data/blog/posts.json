@@ -899,5 +899,45 @@
         "a": "Yes. The partner terms begin with a 30-day pilot at one or two villas. Either side can stop with 14 days' notice by email or WhatsApp. Only our short partner terms apply; there is no long contract."
       }
     ]
+  },
+  {
+    "slug": "pilates-without-a-reformer-bali-villa",
+    "briefId": "B039",
+    "title": "Pilates Without a Reformer at a Bali Villa: What to Expect",
+    "description": "Pilates without a reformer at a Bali villa: what a private mat hour includes, the space you need and how to get a written quote on WhatsApp.",
+    "date": "2026-12-09",
+    "primaryQuery": "pilates without a reformer at a bali villa",
+    "service": "Mat Pilates",
+    "city": "Bali",
+    "landingPage": "/bali/mat-pilates",
+    "image": "/images/editorial/pilates-without-a-reformer-bali-villa.webp",
+    "imageAlt": "Pilates without a reformer at a Bali villa: an instructor guides a guest through a mat bridge in a teak pavilion",
+    "bodyFile": "pilates-without-a-reformer-bali-villa.md",
+    "faqs": [
+      {
+        "q": "Can you really do Pilates without a reformer?",
+        "a": "Yes. Many core Pilates exercises are mat exercises, and mat Pilates trains the same things: breathing, trunk control, posture and controlled strength. Your own body weight and gravity provide the resistance, and small props such as a ring, a ball or a band can add challenge when they are agreed in advance. A reformer is a separate service and is never part of a mat booking."
+      },
+      {
+        "q": "What space do I need at my villa for mat Pilates?",
+        "a": "A clean, level, dry floor with room for a mat and space to stretch your arms and legs in every direction. A covered terrace, an open-air pavilion or a living room usually works. A glossy pool deck is a poor choice because it can be slippery and hot. Ask your host whether an outside professional can come in."
+      },
+      {
+        "q": "Does the instructor bring equipment?",
+        "a": "The mat is the main piece of equipment. Small portable props, such as a Pilates ring, a soft ball or a resistance band, are used only when they are agreed in advance and listed on your written quote. There is no reformer in the van, so nothing large needs to be set up in your villa."
+      },
+      {
+        "q": "Can two of us share a mat Pilates session?",
+        "a": "Ask about a second person when you request your quote. There is a duo mat Pilates format for two compatible participants, which needs two mats and enough floor space. A private small group mat class for a household or friends is also possible for up to four people, and the instructor can reduce the group if needed."
+      },
+      {
+        "q": "Which areas of Bali do you come to?",
+        "a": "Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request, so send the villa location and the coordinator will confirm in writing whether an instructor is available for your dates before you pay anything."
+      },
+      {
+        "q": "Is mat Pilates suitable after pregnancy or with back pain?",
+        "a": "There is a postnatal mat format adapted by the instructor named on your quote, but sessions are fitness, not treatment. Clinical pelvic floor, abdominal or back concerns belong with a doctor or clinician first. Mention that you need an appropriate review, without posting your full health history in chat."
+      }
+    ]
   }
 ]

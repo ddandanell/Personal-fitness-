@@ -761,5 +761,12 @@
     "width": 1440,
     "height": 960,
     "origin": "generated-illustration"
+  },
+  "/resources/pilates-without-a-reformer-bali-villa": {
+    "src": "/images/editorial/pilates-without-a-reformer-bali-villa.webp",
+    "alt": "Pilates without a reformer at a Bali villa: an instructor guides a guest through a mat bridge in a teak pavilion",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
   }
 }

@@ -1504,6 +1504,19 @@
     "in-villa yoga for guests revenue"
    ],
    "target": "/villa-hotel-partners"
+  },
+  "/resources/pilates-without-a-reformer-bali-villa": {
+   "type": "support",
+   "money": false,
+   "status": "live",
+   "priority": "P3",
+   "primary": "pilates without a reformer at a bali villa",
+   "secondary": [
+    "mat pilates at a villa bali",
+    "pilates no reformer bali",
+    "private mat pilates villa"
+   ],
+   "target": "/bali/mat-pilates"
   }
  }
 }

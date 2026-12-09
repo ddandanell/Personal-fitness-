@@ -567,6 +567,11 @@
       "primaryKeyword": "how villa managers add wellness revenue",
       "role": "supporting-guide",
       "commercialOwner": "/villa-hotel-partners"
+    },
+    "/resources/pilates-without-a-reformer-bali-villa": {
+      "primaryKeyword": "pilates without a reformer at a bali villa",
+      "role": "supporting-guide",
+      "commercialOwner": "/bali/mat-pilates"
     }
   }
 }
