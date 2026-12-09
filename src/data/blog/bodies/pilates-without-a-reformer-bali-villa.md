@@ -2,9 +2,7 @@ Yes, you can do Pilates without a reformer at a Bali villa, and for most guests 
 
 That is how our [private Pilates in Bali](/bali/mat-pilates) works. There is no machine to book and no studio to find, just controlled mat work in a quiet corner of the place you are already staying. This guide explains what happens in a mat hour, why a reformer is not needed, how to choose a spot in your villa and how to book.
 
-**[Ask for a Pilates instructor at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I'd%20like%20a%20private%20mat%20Pilates%20session%20at%20my%20villa%20in%20Bali.%0AArea%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)**
-
-![Pilates without a reformer at a Bali villa: an instructor guides a guest through a mat bridge in a teak pavilion](/images/editorial/pilates-without-a-reformer-bali-villa.webp)
+[Ask for a Pilates instructor at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I'd%20like%20a%20private%20mat%20Pilates%20session%20at%20my%20villa%20in%20Bali.%0AArea%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)
 
 ## Why Pilates without a reformer works so well at a villa
 
@@ -57,7 +55,7 @@ A Bali villa often has more space than you need. What matters is the floor, not 
 
 If you are unsure, send a photo of the room or terrace with your request. It helps with planning, though the instructor still makes the final call on safety when they arrive. Our guide to [mat Pilates at home: what you need, and what you do not](/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not) covers the kit in more detail.
 
-**[Send your space and dates for a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20Pilates%20instructor%20come%20to%20my%20villa%3F%20Here%20is%20my%20space.%0AArea%3A%20%0ADates%3A%20%0ARoom%20or%20terrace%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)**
+[Send your space and dates for a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20Pilates%20instructor%20come%20to%20my%20villa%3F%20Here%20is%20my%20space.%0AArea%3A%20%0ADates%3A%20%0ARoom%20or%20terrace%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)
 
 ![Pilates instructor checking a couple's side-lying leg lifts on mats in an Ubud villa living room facing rice fields](/images/editorial/mat-pilates-couple-ubud-villa-living-room.webp)
 
@@ -128,4 +126,4 @@ There is a postnatal mat format adapted by the instructor named on your quote, b
 
 Pilates without a reformer at a Bali villa means no machine, no studio commute and an instructor who works around your floor and your plans. Send your area and dates, and you will have a written quote before you commit to anything.
 
-**[Get a written quote for a mat Pilates pack on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20quote%20a%20mat%20Pilates%20pack%20at%20my%20Bali%20villa.%0AArea%3A%20%0ADates%3A%20%0ASessions%20(3%2C%205%20or%2010)%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)**
+[Get a written quote for a mat Pilates pack on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20quote%20a%20mat%20Pilates%20pack%20at%20my%20Bali%20villa.%0AArea%3A%20%0ADates%3A%20%0ASessions%20(3%2C%205%20or%2010)%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)
