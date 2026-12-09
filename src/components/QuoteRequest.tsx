@@ -12,6 +12,8 @@ import { EnquiryNote, HoneypotField } from './EnquiryFields'
 import { CopyButton, Field } from './Primitives'
 
 const NOT_SURE = 'not-sure'
+const TRAVEL = 'travel-assignment'
+const TRAVEL_SETTINGS = ['Island stay or private residence', 'Hotel or resort', 'Yacht charter', 'Other or not sure']
 const NOT_SURE_LABEL = 'Not sure, please recommend an option'
 
 type Props = { compact?: boolean; initialService?: string; initialCity?: City }
@@ -26,7 +28,11 @@ export default function QuoteRequest(props: Props) {
 function QuoteRequestForm({ compact = false, isId, initialService, initialCity }: Props & { isId: boolean }) {
   const [params] = useSearchParams()
   const first = publicServices.find((item) => item.slug === (initialService || params.get('service'))) || publicServices[0]
-  const [service, setService] = useState(first.slug)
+  const [service, setService] = useState((initialService || params.get('service')) === TRAVEL ? TRAVEL : first.slug)
+  const [setting, setSetting] = useState(TRAVEL_SETTINGS[0])
+  const [destination, setDestination] = useState('')
+  const [people, setPeople] = useState('')
+  const travel = service === TRAVEL
   const [city, setCity] = useState<City>(initialCity || (params.get('city') === 'Jakarta' ? 'Jakarta' : 'Bali'))
   const [area, setArea] = useState(params.get('area') || '')
   const [participants, setParticipants] = useState(first.slug !== 'boxing-fitness' && params.get('participants') === '2' ? '2' : '1')
@@ -42,9 +48,21 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
   const selected = publicServices.find((item) => item.slug === service) || publicServices[0]
   const cityHubs = useMemo(() => quoteAreas(city), [city])
   const areaName = cityHubs.flatMap((hub) => [hub, ...areaPockets(hub.slug)]).find((item) => item.slug === area)?.name
-  const serviceName = isId ? serviceNameId(service, selected.title) : selected.title
+  const serviceName = travel ? (isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training') : isId ? serviceNameId(service, selected.title) : selected.title
   const packTitle = programmes.find((item) => item.slug === programme)?.title || NOT_SURE_LABEL
-  const message = isId
+  const message = travel
+    ? [
+        isId ? 'Halo PersonalFitness.id, saya ingin meminta proposal pelatihan perjalanan atau di atas yacht.' : "Hi PersonalFitness.id, I'd like a travel or onboard training proposal.",
+        '',
+        (isId ? 'Layanan: ' : 'Service: ') + serviceName,
+        (isId ? 'Jenis tempat: ' : 'Setting: ') + setting,
+        (isId ? 'Tujuan atau pelabuhan: ' : 'Destination or departure port: ') + (destination.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+        (isId ? 'Tanggal: ' : 'Dates: ') + (timing.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+        (isId ? 'Peserta: ' : 'People training: ') + (people.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+        goals ? (isId ? 'Catatan: ' : 'Note: ') + goals : '',
+        isId ? 'Mohon cek kelayakan dan kirim proposal tertulis.' : 'Please check feasibility and send one written proposal.',
+      ].filter(Boolean).join('\n')
+    : isId
     ? [
         `Halo PersonalFitness.id, saya ingin meminta kutipan untuk ${serviceName} di ${areaName || city}${timing ? ' pada ' + timing : ''}.`,
         '',
@@ -94,8 +112,24 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
           <Field label={t.service}>
             <select value={service} onChange={(event) => { setService(event.target.value); if (event.target.value === 'boxing-fitness') setParticipants('1') }}>
               {publicServices.map((item) => <option value={item.slug} key={item.slug}>{isId ? serviceNameId(item.slug, item.title) : item.title}</option>)}
+              <option value={TRAVEL}>{isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training'}</option>
             </select>
           </Field>
+          {travel ? (
+            <>
+              <Field label={isId ? 'Jenis tempat' : 'Setting'}>
+                <select value={setting} onChange={(event) => setSetting(event.target.value)}>
+                  {TRAVEL_SETTINGS.map((item) => <option key={item}>{item}</option>)}
+                </select>
+              </Field>
+              <Field label={isId ? 'Tujuan atau pelabuhan keberangkatan' : 'Destination or departure port'}>
+                <input value={destination} onChange={(event) => setDestination(event.target.value)} placeholder={isId ? 'mis. villa di Lombok, atau charter dari Labuan Bajo' : 'e.g. island villa in Lombok, or charter from Labuan Bajo'} maxLength={120} />
+              </Field>
+              <Field label={isId ? 'Jumlah peserta' : 'People training'}>
+                <input value={people} onChange={(event) => setPeople(event.target.value)} placeholder={isId ? 'mis. 2 dewasa' : 'e.g. 2 adults, shared sessions'} maxLength={80} />
+              </Field>
+            </>
+          ) : (<>
           <Field label={t.city}>
             <select value={city} onChange={(event) => { setCity(event.target.value as City); setArea('') }}>
               <option>Bali</option>
@@ -126,7 +160,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
             </div>
             <p className="small muted">{service === 'boxing-fitness' ? t.boxing : t.pair}</p>
           </fieldset>
-          {!isId && (
+          </>)}
+          {!isId && !travel && (
             <Field label={t.pack}>
               <select value={programme} onChange={(event) => setProgramme(event.target.value)}>
                 <option value={NOT_SURE}>{NOT_SURE_LABEL}</option>
@@ -136,8 +171,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
           )}
           {!compact && (
             <>
-              <Field label={t.window}>
-                <input value={timing} onChange={(event) => setTiming(event.target.value)} placeholder={isId ? 'mis. 18 Des, 07:00-09:00' : 'e.g. 18 Dec, 07:00-09:00'} maxLength={120} />
+              <Field label={travel ? (isId ? 'Tanggal' : 'Dates') : t.window}>
+                <input value={timing} onChange={(event) => setTiming(event.target.value)} placeholder={travel ? (isId ? 'mis. 3 sampai 10 Maret' : 'e.g. 3 to 10 March, flexible by a day') : isId ? 'mis. 18 Des, 07:00-09:00' : 'e.g. 18 Dec, 07:00-09:00'} maxLength={120} />
               </Field>
               <Field label={t.pref} hint={t.prefHint}>
                 <input value={goals} onChange={(event) => setGoals(event.target.value)} placeholder={isId ? 'mis. kekuatan pemula, jam pemulihan yang tenang' : 'e.g. beginner strength, a calm recovery hour'} maxLength={200} />
@@ -153,8 +188,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity }
       <aside className="estimator-result">
         <p className="eyebrow eyebrow-light">{t.result}</p>
         <p className="estimate-total estimate-total-small">{t.total}</p>
-        <p>{serviceName} · {participants} · {areaName || city}</p>
-        <p className="small muted">{t.travel}</p>
+        <p>{travel ? serviceName + ' · ' + setting : serviceName + ' · ' + participants + ' · ' + (areaName || city)}</p>
+        <p className="small muted">{travel ? (isId ? 'Kelayakan dicek untuk setiap tujuan. Tujuan, jadwal, profesional, pengaturan dan harga lengkap disepakati secara tertulis dalam proposal.' : 'Feasibility is checked for each destination. The destination, schedule, professional, arrangements and full price are agreed in writing in the proposal.') : t.travel}</p>
         <p className="small muted">{t.avail}</p>
         <div className="cluster">
           <button type="button" className="button button-outline-light" disabled={sending} onClick={() => void sendEmail()}>{sending ? t.sendBusy : t.send}</button>
