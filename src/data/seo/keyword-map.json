@@ -72,7 +72,7 @@
   "/bali/boxing-fitness": {
    "type": "service-area",
    "money": true,
-   "status": "live",
+   "status": "noindex",
    "priority": "P2",
    "primary": "private boxing bali",
    "secondary": [
@@ -111,7 +111,7 @@
   "/bali/guided-meditation": {
    "type": "service-area",
    "money": true,
-   "status": "live",
+   "status": "noindex",
    "priority": "P2",
    "primary": "guided meditation bali",
    "secondary": [
@@ -253,7 +253,7 @@
   "/boxing-fitness": {
    "type": "service",
    "money": true,
-   "status": "live",
+   "status": "noindex",
    "priority": "P3",
    "primary": "private boxing lessons at home",
    "secondary": [
@@ -304,7 +304,7 @@
   "/guided-meditation": {
    "type": "service",
    "money": true,
-   "status": "live",
+   "status": "noindex",
    "priority": "P3",
    "primary": "private meditation sessions at home",
    "secondary": [
@@ -383,7 +383,7 @@
   "/jakarta/boxing-fitness": {
    "type": "service-area",
    "money": true,
-   "status": "live",
+   "status": "noindex",
    "priority": "P2",
    "primary": "private boxing jakarta",
    "secondary": [
@@ -454,7 +454,7 @@
   "/jakarta/guided-meditation": {
    "type": "service-area",
    "money": true,
-   "status": "live",
+   "status": "noindex",
    "priority": "P2",
    "primary": "guided meditation jakarta",
    "secondary": [
@@ -994,7 +994,7 @@
   "/resources/guided-meditation-at-home-what-the-hour-is-and-is-not": {
    "type": "support",
    "money": false,
-   "status": "live",
+   "status": "noindex",
    "priority": "P3",
    "primary": "what to expect in a guided meditation session",
    "secondary": [],
@@ -1150,7 +1150,7 @@
   "/resources/private-boxing-fitness-at-home-what-pad-only-means": {
    "type": "support",
    "money": false,
-   "status": "live",
+   "status": "noindex",
    "priority": "P3",
    "primary": "what pad-only boxing means",
    "secondary": [],

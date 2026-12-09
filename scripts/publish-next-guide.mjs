@@ -62,7 +62,12 @@ if (!manifest.length) {
 }
 
 const posts = await readJson(postsFile)
-const next = manifest[0]
+// Items marked held or skipped in the manifest are never published; they stay in the file for reference.
+const nextIndex = manifest.findIndex((item) => !item.held && !item.skipped)
+if (nextIndex === -1) {
+  throw new Error('Publishing queue has no publishable guide (every remaining item is held); replenish it before claiming a daily release.')
+}
+const next = manifest[nextIndex]
 if (posts.some((item) => item.slug === next.slug)) throw new Error('Slug already published: ' + next.slug)
 
 const source = path.join(queueDir, next.bodyFile)
@@ -84,7 +89,7 @@ await fs.unlink(source)
 const record = { ...next, date: today }
 posts.push(record)
 await fs.writeFile(postsFile, JSON.stringify(posts, null, 2) + '\n')
-await fs.writeFile(manifestFile, JSON.stringify(manifest.slice(1), null, 2) + '\n')
+await fs.writeFile(manifestFile, JSON.stringify(manifest.filter((_, index) => index !== nextIndex), null, 2) + '\n')
 await fs.writeFile(stateFile, JSON.stringify({ lastPublished: today, lastSlug: record.slug }, null, 2) + '\n')
 
 let llms = await fs.readFile(llmsFile, 'utf8')

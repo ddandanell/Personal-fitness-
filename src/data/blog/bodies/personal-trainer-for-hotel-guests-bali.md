@@ -2,9 +2,7 @@ Yes. A personal trainer for hotel guests in Bali can come to you, as long as the
 
 PersonalFitness.id is a managed service. One coordinator checks your hotel, the space and the time, then sends a written quote that names the professional before you pay. If you want the full picture of what a session at your stay includes, start with our page for a [personal trainer in Bali](/bali/personal-training), then come back here for the hotel-specific details.
 
-**[Ask about a trainer for your hotel on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27m%20staying%20at%20a%20hotel%20in%20Bali%20and%20would%20like%20a%20personal%20trainer.%20Hotel%20and%20area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-personal-trainer-for-hotel-guests-bali)**
-
-![Personal trainer for hotel guests in Bali coaching a woman through a band exercise on a quiet resort garden lawn in the morning](/images/editorial/personal-trainer-for-hotel-guests-bali.webp)
+[Ask about a trainer for your hotel on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27m%20staying%20at%20a%20hotel%20in%20Bali%20and%20would%20like%20a%20personal%20trainer.%20Hotel%20and%20area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-personal-trainer-for-hotel-guests-bali)
 
 ## Why hotel guests in Bali book a personal trainer
 
@@ -57,7 +55,7 @@ Mats, bands and light dumbbells can be used if they are already on site, and the
 
 Personal training here is general fitness coaching. It is not medical treatment. If you are recovering from an injury, pregnant or managing a health condition, check with your doctor first and tell the coordinator, so the session can stay comfortable and sensible.
 
-**Want a morning session before your meetings or the beach?** Send your hotel, dates and a two-hour window, and we will check which professional is free. **[Check dates and get a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20please%20check%20a%20personal%20trainer%20for%20my%20hotel%20in%20Bali.%20Hotel%20and%20area%3A%20%0ADates%3A%20%0ATime%20window%3A%20%0APeople%3A%20%0ARef%3A%20blog-personal-trainer-for-hotel-guests-bali)**
+**Want a morning session before your meetings or the beach?** Send your hotel, dates and a two-hour window, and we will check which professional is free. [Check dates and get a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20please%20check%20a%20personal%20trainer%20for%20my%20hotel%20in%20Bali.%20Hotel%20and%20area%3A%20%0ADates%3A%20%0ATime%20window%3A%20%0APeople%3A%20%0ARef%3A%20blog-personal-trainer-for-hotel-guests-bali)
 
 ![Indonesian trainer correcting a hotel guest's dumbbell row in a small resort gym in Bali with garden views](/images/editorial/hotel-gym-personal-training-bali.webp)
 
@@ -129,4 +127,4 @@ Send your hotel, area, dates, time window and number of people on WhatsApp or by
 
 A hotel stay does not have to pause your training. With written permission and a quiet space, a coach can meet you at the hotel, run a focused hour and leave you with a plan for the rest of your trip.
 
-**[Book a trainer for your hotel stay on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20a%20personal%20trainer%20for%20my%20hotel%20stay%20in%20Bali.%20Hotel%20and%20area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-personal-trainer-for-hotel-guests-bali)**
+[Book a trainer for your hotel stay on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20a%20personal%20trainer%20for%20my%20hotel%20stay%20in%20Bali.%20Hotel%20and%20area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-personal-trainer-for-hotel-guests-bali)

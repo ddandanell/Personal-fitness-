@@ -2,9 +2,7 @@ Harga personal trainer ke rumah di Jakarta di PersonalFitness.id tidak dipasang 
 
 Penawaran Anda bergantung pada jenis sesi, jumlah orang, durasi, area dan apakah Anda memilih paket. Panduan ini menjelaskan faktor-faktor itu dengan bahasa yang sederhana, supaya Anda tahu apa yang perlu disebutkan saat meminta penawaran. Cara kerja paket dan penawaran ada di halaman [personal trainer prices in Bali and Jakarta](/pricing).
 
-**[Minta penawaran tertulis untuk sesi di rumah via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20saya%20ingin%20penawaran%20tertulis%20untuk%20personal%20trainer%20ke%20rumah%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20orang%3A%20%0ATanggal%20dan%20jam%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)**
-
-![Harga personal trainer ke rumah di Jakarta: pelatih membimbing squat dumbel klien di apartemen berpemandangan kota](/images/editorial/harga-personal-trainer-ke-rumah-jakarta.webp)
+[Minta penawaran tertulis untuk sesi di rumah via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20saya%20ingin%20penawaran%20tertulis%20untuk%20personal%20trainer%20ke%20rumah%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20orang%3A%20%0ATanggal%20dan%20jam%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)
 
 ## Apa yang memengaruhi harga personal trainer ke rumah di Jakarta
 
@@ -51,7 +49,7 @@ Lokasi Anda menentukan seberapa cepat kami bisa mengonfirmasi jadwal:
 
 Kalau Anda ingin melihat bagaimana sesi latihan kekuatan berjalan di apartemen, dari pemanasan sampai pendinginan, buka halaman [personal trainer di Jakarta](/jakarta/personal-training). Di sana dijelaskan jenis latihan, kebutuhan ruang dan hal-hal yang perlu disiapkan.
 
-**[Cek ketersediaan di gedung atau rumah Anda via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20tolong%20cek%20ketersediaan%20sesi%20di%20rumah%2Fapartemen%20saya%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20orang%3A%20%0AJendela%20waktu%202%20jam%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)**
+[Cek ketersediaan di gedung atau rumah Anda via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20tolong%20cek%20ketersediaan%20sesi%20di%20rumah%2Fapartemen%20saya%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20orang%3A%20%0AJendela%20waktu%202%20jam%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)
 
 ![Pelatih memeriksa posisi siku klien saat latihan band di apartemen Jakarta, sesi personal trainer ke rumah](/images/editorial/personal-trainer-apartemen-jakarta-sesi-band.webp)
 
@@ -123,4 +121,4 @@ Instruksi pembayaran ada di penawaran tertulis, dan kami tidak pernah meminta da
 
 Sekarang Anda tahu apa yang memengaruhi harga personal trainer ke rumah di Jakarta dan apa saja yang sudah termasuk. Kirim area, jenis sesi dan jadwal Anda, lalu koordinator kami akan mengirim penawaran tertulis dengan nama profesional dan total yang jelas.
 
-**[Pesan paket atau sesi di rumah via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20saya%20ingin%20memesan%20paket%20sesi%20di%20rumah%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20sesi%3A%20%0AMulai%20tanggal%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)**
+[Pesan paket atau sesi di rumah via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20saya%20ingin%20memesan%20paket%20sesi%20di%20rumah%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20sesi%3A%20%0AMulai%20tanggal%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)

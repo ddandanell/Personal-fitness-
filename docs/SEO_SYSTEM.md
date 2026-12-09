@@ -59,3 +59,7 @@ Money pages automatically show up to three "related guides" links back to the su
 ## 6. Every other website change
 
 Before editing any page, read its map entry. Keep its primary keyword in the title, H1 and meta; do not add another page's primary keyword to a title or H1; link money pages with their locked anchor. If the change touches copy that Google sees (title, meta, H1, intro), log it in the changelog.
+
+## 7. Noindex pages (status "noindex")
+
+A page can stay live and reachable but hidden from Google: add its path to `NOINDEX_PATHS` in `src/data/publicOffer.ts` (robots meta becomes "noindex, follow" and the prerender leaves it out of the XML sitemaps) and set its `status` to `"noindex"` in `keyword-map.json`. It keeps its mapped keyword so the lock still protects it. Current list (owner decision 9 Dec 2026): boxing fitness and guided meditation money pages (global, Bali, Jakarta) and their two guides. Do not noindex any other Jakarta page or any area page without an owner decision.

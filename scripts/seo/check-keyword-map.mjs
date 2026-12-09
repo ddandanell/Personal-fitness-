@@ -39,6 +39,8 @@ for (const p of queued) if (!map.pages[p]) fail(p, 'queued guide missing from ke
 for (const [p, e] of Object.entries(map.pages)) {
   const live = indexable.includes(p)
   if (e.status === 'live' && !live) fail(p, 'mapped as live but not an indexable route')
+  if (e.status === 'noindex' && live) fail(p, 'mapped as noindex but the route is indexable')
+  if (e.status === 'noindex' && !routes.some((r) => r.path === p)) fail(p, 'mapped as noindex but not a live route')
   if (e.status === 'queued' && !queued.has(p) && !live) fail(p, 'mapped as queued but not in the queue')
   if (e.status === 'queued' && live) warn(p, 'now live: set status to "live" in keyword-map.json')
 }

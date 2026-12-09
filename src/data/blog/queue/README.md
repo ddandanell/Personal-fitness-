@@ -27,3 +27,7 @@ npm run publish:next
 ```
 
 If `state.json` already has today's Jakarta date, the script exits without publishing.
+
+## Held items
+
+Guides marked `"held": true` (or `"skipped": true`) in `manifest.json` are never published: the publisher takes the first item that is not held or skipped, and never deletes the held one. `single-session-deposit-or-full-upfront-pack-how-payment-confirmation-works` (B031) is held by owner decision of 2026-12-09 (single-session topic); its body file stays in this folder.

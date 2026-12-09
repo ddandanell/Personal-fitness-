@@ -1,8 +1,6 @@
 **Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa already includes two people, and travel is included in all five areas we serve: Canggu, Seminyak, Sanur, Ubud and Uluwatu.
 
-**[Ask for a yoga teacher at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20yoga%20teacher%20come%20to%20my%20villa%20in%20Bali%3F%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)**
-
-![Yoga teacher who came to a Bali villa guiding a couple through a sunrise stretch on the terrace beside the pool](/images/editorial/can-a-yoga-teacher-come-to-my-villa-bali.webp)
+[Ask for a yoga teacher at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20yoga%20teacher%20come%20to%20my%20villa%20in%20Bali%3F%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)
 
 ## Why book a yoga teacher at your villa instead of a studio class
 
@@ -60,7 +58,7 @@ Couples can share the class when the teacher can adapt the practice to both of y
 
 Many guests like to end with a few quiet minutes of breathing. If you would like a whole hour of stillness, you can also book [guided meditation in Bali](/bali/guided-meditation) as a separate session; it also covers two people as its own format.
 
-**Ready for a slower morning?** Tell us your villa area and the time you would like to start, and we will check which teacher is free. **[Send your dates on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20I%27d%20like%20private%20yoga%20at%20my%20villa%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0ATime%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)**
+**Ready for a slower morning?** Tell us your villa area and the time you would like to start, and we will check which teacher is free. [Send your dates on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20I%27d%20like%20private%20yoga%20at%20my%20villa%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0ATime%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)
 
 ![Villa yoga instructor helping a guest into a supported pose in a shaded Ubud villa pavilion with rice fields behind](/images/editorial/villa-yoga-instructor-ubud-pavilion.webp)
 
@@ -118,4 +116,4 @@ Yes. A private session is one of the most comfortable ways to start yoga because
 
 A yoga teacher can come to your villa in Bali, set up where you feel most at ease and give you an hour that fits your trip, not a studio timetable. Tell us your area, dates and preferred time, and we will come back with a written quote naming your teacher.
 
-**[Book private yoga at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20a%20yoga%20teacher%20for%20my%20villa.%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)**
+[Book private yoga at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20a%20yoga%20teacher%20for%20my%20villa.%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)

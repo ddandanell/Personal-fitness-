@@ -2411,6 +2411,25 @@
     "old": "Company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote.",
     "new": "PersonalFitness.id team: company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote."
    }
+  },
+  {
+   "date": "2026-12-09",
+   "page": "/villa-hotel-partners",
+   "primary": "villa wellness partner programme bali",
+   "kind": "h1",
+   "reason": "Owner decision 2026-12-09: the H1 repeated 'wellness'. Shortened to the locked primary phrase; title, meta description and primary keyword unchanged. /id/mitra-villa H1 has no repeated word and was left as is.",
+   "h1": {
+    "old": "Villa wellness partner programme in Bali: wellness for every villa",
+    "new": "Villa wellness partner programme in Bali"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-06"
   }
  ]
 }

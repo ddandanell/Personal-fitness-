@@ -2,7 +2,7 @@ import { getArea, getService } from '@/data/catalog'
 import { getBlogPost } from '@/data/blog'
 import { getResource, pageMeta } from '@/data/content'
 import { canonicalPath as seoCanonical, getSeo } from '@/data/seo'
-import { isHeldPath, offerState, sessionPhoto } from '@/data/publicOffer'
+import { isHeldPath, isNoindexPath, offerState, sessionPhoto } from '@/data/publicOffer'
 import { SITE_ORIGIN } from '@/data/company'
 import { pageImage } from '@/components/EditorialPhoto'
 import { villaDemoPage } from '@/villa-demo/data'
@@ -73,7 +73,7 @@ export function pageMetadata(pathname: string) {
   let canonicalPath = seoCanonical(pathname)
   if (isHeldPath(pathname) || state === 'held') canonicalPath = '/services'
   const known = Boolean(locked || service || post || resource || area || gone || pageMeta[pathname])
-  const noindex = !known || gone || isHeldPath(pathname) || state === 'held' || state === 'unpublished' || pathname === '/professionals' || pathname === '/partners/menu'
+  const noindex = !known || gone || isHeldPath(pathname) || state === 'held' || state === 'unpublished' || pathname === '/professionals' || pathname === '/partners/menu' || isNoindexPath(pathname)
   const assignedImage = pageImage(pathname)
   const og = OG_BY_PATH[pathname]
   const image = assignedImage?.src || (service ? sessionPhoto(service.slug, service.image) : post?.image || og?.src || '/images/wellness/villa-yoga-partners.webp')

@@ -67,6 +67,24 @@ export function isHeldPath(pathname: string) {
   return Boolean(slug && held.has(slug))
 }
 
+// Owner decision 2026-12-09: boxing fitness and guided meditation (and their two guides) stay live and
+// reachable but are hidden from Google (noindex, follow) and left out of the XML sitemaps.
+export const NOINDEX_PATHS: ReadonlySet<string> = new Set([
+  '/boxing-fitness',
+  '/guided-meditation',
+  '/bali/boxing-fitness',
+  '/bali/guided-meditation',
+  '/jakarta/boxing-fitness',
+  '/jakarta/guided-meditation',
+  '/resources/private-boxing-fitness-at-home-what-pad-only-means',
+  '/resources/guided-meditation-at-home-what-the-hour-is-and-is-not',
+])
+
+export function isNoindexPath(pathname: string) {
+  const clean = pathname.length > 1 ? pathname.replace(/\/$/, '') : pathname
+  return NOINDEX_PATHS.has(clean)
+}
+
 export const indexableStaticPaths = [
   '/',
   '/id',

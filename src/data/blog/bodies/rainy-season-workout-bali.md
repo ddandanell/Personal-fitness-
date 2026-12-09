@@ -2,9 +2,7 @@ Yes, you can keep a steady rainy season workout in Bali, and it can be easier th
 
 PersonalFitness.id is a managed service: one coordinator checks your place, your dates and a sheltered space, then sends a written quote that names the professional before you pay. If you want the full picture of an in-villa hour, start with our page for a [personal trainer in Bali](/bali/personal-training), then use this guide to plan the wet months.
 
-**[Ask about rainy-season sessions at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20a%20trainer%20at%20my%20villa%20or%20home%20in%20Bali%20during%20the%20rainy%20season.%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-rainy-season-workout-bali)**
-
-![Rainy season workout in Bali: a trainer coaches a guest's squat in a covered villa pavilion as rain falls on the pool](/images/editorial/rainy-season-workout-bali.webp)
+[Ask about rainy-season sessions at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20a%20trainer%20at%20my%20villa%20or%20home%20in%20Bali%20during%20the%20rainy%20season.%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-rainy-season-workout-bali)
 
 ## Why the rainy season quietly breaks good routines
 
@@ -53,7 +51,7 @@ If you prefer something calmer on a grey afternoon, the same model works for [pr
 
 This is general fitness coaching, not medical treatment. If you are recovering from an injury, pregnant or managing a health condition, check with your doctor first and tell the coordinator, so the session stays comfortable and sensible.
 
-**Planning a few weeks in Bali this wet season?** Send your area, dates and a time window, and we will check which professional is free. **[Check dates and get a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20please%20check%20a%20trainer%20for%20the%20rainy%20season%20at%20my%20place%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0ATime%20window%3A%20%0APeople%3A%20%0ARef%3A%20blog-rainy-season-workout-bali)**
+**Planning a few weeks in Bali this wet season?** Send your area, dates and a time window, and we will check which professional is free. [Check dates and get a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20please%20check%20a%20trainer%20for%20the%20rainy%20season%20at%20my%20place%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0ATime%20window%3A%20%0APeople%3A%20%0ARef%3A%20blog-rainy-season-workout-bali)
 
 ![Indonesian yoga teacher guiding a woman's stretch in a Bali villa living room as rain falls outside the glass doors](/images/editorial/home-workout-rainy-season-bali-living-room.webp)
 
@@ -111,4 +109,4 @@ Packs of 3, 5 or 10 strength sessions lower the price per session. Your written 
 
 The rainy season does not have to mean months of starting again. With a coach at your villa or home and a dry corner to train in, your routine keeps going whatever the sky is doing, and you head into the dry season feeling stronger.
 
-**[Book rainy-season training at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20rainy-season%20training%20at%20my%20villa%20or%20home%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-rainy-season-workout-bali)**
+[Book rainy-season training at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20rainy-season%20training%20at%20my%20villa%20or%20home%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-rainy-season-workout-bali)

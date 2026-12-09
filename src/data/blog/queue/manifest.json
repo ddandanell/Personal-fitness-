@@ -186,7 +186,9 @@
         "a": "Payment should only follow an accurate written quote. An enquiry alone does not reserve a professional or appointment."
       }
     ],
-    "imageAlt": "Indonesian female personal trainer actively coaching an adult European man and woman through resistance-band squats on a Bali villa terrace"
+    "imageAlt": "Indonesian female personal trainer actively coaching an adult European man and woman through resistance-band squats on a Bali villa terrace",
+    "held": true,
+    "heldReason": "Owner decision 2026-12-09: single-session topic. Never publish; kept for reference only."
   },
   {
     "slug": "how-to-prepare-for-a-bodywork-and-recovery-session-at-your-villa",
