@@ -2,9 +2,7 @@ Here is how villa managers add wellness revenue in Bali without hiring staff or 
 
 That is the whole idea behind our [villa wellness partner programme](/villa-hotel-partners). This guide shows what it looks like in practice, what your guests can book, how the partner terms work, and how to test it at one or two villas before you roll it out.
 
-**[Ask about a 30-day partner pilot on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%20manage%20villas%20in%20Bali%20and%20would%20like%20to%20hear%20about%20the%20partner%20programme.%0AVillas%3A%20%0AAreas%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)**
-
-![How villa managers add wellness revenue: a yoga teacher guides two guests on a Bali villa terrace beside the pool](/images/editorial/how-villa-managers-add-wellness-revenue.webp)
+[Ask about a 30-day partner pilot on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%20manage%20villas%20in%20Bali%20and%20would%20like%20to%20hear%20about%20the%20partner%20programme.%0AVillas%3A%20%0AAreas%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)
 
 ## Why wellness is an easy add-on for a Bali villa
 
@@ -45,7 +43,7 @@ We do not promise results, because every portfolio is different. How much guests
 
 The useful point is the shape of it: demand follows occupancy and how often the offer is mentioned, not extra work from your team.
 
-**[Send your villas and areas on WhatsApp for a partner menu](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%20manage%20villas%20in%20Bali.%20Please%20send%20the%20partner%20menu.%0AVillas%3A%20%0AAreas%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)**
+[Send your villas and areas on WhatsApp for a partner menu](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%20manage%20villas%20in%20Bali.%20Please%20send%20the%20partner%20menu.%0AVillas%3A%20%0AAreas%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)
 
 ![Indonesian trainer coaching a villa guest through a resistance-band row in an open-air Bali villa pavilion](/images/editorial/villa-wellness-revenue-guest-training-pavilion.webp)
 
@@ -105,4 +103,4 @@ Yes. The partner terms begin with a 30-day pilot at one or two villas. Either si
 
 For most portfolios, this is how villa managers add wellness revenue with the least effort. Wellness is one of the few add-ons that guests ask for, and your team does not deliver. Start with one or two villas and let your own guests show you what works.
 
-**[Start a pilot at 1–2 villas on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20to%20start%20a%2030-day%20partner%20pilot%20at%201-2%20villas.%0AVillas%3A%20%0AAreas%3A%20%0AStart%20week%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)**
+[Start a pilot at 1–2 villas on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20to%20start%20a%2030-day%20partner%20pilot%20at%201-2%20villas.%0AVillas%3A%20%0AAreas%3A%20%0AStart%20week%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)
