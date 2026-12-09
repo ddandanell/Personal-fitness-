@@ -4,6 +4,7 @@ import { ArrowUpRight, Check, Plus, ShieldCheck } from 'lucide-react'
 import { Link, useParams } from 'react-router'
 import { Eyebrow, IntroText, PageIntro, ParallaxImage, SectionTitle } from '@/components/Primitives'
 import { CtaBand, LocationClusters, ProgrammeGrid, Prose } from '@/components/SiteBlocks'
+import { TravelTeaser } from './TravelTraining'
 import QuoteRequest from '@/components/QuoteRequest'
 import WellnessSchedule from '@/components/WellnessSchedule'
 import { DirectoryPlanningGuide } from '@/components/DirectoryPlanningGuide'
@@ -74,6 +75,7 @@ export function Programmes() {
           </ul>
         </div>
       </section>
+      <TravelTeaser light={false} eyebrow="Travel assignment" title="One week, two weeks or a custom travel assignment." copy="For an island stay, private residence or yacht charter, a travel assignment replaces a session pack: one professional, one plan for the whole stay, with sessions planned around arrival days and excursions. Everything is agreed in writing in one proposal." />
       <section className="section" id="schedule-builder">
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Planner</Eyebrow><h2>Build a weekly rhythm, then continue in WhatsApp.</h2></div></div>
@@ -247,6 +249,7 @@ export function ServicesHub() {
           </div>
         </div>
       </section>
+      <TravelTeaser light={false} title="Travel and onboard personal training." copy="Staying on an island, at a private residence or on a yacht charter beyond our Bali and Jakarta areas? We can plan a personal trainer for one week, two weeks or a custom itinerary. Each request is checked for feasibility first, and the destination, schedule, professional, arrangements and full price are agreed in writing in one proposal." />
       <section className="section-compact section-light">
         <div className="shell split-feature">
           <div>
@@ -332,6 +335,7 @@ export function PricingPage() {
         </div>
       </section>
 
+      <TravelTeaser eyebrow="Travel and yacht assignments" title="What changes a travel or yacht assignment quote." copy="Travel and onboard arrangements are quoted individually. The written proposal reflects the length of stay, the number of people training, sessions per day, the destination or departure port, the professional's travel, accommodation and meals, and any planning a remote route needs. Nothing is published as a fixed rate; every line is in the proposal before you accept." />
       <section className="section section-dark">
         <div className="shell">
           <SectionTitle eyebrow="Travel" title="Travel included in all five named Bali areas." copy="Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Sessions are subject to instructor availability and location confirmation." />

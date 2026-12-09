@@ -41,6 +41,8 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 - https://www.personalfitness.id/boxing-fitness
 - https://www.personalfitness.id/guided-meditation
 - https://www.personalfitness.id/pricing
+- https://www.personalfitness.id/travel-personal-trainer
+- https://www.personalfitness.id/yacht-personal-trainer
 - https://www.personalfitness.id/programmes
 - https://www.personalfitness.id/how-it-works
 - https://www.personalfitness.id/contact
@@ -130,3 +132,27 @@ Payment instructions are on the written quote. We never ask for card or bank det
 We reply between 08:00 and 20:00 Bali time.
 Villa partner terms are short and in writing, and start with a 30-day pilot.
 All eight listed services are available. Boxing fitness uses pads and is for one guest. Yoga and meditation include up to two people.
+- https://www.personalfitness.id/resources/captains-brokers-onboard-wellness-brief
+- https://www.personalfitness.id/resources/hotel-villa-yacht-training-space
+- https://www.personalfitness.id/resources/keep-training-routine-while-travelling
+- https://www.personalfitness.id/resources/komodo-yacht-fitness-planning
+- https://www.personalfitness.id/resources/lombok-gili-private-training-stay
+- https://www.personalfitness.id/resources/one-week-vs-two-week-private-training
+- https://www.personalfitness.id/resources/one-week-yacht-wellness-programme
+- https://www.personalfitness.id/resources/personal-trainer-for-family-holiday
+- https://www.personalfitness.id/resources/private-island-personal-trainer
+- https://www.personalfitness.id/resources/private-wellness-villa-estate-buyout
+- https://www.personalfitness.id/resources/raja-ampat-remote-wellness-logistics
+- https://www.personalfitness.id/resources/travel-personal-trainer-cost
+- https://www.personalfitness.id/resources/travel-trainer-accommodation-working-hours
+- https://www.personalfitness.id/resources/travel-trainer-vs-local-or-online
+- https://www.personalfitness.id/resources/travel-training-couples-and-groups
+- https://www.personalfitness.id/resources/travel-training-enquiry-template
+- https://www.personalfitness.id/resources/travel-training-equipment-packing-list
+- https://www.personalfitness.id/resources/travel-training-weather-cancellation-changes
+- https://www.personalfitness.id/resources/what-a-travel-personal-trainer-does
+- https://www.personalfitness.id/resources/yacht-crew-fitness-wellness
+- https://www.personalfitness.id/resources/yacht-fitness-without-a-gym
+- https://www.personalfitness.id/resources/yacht-personal-trainer-cost
+- https://www.personalfitness.id/resources/yacht-personal-trainer-what-to-expect
+- https://www.personalfitness.id/resources/yacht-training-space-safety-checklist

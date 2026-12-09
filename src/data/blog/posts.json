@@ -939,5 +939,773 @@
         "a": "There is a postnatal mat format adapted by the instructor named on your quote, but sessions are fitness, not treatment. Clinical pelvic floor, abdominal or back concerns belong with a doctor or clinician first. Mention that you need an appropriate review, without posting your full health history in chat."
       }
     ]
+  },
+  {
+    "slug": "captains-brokers-onboard-wellness-brief",
+    "briefId": "TRV01",
+    "title": "Onboard Wellness Brief for Captains and Brokers",
+    "description": "An onboard wellness brief for captains and brokers: what a visiting personal trainer needs from the vessel, the rules they follow and how requests are agreed.",
+    "date": "2026-12-09",
+    "primaryQuery": "onboard wellness brief for captains and brokers",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/captains-brokers-onboard-wellness-brief.webp",
+    "imageAlt": "A captain and a trainer talking on the bridge deck of a charter yacht in port",
+    "bodyFile": "captains-brokers-onboard-wellness-brief.md",
+    "faqs": [
+      {
+        "q": "Does the trainer follow the captain's instructions?",
+        "a": "Always. The captain's authority on board is absolute, and training plans follow vessel decisions."
+      },
+      {
+        "q": "What does the trainer need from the vessel?",
+        "a": "A berth or cabin, meals, an approved training area and secure storage for compact equipment, all agreed in advance."
+      },
+      {
+        "q": "Is the trainer part of the crew?",
+        "a": "No. They are a visiting professional with defined working hours and do not take on crew duties."
+      },
+      {
+        "q": "Can brokers include training in a charter proposal?",
+        "a": "Brokers can pass guest requests to us. We confirm feasibility with the operator and send a written proposal for the training element."
+      }
+    ]
+  },
+  {
+    "slug": "hotel-villa-yacht-training-space",
+    "briefId": "TRV02",
+    "title": "Hotel Gym, Villa or Deck: Choosing a Training Space",
+    "description": "Hotel gym, villa or deck: how to choose a training space while travelling, with measurements, a simple decision tree and what to check before a session.",
+    "date": "2026-12-09",
+    "primaryQuery": "hotel villa or deck training space",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/hotel-villa-yacht-training-space.webp",
+    "imageAlt": "A quiet hotel gym and an open villa pavilion side by side, two options for a training space",
+    "bodyFile": "hotel-villa-yacht-training-space.md",
+    "faqs": [
+      {
+        "q": "How much space do I need for a session?",
+        "a": "For one person, roughly a mat's length plus an arm's reach in every direction, about 2.5 by 2 metres, with clear headroom. Two people need about double. Movement-heavy sessions need more."
+      },
+      {
+        "q": "Is a pool deck a good place to train?",
+        "a": "Usually not. Pool decks can be slippery, wet and hot. A covered, level, dry surface away from the pool edge is better."
+      },
+      {
+        "q": "Can we use the hotel gym?",
+        "a": "Only if the hotel allows outside professionals. We check rules and quiet hours with the property before the proposal is final."
+      },
+      {
+        "q": "Who decides where we train on a yacht?",
+        "a": "The captain. Onboard spaces are reviewed separately, and no deck is assumed suitable."
+      }
+    ]
+  },
+  {
+    "slug": "keep-training-routine-while-travelling",
+    "briefId": "TRV03",
+    "title": "How to Keep a Training Routine While Travelling",
+    "description": "How to keep a training routine while travelling without overfilling the trip: a simple framework for time zones, fatigue, changing facilities and rest days.",
+    "date": "2026-12-09",
+    "primaryQuery": "keep training routine while travelling",
+    "service": "Private Strength Training",
+    "city": "Travel",
+    "landingPage": "/personal-training",
+    "image": "/images/editorial/keep-training-routine-while-travelling.webp",
+    "imageAlt": "A traveller doing a band row in a hotel room at sunrise with a suitcase open nearby",
+    "bodyFile": "keep-training-routine-while-travelling.md",
+    "faqs": [
+      {
+        "q": "How often should I train on holiday?",
+        "a": "For most people, two to four sessions a week keeps a routine alive without taking over the trip. More is fine if you enjoy it and recover well."
+      },
+      {
+        "q": "Should I train after a long flight?",
+        "a": "Usually something light: a walk, mobility or a short, easy session. Save harder sessions for after a night's sleep."
+      },
+      {
+        "q": "What if there is no gym?",
+        "a": "Bodyweight work, bands and a mat cover most needs. A professional can build a full session in a hotel room or on a terrace."
+      },
+      {
+        "q": "Can a trainer come with me?",
+        "a": "Yes, through a travel arrangement reviewed for your destination, with the schedule and full price agreed in writing."
+      }
+    ]
+  },
+  {
+    "slug": "komodo-yacht-fitness-planning",
+    "briefId": "TRV04",
+    "title": "Komodo Charter Personal Training: A Planning Guide",
+    "description": "Komodo charter personal training planning: ports, heat, deck space, excursions and logistics to check before you ask for a written proposal.",
+    "date": "2026-12-09",
+    "primaryQuery": "komodo charter personal training",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/komodo-yacht-fitness-planning.webp",
+    "imageAlt": "A wooden charter yacht at anchor in a calm bay among dry green hills in eastern Indonesia",
+    "bodyFile": "komodo-yacht-fitness-planning.md",
+    "faqs": [
+      {
+        "q": "Do you offer personal training on Komodo charters?",
+        "a": "We assess each request individually. Feasibility, the operator's agreement, the professional, schedule and full price are confirmed in writing before anything is booked."
+      },
+      {
+        "q": "Where do Komodo charters usually start?",
+        "a": "Most start and end at Labuan Bajo on Flores, but routes vary by operator. Confirm the ports with your operator."
+      },
+      {
+        "q": "Is it too hot to train?",
+        "a": "It can be hot. Early morning and late afternoon sessions in shade, with plenty of water, work best."
+      },
+      {
+        "q": "Can sessions fit around diving and hikes?",
+        "a": "Yes, if planned. Keep hard sessions away from dives and follow your dive operator's guidance."
+      }
+    ]
+  },
+  {
+    "slug": "lombok-gili-private-training-stay",
+    "briefId": "TRV05",
+    "title": "Personal Trainer for a Lombok or Gili Island Stay",
+    "description": "Planning a personal trainer for a Lombok or Gili island stay: boat transfers, car-free islands, heat, villa space and logistics to check first.",
+    "date": "2026-12-09",
+    "primaryQuery": "personal trainer lombok gili island stay",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/lombok-gili-private-training-stay.webp",
+    "imageAlt": "A quiet sandy lane lined with palms and small bungalows on a car-free tropical island",
+    "bodyFile": "lombok-gili-private-training-stay.md",
+    "faqs": [
+      {
+        "q": "Do you offer personal trainers on Lombok or the Gili Islands?",
+        "a": "We assess each request individually. Destination, schedule, the professional and full price are confirmed in writing, or we tell you plainly if it is not feasible."
+      },
+      {
+        "q": "How do people reach the Gili Islands?",
+        "a": "By boat from Bali or Lombok. There are no motorised vehicles on the islands, so plan for walking, bicycles or horse carts."
+      },
+      {
+        "q": "Is there enough space to train in a small villa?",
+        "a": "Often, yes. A terrace or garden of a few square metres works for bands and bodyweight sessions."
+      },
+      {
+        "q": "What about the heat?",
+        "a": "Train early or late in shade with water close, and shorten sessions on hot days."
+      }
+    ]
+  },
+  {
+    "slug": "one-week-vs-two-week-private-training",
+    "briefId": "TRV06",
+    "title": "One Week or Two Weeks of Private Training on a Trip?",
+    "description": "One week or two week private training on a trip: two sample schedules with travel and rest days, what each length suits and how the proposal is agreed.",
+    "date": "2026-12-09",
+    "primaryQuery": "one week or two week private training",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/one-week-vs-two-week-private-training.webp",
+    "imageAlt": "A trainer and a guest planning two weeks of sessions on a wall calendar in a holiday residence",
+    "bodyFile": "one-week-vs-two-week-private-training.md",
+    "faqs": [
+      {
+        "q": "Is one week enough to see results?",
+        "a": "One week is enough to build a routine, learn exercises properly and leave with a plan you can repeat at home. No honest proposal promises a physical transformation in one or two weeks."
+      },
+      {
+        "q": "Does a two-week arrangement mean twice as many sessions?",
+        "a": "Not necessarily. Two weeks usually include more rest days and lighter days. The written proposal states the exact sessions, rest days and working hours."
+      },
+      {
+        "q": "Can we start with one week and extend?",
+        "a": "You can ask. An extension depends on the professional's availability and the arrangements for travel and accommodation, so it is confirmed in writing before it starts."
+      },
+      {
+        "q": "Do travel days count as training days?",
+        "a": "Usually not. Arrival and departure days are often light or session-free, and the proposal states how they are treated."
+      }
+    ]
+  },
+  {
+    "slug": "one-week-yacht-wellness-programme",
+    "briefId": "TRV07",
+    "title": "One-Week Yacht Wellness Programme: A Sample Rhythm",
+    "description": "A one week yacht wellness programme you can adapt: daily strength, mobility and recovery sessions planned around anchorages, excursions and sea conditions.",
+    "date": "2026-12-09",
+    "primaryQuery": "one week yacht wellness programme",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/one-week-yacht-wellness-programme.webp",
+    "imageAlt": "Guests stretching together on the deck of a wooden charter yacht at sunset",
+    "bodyFile": "one-week-yacht-wellness-programme.md",
+    "faqs": [
+      {
+        "q": "Is this programme suitable for beginners?",
+        "a": "It can be adapted. Every session has simpler versions, and rest is built in. Check with your doctor first if you have a health condition."
+      },
+      {
+        "q": "What if the itinerary changes?",
+        "a": "Swap days around. The order matters less than the balance of strength, mobility and rest across the week."
+      },
+      {
+        "q": "Do I need equipment?",
+        "a": "Bands, loops and a mat are enough. Everything should stow securely on board."
+      },
+      {
+        "q": "Can a professional run this for us?",
+        "a": "Yes. A yacht personal trainer can adapt it to your group, the vessel and the conditions."
+      }
+    ]
+  },
+  {
+    "slug": "personal-trainer-for-family-holiday",
+    "briefId": "TRV08",
+    "title": "Personal Trainer for a Family Holiday: How It Works",
+    "description": "A personal trainer for a family holiday: mixed-level scheduling, guardian rules for children and a realistic timetable that leaves the trip to the family.",
+    "date": "2026-12-09",
+    "primaryQuery": "personal trainer for family holiday",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/personal-trainer-for-family-holiday.webp",
+    "imageAlt": "A trainer leading a light family warm-up with two parents and a teenager on a villa lawn",
+    "bodyFile": "personal-trainer-for-family-holiday.md",
+    "faqs": [
+      {
+        "q": "Can children join the sessions?",
+        "a": "Teenagers can often join suitable parts of a session with a parent or guardian present. Younger children are not trained, and a parent or guardian is always responsible for children. The proposal states who can take part."
+      },
+      {
+        "q": "Can parents train separately?",
+        "a": "Yes. Separate times often work better than one shared session. The proposal sets out the sessions, the people in each and the working hours."
+      },
+      {
+        "q": "Does the trainer babysit?",
+        "a": "No. The trainer delivers the agreed fitness sessions only. Childcare is not part of the service."
+      },
+      {
+        "q": "Is one trainer enough for a large family?",
+        "a": "It depends on the number of people, their levels and the space. Sometimes a second professional is proposed; this is agreed in writing."
+      }
+    ]
+  },
+  {
+    "slug": "private-island-personal-trainer",
+    "briefId": "TRV09",
+    "title": "Private Island Personal Trainer: Plan the Whole Stay",
+    "description": "A private island personal trainer needs more than a schedule: transfers, accommodation, communications and a back-up plan, agreed in writing before you go.",
+    "date": "2026-12-09",
+    "primaryQuery": "private island personal trainer",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/private-island-personal-trainer.webp",
+    "imageAlt": "A trainer arriving by small boat at a quiet island jetty with a training kit bag",
+    "bodyFile": "private-island-personal-trainer.md",
+    "faqs": [
+      {
+        "q": "Do you cover every island?",
+        "a": "No. Each destination is reviewed for professional availability, transfers, accommodation, communications and back-up before anything is promised. An enquiry does not confirm coverage."
+      },
+      {
+        "q": "Where does the trainer stay on a private island?",
+        "a": "Ideally in private staff or guest accommodation provided by the property, or nearby if transfers are short and reliable. This is agreed before the proposal is final."
+      },
+      {
+        "q": "What if the boat cannot run because of the weather?",
+        "a": "Sessions may move or pause. The proposal sets out how weather and transfer disruptions are handled for that destination."
+      },
+      {
+        "q": "Is there a back-up trainer on remote islands?",
+        "a": "Sometimes a back-up is realistic, sometimes not. The proposal states plainly what happens if the professional cannot continue."
+      }
+    ]
+  },
+  {
+    "slug": "private-wellness-villa-estate-buyout",
+    "briefId": "TRV10",
+    "title": "Private Wellness for a Villa Estate or Resort Buyout",
+    "description": "Private wellness for a villa estate or resort buyout: how hosts and managers plan group sessions, spaces, schedules and a single written proposal for guests.",
+    "date": "2026-12-09",
+    "primaryQuery": "private wellness villa estate buyout",
+    "service": "Programmes",
+    "city": "Bali",
+    "landingPage": "/villa-hotel-partners",
+    "image": "/images/editorial/private-wellness-villa-estate-buyout.webp",
+    "imageAlt": "A large private villa estate with a lawn prepared for a morning group wellness session",
+    "bodyFile": "private-wellness-villa-estate-buyout.md",
+    "faqs": [
+      {
+        "q": "What is a buyout wellness arrangement?",
+        "a": "A planned set of private sessions for a group that has booked a whole villa estate or resort, agreed with the host or manager in one written proposal."
+      },
+      {
+        "q": "Who arranges it: the guests or the estate?",
+        "a": "Either. Estate and resort managers can request it for their guests, or the group's organiser can request it directly."
+      },
+      {
+        "q": "Can several disciplines be included?",
+        "a": "Yes, when suitable professionals are available. Each discipline and professional is named in the proposal."
+      },
+      {
+        "q": "Is this available outside Bali?",
+        "a": "Requests outside our published areas are assessed individually as travel arrangements, with everything agreed in writing."
+      }
+    ]
+  },
+  {
+    "slug": "raja-ampat-remote-wellness-logistics",
+    "briefId": "TRV11",
+    "title": "Raja Ampat Charter Fitness: Remote Logistics Guide",
+    "description": "Raja Ampat charter fitness logistics: planning for remote routes, long travel, limited connectivity, deck space and back-ups before you enquire.",
+    "date": "2026-12-09",
+    "primaryQuery": "raja ampat charter fitness logistics",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/raja-ampat-remote-wellness-logistics.webp",
+    "imageAlt": "Small limestone islands covered in forest rising from calm blue water in a remote archipelago",
+    "bodyFile": "raja-ampat-remote-wellness-logistics.md",
+    "faqs": [
+      {
+        "q": "Do you offer trainers on Raja Ampat charters?",
+        "a": "Each request is assessed individually. Remote routes are harder to staff, and we confirm feasibility, the professional, schedule and full price in writing, or say plainly that it will not work."
+      },
+      {
+        "q": "How do people usually reach Raja Ampat?",
+        "a": "Most travellers fly to Sorong and continue by boat. Routes and ports depend on your operator."
+      },
+      {
+        "q": "What if the trainer cannot continue mid-charter?",
+        "a": "On remote routes a replacement may not be able to reach the vessel. The written proposal explains how that is handled."
+      },
+      {
+        "q": "Is connectivity a problem?",
+        "a": "It can be. Plan check-ins around the coverage the operator expects on your route."
+      }
+    ]
+  },
+  {
+    "slug": "travel-personal-trainer-cost",
+    "briefId": "TRV12",
+    "title": "Travel Personal Trainer Cost: What Changes the Quote",
+    "description": "Travel personal trainer cost explained without guesswork: the lines a full written quote should show for a one-week, two-week or custom assignment.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel personal trainer cost",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-personal-trainer-cost.webp",
+    "imageAlt": "A coordinator and a guest reading through a written travel training proposal at a desk",
+    "bodyFile": "travel-personal-trainer-cost.md",
+    "faqs": [
+      {
+        "q": "Why don't you publish a travel price?",
+        "a": "Because a travel assignment depends on the destination, length, travel days, accommodation for the professional and participants. A single number would be misleading. The written proposal shows every line before you accept."
+      },
+      {
+        "q": "Is it the session price multiplied by the number of sessions?",
+        "a": "No. A travel assignment includes planning, travel days, accommodation and other arrangements that a session price does not cover. The proposal covers the whole assignment."
+      },
+      {
+        "q": "Can I compare your proposal with another provider?",
+        "a": "Yes. Compare the same length, the same number of sessions and people, and check which costs each quote includes, passes through or leaves out."
+      },
+      {
+        "q": "Do you charge a deposit?",
+        "a": "A deposit confirms a booking, as set out in your written quote. Payment details are shared in the quote, never in WhatsApp chat."
+      }
+    ]
+  },
+  {
+    "slug": "travel-trainer-accommodation-working-hours",
+    "briefId": "TRV13",
+    "title": "Travel Trainer Accommodation and Working Hours",
+    "description": "Travel trainer accommodation and working hours explained for hosts: private rooms, meals, rest, privacy, check-ins and boundaries for a multi-day assignment.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel trainer accommodation and working hours",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-trainer-accommodation-working-hours.webp",
+    "imageAlt": "A simple, tidy private staff room prepared for a visiting trainer at an island residence",
+    "bodyFile": "travel-trainer-accommodation-working-hours.md",
+    "faqs": [
+      {
+        "q": "Does the trainer need a private room?",
+        "a": "Yes. Suitable private accommodation is part of a responsible multi-day assignment, either provided by the host or arranged nearby. It is agreed before the proposal is final."
+      },
+      {
+        "q": "How many hours a day does the trainer work?",
+        "a": "The proposal states the working window, the number of sessions and the rest periods. A travel assignment is not a 24-hour on-call service."
+      },
+      {
+        "q": "Can the trainer eat with the household staff?",
+        "a": "Often, if the host offers. Meals are agreed in advance so nothing is left to chance."
+      },
+      {
+        "q": "Who does the trainer report to during the stay?",
+        "a": "The coordinator, who handles schedule changes and any issue between the guests, host and professional."
+      }
+    ]
+  },
+  {
+    "slug": "travel-trainer-vs-local-or-online",
+    "briefId": "TRV14",
+    "title": "Travel Trainer vs Local Sessions vs Online Coaching",
+    "description": "Travel trainer vs local or online coaching: an honest comparison of continuity, flexibility, privacy and logistics to choose the right option.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel trainer vs local or online coaching",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-trainer-vs-local-or-online.webp",
+    "imageAlt": "A guest on a villa terrace choosing between a laptop video call and an in-person session",
+    "bodyFile": "travel-trainer-vs-local-or-online.md",
+    "faqs": [
+      {
+        "q": "Is a travel trainer always the best option?",
+        "a": "No. For short trips or where good local options exist, local sessions or online coaching may suit you better. We will say so."
+      },
+      {
+        "q": "Can I combine online coaching with a travel trainer?",
+        "a": "Yes. Many people use online coaching for the rest of the year and a travel trainer for a specific stay."
+      },
+      {
+        "q": "What does a travel trainer offer that online coaching does not?",
+        "a": "Hands-on coaching, set-up of the space and equipment, and adjustment on the spot. Online coaching offers flexibility and lower logistics."
+      },
+      {
+        "q": "How do I decide?",
+        "a": "Weigh trip length, remoteness, privacy needs, the number of people and how much continuity matters to you."
+      }
+    ]
+  },
+  {
+    "slug": "travel-training-couples-and-groups",
+    "briefId": "TRV15",
+    "title": "Travel Training for Couples, Families and Groups",
+    "description": "Travel training for couples and groups: how participant numbers change scheduling, space, scope and the written proposal, with no health details needed.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel training for couples and groups",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-training-couples-and-groups.webp",
+    "imageAlt": "A trainer leading a small private group through a shared warm-up on a resort lawn",
+    "bodyFile": "travel-training-couples-and-groups.md",
+    "faqs": [
+      {
+        "q": "Can a couple share one session?",
+        "a": "Often, yes, when space and levels suit it. Some couples prefer separate sessions. The proposal states the format for each session."
+      },
+      {
+        "q": "How many people can one trainer handle?",
+        "a": "It depends on the space, the levels and the type of session. Small groups can share a session; larger groups or several separate sessions a day may need a second professional."
+      },
+      {
+        "q": "Do we need to share health information?",
+        "a": "No. Share levels and practical goals only. If someone needs a medical check first, the brief simply says so."
+      },
+      {
+        "q": "What if someone drops out mid-trip?",
+        "a": "Tell the coordinator. Changes in participants are handled in writing, and the schedule is adjusted."
+      }
+    ]
+  },
+  {
+    "slug": "travel-training-enquiry-template",
+    "briefId": "TRV16",
+    "title": "Travel Training Enquiry Template: What to Send First",
+    "description": "A copyable travel training enquiry template for guests, assistants, villa managers, brokers and captains, with privacy-safe examples and what to leave out.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel training enquiry template",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-training-enquiry-template.webp",
+    "imageAlt": "A personal assistant typing a travel training brief on a phone beside a trip itinerary",
+    "bodyFile": "travel-training-enquiry-template.md",
+    "faqs": [
+      {
+        "q": "Do I need the exact address in the first message?",
+        "a": "No. The destination or port and the type of setting are enough to start. Exact access details come later, once the arrangement is being prepared."
+      },
+      {
+        "q": "Should I include health information?",
+        "a": "No. Share a practical goal only. If a health question affects the plan, say a review is needed and keep the details for an appropriate professional."
+      },
+      {
+        "q": "Can an assistant or villa manager send the enquiry for a guest?",
+        "a": "Yes. Say who you are and who the request is for, and keep the guest's personal details out of the first message."
+      },
+      {
+        "q": "How quickly do you reply?",
+        "a": "We reply between 08:00 and 20:00 Bali time. A travel request needs a feasibility check, so the first reply is often a set of questions rather than a confirmation."
+      }
+    ]
+  },
+  {
+    "slug": "travel-training-equipment-packing-list",
+    "briefId": "TRV17",
+    "title": "Travel Training Equipment: A Packing List That Works",
+    "description": "A travel training equipment packing list for private assignments: what the trainer brings, what the property provides and three sessions with almost no kit.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel training equipment packing list",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-training-equipment-packing-list.webp",
+    "imageAlt": "A compact travel training kit packed in a soft bag: bands, mini loops, a jump rope and a foldable mat",
+    "bodyFile": "travel-training-equipment-packing-list.md",
+    "faqs": [
+      {
+        "q": "Does the trainer bring heavy weights?",
+        "a": "Usually not. Heavy equipment is hard to transport. Bands, loops, a mat and light items cover most needs, and anything heavier is planned with the property or shipped only when agreed."
+      },
+      {
+        "q": "Can equipment be shipped ahead?",
+        "a": "Sometimes, if the property can receive it and the timing works. Freight is a separate line in the proposal when it applies."
+      },
+      {
+        "q": "Do I need to bring anything?",
+        "a": "Comfortable clothes and training shoes. The proposal lists what the professional brings and what the property provides."
+      },
+      {
+        "q": "What if the resort has a gym?",
+        "a": "Great, if outside professionals may use it. We check access and rules with the property before the proposal is final."
+      }
+    ]
+  },
+  {
+    "slug": "travel-training-weather-cancellation-changes",
+    "briefId": "TRV18",
+    "title": "Travel Training: Weather, Delays and Cancellation",
+    "description": "Travel training weather and cancellation planning: indoor back-ups, sea conditions, delayed flights, illness and how changes are agreed in writing in the quote.",
+    "date": "2026-12-09",
+    "primaryQuery": "travel training weather and cancellation",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/travel-training-weather-cancellation-changes.webp",
+    "imageAlt": "A trainer and guest moving a session under a covered pavilion as tropical rain falls on the garden",
+    "bodyFile": "travel-training-weather-cancellation-changes.md",
+    "faqs": [
+      {
+        "q": "What happens if it rains?",
+        "a": "Sessions move to the agreed indoor or covered back-up space. Light rain rarely cancels a session when a back-up exists."
+      },
+      {
+        "q": "What if my flight is delayed?",
+        "a": "Tell the coordinator as soon as you know. The schedule is adjusted where possible, and the written terms say how changes are handled."
+      },
+      {
+        "q": "What if the trainer falls ill?",
+        "a": "The coordinator explains the back-up arrangement, or says plainly if a replacement cannot reach the destination in time."
+      },
+      {
+        "q": "Where are the cancellation terms?",
+        "a": "In the written proposal and our refunds and rescheduling page. Read them before accepting."
+      }
+    ]
+  },
+  {
+    "slug": "what-a-travel-personal-trainer-does",
+    "briefId": "TRV19",
+    "title": "What a Travel Personal Trainer Does During Your Stay",
+    "description": "What a travel personal trainer does during a one- or two-week stay: planning, sessions, rest boundaries and the coordinator's role, agreed in writing.",
+    "date": "2026-12-09",
+    "primaryQuery": "what a travel personal trainer does",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/travel-personal-trainer",
+    "image": "/images/editorial/what-a-travel-personal-trainer-does.webp",
+    "imageAlt": "A travel personal trainer reviewing a printed week plan with a guest on a resort villa terrace",
+    "bodyFile": "what-a-travel-personal-trainer-does.md",
+    "faqs": [
+      {
+        "q": "Does a travel personal trainer train me every day?",
+        "a": "Only if that is what the written proposal says. Most arrangements mix training days, lighter days and rest, and the proposal states the agreed sessions, working hours and rest periods for the professional."
+      },
+      {
+        "q": "Is the trainer with us all day?",
+        "a": "No. A travel assignment is not a 24-hour on-call service. Sessions are scheduled around your trip, and anything outside the agreed scope goes back to the coordinator."
+      },
+      {
+        "q": "Who do I contact if plans change during the stay?",
+        "a": "The coordinator. Changes to dates, places, participants or the schedule are handled in one managed conversation so the proposal and the professional's arrangements stay accurate."
+      },
+      {
+        "q": "Can the trainer give medical or nutrition advice?",
+        "a": "No. This is a non-clinical fitness service. Medical questions, rehabilitation and clinical nutrition belong with qualified providers."
+      }
+    ]
+  },
+  {
+    "slug": "yacht-crew-fitness-wellness",
+    "briefId": "TRV20",
+    "title": "Yacht Crew Fitness and Wellness: What to Include",
+    "description": "Yacht crew fitness and wellness planning: short sessions, recovery and scheduling around watches and service, with what operators should agree in writing.",
+    "date": "2026-12-09",
+    "primaryQuery": "yacht crew fitness and wellness",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/yacht-crew-fitness-wellness.webp",
+    "imageAlt": "Two crew members doing a short band session on a quiet deck early in the morning",
+    "bodyFile": "yacht-crew-fitness-wellness.md",
+    "faqs": [
+      {
+        "q": "Can crew training fit around watches and service?",
+        "a": "Yes, with short sessions of 15 to 30 minutes planned around the vessel's schedule, never in place of rest."
+      },
+      {
+        "q": "Who decides whether crew sessions happen?",
+        "a": "The captain and operator. Crew wellness is planned with them, and vessel operations always come first."
+      },
+      {
+        "q": "Is participation compulsory?",
+        "a": "It should not be. Voluntary sessions work better and respect crew members' own rest time."
+      },
+      {
+        "q": "Do you provide medical or mental health services?",
+        "a": "No. Sessions are general fitness. Medical and mental health support should come from qualified providers."
+      }
+    ]
+  },
+  {
+    "slug": "yacht-fitness-without-a-gym",
+    "briefId": "TRV21",
+    "title": "Yacht Fitness Without a Gym: Space and Equipment",
+    "description": "Yacht fitness without a gym: practical deck sessions, compact equipment, storage, timing and how to train safely in shared space on a private charter.",
+    "date": "2026-12-09",
+    "primaryQuery": "yacht fitness without a gym",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/yacht-fitness-without-a-gym.webp",
+    "imageAlt": "A guest doing a band row on the shaded deck of a yacht with islands in the distance",
+    "bodyFile": "yacht-fitness-without-a-gym.md",
+    "faqs": [
+      {
+        "q": "Can I get a real workout without a gym on a yacht?",
+        "a": "Yes. Bodyweight, bands and tempo work give a solid session in a small space, adjusted to sea conditions."
+      },
+      {
+        "q": "What equipment works best on board?",
+        "a": "Bands, loops, a non-slip mat and a small foam roller. Everything should stow securely."
+      },
+      {
+        "q": "Where can I attach a band?",
+        "a": "Only to a fitting the captain or crew approves. Never to rails, lines or equipment without permission."
+      },
+      {
+        "q": "Should I train while the yacht is moving?",
+        "a": "Usually not. Train at anchor or in calm conditions, and follow the captain's instructions."
+      }
+    ]
+  },
+  {
+    "slug": "yacht-personal-trainer-cost",
+    "briefId": "TRV22",
+    "title": "Yacht Personal Trainer Cost: Quote Lines to Compare",
+    "description": "Yacht personal trainer cost explained without price lists: the quote lines that change a written charter proposal, from ports and berths to sessions and travel.",
+    "date": "2026-12-09",
+    "primaryQuery": "yacht personal trainer cost",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/yacht-personal-trainer-cost.webp",
+    "imageAlt": "A charter guest reviewing a written proposal at a table on a yacht deck",
+    "bodyFile": "yacht-personal-trainer-cost.md",
+    "faqs": [
+      {
+        "q": "Do you publish yacht trainer prices?",
+        "a": "No. Every charter is different, so the full price is set out in one written proposal before you accept."
+      },
+      {
+        "q": "What affects the cost most?",
+        "a": "Charter length, number of guests training, sessions per day, the departure and arrival ports and the professional's travel and accommodation."
+      },
+      {
+        "q": "Does the vessel provide the trainer's berth and meals?",
+        "a": "Often, by agreement with the operator. Whatever is agreed is written into the proposal."
+      },
+      {
+        "q": "Are there extra charges later?",
+        "a": "Any change in scope, such as extra days or guests, is quoted in writing before it happens."
+      }
+    ]
+  },
+  {
+    "slug": "yacht-personal-trainer-what-to-expect",
+    "briefId": "TRV23",
+    "title": "Yacht Personal Trainer: What to Expect On Board",
+    "description": "Yacht personal trainer: what to expect on a private charter, from captain approval and deck space to session rhythm, sea conditions and boundaries on board.",
+    "date": "2026-12-09",
+    "primaryQuery": "yacht personal trainer what to expect",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/yacht-personal-trainer-what-to-expect.webp",
+    "imageAlt": "A guest doing a slow lunge with a trainer on the shaded aft deck of a private yacht at anchor",
+    "bodyFile": "yacht-personal-trainer-what-to-expect.md",
+    "faqs": [
+      {
+        "q": "Does the captain have to approve training on board?",
+        "a": "Yes. The captain and charter operator decide what is allowed, where and when. The plan follows their decisions."
+      },
+      {
+        "q": "Can I train every day on a charter?",
+        "a": "Often, when conditions allow. Rough sea, transfers and the vessel's routine may change or cancel sessions."
+      },
+      {
+        "q": "Where does the trainer sleep?",
+        "a": "In a cabin or crew berth agreed with the vessel before the proposal is final."
+      },
+      {
+        "q": "Is heavy equipment possible on a yacht?",
+        "a": "Usually not. Bands, mats and bodyweight work suit most vessels. Any equipment needs vessel approval and secure storage."
+      }
+    ]
+  },
+  {
+    "slug": "yacht-training-space-safety-checklist",
+    "briefId": "TRV24",
+    "title": "Yacht Training Space Checklist for Charter Guests",
+    "description": "A yacht training space checklist for charter guests: deck surface, shade, clearance, storage, timing and crew rules to review before any onboard session.",
+    "date": "2026-12-09",
+    "primaryQuery": "yacht training space checklist",
+    "service": "Travel training",
+    "city": "Travel",
+    "landingPage": "/yacht-personal-trainer",
+    "image": "/images/editorial/yacht-training-space-safety-checklist.webp",
+    "imageAlt": "A clear, shaded aft deck on a yacht with two mats laid out ready for a session",
+    "bodyFile": "yacht-training-space-safety-checklist.md",
+    "faqs": [
+      {
+        "q": "Who decides where we can train on a yacht?",
+        "a": "The captain. The checklist helps you ask the right questions, but the vessel's decision is final."
+      },
+      {
+        "q": "Is it safe to train on a wet deck?",
+        "a": "Wet teak and fibreglass can be slippery. Dry the area or move to a dry one, and stop if the surface is unsafe."
+      },
+      {
+        "q": "How much space do I need?",
+        "a": "Roughly a mat plus arm's length on every side for one person. More for two people or standing strength work."
+      },
+      {
+        "q": "Should equipment stay on deck between sessions?",
+        "a": "No. Stow it securely where the crew agrees after every session."
+      }
+    ]
   }
 ]

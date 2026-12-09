@@ -188,7 +188,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           </div>
           <div><p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>
             {publicServices.map(service => <Link to={'/' + service.slug} key={service.slug}>{isId ? serviceNameId(service.slug, service.title) : service.title}</Link>)}
-            <Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link><Link to="/programmes">{isId ? 'Paket' : 'Programmes'}</Link><Link to="/pricing">{isId ? 'Harga' : 'Prices'}</Link>
+            <Link to="/travel-personal-trainer">{isId ? 'Trainer perjalanan & yacht' : 'Travel & onboard training'}</Link><Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link><Link to="/programmes">{isId ? 'Paket' : 'Programmes'}</Link><Link to="/pricing">{isId ? 'Harga' : 'Prices'}</Link>
           </div>
           <div><p className="footer-heading">{isId ? 'Lokasi' : 'Places'}</p>
             <Link to="/bali">Bali</Link><Link to="/jakarta">Jakarta</Link><Link to="/jakarta/south-jakarta">{isId ? 'Jakarta Selatan' : 'South Jakarta'}</Link><Link to="/jakarta/central-jakarta">{isId ? 'Jakarta Pusat' : 'Central Jakarta'}</Link><Link to="/jakarta/kemang">Kemang</Link><Link to="/jakarta/menteng">Menteng</Link><Link to="/jakarta/kelapa-gading">Kelapa Gading</Link><Link to="/service-areas">{isId ? 'Semua lokasi' : 'All locations'}</Link><Link to="/how-it-works">{isId ? 'Cara kerja' : 'How it works'}</Link>

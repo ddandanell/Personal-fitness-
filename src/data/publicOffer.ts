@@ -99,6 +99,8 @@ export const indexableStaticPaths = [
   '/zumba-dance-fitness',
   '/programmes',
   '/pricing',
+  '/travel-personal-trainer',
+  '/yacht-personal-trainer',
   '/how-it-works',
   '/contact',
   '/about',

@@ -572,6 +572,136 @@
       "primaryKeyword": "pilates without a reformer at a bali villa",
       "role": "supporting-guide",
       "commercialOwner": "/bali/mat-pilates"
+    },
+    "/travel-personal-trainer": {
+      "primaryKeyword": "travel personal trainer",
+      "role": "hub-or-service",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/yacht-personal-trainer": {
+      "primaryKeyword": "yacht personal trainer",
+      "role": "hub-or-service",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/captains-brokers-onboard-wellness-brief": {
+      "primaryKeyword": "onboard wellness brief for captains and brokers",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/hotel-villa-yacht-training-space": {
+      "primaryKeyword": "hotel villa or deck training space",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/keep-training-routine-while-travelling": {
+      "primaryKeyword": "keep training routine while travelling",
+      "role": "supporting-guide",
+      "commercialOwner": "/personal-training"
+    },
+    "/resources/komodo-yacht-fitness-planning": {
+      "primaryKeyword": "komodo charter personal training",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/lombok-gili-private-training-stay": {
+      "primaryKeyword": "personal trainer lombok gili island stay",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/one-week-vs-two-week-private-training": {
+      "primaryKeyword": "one week or two week private training",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/one-week-yacht-wellness-programme": {
+      "primaryKeyword": "one week yacht wellness programme",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/personal-trainer-for-family-holiday": {
+      "primaryKeyword": "personal trainer for family holiday",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/private-island-personal-trainer": {
+      "primaryKeyword": "private island personal trainer",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/private-wellness-villa-estate-buyout": {
+      "primaryKeyword": "private wellness villa estate buyout",
+      "role": "supporting-guide",
+      "commercialOwner": "/villa-hotel-partners"
+    },
+    "/resources/raja-ampat-remote-wellness-logistics": {
+      "primaryKeyword": "raja ampat charter fitness logistics",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/travel-personal-trainer-cost": {
+      "primaryKeyword": "travel personal trainer cost",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/travel-trainer-accommodation-working-hours": {
+      "primaryKeyword": "travel trainer accommodation and working hours",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/travel-trainer-vs-local-or-online": {
+      "primaryKeyword": "travel trainer vs local or online coaching",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/travel-training-couples-and-groups": {
+      "primaryKeyword": "travel training for couples and groups",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/travel-training-enquiry-template": {
+      "primaryKeyword": "travel training enquiry template",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/travel-training-equipment-packing-list": {
+      "primaryKeyword": "travel training equipment packing list",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/travel-training-weather-cancellation-changes": {
+      "primaryKeyword": "travel training weather and cancellation",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/what-a-travel-personal-trainer-does": {
+      "primaryKeyword": "what a travel personal trainer does",
+      "role": "supporting-guide",
+      "commercialOwner": "/travel-personal-trainer"
+    },
+    "/resources/yacht-crew-fitness-wellness": {
+      "primaryKeyword": "yacht crew fitness and wellness",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/yacht-fitness-without-a-gym": {
+      "primaryKeyword": "yacht fitness without a gym",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/yacht-personal-trainer-cost": {
+      "primaryKeyword": "yacht personal trainer cost",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/yacht-personal-trainer-what-to-expect": {
+      "primaryKeyword": "yacht personal trainer what to expect",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/resources/yacht-training-space-safety-checklist": {
+      "primaryKeyword": "yacht training space checklist",
+      "role": "supporting-guide",
+      "commercialOwner": "/yacht-personal-trainer"
     }
   }
 }

@@ -81,6 +81,10 @@ export default function Home() {
             </div>
           </details>
           <p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
+          <div className="home-travel-note">
+            <p><strong>Travelling beyond Bali or Jakarta?</strong> For an island stay, private residence or yacht charter, we can plan a personal trainer for one week, two weeks or a custom itinerary, agreed in writing.</p>
+            <div className="cluster"><Link to="/travel-personal-trainer" className="text-link">Travel personal trainer<ArrowUpRight size={15} /></Link><Link to="/yacht-personal-trainer" className="text-link">Yacht personal trainer<ArrowUpRight size={15} /></Link></div>
+          </div>
         </div>
       </section>
 

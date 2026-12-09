@@ -378,6 +378,18 @@ export default function PartnerProgramme({ lang }: { lang: 'en' | 'id' }) {
         </div>
       </section>
 
+      <section className="section-compact section-light" lang={lang}>
+        <div className="shell split-feature">
+          <div>
+            <Eyebrow>{lang === 'id' ? 'Buyout estate dan resor' : 'Estate and resort buyouts'}</Eyebrow>
+            <h2>{lang === 'id' ? 'Sesi wellness untuk grup yang menyewa seluruh properti.' : 'Wellness sessions for a group that books the whole property.'}</h2>
+            <p className="large-copy">{lang === 'id' ? 'Untuk pernikahan, reuni keluarga, retret atau perayaan di seluruh estate atau resor, kami dapat merencanakan jadwal sesi selama beberapa hari, dengan ruang cadangan dan profesional yang disebutkan, dalam satu proposal tertulis.' : 'For a wedding week, family reunion, retreat or celebration across a whole estate or resort, we can plan sessions over several days, with back-up spaces and named professionals, in one written proposal.'}</p>
+            <p><Link to="/resources/private-wellness-villa-estate-buyout" className="text-link">{lang === 'id' ? 'Panduan wellness untuk buyout estate (bahasa Inggris)' : 'Planning wellness for an estate or resort buyout'}<ArrowUpRight size={15} /></Link></p>
+          </div>
+          <p>{lang === 'id' ? 'Untuk estate atau resor di luar area layanan kami, permintaan dinilai satu per satu sebagai pengaturan perjalanan.' : 'For estates or resorts outside our service areas, requests are assessed individually as travel arrangements.'} <Link to="/travel-personal-trainer">{lang === 'id' ? 'Trainer perjalanan' : 'Travel personal trainer'}</Link></p>
+        </div>
+      </section>
+
       <section className="section section-light" id="partner-enquiry" lang={lang}>
         <div className="shell partner-enquiry-grid">
           <div>

@@ -18,6 +18,7 @@ import IndonesianPartners from '@/pages/public/IndonesianPartners'
 import PartnerTerms from '@/pages/public/PartnerTerms'
 import PartnerMenu from '@/pages/public/PartnerMenu'
 import Team from '@/pages/public/Team'
+import { TravelTrainerPage, YachtTrainerPage } from '@/pages/public/TravelTraining'
 
 function DemoRoot() {
   return (
@@ -93,6 +94,8 @@ export default function App() {
           <Route path="/professional-standards" element={<Standards />} />
           <Route path="/how-it-works" element={<HowItWorksPage />} />
           <Route path="/pricing" element={<PricingPage />} />
+          <Route path="/travel-personal-trainer" element={<TravelTrainerPage />} />
+          <Route path="/yacht-personal-trainer" element={<YachtTrainerPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/reviews" element={<Gone />} />
           <Route path="/faq" element={<FaqPage />} />

@@ -8,6 +8,8 @@ import { submitEnquiry } from '@/lib/submitEnquiry'
 import { services } from './serviceRegistry'
 
 type Planner = { name: string; email: string; service: string; city: string; area: string; timing: string; participants: string; goals: string; acknowledgement: boolean }
+const TRAVEL_SLUG = 'travel-assignment'
+const TRAVEL_SETTINGS = ['Island stay or private residence', 'Hotel or resort', 'Yacht charter', 'Other or not sure']
 const empty: Planner = { name: '', email: '', service: '', city: '', area: '', timing: '', participants: '1', goals: '', acknowledgement: false }
 
 export default function Contact() {
@@ -15,13 +17,14 @@ export default function Contact() {
   const requested = params.get('service') || ''
   const requestedService = services.find((item) => item.slug === requested)
   const requestedCity = params.get('city')
-  const [form, setForm] = useState<Planner>({ ...empty, service: requestedService?.slug || '', city: requestedCity === 'Bali' || requestedCity === 'Jakarta' ? requestedCity : '' })
+  const [form, setForm] = useState<Planner>({ ...empty, service: requested === TRAVEL_SLUG ? TRAVEL_SLUG : requestedService?.slug || '', city: requestedCity === 'Bali' || requestedCity === 'Jakarta' ? requestedCity : '' })
   const [generated, setGenerated] = useState('')
   const [error, setError] = useState('')
   const [sending, setSending] = useState(false)
   const [sent, setSent] = useState(false)
   const honeypot = useRef<HTMLInputElement>(null)
   const selected = services.find((item) => item.slug === form.service)
+  const travel = form.service === TRAVEL_SLUG
 
   function update<K extends keyof Planner>(key: K, value: Planner[K]) {
     setForm((current) => ({ ...current, [key]: value }))
@@ -33,7 +36,7 @@ export default function Contact() {
   async function generate(event: React.FormEvent) {
     event.preventDefault()
     if (!form.name.trim() || !form.email.trim() || !form.service || !form.city || !form.area.trim() || !form.timing.trim() || !form.participants) {
-      setError('Please complete your name, email, service, city, area, preferred timing and participants.')
+      setError(travel ? 'Please complete your name, email, setting, destination or port, dates and participants.' : 'Please complete your name, email, service, city, area, preferred timing and participants.')
       return
     }
     if (Number(form.participants) < 1 || Number(form.participants) > 20) {
@@ -45,14 +48,14 @@ export default function Contact() {
       return
     }
     const output = [
-      'Hello PersonalFitness.id. I would like to check the availability of a private session.',
+      travel ? 'Hello PersonalFitness.id. I would like to request a travel or onboard training proposal.' : 'Hello PersonalFitness.id. I would like to check the availability of a private session.',
       '',
       `Name: ${form.name.trim()}`,
       `Email: ${form.email.trim()}`,
-      `Service: ${selected?.title || form.service}`,
-      `City: ${form.city}`,
-      `Area / venue context: ${form.area.trim()}`,
-      `Preferred date / time: ${form.timing.trim()}`,
+      `Service: ${travel ? 'Travel or onboard personal training' : selected?.title || form.service}`,
+      travel ? `Setting: ${form.city}` : `City: ${form.city}`,
+      travel ? `Destination or departure port: ${form.area.trim()}` : `Area / venue context: ${form.area.trim()}`,
+      travel ? `Dates: ${form.timing.trim()}` : `Preferred date / time: ${form.timing.trim()}`,
       `Participants: ${form.participants}`,
       `Goals or preferences: ${form.goals.trim() || 'I would like to discuss this with the coordinator'}`,
       '',
@@ -90,13 +93,16 @@ export default function Contact() {
         <div className="form-grid">
           <Field label="Your name *"><input value={form.name} onChange={(event) => update('name', event.target.value)} maxLength={100} autoComplete="name" required /></Field>
           <Field label="Your email *" hint="We reply to this address."><input type="email" value={form.email} onChange={(event) => update('email', event.target.value)} maxLength={180} autoComplete="email" required /></Field>
-          <Field label="Service *"><select value={form.service} onChange={(event) => update('service', event.target.value)} required><option value="">Choose a service</option>{services.map((item) => <option value={item.slug} key={item.slug}>{item.title}</option>)}</select></Field>
-          <Field label="City *"><select value={form.city} onChange={(event) => update('city', event.target.value)} required><option value="">Choose a city</option><option>Bali</option><option>Jakarta</option></select></Field>
-          <Field label="Area / venue context *" hint="Your area and venue type are enough at this stage."><input value={form.area} onChange={(event) => update('area', event.target.value)} placeholder="e.g. Canggu, private villa" maxLength={120} required /></Field>
-          <Field label="Preferred date / time *"><input value={form.timing} onChange={(event) => update('timing', event.target.value)} placeholder="e.g. 18 November, 07:00–09:00" maxLength={120} required /></Field>
+          <Field label="Service *"><select value={form.service} onChange={(event) => { const next = event.target.value; setForm((current) => ({ ...current, service: next, city: (next === TRAVEL_SLUG) === (current.service === TRAVEL_SLUG) ? current.city : '' })); setGenerated(''); setError(''); setSent(false) }} required><option value="">Choose a service</option>{services.map((item) => <option value={item.slug} key={item.slug}>{item.title}</option>)}<option value={TRAVEL_SLUG}>Travel or onboard personal training</option></select></Field>
+          {travel
+            ? <Field label="Setting *"><select value={form.city} onChange={(event) => update('city', event.target.value)} required><option value="">Choose a setting</option>{TRAVEL_SETTINGS.map((item) => <option key={item}>{item}</option>)}</select></Field>
+            : <Field label="City *"><select value={form.city} onChange={(event) => update('city', event.target.value)} required><option value="">Choose a city</option><option>Bali</option><option>Jakarta</option></select></Field>}
+          <Field label={travel ? 'Destination or departure port *' : 'Area / venue context *'} hint={travel ? 'The island, area, property or vessel, as far as you know it.' : 'Your area and venue type are enough at this stage.'}><input value={form.area} onChange={(event) => update('area', event.target.value)} placeholder={travel ? 'e.g. island villa in Lombok, or charter from Labuan Bajo' : 'e.g. Canggu, private villa'} maxLength={120} required /></Field>
+          <Field label={travel ? 'Dates *' : 'Preferred date / time *'}><input value={form.timing} onChange={(event) => update('timing', event.target.value)} placeholder={travel ? 'e.g. 3 to 10 March, flexible by a day' : 'e.g. 18 November, 07:00–09:00'} maxLength={120} required /></Field>
           <Field label="Participants *"><input type="number" min="1" max="20" value={form.participants} onChange={(event) => update('participants', event.target.value)} required /></Field>
           <Field label="Goals / preferences" hint="General fitness goals only; no medical history."><input value={form.goals} onChange={(event) => update('goals', event.target.value)} placeholder="e.g. general strength, beginner-friendly" maxLength={300} /></Field>
         </div>
+        {travel && <p className="selected-service"><strong>Travel or onboard personal training:</strong> tell us the setting, destination or port, dates and who will train. We check feasibility and send one written proposal; the destination, schedule, professional, arrangements and full price are agreed in writing before anything is confirmed.</p>}
         {selected && <p className="selected-service"><strong>{selected.title}:</strong> {selected.short}</p>}
         <label className="consent-row"><input type="checkbox" checked={form.acknowledgement} onChange={(event) => update('acknowledgement', event.target.checked)} /><span>I confirm that I have included no sensitive health, identity or payment details.</span></label>
         <HoneypotField inputRef={honeypot} />
