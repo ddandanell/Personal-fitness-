@@ -1,4 +1,4 @@
-Harga personal trainer ke rumah di Jakarta di PersonalFitness.id tidak dipasang sebagai daftar tarif. Kami bekerja dengan paket dan penawaran tertulis, jadi angka akhirnya disusun sesuai kebutuhan Anda. Di Jakarta Selatan dan Jakarta Pusat, transport profesional sudah termasuk, jadi Anda tidak perlu menebak-nebak biaya perjalanan.
+Harga personal trainer ke rumah di Jakarta di PersonalFitness.id tidak dipasang sebagai daftar tarif. Kami bekerja dengan paket dan penawaran tertulis, jadi angka akhirnya disusun sesuai kebutuhan Anda. Di Jakarta Selatan dan Jakarta Pusat, transport profesional sudah termasuk dalam penawaran tertulis.
 
 Penawaran Anda bergantung pada jenis sesi, jumlah orang, durasi, area dan apakah Anda memilih paket. Panduan ini menjelaskan faktor-faktor itu dengan bahasa yang sederhana, supaya Anda tahu apa yang perlu disebutkan saat meminta penawaran. Cara kerja paket dan penawaran ada di halaman [personal trainer prices in Bali and Jakarta](/pricing).
 

@@ -14,13 +14,13 @@ Back-to-back yoga and training in the same morning is two services. Two quotes. 
 
 Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Berawa, Pererenan and Petitenget remain part of the Canggu–Seminyak area.
 
-Ubud and Sanur: travel included in the quote, with no per-visit travel charge.
+Ubud and Sanur: travel included in the quote.
 
 Uluwatu, including a checked Bukit address: travel included. Allow a realistic arrival window because clifftop access and road traffic still affect scheduling.
 
 We do not sell “anywhere in Bali” at the Canggu rate. If your villa is in Sidemen, expect a conversation or a no.
 
-Hotel lawns, beach clubs and temples are not default venues. They need permission and often a fee that is not our travel line.
+Hotel lawns, beach clubs and temples are not default venues. They need permission and often a venue fee set by the venue.
 
 ## Group size
 
@@ -57,7 +57,7 @@ If you still might want training or Pilates, open the [homepage](/) before you l
 
 ## Worked examples, not promises
 
-Example A. Two people, 60 minutes, Seminyak indoor. No travel line. No extra-person line.
+Example A. Two people, 60 minutes, Seminyak indoor. Travel included. No extra-person line.
 
 Example B. Two people, 60 minutes, Ubud. If a suitable pack is proposed, the quote states its eligible session price and dates.
 

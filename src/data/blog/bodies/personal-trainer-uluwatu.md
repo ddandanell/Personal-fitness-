@@ -6,7 +6,7 @@ If you searched for a personal trainer in Uluwatu because the villa hangs over t
 
 Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, including a checked Bukit address. Other areas are on request. If your villa is in Ungasan, Pecatu or Bingin, identify the exact property so access and the arrival window can be checked. If it is Canggu, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates).
 
-Eligible 3, 5 and 10-session packs apply to the session price, without a separate Bukit travel line. Read [programmes](/programmes) before choosing a prepaid count.
+Eligible 3, 5 and 10-session packs apply to the session price, with Bukit travel included. Read [programmes](/programmes) before choosing a prepaid count.
 
 A sunset reel is not supply. PersonalFitness.id matches, quotes and confirms.
 

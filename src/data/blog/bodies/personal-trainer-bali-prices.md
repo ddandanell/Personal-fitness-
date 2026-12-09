@@ -69,7 +69,7 @@ Example A. One person, 60 minutes, Canggu villa gym.
 
 Example B. Two people, 60 minutes, Seminyak. Yoga already includes a second guest at its own pair format. Training uses an individual format with a second-guest addition.
 
-Example C. One person, 60 minutes, Uluwatu. There is no Uluwatu travel line to add. If another guest would like to join, the training participant addition still applies and belongs on the accepted written quote.
+Example C. One person, 60 minutes, Uluwatu. Travel to Uluwatu is included. If another guest would like to join, the training participant addition still applies and belongs on the accepted written quote.
 
 Example D. Three private strength training sessions, one person, in one of the five included Bali areas. Travel is included and the quote confirms the dates and validity.
 

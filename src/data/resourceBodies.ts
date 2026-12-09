@@ -100,7 +100,7 @@ export const resourceBodies: Record<string, string[]> = {
   ],
   'programmes-versus-drop-in': [
     'A three-night stay may suit the 3-session pack. A longer stay can use eligible [personal training packages](/programmes) of 3, 5 or 10 sessions, quoted in writing. Choose the count against your actual available dates and check the validity window on the written quote.',
-    'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, so two Ubud visits have two session charges and no guest travel lines. Other areas stay on request. Separately agreed external costs are shown on the quote. A prepaid pack does not create an instructor or building access at a time that cannot be staffed.',
+    'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, so two Ubud visits have two session charges and travel stays included. Other areas stay on request. Separately agreed external costs are shown on the quote. A prepaid pack does not create an instructor or building access at a time that cannot be staffed.',
     'Start with the 3-session pack if you want to test the room. There is no free introduction hour for guests. Villa partner team demos exist only when that policy is published in the partner terms. Guest first sessions stay paid.',
     'List who attends each visit. A couple might share yoga and take training on separate days. Those are different formats with different participant rules. Boxing stays one person. Groups of three or more need a written group quote.',
     'A four-week block is a defined schedule, not an automatically renewing subscription. Ask about rescheduling before you pay, especially if your villa booking, work hours or travel plans may change. Unused sessions follow the validity window on the quote.',

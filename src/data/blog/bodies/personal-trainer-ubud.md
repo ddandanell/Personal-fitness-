@@ -4,9 +4,9 @@ If you searched for a personal trainer in Ubud because the villa has a valley vi
 
 ## What travel included means in Ubud
 
-Travel is included in Ubud and Sanur, just as it is in Canggu, Seminyak and Uluwatu. There is no per-visit guest travel charge in these five named areas. The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
+Travel is included in Ubud and Sanur, just as it is in Canggu, Seminyak and Uluwatu. The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
 
-Eligible [packs](/programmes) reduce the session price as published; Ubud does not carry a separate travel line.
+Eligible [packs](/programmes) reduce the session price as published; travel to Ubud stays included.
 
 A jungle path is not a studio. PersonalFitness.id matches, quotes and confirms. There is no public trainer directory.
 
@@ -70,7 +70,7 @@ If you only have three nights in Ubud, buy one 60-minute visit, rather than a pa
 
 Ubud, valley or ridge, indoor teak or outdoor deck, one or two people, training or yoga, 08:00–10:00 or 16:00–18:00, number of nights, whether a manager opens the gate. That is enough. Do not send a clinic letter. Do not send a meal plan. Do not send “we are flexible, surprise us”. Flexibility without a window is not a diary object.
 
-If the professional cannot reach you on the day, the hour is at risk. Keep the same contact number on the quote. If you change villas after payment, send the new address before the 24-hour rescheduling cutoff. Travel remains included across Ubud, Sanur, Uluwatu, Canggu and Seminyak. Moving accommodation still needs an access and availability check, rather than an extra travel charge within these named areas.
+If the professional cannot reach you on the day, the hour is at risk. Keep the same contact number on the quote. If you change villas after payment, send the new address before the 24-hour rescheduling cutoff. Travel remains included across Ubud, Sanur, Uluwatu, Canggu and Seminyak. Moving accommodation still needs an access and availability check; travel stays included in these named areas.
 
 The [Ubud area page](/bali/ubud) is an indexable local planning page with the current travel rule and enquiry route. This article answers the narrower question of training access and quote preparation. The [Bali hub](/bali) compares the wider service area. WhatsApp +62 811-3803-488.
 
