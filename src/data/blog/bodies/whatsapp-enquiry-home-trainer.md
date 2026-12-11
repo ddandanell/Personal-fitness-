@@ -24,7 +24,7 @@ Do not send five preferred trainers from Instagram. You can name an approach, a 
 
 ## How the quote request and WhatsApp fit together
 
-Use the [contact](/contact) form or the [pricing](/pricing) page to request a quote for the service, city, area, people and duration. The quote shows participant additions, duration and packs. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. Then send the draft on WhatsApp for a written quote.
+Use the [contact](/contact) form or the [pricing](/pricing) page to request a quote for the service, city, area, people and duration. The quote shows participant additions, duration and packs. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas are on request. Then send the draft on WhatsApp for a written quote.
 
 The written quote is the payable total. A screenshot of a transfer is not settlement. A “yes” in chat is not confirmation.
 

@@ -52,7 +52,7 @@ If you have sudden pain, a recent injury, a post-operative restriction or a cond
 
 The published bodywork and recovery format is 60 minutes. One guest is included.
 
-Travel is included for confirmed visits in Canggu, Seminyak, Sanur, Ubud and Uluwatu. In Jakarta, South and Central Jakarta are the published in-zone areas. North, West and East Jakarta remain available by request, with instructor availability checked for your address. Read the current [pricing page](/pricing) and relevant location page rather than assuming in-zone coverage applies to every address.
+Travel is included for confirmed visits in Canggu, Seminyak, Sanur and Ubud. In Jakarta, South and Central Jakarta are the published in-zone areas. North, West and East Jakarta remain available by request, with instructor availability checked for your address. Read the current [pricing page](/pricing) and relevant location page rather than assuming in-zone coverage applies to every address.
 
 Eligible 3, 5 and 10-session packs follow the payment terms on the written quote. Free rescheduling is available up to 24 hours before the session if supply allows. Inside 24 hours, the session is charged. The written quote should show the service, duration, participant count, address, professional, time and complete amount before you pay.
 

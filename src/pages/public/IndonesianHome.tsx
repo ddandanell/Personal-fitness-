@@ -14,7 +14,7 @@ const ID_SEO = seoOverride('/id')
 
 const faqs = [
   ['Apa itu personal trainer datang ke rumah?', 'PersonalFitness.id mengirim pelatih ke villa atau rumah Anda di klaster Bali dan Jakarta yang kami terbitkan. Sesi berlangsung di ruang Anda, bukan di studio walk-in Denpasar.'],
-  ['Berapa harganya?', 'Harga tergantung paket, layanan, lokasi, durasi, dan jumlah tamu. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Yoga dan meditasi termasuk dua orang. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
+  ['Berapa harganya?', 'Harga tergantung paket, layanan, lokasi, durasi, dan jumlah tamu. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Yoga dan meditasi termasuk dua orang. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
   ['Mengapa lebih mahal dari pelatih lepas?', 'Ini layanan terkelola: koordinator mencocokkan sesi, lokasi dan jam, lalu menamai instruktur di kutipan. Cadangan disebut jika tersedia. Tarif WhatsApp lepas tanpa kutipan adalah produk lain.'],
   ['Apakah ada sesi perkenalan gratis?', 'Tidak. Kunjungan pertama juga dikutip secara tertulis. Kami tidak menjual intro gratis yang kemudian ditarik di chat.'],
   ['Wilayah Jakarta mana yang masuk zona?', 'Jakarta Selatan (Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah, Kuningan) dan Jakarta Pusat (Menteng, Gondangdia, Thamrin) masuk zona. Utara, Barat, Timur, dan PIK tersedia atas permintaan; kami konfirmasi ketersediaan instruktur untuk alamat Anda.'],
@@ -83,8 +83,8 @@ export default function IndonesianHome() {
           <div>
             <Eyebrow>Lokasi</Eyebrow>
             <h2>Klaster yang kami terbitkan, bukan seluruh pulau.</h2>
-            <p className="large-copy">Perjalanan Bali termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Jakarta dalam zona: Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, Menteng, dan Thamrin.</p>
-            <p>Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan. Utara, Barat, Timur Jakarta, dan PIK dikutip setelah cek waktu.</p>
+            <p className="large-copy">Perjalanan Bali termasuk di Canggu, Seminyak, Sanur, dan Ubud. Jakarta dalam zona: Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, Menteng, dan Thamrin.</p>
+            <p>Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Utara, Barat, Timur Jakarta, dan PIK dikutip setelah cek waktu.</p>
             <div className="cluster">
               <Link to="/bali" className="button button-dark">Bali<MapPin size={16} /></Link>
               <Link to="/jakarta" className="button button-outline">Jakarta<MapPin size={16} /></Link>

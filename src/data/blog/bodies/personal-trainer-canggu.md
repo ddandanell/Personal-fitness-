@@ -22,9 +22,9 @@ You train at the villa you already have permission to use.
 
 ## How the quote is built
 
-The [pricing page](/pricing) explains how the written quote is built. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, including the Pererenan addresses discussed here. Other areas are on request. Changing villas still needs the coordinator to check access and instructor timing, even when the new address has included travel.
+The [pricing page](/pricing) explains how the written quote is built. Travel is included across Canggu, Seminyak, Sanur and Ubud, including the Pererenan addresses discussed here. Other areas are on request. Changing villas still needs the coordinator to check access and instructor timing, even when the new address has included travel.
 
-A longer stay in Canggu can use a 3, 5 or 10-session pack when that many appointments fit the calendar. Travel is already included across the five named Bali areas. Unused sessions follow the validity window on the quote. Read [two, three or four weeks](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay) to plan the count around your stay.
+A longer stay in Canggu can use a 3, 5 or 10-session pack when that many appointments fit the calendar. Travel is already included across the four named Bali areas. Unused sessions follow the validity window on the quote. Read [two, three or four weeks](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay) to plan the count around your stay.
 
 There is no free intro hour. The first visit is quoted in writing like any other. Compare quotes like for like using [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like). A group class in a Canggu studio is cheaper because it is not private and not in your villa.
 

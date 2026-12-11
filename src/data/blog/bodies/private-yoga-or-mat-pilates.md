@@ -28,7 +28,7 @@ If the room is shared with work or household activities, reserve it for the appo
 
 ## Match the request to the location
 
-In Bali, Canggu, Seminyak, Sanur, Ubud and Uluwatu are the Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request., while Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. If you are staying in a managed property, ask the host to confirm permission for an outside instructor. The [Canggu location guide](/bali/canggu) explains villa access and the local planning details that help define a workable appointment.
+In Bali, Canggu, Seminyak, Sanur and Ubud are the Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request., while Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. If you are staying in a managed property, ask the host to confirm permission for an outside instructor. The [Canggu location guide](/bali/canggu) explains villa access and the local planning details that help define a workable appointment.
 
 For Jakarta, the in-zone pockets sit within South and Central Jakarta. North, West and East Jakarta are by request, with local instructor availability checked before an offer. Apartment residents should ask management about visiting-professional access and any shared-facility restriction. The [Menteng location guide](/jakarta/menteng) provides a home-planning example within the Central Jakarta cluster.
 
@@ -36,7 +36,7 @@ These examples help you prepare an enquiry. They do not establish a separate stu
 
 ## Use the same details when comparing quotes
 
-Compare the service, city, participants, duration, address and travel on the same basis. A one-person mat Pilates request and yoga for two are different products, even when the appointments are the same length. A longer visit or an extra participant can change the total. Travel is included in all five named Bali areas for each accepted appointment. Jakarta travel follows its published coverage rules.
+Compare the service, city, participants, duration, address and travel on the same basis. A one-person mat Pilates request and yoga for two are different products, even when the appointments are the same length. A longer visit or an extra participant can change the total. Travel is included in all four named Bali areas for each accepted appointment. Jakarta travel follows its published coverage rules.
 
 The [pricing page](/pricing) explains how packages and quotes work. Your written quote should identify the actual service and complete payable amount, together with what is included and any separately agreed charges. Read those details before deciding. A low headline offer is not a useful comparison if it leaves out the travel or people required for your appointment.
 
@@ -46,7 +46,7 @@ Do not choose a prepaid programme only because it looks attractive. First check 
 
 The 3-session pack is a reasonable starting request if you are trying a private format for the first time. Explain what you would like to experience and which dates could work. After the appointment, you can discuss a regular pattern if it fits your plans and repeat professional availability can be confirmed.
 
-The written quote confirms which service and session charges are eligible, along with any separately agreed external costs. Bali travel is included across the five named areas. Each pack names its dates, count and validity period; it is not an automatically renewing subscription.
+The written quote confirms which service and session charges are eligible, along with any separately agreed external costs. Bali travel is included across the four named areas. Each pack names its dates, count and validity period; it is not an automatically renewing subscription.
 
 For a mixed household routine, keep each appointment’s participants visible. Yoga for two on one day and individual Pilates on another should remain distinct lines when the coordinator checks the schedule and total. The [programme page](/programmes) helps you compare those practical arrangements.
 

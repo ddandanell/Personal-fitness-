@@ -20,7 +20,7 @@ You practise at the home you already have permission to use.
 
 ## How the quote is built
 
-The [pricing page](/pricing) uses the same blocks operations uses. Extra people beyond two are billed if the floor allows. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Canggu, Seminyak, South Jakarta and Central Jakarta do not add travel on this session.
+The [pricing page](/pricing) uses the same blocks operations uses. Extra people beyond two are billed if the floor allows. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. Canggu, Seminyak, South Jakarta and Central Jakarta do not add travel on this session.
 
 A beginner on a four-week block still needs the first paid hour to prove the floor. Read [programmes](/programmes).
 

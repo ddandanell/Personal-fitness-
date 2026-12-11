@@ -79,7 +79,7 @@ You can see how multi-session plans are priced on our page of [personal training
 
 ## Which areas we cover
 
-Travel is included in five areas: Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are available by request; send your address and the coordinator confirms whether a professional can cover it before you pay anything.
+Travel is included in four areas: Canggu, Seminyak, Sanur and Ubud. Other Bali areas are available by request; send your address and the coordinator confirms whether a professional can cover it before you pay anything.
 
 Spending the rainy season in Jakarta instead? The same in-house model works for homes and apartments there, with South and Central Jakarta in-zone. See our page for a [personal trainer in Jakarta](/jakarta/personal-training).
 

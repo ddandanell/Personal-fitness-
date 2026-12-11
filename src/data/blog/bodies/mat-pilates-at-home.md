@@ -32,7 +32,7 @@ Mat Pilates uses the body, the floor and simple props. It travels. It fits a vil
 
 Arrive window, floor check, a short settle, then coached work. Cues are the product. If you wanted to follow a muted Instagram video, you would not be paying for a person in the room. Expect form stops. Expect fewer moves than a class. Expect to finish with the room usable again.
 
-Travel is included in Canggu–Seminyak and South/Central Jakarta. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
+Travel is included in Canggu–Seminyak and South/Central Jakarta. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.
 
 Name a coach preference in WhatsApp if you have one. Confirmation waits on the diary and a written quote.
 

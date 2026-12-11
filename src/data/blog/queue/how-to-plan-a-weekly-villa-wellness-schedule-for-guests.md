@@ -43,13 +43,13 @@ Here is a planning example for one villa. It is not a promise of availability:
 
 Each visit remains a separate named request. The people attending Tuesday do not automatically become participants on Thursday. A guest can book one visit without purchasing the whole example week.
 
-If a visitor wants a longer personal programme, compare the actual available dates through [programmes](/programmes). Travel is included in the five named Bali areas, while separately agreed external costs stay outside those reductions. A programme is a counted schedule with a written validity window, not an open class for every arriving guest.
+If a visitor wants a longer personal programme, compare the actual available dates through [programmes](/programmes). Travel is included in the four named Bali areas, while separately agreed external costs stay outside those reductions. A programme is a counted schedule with a written validity window, not an open class for every arriving guest.
 
 ## Use the right location rule
 
-The weekly idea must match the villa’s actual address. The [Bali service hub](/bali) explains the published areas. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request. The exact property, guest setup and professional’s diary still need confirmation before a recurring slot can be agreed.
+The weekly idea must match the villa’s actual address. The [Bali service hub](/bali) explains the published areas. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas are on request. The exact property, guest setup and professional’s diary still need confirmation before a recurring slot can be agreed.
 
-Travel is included on every accepted visit within the five named Bali areas. Three Ubud appointments therefore carry three session charges, with travel included. Any eligible pack reduction is applied to the session price as published and confirmed on the written quote.
+Travel is included on every accepted visit within the four named Bali areas. Three Ubud appointments therefore carry three session charges, with travel included. Any eligible pack reduction is applied to the session price as published and confirmed on the written quote.
 
 For Jakarta properties, use the [Jakarta service hub](/jakarta). Accepted South and Central Jakarta pockets use the in-zone coverage. North, West and East Jakarta remain by request. Building access, tower details and visitor rules need to be included before the appointment is confirmed.
 

@@ -31,7 +31,7 @@ If you want the operational detail for your reception team, our guide on [how vi
 
 ## What your guests can book
 
-Guests can book a private 60-minute session at the villa: strength training, yoga, mat Pilates, mobility, boxing fitness or guided meditation. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas are on request.
+Guests can book a private 60-minute session at the villa: strength training, yoga, mat Pilates, mobility, boxing fitness or guided meditation. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas are on request.
 
 Pricing depends on the package, so there is no public rate card. Every guest receives a written quote before paying, and longer stays can use a package. How packages and quotes work is on our [packages and quotes page](/pricing).
 
@@ -63,7 +63,7 @@ For guests who want a coach for their whole stay, point them to a [personal trai
 
 Adding wellness should not add risk or admin. Here is what does not change:
 
-- **Your price list stays simple.** Guests pay the amount on their written quote. Partners do not resell above it unless agreed in writing.
+- **Your price list stays simple.** Guests pay the amount on their written quote.
 - **Your team handles no payments.** The guest pays us directly through the instructions on the written quote.
 - **Guest privacy is protected.** Your team gets the time and the villa only. Guest health notes stay with the coach.
 - **Problems are handled for you.** If a coach can't come, we tell the guest straight away and offer a new time or a full refund.
@@ -93,7 +93,7 @@ The guest pays PersonalFitness.id directly, using the payment instructions on th
 
 ### Which areas of Bali does the partner programme cover?
 
-Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Villas in other areas of Bali are on request, so send the location and we will confirm availability in writing before you offer sessions to guests.
+Travel is included across Canggu, Seminyak, Sanur and Ubud. Villas in other areas of Bali are on request, so send the location and we will confirm availability in writing before you offer sessions to guests.
 
 ### Can we try it before signing up all our villas?
 

@@ -1,4 +1,4 @@
-Personal trainer Bali prices become comparable when the quotes contain the same lines: duration, people, service area, extras, cancellation and whether a professional is actually confirmed. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. A quote should identify other areas as on request and show the correct participant price before you decide.
+Personal trainer Bali prices become comparable when the quotes contain the same lines: duration, people, service area, extras, cancellation and whether a professional is actually confirmed. Travel is included across Canggu, Seminyak, Sanur and Ubud. A quote should identify other areas as on request and show the correct participant price before you decide.
 
 How packages and quotes work is on [pricing](/pricing). The [homepage](/) is the offer. This article is the like-for-like method.
 
@@ -9,7 +9,7 @@ Ask every quote to name:
 - Service: private strength training, not “wellness”
 - Duration: 45, 60 or 90 minutes
 - People included
-- Cluster: Canggu, Seminyak, Sanur, Ubud or Uluwatu (travel included)
+- Cluster: Canggu, Seminyak, Sanur or Ubud (travel included)
 - What kit is assumed
 - Cancellation window
 - Whether the professional is named or “we will send someone”
@@ -17,7 +17,7 @@ Ask every quote to name:
 
 If any of those are missing, it is a conversation, not a quote. We will not pretend otherwise when we send ours.
 
-It contains a 60-minute private strength training session for one person, professional travel across Canggu, Seminyak, Sanur, Ubud and Uluwatu, and coordination around the hour. Separately agreed venue or access costs are shown on the quote. A reformer is not part of this service.
+It contains a 60-minute private strength training session for one person, professional travel across Canggu, Seminyak, Sanur and Ubud, and coordination around the hour. Separately agreed venue or access costs are shown on the quote. A reformer is not part of this service.
 
 It does not contain a free intro hour unless a separate campaign says so in writing. See the article on paid first sessions in this cluster.
 
@@ -29,7 +29,7 @@ Put them in a table, even a note on your phone.
 
 1. Convert both to 60 minutes. A 45-minute session that looks cheaper may be the same value per minute.
 2. Count people. A pair quote against a solo quote is a different product. Our yoga session includes two. Our training session does not.
-3. Check the area. Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu; anywhere else needs an availability check first.
+3. Check the area. Travel is included in Canggu, Seminyak, Sanur and Ubud; anywhere else needs an availability check first.
 4. Check cancellation. Inside 24 hours we charge the session. If another quote is “cancel anytime”, ask who funds the coach’s empty window.
 5. Check payment. Card in WhatsApp is a reason to walk away, including from us if anyone ever asked. They should not.
 
@@ -69,7 +69,7 @@ Example A. One person, 60 minutes, Canggu villa gym.
 
 Example B. Two people, 60 minutes, Seminyak. Yoga already includes a second guest at its own pair format. Training uses an individual format with a second-guest addition.
 
-Example C. One person, 60 minutes, Uluwatu. Travel to Uluwatu is included. If another guest would like to join, the training participant addition still applies and belongs on the accepted written quote.
+Example C. One person, 60 minutes, Uluwatu. Uluwatu is available on request after the address is checked. If another guest would like to join, the training participant addition still applies and belongs on the accepted written quote.
 
 Example D. Three private strength training sessions, one person, in one of the five included Bali areas. Travel is included and the quote confirms the dates and validity.
 

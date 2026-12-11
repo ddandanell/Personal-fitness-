@@ -26,7 +26,7 @@ Tell us headcount in the first message. Adding four friends at 22:00 does not ke
 
 ## How the quote is built
 
-The [pricing page](/pricing) explains how the written quote is built. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. South and Central Jakarta retain included travel; North, West and East Jakarta remain on request after a timing check.
+The [pricing page](/pricing) explains how the written quote is built. Travel is included across Canggu, Seminyak, Sanur and Ubud. South and Central Jakarta retain included travel; North, West and East Jakarta remain on request after a timing check.
 
 Read [programmes](/programmes) before you prepay a block for two people who might not both attend every hour.
 

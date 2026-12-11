@@ -6,7 +6,7 @@ If you searched what you actually pay for a personal trainer at home, start here
 
 The quote names the session, the city, the cluster, the duration, the headcount, the session charge, extra-person fees if they apply, programme reduction if it applies, exclusions, and cancellation. It names that payment details are in the written quote. It does not name a card number for you to type into WhatsApp.
 
-Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
+Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.
 
 If a line is not on the quote, it is not assumed. Venue hire, parking and unusual equipment appear only when written.
 

@@ -22,7 +22,7 @@ We will not run kickboxing as a secret extra. We will not put two strangers in a
 
 ## How the Bali quote is built
 
-In-zone is Canggu and Seminyak, including Berawa, Pererenan and Petitenget. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. The [pricing page](/pricing) uses the same blocks operations uses.
+In-zone is Canggu and Seminyak, including Berawa, Pererenan and Petitenget. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. The [pricing page](/pricing) uses the same blocks operations uses.
 
 You train at the villa or home you already have permission to use.
 

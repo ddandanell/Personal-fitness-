@@ -108,7 +108,7 @@ export function CityPage({ city }: { city: City }) {
             <Eyebrow>Who books here</Eyebrow>
             <h2>{city === 'Bali' ? 'Villa guests, month-long stays and hosts.' : 'Residents, apartment routines and four-week blocks.'}</h2>
             <p className="large-copy">{city === 'Bali'
-              ? 'The hour happens in your villa or home, not at a walk-in studio in Denpasar. Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request. Beach clubs and public sand are not default venues.'
+              ? 'The hour happens in your villa or home, not at a walk-in studio in Denpasar. Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request. Beach clubs and public sand are not default venues.'
               : 'The hour happens in your apartment or house. South and Central Jakarta are in-zone. North, West, East and BSD are available by request after an availability check. A building gym is optional and only useful if it is private.'}</p>
           </div>
           <ul className="check-list large-list">
@@ -228,7 +228,7 @@ export function CityServicePage() {
   const cityPath = city.toLowerCase()
   const seo = getSeo('/' + cityPath + '/' + service.slug)
   const access = city === 'Bali'
-    ? 'Villa gates, staff briefings and a dry indoor floor matter more than a pin on a map. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request.'
+    ? 'Villa gates, staff briefings and a dry indoor floor matter more than a pin on a map. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request.'
     : 'Lifts, visitor passes, parking and a usable indoor rectangle go on the quote. Kemang, Senopati, SCBD, Menteng and Thamrin are in-zone. Kelapa Gading, PIK and other North, West and East neighbourhoods are available by request after an availability check. We do not claim Greater Jakarta coverage.'
   const siblings = publicServices.filter((item) => item.slug !== service.slug && CITY_SERVICE_RELEASED.includes(item.slug as typeof CITY_SERVICE_RELEASED[number]))
   const articles = blogPosts.filter((post) =>

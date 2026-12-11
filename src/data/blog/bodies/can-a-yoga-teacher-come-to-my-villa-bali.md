@@ -1,4 +1,4 @@
-**Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa already includes two people, and travel is included in all five areas we serve: Canggu, Seminyak, Sanur, Ubud and Uluwatu.
+**Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa already includes two people, and travel is included in all four areas we serve: Canggu, Seminyak, Sanur and Ubud.
 
 [Ask for a yoga teacher at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20yoga%20teacher%20come%20to%20my%20villa%20in%20Bali%3F%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)
 
@@ -26,21 +26,20 @@ We reply between 08:00 and 20:00 Bali time, so a message sent in the evening is 
 
 There is no public rate card. A 60-minute session of [private yoga in Bali](/bali/private-yoga) already includes two people, so couples and friends sharing a villa are quoted for the same session as one person.
 
-Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu; for other parts of Bali, send the address and we check availability. There is no free intro class: the first visit is quoted in writing, so the quote and the hour always match. You can compare every service on our page of [personal trainer prices in Bali and Jakarta](/pricing), which explains how packages and quotes work for yoga, Pilates, meditation and training, and the written quote is always the final amount you pay.
+Travel is included across Canggu, Seminyak, Sanur and Ubud; for other parts of Bali, send the address and we check availability. There is no free intro class: the first visit is quoted in writing, so the quote and the hour always match. You can compare every service on our page of [personal trainer prices in Bali and Jakarta](/pricing), which explains how packages and quotes work for yoga, Pilates, meditation and training, and the written quote is always the final amount you pay.
 
 If you are staying a week or longer, a pack is the easiest way to lock a regular morning slot into your holiday.
 
 ## Where a yoga teacher can come to your villa in Bali
 
-Travel is included in all five areas we serve:
+Travel is included in all four areas we serve:
 
 - **Canggu** – villas around Berawa, Batu Bolong and Pererenan, ideal for an early session before the beach gets busy.
 - **Seminyak** – terrace yoga in the quieter lanes behind the main streets.
 - **Sanur** – calm, flat and family-friendly, with easy early mornings.
 - **Ubud** – jungle and rice-field villas where a slow sunrise practice feels made for the setting.
-- **Uluwatu** – clifftop villas on the Bukit, a lovely place for a sunset flow.
 
-If your villa is somewhere else, such as Nusa Dua or Jimbaran, just send the address and we will check availability and confirm everything in a written quote. Our page on [private yoga in Bali](/bali/private-yoga) explains the service in more detail, including the styles our teachers offer.
+If your villa is somewhere else, such as Uluwatu, Nusa Dua or Jimbaran, just send the address and we will check availability and confirm everything in a written quote. Our page on [private yoga in Bali](/bali/private-yoga) explains the service in more detail, including the styles our teachers offer.
 
 ## What a private yoga session at your villa looks like
 
@@ -98,7 +97,7 @@ Often, yes. Availability depends on your area, dates and the time you want, so t
 
 ### How much does private yoga at a Bali villa cost?
 
-Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu.
+Travel is included in Canggu, Seminyak, Sanur and Ubud.
 
 ### Do I need my own yoga mat?
 

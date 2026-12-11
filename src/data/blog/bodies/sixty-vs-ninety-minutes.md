@@ -4,7 +4,7 @@ If you searched whether a personal trainer at home should stay for 90 minutes, s
 
 The standard session is 60 minutes, quoted for in-zone addresses.
 
-Travel is included in the five named Bali areas. The [pricing page](/pricing) explains how duration is quoted.
+Travel is included in the four named Bali areas. The [pricing page](/pricing) explains how duration is quoted.
 
 Asking for “a long session” in WhatsApp is not a duration. Write 60 or 90.
 
@@ -22,7 +22,7 @@ Two people on [private strength training](/personal-training) who actually share
 
 Yoga for two is already a pair at 60 minutes. It does not include a third person. Extra people are a different line. See [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
 
-Travel in Ubud, Sanur or Uluwatu stays included on every visit. A 90-minute Ubud hour is priced on duration alone.
+Travel in Ubud or Sanur stays included on every visit. A 90-minute Ubud hour is priced on duration alone.
 
 ## What we will not do with duration
 

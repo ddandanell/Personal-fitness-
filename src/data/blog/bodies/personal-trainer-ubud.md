@@ -4,7 +4,7 @@ If you searched for a personal trainer in Ubud because the villa has a valley vi
 
 ## What travel included means in Ubud
 
-Travel is included in Ubud and Sanur, just as it is in Canggu, Seminyak and Uluwatu. The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
+Travel is included in Ubud and Sanur, just as it is in Canggu and Seminyak. The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
 
 Eligible [packs](/programmes) reduce the session price as published; travel to Ubud stays included.
 
@@ -46,7 +46,7 @@ A recurring plan is useful when you want the same days reserved while keeping sp
 
 We will not sell yoga in the jungle as a product. We will not pretend a long path is in-zone. We will not confirm 07:00 before supply and the walk from the road are checked. We will not take payment in chat.
 
-If the stay is Sanur, say Sanur: travel is included, while shoreline access and traffic windows differ. Uluwatu also includes travel, including a checked Bukit address. Tell the coordinator when the accommodation changes so the actual address, arrival plan and professional availability can be checked.
+If the stay is Sanur, say Sanur: travel is included, while shoreline access and traffic windows differ. Uluwatu, including a checked Bukit address, is available on request. Tell the coordinator when the accommodation changes so the actual address, arrival plan and professional availability can be checked.
 
 ## A checklist you can actually use
 
@@ -70,7 +70,7 @@ If you only have three nights in Ubud, buy one 60-minute visit, rather than a pa
 
 Ubud, valley or ridge, indoor teak or outdoor deck, one or two people, training or yoga, 08:00–10:00 or 16:00–18:00, number of nights, whether a manager opens the gate. That is enough. Do not send a clinic letter. Do not send a meal plan. Do not send “we are flexible, surprise us”. Flexibility without a window is not a diary object.
 
-If the professional cannot reach you on the day, the hour is at risk. Keep the same contact number on the quote. If you change villas after payment, send the new address before the 24-hour rescheduling cutoff. Travel remains included across Ubud, Sanur, Uluwatu, Canggu and Seminyak. Moving accommodation still needs an access and availability check; travel stays included in these named areas.
+If the professional cannot reach you on the day, the hour is at risk. Keep the same contact number on the quote. If you change villas after payment, send the new address before the 24-hour rescheduling cutoff. Travel remains included across Ubud, Sanur, Canggu and Seminyak. Moving accommodation still needs an access and availability check; travel stays included in these named areas.
 
 The [Ubud area page](/bali/ubud) is an indexable local planning page with the current travel rule and enquiry route. This article answers the narrower question of training access and quote preparation. The [Bali hub](/bali) compares the wider service area. WhatsApp +62 811-3803-488.
 

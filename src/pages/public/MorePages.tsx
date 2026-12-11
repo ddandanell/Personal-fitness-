@@ -30,7 +30,7 @@ const packageTypes = [
 
 const travelZones = [
   ['Bali in-zone', 'Included', 'Canggu and Seminyak. Travel is already included.'],
-  ['Canggu, Seminyak, Sanur, Ubud and Uluwatu', 'Travel included', 'Travel is included in these areas. Other areas are on request.'],
+  ['Canggu, Seminyak, Sanur and Ubud', 'Travel included', 'Travel is included in these areas. Other areas are on request.'],
   ['Jakarta in-zone', 'Included', 'South and Central Jakarta. Building access is collected before confirmation.'],
   ['North, West, East Jakarta', 'By quote', 'Available by request; we confirm instructor availability for your address.'],
 ]
@@ -38,7 +38,7 @@ const travelZones = [
 const quoteSteps = [
   ['Service and format', 'The session type, such as strength training, yoga or Pilates, and the format you choose.'],
   ['People and length', 'How many people take part, how long each session runs and how many sessions you want.'],
-  ['Travel', 'Travel is included in the five named Bali areas. South and Central Jakarta include travel; other Jakarta areas are available by request after an availability check.'],
+  ['Travel', 'Travel is included in the four named Bali areas. South and Central Jakarta include travel; other Jakarta areas are available by request after an availability check.'],
   ['Package', 'Blocks of 3, 5 and 10 sessions, and larger packages for villas and retreats, are quoted together so the written quote shows one clear total.'],
 ]
 
@@ -101,7 +101,7 @@ export function ServiceAreas() {
         <div className="shell split-feature">
           <div><h2>Where travel is included.</h2></div>
           <ul className="check-list large-list">
-            {['Bali: travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas on request.', 'Jakarta: travel is included in South and Central Jakarta', 'North, West and East Jakarta: by request', 'Parking, building fees and pool entry stay extra if they exist'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
+            {['Bali: travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas on request.', 'Jakarta: travel is included in South and Central Jakarta', 'North, West and East Jakarta: by request', 'Parking, building fees and pool entry stay extra if they exist'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
           </ul>
         </div>
       </section>
@@ -338,7 +338,7 @@ export function PricingPage() {
       <TravelTeaser eyebrow="Travel and yacht assignments" title="What changes a travel or yacht assignment quote." copy="Travel and onboard arrangements are quoted individually. The written proposal reflects the length of stay, the number of people training, sessions per day, the destination or departure port, the professional's travel, accommodation and meals, and any planning a remote route needs. Nothing is published as a fixed rate; every line is in the proposal before you accept." />
       <section className="section section-dark">
         <div className="shell">
-          <SectionTitle eyebrow="Travel" title="Travel included in all five named Bali areas." copy="Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Sessions are subject to instructor availability and location confirmation." />
+          <SectionTitle eyebrow="Travel" title="Travel included in all four named Bali areas." copy="Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. Sessions are subject to instructor availability and location confirmation." />
           <div className="pricing-zone-grid">
             {travelZones.map(([title, status, copy]) => (
               <article key={title}>
@@ -464,7 +464,7 @@ export function AboutPage() {
           <h2>How coaches are chosen</h2>
           <p>Matching follows the <Link to="/professional-standards">professional standards</Link>: a published fitness format, a usable private space, and a professional who can take the window, as supply allows. A backup instructor is named where available if supply changes before confirmation. Photographs on this site show the type of hour we coordinate. They do not identify the person who will walk through your gate. That name sits on the quote. Read the <Link to="/team">team page</Link> for how we publish people only when a real photograph and certification exist.</p>
           <h2>Where we work</h2>
-          <p>Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request. Jakarta in-zone is South and Central Jakarta, including Kemang, Senopati, Menteng and Thamrin. North, West and East Jakarta are quoted after a timing check. Your instructor comes to your villa or home.</p>
+          <p>Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request. Jakarta in-zone is South and Central Jakarta, including Kemang, Senopati, Menteng and Thamrin. North, West and East Jakarta are quoted after a timing check. Your instructor comes to your villa or home.</p>
           <h2>What we focus on</h2>
           <p>We offer eight private sessions, from strength training, yoga and mat Pilates to mobility coaching, boxing fitness, guided meditation, bodywork and dance fitness. How packages and quotes work is on the <Link to="/pricing">pricing page</Link>. The sequence is on <Link to="/how-it-works">how it works</Link>: enquiry, match, quote, payment, confirmation, delivery, aftercare. We focus on private fitness hours that can be confirmed. Nutrition, physiotherapy, reformer machines and swimming stay held until a qualified scope exists.</p>
           <h2>Villa managers</h2>

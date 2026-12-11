@@ -4,9 +4,9 @@ If you searched for a personal trainer in Uluwatu because the villa hangs over t
 
 ## What Bukit travel means
 
-Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, including a checked Bukit address. Other areas are on request. If your villa is in Ungasan, Pecatu or Bingin, identify the exact property so access and the arrival window can be checked. If it is Canggu, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates).
+Travel is included across Canggu, Seminyak, Sanur and Ubud. Uluwatu, including a checked Bukit address, is available on request after the address is checked, as are other areas. If your villa is in Ungasan, Pecatu or Bingin, identify the exact property so access and the arrival window can be checked. If it is Canggu, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates).
 
-Eligible 3, 5 and 10-session packs apply to the session price, with Bukit travel included. Read [programmes](/programmes) before choosing a prepaid count.
+Eligible 3, 5 and 10-session packs apply to the session price, with Bukit arrangements confirmed on the written quote. Read [programmes](/programmes) before choosing a prepaid count.
 
 A sunset reel is not supply. PersonalFitness.id matches, quotes and confirms.
 
@@ -24,7 +24,7 @@ Traffic is the second product. A 07:00 request may need the professional on the 
 
 The [pricing page](/pricing) explains how the written quote is built. Compare the same duration and participant count with [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like). Canggu and Uluwatu share the published Bali base, while their practical arrival windows may differ.
 
-There is no cliff travel premium within the included Uluwatu area and no separate sunrise tax. Your coordinator checks the appointment window before confirming it. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp. The first session remains a paid visit as quoted in writing.
+There is no separate sunrise tax. Your coordinator checks the appointment window before confirming it. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp. The first session remains a paid visit as quoted in writing.
 
 If two of you want yoga on the same deck, that is a different session and a pair rule. Training still bills extra people. See [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
 
@@ -48,7 +48,7 @@ We will not sell a clifftop photograph as a session. We will not pretend Bukit t
 
 1. Confirm Uluwatu, Pecatu or Bingin, not “Bali”.
 2. Choose an indoor floor.
-3. Check that the written quote includes Uluwatu travel in the session price.
+3. Check that the written quote confirms your Uluwatu address.
 4. Pick a two-hour window that survives the road.
 5. Tell the host a professional is coming.
 6. Open [Bali private strength training](/bali/personal-training).
@@ -66,7 +66,7 @@ Evening sessions on the Bukit compete with traffic the other way. A 16:00–18:0
 
 We will not run a circuit on a cliff edge. We will not sell a sunrise photoshoot. We will not treat a villa Instagram as a booking. We will not add swimming because the infinity pool is in the brief. Swimming stays held. The live hours are training, yoga, Pilates, mobility, boxing fitness and meditation. Pick one. Send the floor. Send the window.
 
-If the stay is two nights, the 3-session pack may fit best. For two weeks in Pecatu, compare an eligible 3, 5 or 10-session training pack with the actual mornings you can attend. Travel is included on each accepted Uluwatu visit. WhatsApp +62 811-3803-488 starts the request, and the [Uluwatu area page](/bali/uluwatu) gives local access guidance.
+If the stay is two nights, the 3-session pack may fit best. For two weeks in Pecatu, compare an eligible 3, 5 or 10-session training pack with the actual mornings you can attend. Uluwatu visits are available on request after the address is checked. WhatsApp +62 811-3803-488 starts the request, and the [Uluwatu area page](/bali/uluwatu) gives local access guidance.
 
 ## Confirm the session format
 

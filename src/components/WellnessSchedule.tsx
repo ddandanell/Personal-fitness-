@@ -84,7 +84,7 @@ export default function WellnessSchedule() {
     <aside className="plan-summary" aria-label="Your plan summary">
       <Eyebrow light>Your plan, together</Eyebrow><h3>{estimate.totalVisits} visits.<br />One conversation.</h3>
       <div className="plan-week-preview">{[...visits].sort((a, b) => weekDays.indexOf(a.day as typeof weekDays[number]) - weekDays.indexOf(b.day as typeof weekDays[number]) || a.time.localeCompare(b.time)).map((visit) => <div key={visit.id}><span>{visit.day.slice(0, 3)}<small>{visit.time}</small></span><p>{getService(visit.service)?.title}<small>{visit.participants} {visit.participants === 1 ? 'person' : 'people'} · weekly</small></p></div>)}</div>
-      <dl className="plan-totals"><div><dt>Travel</dt><dd>{city === 'Bali' ? 'Included in all five named Bali areas' : 'South and Central included; other areas by quote'}</dd></div><div><dt>Quote</dt><dd>Written quote for your schedule</dd></div></dl>
+      <dl className="plan-totals"><div><dt>Travel</dt><dd>{city === 'Bali' ? 'Included in all four named Bali areas' : 'South and Central included; other areas by quote'}</dd></div><div><dt>Quote</dt><dd>Written quote for your schedule</dd></div></dl>
       {estimate.invalid && <p className="plan-warning" role="status">{estimate.collisions ? 'Some visits overlap. Choose different times to review your plan.' : 'Check your area, visit time and whole participant count.'}</p>}
       <p className="plan-small">We confirm the package and the total in your written quote. Dates are subject to instructor availability and location confirmation.</p>
       <button type="button" className="button button-light" disabled={estimate.invalid} onClick={() => setReview(true)}>Review my schedule<ArrowUpRight size={16} /></button>

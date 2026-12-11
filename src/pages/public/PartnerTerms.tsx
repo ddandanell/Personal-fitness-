@@ -12,7 +12,7 @@ export default function PartnerTerms() {
       <section className="section">
         <div className="content-shell privacy-prose">
           <h2>1. Quotes</h2>
-          <p>Guests pay the amount on their written quote. Partners do not resell above it unless agreed in writing.</p>
+          <p>Guests pay the amount on their written quote.</p>
           <h2>2. Attribution</h2>
           <p>A booking is linked to your villa if the guest’s first WhatsApp message carries your partner code, or your team sends the request.</p>
           <h2>3. Materials</h2>

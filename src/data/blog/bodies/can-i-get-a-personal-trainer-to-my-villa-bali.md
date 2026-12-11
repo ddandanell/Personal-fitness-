@@ -24,7 +24,7 @@ You can request English or Bahasa Indonesia. We reply between 08:00 and 20:00 Ba
 
 ## How is a trainer at your Bali villa priced?
 
-There is no public rate card. Every session is quoted in writing, so you know exactly where you stand before you pay. The quote depends on the service, the number of people, the duration and whether you choose a package. Travel in Canggu, Seminyak, Sanur, Ubud or Uluwatu is included.
+There is no public rate card. Every session is quoted in writing, so you know exactly where you stand before you pay. The quote depends on the service, the number of people, the duration and whether you choose a package. Travel in Canggu, Seminyak, Sanur or Ubud is included.
 
 Staying for a week or longer? Ask about a package. See all [personal trainer prices in Bali and Jakarta](/pricing), or compare [personal training packages](/programmes) if you're planning a longer stay.
 
@@ -32,13 +32,12 @@ There is no free intro session. The first visit is quoted in writing, so the quo
 
 ## Where in Bali can a trainer come to your villa?
 
-Travel is included across all five areas we publish:
+Travel is included across all four areas we publish:
 
 - **Canggu**, including Berawa, Pererenan and Echo Beach
 - **Seminyak**, including Petitenget
 - **Sanur**
 - **Ubud**
-- **Uluwatu**
 
 Staying somewhere else on the island? Other Bali areas are on request. We'll tell you honestly whether we can cover your address before you pay, and we decline an address rather than stretch a route. For the area pages, start with your [fitness trainer in Bali](/bali) overview, or go straight to the page for a [personal trainer in Canggu](/bali/canggu).
 

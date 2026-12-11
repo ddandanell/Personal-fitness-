@@ -32,7 +32,7 @@ Compare the decision through the [programme options](/programmes). Choose the pa
 
 ## Travel and location still belong on the quote
 
-In Bali, travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request. There is no separate guest travel fee for an accepted visit inside those five named areas. The exact property, room and professional availability still need confirmation.
+In Bali, travel is included across Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request. There is no separate guest travel fee for an accepted visit inside those four named areas. The exact property, room and professional availability still need confirmation.
 
 In Jakarta, accepted South and Central Jakarta pockets use the in-zone coverage. North, West and East Jakarta remain by request, with instructor availability checked for the actual address. Use the [Bali location hub](/bali) or [Jakarta location hub](/jakarta) before comparing totals.
 

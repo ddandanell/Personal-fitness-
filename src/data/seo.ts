@@ -96,7 +96,7 @@ const hubs: SeoRecord[] = [
     path: '/bali',
     primaryKeyword: 'personal trainer Bali',
     title: 'Personal Trainer Bali: Villa & Home Sessions',
-    description: 'In-villa private strength training in Canggu and Seminyak, plus yoga, Pilates, boxing and meditation. Travel included for Ubud, Sanur and Uluwatu.',
+    description: 'In-villa private strength training in Canggu and Seminyak, plus yoga, Pilates, boxing and meditation. Travel included for Ubud and Sanur.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/bali/personal-training', label: 'Private Strength Training in Bali' },
@@ -132,7 +132,7 @@ const hubs: SeoRecord[] = [
     path: '/service-areas',
     primaryKeyword: 'private fitness service areas Bali Jakarta',
     title: 'Service Areas in Bali and Jakarta',
-    description: 'Travel included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. South and Central Jakarta in-zone; North, West and East by request.',
+    description: 'Travel included in Canggu, Seminyak, Sanur and Ubud. South and Central Jakarta in-zone; North, West and East by request.',
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/bali', label: 'Bali private fitness' },
@@ -456,7 +456,7 @@ const areaKeyword: Record<string, { keyword: string; title: string; description:
   uluwatu: {
     keyword: 'personal trainer Uluwatu',
     title: 'Personal Trainer in Uluwatu',
-    description: 'Private training, yoga and Pilates at Uluwatu, Pecatu and Bingin villas, with travel included. A clear quote confirms your instructor and time.',
+    description: 'Private training, yoga and Pilates at Uluwatu, Pecatu and Bingin villas, available on request after the address is checked. A clear quote confirms your instructor and time.',
   },
   'south-jakarta': {
     keyword: 'personal trainer South Jakarta',

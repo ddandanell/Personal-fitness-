@@ -28,7 +28,7 @@ Heat changes the work. Midday sun on a west-facing deck is a reason to move insi
 
 ## How the Bali quote is built
 
-The [pricing page](/pricing) uses the same blocks operations uses. In-zone is Canggu and Seminyak, including Berawa, Pererenan and Petitenget. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
+The [pricing page](/pricing) uses the same blocks operations uses. In-zone is Canggu and Seminyak, including Berawa, Pererenan and Petitenget. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.
 
 You train at the villa or home you already have permission to use.
 

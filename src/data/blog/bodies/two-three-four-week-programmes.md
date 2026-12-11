@@ -6,7 +6,7 @@ Choose a pack with your calendar, rather than starting with the discount. A thre
 
 You are buying a named number of private sessions in a validity window, usually the block length plus a short tail written on the quote. You are asking for the same professional where supply allows. A backup is named where available. You are buying the 24-hour reschedule rule inside the block. You are not buying an open gym, unlimited WhatsApp programming, or a meal plan.
 
-The quote depends on the selected service. The eligible pack and participant additions are shown on the written quote. Bali travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Jakarta travel rules stay area-specific. See [pricing](/pricing) for how packages and quotes work.
+The quote depends on the selected service. The eligible pack and participant additions are shown on the written quote. Bali travel is included across Canggu, Seminyak, Sanur and Ubud. Jakarta travel rules stay area-specific. See [pricing](/pricing) for how packages and quotes work.
 
 Unused sessions follow the quote. They do not become cash in the villa safe. They do not roll forever.
 
@@ -16,7 +16,7 @@ A fortnight in Canggu or Seminyak can be long enough to settle into a rhythm, bu
 
 It is a poor fit if your first four days are still jet-lagged and you also booked sunrise boats. Leave space. Fitness is not the holiday. The holiday will cancel the 07:00 if you stack both.
 
-The address still matters. If you move from Canggu to Uluwatu mid-stay, tell the coordinator before the next appointment so access and timing can be checked. Travel is included across both areas, as well as Seminyak, Sanur and Ubud. The change is an operational review; travel stays included in these five areas.
+The address still matters. If you move from Canggu to Uluwatu mid-stay, tell the coordinator before the next appointment so access and timing can be checked. Travel is included in Canggu, as well as Seminyak, Sanur and Ubud. The change is an operational review, and Uluwatu is available on request.
 
 ## Three weeks and a sustainable routine
 
@@ -40,7 +40,7 @@ Building access must be solved once. A four-week Jakarta block without a standin
 2. Subtract travel days, ceremonies, and the night you already know will run late.
 3. Pick the smallest block that covers those mornings.
 4. Choose the service: training, yoga, Pilates, or a mix quoted separately.
-5. Name each address. Bali travel is included in the five named areas, while access and instructor timing still need a check.
+5. Name each address. Bali travel is included in the four named areas, while access and instructor timing still need a check.
 6. Name a professional if you care. Accept a backup.
 7. Read [refunds](/refunds-rescheduling).
 8. Pay securely using the payment details in your written quote, never in chat.

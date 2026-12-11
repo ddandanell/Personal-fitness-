@@ -129,7 +129,7 @@ export function siteGraph() {
             areaServed: 'ID',
           },
         ],
-        areaServed: ['Canggu', 'Seminyak', 'Ubud', 'Sanur', 'Uluwatu', 'South Jakarta', 'Central Jakarta'].map((name) => ({
+        areaServed: ['Canggu', 'Seminyak', 'Ubud', 'Sanur', 'South Jakarta', 'Central Jakarta'].map((name) => ({
           '@type': 'AdministrativeArea',
           name,
         })),

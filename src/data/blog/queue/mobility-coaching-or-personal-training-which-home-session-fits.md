@@ -47,7 +47,7 @@ The [pricing page](/pricing) explains how quotes work for both services. [Mobili
 
 These are general rules, not proof that the requested professional, address or time is available.
 
-In Bali, Canggu, Seminyak, Sanur, Ubud and Uluwatu are the Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request., and Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. In Jakarta, accepted South and Central Jakarta pockets use the in-zone coverage. North, West and East Jakarta remain by request, with instructor availability confirmed before an offer.
+In Bali, Canggu, Seminyak, Sanur and Ubud are the Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request., and Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. In Jakarta, accepted South and Central Jakarta pockets use the in-zone coverage. North, West and East Jakarta remain by request, with instructor availability confirmed before an offer.
 
 Use the [Bali location hub](/bali) or [Jakarta location hub](/jakarta) to attach the right area rule to the session. Moving from one property to another can change access, travel and professional availability even when the service stays the same.
 

@@ -69,7 +69,7 @@ The session covers more than an hour of exercise. A coordinator matches the prof
 
 ## Which Bali areas we cover
 
-Travel is included in five areas: Canggu, Seminyak, Sanur, Ubud and Uluwatu. Many hotels and resorts sit in or near these areas, from beach hotels in Seminyak and Sanur to quieter retreats around Ubud and the Bukit.
+Travel is included in four areas: Canggu, Seminyak, Sanur and Ubud. Many hotels and resorts sit in or near these areas, from beach hotels in Seminyak and Sanur to quieter retreats around Ubud.
 
 Other Bali areas, such as Nusa Dua or Jimbaran, are available by request. Send your hotel address, and the coordinator confirms whether a professional can cover it before you pay anything.
 
@@ -117,7 +117,7 @@ Packs of 3, 5 or 10 strength sessions lower the price per session. Your written 
 
 ### Which hotel areas do you cover in Bali?
 
-Travel is included for hotels in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas, such as Nusa Dua or Jimbaran, are available by request after we confirm that a professional can cover the address. Send the hotel name and we will check before you pay anything.
+Travel is included for hotels in Canggu, Seminyak, Sanur and Ubud. Other Bali areas, such as Nusa Dua or Jimbaran, are available by request after we confirm that a professional can cover the address. Send the hotel name and we will check before you pay anything.
 
 ### How do I book and pay?
 

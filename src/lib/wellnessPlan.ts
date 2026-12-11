@@ -40,7 +40,7 @@ export function wellnessPlanMessage(input: PlanInput) {
     'Duration: ' + input.weeks + (input.weeks === 1 ? ' week' : ' weeks') + '; ' + estimate.totalVisits + ' requested visits',
     ...input.visits.map((visit) => visit.day + ' at ' + visit.time + ': ' + (getService(visit.service)?.title || visit.service) + ', ' + visit.participants + (visit.participants === 1 ? ' person' : ' people')),
     'Please send a written quote for this schedule.',
-    'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Please confirm instructor availability and any agreed external costs. I would like to discuss one paid first visit before committing to a prepaid plan.',
+    'Travel is included across Canggu, Seminyak, Sanur and Ubud. Please confirm instructor availability and any agreed external costs. I would like to discuss one paid first visit before committing to a prepaid plan.',
     'Please explain the coordinator-managed wellness brief and how I can choose which non-clinical notes are shared with my coaches.',
     'This is a schedule enquiry, not a confirmed booking or payment authorisation.',
   ].join('\n')

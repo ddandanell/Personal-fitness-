@@ -20,7 +20,7 @@ Two people sharing the hour should be able to sit in the same room without turni
 
 ## How the Bali quote is built
 
-In-zone is Canggu and Seminyak, including Berawa, Pererenan and Petitenget. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Extra people beyond the included pair follow the extra-person fee on the [pricing page](/pricing).
+In-zone is Canggu and Seminyak, including Berawa, Pererenan and Petitenget. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. Extra people beyond the included pair follow the extra-person fee on the [pricing page](/pricing).
 
 You sit at the villa or home you already have permission to use.
 

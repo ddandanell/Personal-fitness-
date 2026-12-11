@@ -28,7 +28,7 @@ Permission still applies. Hotel yoga on a public lawn needs written venue permis
 
 ## How the quote moves
 
-Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.
+Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.
 
 Price it on [pricing](/pricing). Programme discounts apply if you want 3, 5 or 10 sessions. A three-night stay usually wants one or two hours, not a four-week block.
 

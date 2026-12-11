@@ -1,8 +1,8 @@
 /** Owner-approved operating policy, 18 November 2026. */
 export const RESCHEDULE_NOTE = 'Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. Payment details are set out in your written quote.'
 export const RESCHEDULE_NOTE_ID = 'Penjadwalan ulang gratis hingga 24 jam sebelum sesi, jika tersedia. Dalam 24 jam, sesi tetap dikenakan biaya. Rincian pembayaran tertulis di penawaran Anda.'
-export const TRAVEL_DISCLAIMER = 'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.'
-export const TRAVEL_DISCLAIMER_ID = 'Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, Ubud, dan Uluwatu. Area lain atas permintaan.'
+export const TRAVEL_DISCLAIMER = 'Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.'
+export const TRAVEL_DISCLAIMER_ID = 'Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan.'
 export const DEPOSIT_NOTE = 'Payment terms are set out in your written quote.'
 export const DEPOSIT_NOTE_ID = 'Rincian pembayaran tertulis di penawaran Anda.'
 export const PAYMENT_INSTRUCTIONS = 'Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.'

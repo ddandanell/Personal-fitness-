@@ -53,7 +53,7 @@ export type Area = {
   cluster: string
   travelFee: number
   travelQuote?: boolean
-  /** Legacy area flag. Travel is included in all five published Bali areas. */
+  /** Legacy area flag. Travel is included in all four published Bali areas. */
   outerTravel?: boolean
   driveNote: string
   copy: string
@@ -361,7 +361,7 @@ export const areas: Area[] = [
     cluster: 'Outer Bali',
     travelFee: 0,
     outerTravel: false,
-    driveNote: 'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.',
+    driveNote: 'Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.',
     copy: 'Ubud sessions are coordinated for villas and houses with a usable floor and realistic access. We do not sell “yoga in the jungle” as a product. The session happens in your space after a travel and timing check.',
     venues: ['Valley villas with a clear indoor room', 'Family compounds', 'Quiet guesthouse suites with owner permission'],
     bestFor: ['Private yoga', 'Mobility after long walks', 'Private Strength Training for longer stays'],
@@ -374,7 +374,7 @@ export const areas: Area[] = [
     cluster: 'Outer Bali',
     travelFee: 0,
     outerTravel: false,
-    driveNote: 'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.',
+    driveNote: 'Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.',
     copy: 'Sanur works for families and longer-stay guests who want a calmer shoreline base. Travel is included, while the exact address and timing still need confirmation.',
     venues: ['Family villas', 'Apartment living rooms', 'Hotel suites only with written venue permission'],
     bestFor: ['Morning training before the heat', 'Mat Pilates with a partner'],
@@ -387,7 +387,8 @@ export const areas: Area[] = [
     cluster: 'Bukit',
     travelFee: 0,
     outerTravel: false,
-    driveNote: 'Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request.',
+    travelQuote: true,
+    driveNote: 'Uluwatu is available on request after the address is checked.',
     copy: 'Uluwatu, Pecatu, Bingin and nearby Bukit addresses need a longer travel window. We only confirm when the professional can arrive, set up and leave inside a realistic block; not a clifftop photo promise.',
     venues: ['Clifftop villas with indoor floors', 'Private gym rooms', 'Pools with owner permission for swim enquiries'],
     bestFor: ['Stay-put villa training', 'Private yoga for two', 'Pad-only boxing after a space check'],
@@ -455,9 +456,9 @@ export const cities: Record<City, {
   Bali: {
     slug: 'bali',
     headline: 'Personal trainer in Bali, at your villa or home.',
-    lede: 'Book strength training, yoga, mat Pilates, mobility coaching, boxing fitness, guided meditation, bodywork or dance fitness. Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu.',
+    lede: 'Book strength training, yoga, mat Pilates, mobility coaching, boxing fitness, guided meditation, bodywork or dance fitness. Travel is included in Canggu, Seminyak, Sanur and Ubud.',
     audience: ['Villa guests keeping a routine', 'Month-long residents', 'Couples and small groups', 'Hosts arranging sessions for guests'],
-    clusters: ['Canggu to Seminyak, travel included', 'Sanur, Ubud and Uluwatu, travel included; other Bali areas on request'],
+    clusters: ['Canggu to Seminyak, travel included', 'Sanur and Ubud, travel included; Uluwatu and other Bali areas on request'],
     notes: [
       'We do not claim island-wide coverage.',
       'Beach clubs, temples and public sand are not default venues.',

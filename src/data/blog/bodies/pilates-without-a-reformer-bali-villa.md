@@ -73,7 +73,7 @@ Pilates here is fitness, not treatment. If you have pain, a recent injury, recen
 
 ## Where the instructor comes in Bali
 
-Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request, and the coordinator confirms availability in writing for your actual dates and address.
+Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request, and the coordinator confirms availability in writing for your actual dates and address.
 
 A few practical notes help the day run smoothly. Tell the coordinator about stairs, parking, the villa gate and any noise rules. If you move villas during your stay, or someone else wants to join, ask for the quote to be reviewed before the session goes ahead. You can ask for English-language instruction and a preferred professional, subject to the confirmed assignment.
 
@@ -116,7 +116,7 @@ Ask about a second person when you request your quote. There is a duo mat Pilate
 
 ### Which areas of Bali do you come to?
 
-Travel is included in Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other Bali areas are by request, so send the villa location and the coordinator will confirm in writing whether an instructor is available for your dates before you pay anything.
+Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request, so send the villa location and the coordinator will confirm in writing whether an instructor is available for your dates before you pay anything.
 
 ### Is mat Pilates suitable after pregnancy or with back pain?
 

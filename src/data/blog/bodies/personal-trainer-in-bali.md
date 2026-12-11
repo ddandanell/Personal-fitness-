@@ -28,7 +28,7 @@ If children, dogs or a video call will share the space, say so. A good coach can
 
 ## How the quote is built
 
-The [pricing page](/pricing) uses the same blocks operations uses. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas on request. Venue hire, parking and villa-staff fees stay extra if they exist.
+The [pricing page](/pricing) uses the same blocks operations uses. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. Venue hire, parking and villa-staff fees stay extra if they exist.
 
 A longer stay can use an eligible 3, 5 or 10-session pack. The written quote states the dates and validity window; unused sessions follow those terms.
 

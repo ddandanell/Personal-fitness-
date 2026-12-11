@@ -6,17 +6,17 @@ The commercial pages are [pricing](/pricing) and [Bali private yoga](/bali/priva
 
 Sixty minutes is the default. It is long enough for a settle, a stand, a floor, and a close. Forty-five minute yoga is not a published SKU. If you only have 45, say so. We may decline rather than rush.
 
-A sunrise slot does not have a separate scenic premium. Travel is included across the five named Bali areas, including Uluwatu. The coordinator checks whether the requested early time, access and instructor are workable before confirming the session.
+A sunrise slot does not have a separate scenic premium. Travel is included across the four named Bali areas. The coordinator checks whether the requested early time, access and instructor are workable before confirming the session.
 
 Back-to-back yoga and training in the same morning is two services. Two quotes. Two recoveries. Do not ask for a combo deal that pretends one professional is two people.
 
 ## Travel
 
-Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Berawa, Pererenan and Petitenget remain part of the Canggu–Seminyak area.
+Travel is included across Canggu, Seminyak, Sanur and Ubud. Berawa, Pererenan and Petitenget remain part of the Canggu–Seminyak area.
 
 Ubud and Sanur: travel included in the quote.
 
-Uluwatu, including a checked Bukit address: travel included. Allow a realistic arrival window because clifftop access and road traffic still affect scheduling.
+Uluwatu, including a checked Bukit address: available on request after the address is checked. Allow a realistic arrival window because clifftop access and road traffic still affect scheduling.
 
 We do not sell “anywhere in Bali” at the Canggu rate. If your villa is in Sidemen, expect a conversation or a no.
 
@@ -75,7 +75,7 @@ Heat still cuts useful work. A 60-minute vinyasa on an unshaded noon deck is a m
 
 English is the public-site language. Many Bali teachers also speak Bahasa Indonesia. If you need a specific language, name it. If you need no photos, name it. If you need no music, name it. None of those should change the quote. They change the brief.
 
-What can change the quote: extra minutes, an agreed group format, specialist props or an external venue permit. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. Other areas stay on request. Any additional equipment should be described and priced before the quote is accepted.
+What can change the quote: extra minutes, an agreed group format, specialist props or an external venue permit. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas stay on request. Any additional equipment should be described and priced before the quote is accepted.
 
 ## After you have the number
 

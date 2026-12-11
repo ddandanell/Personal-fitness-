@@ -12,7 +12,7 @@ A studio private: you travel, you might get a reformer, you pay for exclusive co
 
 A home private mat session: the coach travels, you stay, the floor is yours, there is no machine unless you already own one, which we still will not treat as a reformer service.
 
-Ours is the last one. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu. South and Central Jakarta retain included travel; other Jakarta areas are checked on request.
+Ours is the last one. Travel is included across Canggu, Seminyak, Sanur and Ubud. South and Central Jakarta retain included travel; other Jakarta areas are checked on request.
 
 ## Why reformer and mat should never share one quote
 
@@ -23,7 +23,7 @@ If you already train reformer at a Jakarta studio, keep that studio. Add home ma
 ## What changes the home mat quote
 
 - People: the second person is not free on mat, unlike yoga.
-- Area: travel included in Canggu, Seminyak, Sanur, Ubud and Uluwatu; other areas on request.
+- Area: travel included in Canggu, Seminyak, Sanur and Ubud; other areas on request.
 - Duration.
 - Programme: a 3, 5 or 10 session pack.
 - Props you want us to bring versus props you have. We do not haul a reformer. We may plan around a band.

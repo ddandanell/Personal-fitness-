@@ -58,7 +58,7 @@ Two adults are included in the published meditation format when the room works f
 
 Imagine two adults staying in Canggu. The open pavilion faces the pool, breakfast staff cross it regularly and construction can be heard from the road. A smaller air-conditioned media room has a door, three chairs and curtains. The media room is the better option even though it is less photogenic.
 
-The guests can move one table, place two chairs with clear space, silence their phones and tell the villa host that the room is reserved. Canggu is within the Bali in-zone cluster for an accepted visit. Travel is included across Canggu, Seminyak, Sanur, Ubud and Uluwatu, whichever room you choose.
+The guests can move one table, place two chairs with clear space, silence their phones and tell the villa host that the room is reserved. Canggu is within the Bali in-zone cluster for an accepted visit. Travel is included across Canggu, Seminyak, Sanur and Ubud, whichever room you choose.
 
 The [Bali service area guide](/bali) explains the current location rules. Give the exact villa address and two realistic time windows. Do not assume that an image of a meditation instructor confirms a particular person or time.
 
