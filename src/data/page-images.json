@@ -950,5 +950,40 @@
     "width": 1440,
     "height": 960,
     "origin": "generated-illustration"
+  },
+  "/solutions": {
+    "src": "/images/editorial/villa-wellness-revenue-guest-training-pavilion.webp",
+    "alt": "Open-air Bali training pavilion prepared with mats and portable strength equipment for a private group session",
+    "width": 1440,
+    "height": 1080,
+    "origin": "generated-illustration"
+  },
+  "/solutions/retreats": {
+    "src": "/images/editorial/private-wellness-villa-estate-buyout-2.webp",
+    "alt": "Private villa estate terrace in Bali arranged for a multi-day retreat fitness and movement programme",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/solutions/corporate": {
+    "src": "/images/editorial/hotel-gym-personal-training-bali.webp",
+    "alt": "Structured strength and conditioning space prepared for a recurring corporate team training session",
+    "width": 1440,
+    "height": 1080,
+    "origin": "generated-illustration"
+  },
+  "/solutions/travel-agencies": {
+    "src": "/images/editorial/travel-training-couples-and-groups-2.webp",
+    "alt": "Private instructor guiding a small family and guest group on a shaded terrace during a Bali villa stay",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/solutions/remote-indonesia": {
+    "src": "/images/editorial/raja-ampat-remote-wellness-logistics-2.webp",
+    "alt": "Portable training kit and coaching setup prepared for a remote island and yacht assignment in Indonesia",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
   }
 }

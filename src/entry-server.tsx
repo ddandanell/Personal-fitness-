@@ -12,8 +12,16 @@ import { pageMetadata } from './lib/metadata'
 import { villaDemoPaths } from './villa-demo/data'
 export { pageMetadata, hreflangFor } from './lib/metadata'
 
+const SOLUTIONS_PATHS = [
+  '/solutions',
+  '/solutions/retreats',
+  '/solutions/corporate',
+  '/solutions/travel-agencies',
+  '/solutions/remote-indonesia',
+] as const
+
 export function staticRoutes() {
-  const paths = new Set([...indexableStaticPaths, '/410', ...villaDemoPaths(), ...HELD_SERVICE_SLUGS.map((slug) => '/' + slug)])
+  const paths = new Set([...indexableStaticPaths, ...SOLUTIONS_PATHS, '/410', ...villaDemoPaths(), ...HELD_SERVICE_SLUGS.map((slug) => '/' + slug)])
   for (const area of areas) paths.add('/' + area.city.toLowerCase() + '/' + area.slug)
   for (const article of [...blogPosts, ...resources]) paths.add('/resources/' + article.slug)
   return [...paths].sort().map((path) => ({ path, ...pageMetadata(path) }))

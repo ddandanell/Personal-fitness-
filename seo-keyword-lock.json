@@ -702,6 +702,31 @@
       "primaryKeyword": "yacht training space checklist",
       "role": "supporting-guide",
       "commercialOwner": "/yacht-personal-trainer"
+    },
+    "/solutions": {
+      "primaryKeyword": "wellness staffing solutions Indonesia",
+      "role": "hub-or-service",
+      "commercialOwner": "/solutions"
+    },
+    "/solutions/retreats": {
+      "primaryKeyword": "retreat fitness team Bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/solutions/retreats"
+    },
+    "/solutions/corporate": {
+      "primaryKeyword": "corporate wellness program Bali Jakarta",
+      "role": "hub-or-service",
+      "commercialOwner": "/solutions/corporate"
+    },
+    "/solutions/travel-agencies": {
+      "primaryKeyword": "travel agency wellness partner Bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/solutions/travel-agencies"
+    },
+    "/solutions/remote-indonesia": {
+      "primaryKeyword": "remote wellness staffing Indonesia",
+      "role": "hub-or-service",
+      "commercialOwner": "/solutions/remote-indonesia"
     }
   }
 }

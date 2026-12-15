@@ -1855,6 +1855,73 @@
         "charter fitness checklist"
       ],
       "target": "/yacht-personal-trainer"
+    },
+    "/solutions": {
+      "type": "hub",
+      "money": true,
+      "status": "live",
+      "priority": "P3",
+      "primary": "wellness staffing solutions Indonesia",
+      "secondary": [
+        "b2b fitness partner Bali",
+        "turnkey wellness team Indonesia",
+        "retreat corporate travel fitness partner"
+      ],
+      "anchor": "wellness staffing solutions in Indonesia"
+    },
+    "/solutions/retreats": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P3",
+      "primary": "retreat fitness team Bali",
+      "secondary": [
+        "wellness retreat staffing Bali",
+        "fitness retreat equipment hire Bali",
+        "turnkey retreat trainers Indonesia"
+      ],
+      "anchor": "retreat fitness teams in Bali"
+    },
+    "/solutions/corporate": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P3",
+      "primary": "corporate wellness program Bali Jakarta",
+      "secondary": [
+        "company fitness training Indonesia",
+        "office personal trainer Jakarta",
+        "ongoing employee wellness Bali"
+      ],
+      "anchor": "corporate wellness programs in Bali and Jakarta"
+    },
+    "/solutions/travel-agencies": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P3",
+      "primary": "travel agency wellness partner Bali",
+      "secondary": [
+        "bali dmc wellness partner",
+        "travel agency fitness packages Bali",
+        "luxury concierge personal trainer Bali",
+        "group family wellness packages Indonesia"
+      ],
+      "anchor": "travel agency and DMC wellness partner in Bali"
+    },
+    "/solutions/remote-indonesia": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P3",
+      "primary": "remote wellness staffing Indonesia",
+      "secondary": [
+        "remote personal trainer Indonesia",
+        "yacht fitness trainer Komodo Raja Ampat",
+        "private island wellness staff Indonesia",
+        "resort fitness staffing Sumba"
+      ],
+      "anchor": "remote wellness staffing across Indonesia"
     }
   }
 }
