@@ -8,7 +8,6 @@ import {
   HUB_PILLARS,
   HUB_STANDARDS,
   SOLUTION_PHOTOS,
-  solutionBreadcrumbJsonLd,
   solutionServiceJsonLd,
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -21,10 +20,6 @@ const HUB_WA_DRAFT =
 export function SolutionsHub() {
   const photo = SOLUTION_PHOTOS.general
   const structuredData = [
-    solutionBreadcrumbJsonLd([
-      { name: 'Home', path: '/' },
-      { name: 'Solutions', path: '/solutions' },
-    ]),
     collectionJsonLd(
       'Wellness and Fitness Staffing Solutions in Indonesia',
       '/solutions',

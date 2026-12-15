@@ -11,7 +11,6 @@ import {
   REMOTE_PROTOCOL,
   REMOTE_STEPS,
   SOLUTION_PHOTOS,
-  solutionBreadcrumbJsonLd,
   solutionServiceJsonLd,
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -24,11 +23,6 @@ const REMOTE_WA_DRAFT =
 export function SolutionsRemoteIndonesia() {
   const photo = SOLUTION_PHOTOS['remote-indonesia']
   const structuredData = [
-    solutionBreadcrumbJsonLd([
-      { name: 'Home', path: '/' },
-      { name: 'Solutions', path: '/solutions' },
-      { name: 'Remote Indonesia Dispatch', path: '/solutions/remote-indonesia' },
-    ]),
     solutionServiceJsonLd({
       name: 'Remote Wellness Staffing and Trainer Dispatch Across Indonesia',
       description:
