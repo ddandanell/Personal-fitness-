@@ -10,7 +10,6 @@ import {
   CORPORATE_SIZES,
   CORPORATE_STEPS,
   SOLUTION_PHOTOS,
-  solutionBreadcrumbJsonLd,
   solutionServiceJsonLd,
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -23,11 +22,6 @@ const CORPORATE_WA_DRAFT =
 export function SolutionsCorporate() {
   const photo = SOLUTION_PHOTOS.corporate
   const structuredData = [
-    solutionBreadcrumbJsonLd([
-      { name: 'Home', path: '/' },
-      { name: 'Solutions', path: '/solutions' },
-      { name: 'Corporate Wellness', path: '/solutions/corporate' },
-    ]),
     solutionServiceJsonLd({
       name: 'Managed Corporate Wellness Program in Bali and Jakarta',
       description:

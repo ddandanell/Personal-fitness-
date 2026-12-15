@@ -9,7 +9,6 @@ import {
   RETREAT_STEPS,
   RETREAT_SUPPLY,
   SOLUTION_PHOTOS,
-  solutionBreadcrumbJsonLd,
   solutionServiceJsonLd,
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -22,11 +21,6 @@ const RETREAT_WA_DRAFT =
 export function SolutionsRetreats() {
   const photo = SOLUTION_PHOTOS.retreats
   const structuredData = [
-    solutionBreadcrumbJsonLd([
-      { name: 'Home', path: '/' },
-      { name: 'Solutions', path: '/solutions' },
-      { name: 'Retreat Solutions', path: '/solutions/retreats' },
-    ]),
     solutionServiceJsonLd({
       name: 'Turnkey Retreat Fitness Teams and Equipment in Bali',
       description:

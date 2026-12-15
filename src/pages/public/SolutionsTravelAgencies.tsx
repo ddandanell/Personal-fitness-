@@ -10,7 +10,6 @@ import {
   AGENCY_SERVICES,
   AGENCY_WHY,
   SOLUTION_PHOTOS,
-  solutionBreadcrumbJsonLd,
   solutionServiceJsonLd,
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -23,11 +22,6 @@ const AGENCY_WA_DRAFT =
 export function SolutionsTravelAgencies() {
   const photo = SOLUTION_PHOTOS['travel-agencies']
   const structuredData = [
-    solutionBreadcrumbJsonLd([
-      { name: 'Home', path: '/' },
-      { name: 'Solutions', path: '/solutions' },
-      { name: 'Travel Agencies & DMCs', path: '/solutions/travel-agencies' },
-    ]),
     solutionServiceJsonLd({
       name: 'Travel Agency and DMC Wellness Partner in Bali and Indonesia',
       description:
