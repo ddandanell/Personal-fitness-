@@ -8,14 +8,44 @@ import { faqJsonLd, howToJsonLd } from '@/lib/schema'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 
 const steps = [
-  { id: '01', name: 'Enquiry', text: 'Send the service, city, area, two-hour window, headcount and a non-sensitive goal. WhatsApp +62 811-3803-488 or the contact form is enough.' },
-  { id: '02', name: 'Qualification', text: 'We check that the request is in scope: a published fitness session, a usable private space, a cluster we publish, and no clinical work hiding in the brief.' },
-  { id: '03', name: 'Supply check', text: 'A suitable professional accepts the window and cost ceiling where supply allows. A backup is named where available. An enquiry does not reserve 07:00.' },
-  { id: '04', name: 'Written quote', text: 'You receive the total, extras, exclusions and cancellation terms. The quote is what you pay.' },
-  { id: '05', name: 'Payment', text: 'You pay securely using the payment details in your written quote. Nothing is booked on a screenshot, a chat “ok”, or a card number sent in WhatsApp.' },
-  { id: '06', name: 'Confirmation', text: 'You get the professional, arrival window, access note and preparation list. That is the booking, not the first message.' },
-  { id: '07', name: 'Delivery', text: 'The session runs as confirmed at your villa or home. Deviations and incidents are recorded. Safety issues leave the normal queue.' },
-  { id: '08', name: 'Aftercare', text: 'A next-session hold if you want one, and a human owner if something failed. Programmes start after the first paid visit unless the quote says otherwise.' },
+  {
+    id: '01',
+    name: 'Share your brief',
+    text: 'Send your discipline, city, area, preferred two-hour window, headcount and general goals via our contact form or WhatsApp +62 811-3803-488.',
+  },
+  {
+    id: '02',
+    name: 'Space & scope check',
+    text: 'We confirm that the session fits our non-clinical fitness scope and that your terrace, garden lawn, villa living area or apartment gym is suitable.',
+  },
+  {
+    id: '03',
+    name: 'Coach & equipment match',
+    text: 'A coordinator assigns a qualified instructor for your discipline and area—plus a backup where available—and confirms any mats or portable gear to bring.',
+  },
+  {
+    id: '04',
+    name: 'Written quote before payment',
+    text: 'You receive one clear written quote showing the named coach, inclusions, travel treatment, total payable and our 24-hour rescheduling terms.',
+  },
+  {
+    id: '05',
+    name: 'Confirmed booking',
+    text: 'Once you approve the written quote and complete the deposit using the instructions on the quote, you receive arrival, access and preparation details.',
+  },
+  {
+    id: '06',
+    name: 'Delivery & ongoing support',
+    text: 'Your coach arrives prepared at your door. Our coordination desk stays reachable for schedule adjustments, pack sessions or follow-up visits.',
+  },
+]
+
+const expectations = [
+  'Written quote naming your instructor and full total before you pay',
+  'Portable mats, bands and session equipment brought by your coach',
+  'Venue suitability and building or villa access checked in advance',
+  'Free rescheduling up to 24 hours before your session, as supply allows',
+  `WhatsApp ${WHATSAPP_DISPLAY} carries coordination—never share card numbers or ID photos in chat`,
 ]
 
 const pageFaqs = [
@@ -28,61 +58,130 @@ const pageFaqs = [
 export default function WellnessHowItWorks() {
   return (
     <>
-      <StructuredData data={howToJsonLd('How to book a personal trainer at home in Bali or Jakarta', 'Eight steps from the first WhatsApp to aftercare. A written quote plus verified payment confirms the hour at your villa or home.', steps)} />
+      <StructuredData
+        data={howToJsonLd(
+          'How to book a personal trainer at home in Bali or Jakarta',
+          'Six managed steps from first enquiry to a prepared coach arriving at your villa, residence or hotel.',
+          steps,
+        )}
+      />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
-      <PageIntro eyebrow="How it works" title="From your first message to a coach at your door." description="Eight steps from the first message to aftercare. We match a professional, send a written quote, then confirm the hour at your villa or home after payment is verified.">
+
+      <PageIntro
+        eyebrow="How it works"
+        title="From your first message to a coach at your door."
+        description="Six clear steps from enquiry to delivery. We check coach availability, space suitability and equipment first, then send a written quote before you commit."
+      >
         <div className="cluster">
-          <Link to="/contact" className="button button-primary">Start at step one<ArrowUpRight size={16} /></Link>
-          <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
+          <Link to="/contact" className="btn-primary">
+            Request a written quote
+            <ArrowUpRight size={16} />
+          </Link>
+          <Link to="/pricing" className="btn-secondary">
+            Packages &amp; quotes
+          </Link>
         </div>
       </PageIntro>
-      <section className="section">
-        <div className="content-shell process-list">
-          {steps.map((step) => (
-            <article key={step.id} id={'step-' + step.id}>
-              <span className="process-number">{step.id}</span>
-              <div>
-                <h2>{step.name}</h2>
+
+      <section className="sol-section">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow>The booking sequence</Eyebrow>
+              <h2>Clear coordination, zero guesswork.</h2>
+              <p className="sol-lead">Every private session follows the same calm, documented sequence so both guest and coach arrive aligned.</p>
+            </div>
+          </div>
+          <div className="sol-grid-3">
+            {steps.map((step) => (
+              <article className="sol-card" key={step.id} id={'step-' + step.id}>
+                <span className="sol-step-num">{step.id}</span>
+                <h3>{step.name}</h3>
                 <p>{step.text}</p>
-              </div>
-            </article>
-          ))}
+              </article>
+            ))}
+          </div>
         </div>
       </section>
-      <section className="section-compact section-light">
-        <div className="shell split-feature">
+
+      <section className="sol-section sol-section--stone">
+        <div className="shell sol-split">
           <div>
             <Eyebrow>Before you pay</Eyebrow>
-            <h2>Know exactly what is included.</h2>
-            <p className="large-copy">The quote names the session, the people, the travel and the cancellation line. If a cost is not written there, it is not assumed.</p>
-            <div className="cluster" style={{ marginTop: 18 }}>
-              <TextLink to="/pricing">Packages and quotes</TextLink>
-              <TextLink to="/resources/what-your-quote-contains">What your written quote contains</TextLink>
-              <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
+            <h2>Every practical detail confirmed in writing.</h2>
+            <p className="sol-lead">
+              Your written quote sets out the discipline, participant count, travel treatment, equipment plan and 24-hour rescheduling terms. Nothing is assumed in chat.
+            </p>
+            <div className="cluster" style={{ marginTop: '1.5rem' }}>
+              <TextLink to="/pricing">Packages &amp; quotes</TextLink>
+              <TextLink to="/resources/what-your-quote-contains">What a quote contains</TextLink>
               <TextLink to="/faq">Common questions</TextLink>
             </div>
           </div>
-          <ul className="check-list large-list">
-            {['A named service and participant count', 'The complete session total, with Bali travel included or the applicable Jakarta travel position', 'A visible programme saving on eligible visits', 'Cancellation and unused-session terms', `WhatsApp ${WHATSAPP_DISPLAY} carries the request, not the payment`].map((text) => (
-              <li key={text}><Check size={18} />{text}</li>
-            ))}
-          </ul>
+          <div className="sol-card">
+            <p className="sol-card-tag">What you can expect</p>
+            <ul className="sol-checklist">
+              {expectations.map((text) => (
+                <li key={text}>
+                  <Check size={17} aria-hidden="true" />
+                  <span>{text}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
+
+      <section className="sol-section sol-section--dark">
+        <div className="shell sol-split">
+          <div>
+            <Eyebrow light>Planning for a group or organization?</Eyebrow>
+            <h2>Retreats, corporate schedules &amp; remote Indonesia dispatch.</h2>
+          </div>
+          <div>
+            <p className="sol-lead" style={{ color: 'rgba(245, 242, 236, 0.84)' }}>
+              For multi-coach retreats, ongoing office wellness programs, travel agency itineraries or remote island and yacht staffing, we provide one turnkey proposal covering roster, gear and on-site logistics.
+            </p>
+            <div className="cluster" style={{ marginTop: '1.25rem' }}>
+              <Link to="/solutions" className="button button-light">
+                Explore Solutions
+                <ArrowUpRight size={16} />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {pageFaqs.length > 0 && (
-        <section className="section-compact">
-          <div className="content-shell faq-list">
-            <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>Booking, payment and confirmation.</h2></div></div>
+        <section className="sol-section">
+          <div className="content-shell sol-faq-list">
+            <div className="section-title">
+              <div>
+                <Eyebrow>Questions</Eyebrow>
+                <h2>Booking, payment and confirmation.</h2>
+              </div>
+            </div>
             {pageFaqs.map(([question, answer]) => (
-              <details className="faq-item" key={question}>
-                <summary><span>{question}</span></summary>
-                <div className="faq-body"><p>{answer}</p></div>
+              <details className="faq-item sol-faq-item" key={question}>
+                <summary>
+                  <span>{question}</span>
+                </summary>
+                <div className="faq-body">
+                  <p>{answer}</p>
+                </div>
               </details>
             ))}
           </div>
         </section>
       )}
-      <CtaBand dark title="Put the details in one message." copy="The form or WhatsApp carries the request. The quote closes the loop." to="/contact" label="Check availability" />
+
+      <CtaBand
+        dark
+        title="Ready to check availability?"
+        copy="Send your city, area, discipline and a two-hour window. A coordinator replies with availability and a written quote."
+        to="/contact"
+        label="Request a written quote"
+      />
     </>
   )
 }

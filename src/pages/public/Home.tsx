@@ -7,7 +7,6 @@ import TrainerProfiles from '@/components/TrainerProfiles'
 import QuoteRequest from '@/components/QuoteRequest'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { publicServices, sessionPhoto } from '@/data/publicOffer'
-import { blogPosts } from '@/data/blog'
 import { faqs } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
@@ -15,10 +14,48 @@ import { seoOverride } from '@/data/seoOverrides'
 
 const HOME_SEO = seoOverride('/')
 
+const standardsBar = [
+  ['Qualified coaches', 'English-speaking instructors named on your written quote.'],
+  ['Equipment delivered', 'Mats, bands and portable gear brought to your space.'],
+  ['Written quote first', 'Full total, inclusions and 24-hour terms before payment.'],
+  ['Bali, Jakarta & beyond', 'In-villa sessions plus nationwide Indonesia dispatch.'],
+]
+
+const solutionsSpotlight = [
+  {
+    tag: 'Retreats',
+    title: 'Turnkey Retreat Teams & Gear',
+    copy: 'Multi-disciplinary coaches, portable equipment supply and daily run-of-show coordination for retreats across Bali and Indonesia.',
+    to: '/solutions/retreats',
+    cta: 'Explore retreat teams',
+  },
+  {
+    tag: 'Corporate',
+    title: 'Corporate Wellness Programs',
+    copy: 'Structured weekly staff fitness (1x–2x/week or custom) for offices in Bali and Jakarta, with backup cover and consolidated billing.',
+    to: '/solutions/corporate',
+    cta: 'Explore corporate programs',
+  },
+  {
+    tag: 'Travel Trade',
+    title: 'Travel Agencies & DMCs',
+    copy: 'One wellness partner for family stays, group packages and multi-stop itineraries across Bali and the archipelago.',
+    to: '/solutions/travel-agencies',
+    cta: 'Explore travel partnerships',
+  },
+  {
+    tag: 'Archipelago',
+    title: 'Remote Indonesia Dispatch',
+    copy: 'Experienced fitness and wellness staff deployed to yachts, private islands, resorts and remote estates—short or long term.',
+    to: '/solutions/remote-indonesia',
+    cta: 'Explore remote dispatch',
+  },
+]
+
 const steps = [
-  ['01', 'Check availability', 'Send the city, area, session and a two-hour window. We confirm whether that visit is available, as supply allows.'],
-  ['02', 'Get your written quote', 'We reply with a written quote for your package or session. The written quote is the payable total.'],
-  ['03', 'Continue in WhatsApp', `The draft carries your details. Email ${COMPANY_EMAIL} if you prefer. Nothing is booked until you accept the written quote.`],
+  ['01', 'Share your brief', 'Send your city, area, discipline, headcount and preferred two-hour window via our form or WhatsApp.'],
+  ['02', 'Confirm space & written quote', 'A coordinator checks coach availability and venue suitability, then sends one written quote naming your instructor before you pay.'],
+  ['03', 'Seamless arrival at your door', 'Your coach arrives on time with agreed equipment. Free rescheduling up to 24 hours before your session, as supply allows.'],
 ]
 
 const homeFaqs = [
@@ -27,19 +64,31 @@ const homeFaqs = [
   faqs.find((pair) => pair[0].includes('different from other Bali')),
   faqs.find((pair) => pair[0].includes('enquiry reserve')),
   faqs.find((pair) => pair[0].includes('Bali areas')),
-  faqs.find((pair) => pair[0].includes('boxing at a villa')),
-  faqs.find((pair) => pair[0].includes('guided meditation a therapy')),
   faqs.find((pair) => pair[0].includes('Canggu in-zone')),
 ].filter((pair): pair is (typeof faqs)[number] => Boolean(pair))
 
 function ServiceCard({ service, index }: { service: (typeof publicServices)[number]; index: number }) {
   return (
     <Link to={`/${service.slug}`} className="service-card">
-      <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div>
+      <div className="service-card-image">
+        <img
+          src={sessionPhoto(service.slug, service.image)}
+          srcSet={responsiveSource(sessionPhoto(service.slug, service.image))}
+          sizes="(max-width: 700px) 90vw, 24vw"
+          alt={service.imageAlt}
+          width="800"
+          height="870"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
       <span className="service-index">0{index + 1}</span>
       <h3>{service.title}</h3>
       <p>Bali · Jakarta · {service.durationMin} min</p>
-      <span className="text-link">Open {service.title.toLowerCase()}<ArrowUpRight size={15} /></span>
+      <span className="text-link">
+        Explore {service.title.toLowerCase()}
+        <ArrowUpRight size={15} />
+      </span>
     </Link>
   )
 }
@@ -50,171 +99,234 @@ export default function Home() {
       <section className="sales-hero">
         <div className="shell sales-hero-grid">
           <div className="sales-hero-copy">
-            <Eyebrow light>Bali · Jakarta</Eyebrow>
+            <Eyebrow light>Bali · Jakarta · Nationwide Indonesia</Eyebrow>
             <h1>{HOME_SEO?.h1 || 'Personal trainer at your villa or home in Bali and Jakarta'}</h1>
-            <p className="hero-lede">{HOME_SEO?.intro ? <IntroText text={HOME_SEO.intro} /> : 'Private strength training, yoga, Pilates and more, brought to villas, homes and hotels in Bali and Jakarta. Book on WhatsApp and get a written quote.'}</p>
+            <p className="hero-lede">
+              {HOME_SEO?.intro ? (
+                <IntroText text={HOME_SEO.intro} />
+              ) : (
+                'Private strength training, yoga, Pilates, mobility and recovery delivered to your villa, residence or hotel—plus turnkey wellness staffing for retreats, companies and remote destinations across Indonesia.'
+              )}
+            </p>
             <div className="cluster">
-              <Link to="/contact" className="button button-primary">Get my written quote<ArrowUpRight size={17} /></Link>
-              <Link to="/pricing" className="button button-outline-light">Packages and quotes</Link>
+              <Link to="/contact" className="btn-primary">
+                Request a Written Quote
+                <ArrowUpRight size={17} />
+              </Link>
+              <Link to="/solutions" className="button button-outline-light">
+                Explore Solutions
+              </Link>
             </div>
-            <p className="hero-micro"><ShieldCheck size={16} />Written quote before you pay · access checked first · no card details in WhatsApp</p>
+            <p className="hero-micro">
+              <ShieldCheck size={16} />
+              Written quote before payment · Coach named in advance · 24-hour rescheduling policy
+            </p>
           </div>
-          <ParallaxImage src="/images/editorial/home.webp" alt="Instructor coaching an adult client through a private villa workout" eager className="hero-session-image" />
+          <ParallaxImage
+            src="/images/editorial/home.webp"
+            alt="Instructor coaching an adult client through a private villa workout"
+            eager
+            className="hero-session-image"
+          />
         </div>
         <div className="shell hero-facts">
-          <div><strong>Your place</strong><span>Villa, home or hotel.</span></div>
-          <div><strong>Your instructor</strong><span>A private professional, named on your written quote.</span></div>
-          <div><strong>Book on WhatsApp</strong><span>Send your area and a time window. We reply with a written quote.</span></div>
+          {standardsBar.map(([title, copy]) => (
+            <div key={title}>
+              <strong>{title}</strong>
+              <span>{copy}</span>
+            </div>
+          ))}
         </div>
       </section>
 
-      <section className="section">
+      <section className="sol-section">
         <div className="shell">
-          <SectionTitle eyebrow="Sessions" title="Private sessions at your villa, home or hotel." copy="Choose strength training, yoga, mat Pilates, bodywork and recovery, dance fitness, mobility coaching, boxing fitness or guided meditation. Yoga and meditation already include a pair. Boxing is for one guest." action={<TextLink to="/pricing">Packages and quotes</TextLink>} />
+          <SectionTitle
+            eyebrow="Private Disciplines"
+            title="Eight tailored sessions at your villa, home or hotel."
+            copy="Every session is coordinated around your goals, setting and schedule. Private yoga and guided meditation include up to two guests; pad-only boxing is tailored for one guest."
+            action={<TextLink to="/services">All services & scope</TextLink>}
+          />
           <div className="service-card-grid">
-            {publicServices.slice(0, 3).map((service, index) => <ServiceCard service={service} index={index} key={service.slug} />)}
+            {publicServices.map((service, index) => (
+              <ServiceCard service={service} index={index} key={service.slug} />
+            ))}
           </div>
-          <details className="home-more-services">
-            <summary>View the other {publicServices.length - 3} services</summary>
-            <div className="service-card-grid">
-              {publicServices.slice(3).map((service, index) => <ServiceCard service={service} index={index + 3} key={service.slug} />)}
-            </div>
-          </details>
           <p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
-          <div className="home-travel-note">
-            <p><strong>Travelling beyond Bali or Jakarta?</strong> For an island stay, private residence or yacht charter, we can plan a personal trainer for one week, two weeks or a custom itinerary, agreed in writing.</p>
-            <div className="cluster"><Link to="/travel-personal-trainer" className="text-link">Travel personal trainer<ArrowUpRight size={15} /></Link><Link to="/yacht-personal-trainer" className="text-link">Yacht personal trainer<ArrowUpRight size={15} /></Link></div>
+        </div>
+      </section>
+
+      <section className="sol-section sol-section--stone">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow>Solutions for Organizations & Groups</Eyebrow>
+              <h2>Turnkey fitness and wellness operations, at any scale.</h2>
+              <p className="sol-lead">
+                Beyond private villa sessions, we provide managed coaching teams, portable equipment and on-site coordination for retreats, corporate offices, travel partners and remote Indonesia assignments.
+              </p>
+            </div>
+            <TextLink to="/solutions">Explore all solutions</TextLink>
+          </div>
+          <div className="sol-grid-4">
+            {solutionsSpotlight.map((item) => (
+              <article className="sol-card" key={item.to}>
+                <p className="sol-card-tag">{item.tag}</p>
+                <h3>{item.title}</h3>
+                <p>{item.copy}</p>
+                <Link to={item.to} className="sol-card-link">
+                  {item.cta}
+                  <ArrowUpRight size={15} />
+                </Link>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="sol-section sol-section--dark home-journey">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow light>How a managed session works</Eyebrow>
+              <h2>From first brief to a prepared coach at your door.</h2>
+            </div>
+            <Link to="/how-it-works" className="button button-light">
+              Read the full process
+              <ArrowUpRight size={16} />
+            </Link>
+          </div>
+          <div className="sol-steps">
+            {steps.map(([number, title, copy]) => (
+              <div className="sol-step" key={number}>
+                <span className="sol-step-num">{number}</span>
+                <h3>{title}</h3>
+                <p>{copy}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
       <TrainerProfiles />
 
-      <section className="section section-light">
-        <div className="shell split-feature">
+      <section className="sol-section">
+        <div className="shell sol-split">
           <div>
-            <Eyebrow>What the hour is for</Eyebrow>
-            <h2>You train at your villa, home or hotel, with an instructor.</h2>
-            <p className="large-copy">The hour is private: strength training, yoga, Pilates, mobility, pad work, bodywork, dance fitness or a quiet sit. You leave with a completed session, not a class pack or a clinical diagnosis.</p>
-            <p>The instructor is named on the written quote. A backup is named where available. Read <TextLink to="/professional-standards">how we match instructors</TextLink> or <TextLink to="/id">Bahasa Indonesia</TextLink>.</p>
-          </div>
-          <ul className="check-list large-list">
-            {['An instructor named on the written quote', 'A backup named where available', 'You get a written quote before you pay', `WhatsApp +62 811-3803-488 and ${COMPANY_EMAIL}`].map((item) => (
-              <li key={item}><Check size={19} />{item}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="section section-dark home-journey">
-        <div className="shell">
-          <SectionTitle eyebrow="How it works" title="From your first message to a session at your door." />
-          <div className="journey-grid">
-            {steps.map(([number, title, copy]) => (
-              <div className="journey-step" key={number}><span>{number}</span><h3>{title}</h3><p>{copy}</p></div>
-            ))}
-          </div>
-          <div className="section-cta"><Link to="/how-it-works" className="button button-light">Read the full sequence<ArrowUpRight size={16} /></Link></div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="shell split-feature">
-          <div>
-            <Eyebrow>Areas</Eyebrow>
-            <h2>Find your Bali or Jakarta location.</h2>
-          </div>
-          <div className="statement-copy">
-            <p className="large-copy">Bali travel is included in Canggu, Seminyak, Sanur and Ubud. Jakarta in-zone is South and Central Jakarta, including Kemang, Senopati, Menteng and Thamrin.</p>
-            <p>Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. North, West and East Jakarta neighbourhoods are quoted after a timing check. See <TextLink to="/service-areas">travel and clusters</TextLink>, <TextLink to="/jakarta">Jakarta locations</TextLink>, <TextLink to="/jakarta/kemang">Kemang</TextLink>, <TextLink to="/jakarta/menteng">Menteng</TextLink>, <TextLink to="/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates">personal trainer in Canggu</TextLink> or <TextLink to="/bali/seminyak">Seminyak</TextLink>, and <TextLink to="/pricing">how packages and quotes work</TextLink>. Sessions are subject to instructor availability and location confirmation.</p>
-            <div className="cluster">
-              <Link to="/bali" className="button button-dark">Bali<MapPin size={16} /></Link>
-              <Link to="/jakarta" className="button button-outline">Jakarta<MapPin size={16} /></Link>
+            <Eyebrow>Coverage across Indonesia</Eyebrow>
+            <h2>Bali, Jakarta, and remote destinations across the archipelago.</h2>
+            <p className="sol-lead">
+              Travel is included across our core Bali areas (Canggu, Seminyak, Sanur and Ubud) and South &amp; Central Jakarta (including Kemang, Senopati, Menteng and Thamrin). Extended areas and remote Indonesia deployments are quoted in writing.
+            </p>
+            <div className="cluster" style={{ marginTop: '1.5rem' }}>
+              <Link to="/bali" className="btn-primary">
+                Bali areas
+                <MapPin size={16} />
+              </Link>
+              <Link to="/jakarta" className="btn-secondary">
+                Jakarta areas
+                <MapPin size={16} />
+              </Link>
+              <Link to="/solutions/remote-indonesia" className="btn-ghost">
+                Remote Indonesia
+                <ArrowUpRight size={16} />
+              </Link>
             </div>
           </div>
+          <div className="sol-card">
+            <p className="sol-card-tag">Direct area &amp; partner links</p>
+            <h3>Plan around your exact stay or property.</h3>
+            <ul className="sol-checklist">
+              <li>
+                <Check size={17} />
+                <span>
+                  Explore <Link to="/service-areas">all service areas</Link>, <Link to="/bali/seminyak">Seminyak</Link>,{' '}
+                  <Link to="/jakarta/kemang">Kemang</Link> or <Link to="/jakarta/menteng">Menteng</Link>
+                </span>
+              </li>
+              <li>
+                <Check size={17} />
+                <span>
+                  Review <Link to="/pricing">packages and written quotes</Link> or <Link to="/programmes">3, 5 &amp; 10-session packs</Link>
+                </span>
+              </li>
+              <li>
+                <Check size={17} />
+                <span>
+                  Travelling by island or yacht? See <Link to="/travel-personal-trainer">travel</Link> &amp;{' '}
+                  <Link to="/yacht-personal-trainer">yacht coaching</Link>
+                </span>
+              </li>
+              <li>
+                <Check size={17} />
+                <span>
+                  Managing a villa? View the <Link to="/villa-hotel-partners">partner programme</Link> or{' '}
+                  <Link to="/id">Bahasa Indonesia</Link>
+                </span>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 
-      <section className="section section-light">
+      <section className="sol-section sol-section--stone" id="quote-request">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Your quote</Eyebrow><h2>Tell us what you need, and we send a quote.</h2><p>Fill in the request, then email it or continue on WhatsApp. Nothing is booked until you accept the written quote.</p></div></div>
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow>Request a written quote</Eyebrow>
+              <h2>Tell us what you need, and receive a clear written quote.</h2>
+              <p className="sol-lead">
+                Complete the brief below to email {COMPANY_EMAIL} or continue directly on WhatsApp. Nothing is confirmed until you approve your written quote.
+              </p>
+            </div>
+          </div>
           <QuoteRequest />
+          <div style={{ marginTop: '1.25rem' }}>
+            <PolicySummary />
+          </div>
         </div>
       </section>
 
-            <section className="section">
+      <section className="sol-section">
         <StructuredData data={faqJsonLd(homeFaqs)} />
-        <div className="content-shell faq-list">
-          <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>Quotes, areas and confirmation.</h2></div></div>
+        <div className="content-shell sol-faq-list">
+          <SectionTitle
+            eyebrow="Common questions"
+            title="Quotes, areas and how confirmation works."
+            action={<TextLink to="/faq">All questions</TextLink>}
+          />
           {homeFaqs.map(([q, a]) => (
-            <details className="faq-item" key={q}>
-              <summary><span>{q}</span></summary>
-              <div className="faq-body"><p>{a}</p></div>
+            <details className="faq-item sol-faq-item" key={q}>
+              <summary>
+                <span>{q}</span>
+              </summary>
+              <div className="faq-body">
+                <p>{a}</p>
+              </div>
             </details>
           ))}
-          <TextLink to="/faq">All questions</TextLink>
-        </div>
-      </section>
-
-      <section className="section quote-feature">
-        <div className="shell split-feature">
-          <div>
-            <Eyebrow>Before you pay</Eyebrow>
-            <h2>The quote, the extras, the cancellation line.</h2><PolicySummary />
-          </div>
-          <div>
-            <ul className="check-list large-list">
-              {['The session, duration and package you asked for', 'Eligible extra guests and any separately agreed external costs', 'The programme count', 'A written quote before payment'].map((item) => (
-                <li key={item}><Check size={19} />{item}</li>
-              ))}
-            </ul>
-            <TextLink to="/pricing">Packages and quotes</TextLink>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-compact section-light">
-        <div className="shell">
-          <SectionTitle eyebrow="Guides" title="How a villa or home session actually works." copy="Start with Seminyak villas, extra-people pricing, Jakarta yoga or the WhatsApp template, then send the window." action={<TextLink to="/resources">All guides</TextLink>} />
-          <div className="resource-grid">
-            {blogPosts.slice(-4).reverse().map((post) => (
-              <Link to={'/resources/' + post.slug} className="resource-card" key={post.slug}>
-                <p className="eyebrow">{post.city} · {post.service}</p>
-                <h3>{post.title}</h3>
-                <p>{post.description}</p>
-                <span className="text-link">Read the guide<ArrowUpRight size={15} /></span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-compact">
-        <div className="shell split-feature">
-          <div>
-            <Eyebrow>Villa managers</Eyebrow>
-            <h2>For villas: see the demo</h2>
-            <p>A preview of the guest wellness page we can set up for your villa. It's a demo, and we build the real version for partner villas once we start working together long term.</p>
-          </div>
-          <div className="cluster">
-            <a href="https://villademo.personalfitness.id/" target="_blank" rel="noopener noreferrer" className="button button-primary">See the demo<ArrowUpRight size={16} /></a>
-            <Link to="/villa-hotel-partners" className="button button-outline">Villa partner page</Link>
-          </div>
         </div>
       </section>
 
       <section className="section final-cta">
         <div className="shell final-cta-inner">
-          <Eyebrow light>Book a session</Eyebrow>
-          <h2>Check availability<br />for your next hour.</h2>
-          <p>Send the city, the area and a two-hour window. A coordinator replies, as supply allows.</p>
+          <Eyebrow light>Begin with a brief</Eyebrow>
+          <h2>Check availability for your next session or program.</h2>
+          <p>Share your location, dates and goals. A coordinator replies with availability and a written quote.</p>
           <div className="cluster">
-            <Link to="/contact" className="button button-primary">Check availability<ArrowUpRight size={17} /></Link>
-            <a href={COMPANY_EMAIL_HREF} className="button button-outline-light">Email us</a>
+            <Link to="/contact" className="btn-primary">
+              Request a Written Quote
+              <ArrowUpRight size={17} />
+            </Link>
+            <Link to="/solutions" className="button button-outline-light">
+              B2B &amp; Group Solutions
+            </Link>
+            <a href={COMPANY_EMAIL_HREF} className="button button-outline-light">
+              Email {COMPANY_EMAIL}
+            </a>
           </div>
         </div>
       </section>
     </>
   )
 }
-

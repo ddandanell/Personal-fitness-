@@ -1,8 +1,8 @@
 import { PolicySummary } from './PolicyLines'
 import { publicServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { ArrowUpRight, Menu, X } from 'lucide-react'
-import { useEffect, useState, type ReactNode } from 'react'
+import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { hreflangFor, pageMetadata } from '@/lib/metadata'
 import { installAnalytics, trackEvent, trackPageView, trackWhatsApp } from '@/lib/analytics'
@@ -14,49 +14,68 @@ import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
 
-const navigation = [
-  ['/services', 'Services'],
-  ['/pricing', 'Prices'],
-  ['/how-it-works', 'How it works'],
-  ['/resources', 'Guides'],
+const solutionsLinks = [
+  { to: '/solutions', label: 'All Solutions', desc: 'Turnkey fitness & wellness operations across Indonesia' },
+  { to: '/solutions/retreats', label: 'Retreats', desc: 'Training teams, equipment supply & on-site coordination' },
+  { to: '/solutions/corporate', label: 'Corporate Wellness', desc: 'Ongoing company fitness programs in Bali & Jakarta' },
+  { to: '/solutions/travel-agencies', label: 'Travel Agencies & DMCs', desc: 'Group & family wellness packages across itineraries' },
+  { to: '/solutions/remote-indonesia', label: 'Remote Indonesia', desc: 'Short & long-term staff dispatch nationwide' },
+]
+
+const solutionsLinksId = [
+  ['/solutions', 'Semua Solusi'],
+  ['/solutions/retreats', 'Retreat'],
+  ['/solutions/corporate', 'Kebugaran Perusahaan'],
+  ['/solutions/travel-agencies', 'Agen Perjalanan & DMC'],
+  ['/solutions/remote-indonesia', 'Penugasan Indonesia'],
 ]
 
 const mobileGroups = [
   {
-    heading: 'Sessions',
+    heading: 'Solutions',
     links: [
-      ['/personal-training', 'Private Strength Training'],
-      ['/bodywork-recovery', 'Bodywork & Recovery'],
-      ['/zumba-dance-fitness', 'Zumba & Dance Fitness'],
-      ['/private-yoga', 'Private yoga'],
-      ['/mat-pilates', 'Mat Pilates'],
-      ['/mobility-coaching', 'Mobility coaching'],
-      ['/boxing-fitness', 'Boxing fitness'],
-      ['/guided-meditation', 'Guided meditation'],
-      ['/services', 'All sessions'],
+      ['/solutions', 'All Solutions'],
+      ['/solutions/retreats', 'Retreats'],
+      ['/solutions/corporate', 'Corporate Wellness'],
+      ['/solutions/travel-agencies', 'Travel Agencies & DMCs'],
+      ['/solutions/remote-indonesia', 'Remote Indonesia'],
     ],
   },
   {
-    heading: 'Plan a visit',
+    heading: 'Sessions',
     links: [
-      ['/pricing', 'Prices'],
-      ['/how-it-works', 'How it works'],
+      ['/services', 'All Services'],
+      ['/personal-training', 'Private Strength Training'],
+      ['/private-yoga', 'Private Yoga'],
+      ['/mat-pilates', 'Mat Pilates'],
+      ['/mobility-coaching', 'Mobility Coaching'],
+      ['/bodywork-recovery', 'Bodywork & Recovery'],
+      ['/zumba-dance-fitness', 'Zumba & Dance Fitness'],
+      ['/boxing-fitness', 'Boxing Fitness'],
+      ['/guided-meditation', 'Guided Meditation'],
+    ],
+  },
+  {
+    heading: 'Plan & Info',
+    links: [
+      ['/pricing', 'Pricing'],
+      ['/how-it-works', 'How It Works'],
       ['/programmes', 'Programmes'],
+      ['/about', 'About'],
       ['/resources', 'Guides'],
       ['/faq', 'FAQ'],
     ],
   },
   {
-    heading: 'Places',
+    heading: 'Locations',
     links: [
+      ['/service-areas', 'All Locations'],
       ['/bali', 'Bali'],
       ['/jakarta', 'Jakarta'],
       ['/jakarta/south-jakarta', 'South Jakarta'],
       ['/jakarta/central-jakarta', 'Central Jakarta'],
       ['/jakarta/kemang', 'Kemang'],
       ['/jakarta/menteng', 'Menteng'],
-      ['/jakarta/kelapa-gading', 'Kelapa Gading'],
-      ['/service-areas', 'All locations'],
     ],
   },
 ]
@@ -66,9 +85,17 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const isId = pathname === '/id' || pathname.startsWith('/id/')
   const routeKey = pathname + search
   const [openFor, setOpenFor] = useState<string | null>(null)
+  const [solutionsOpenFor, setSolutionsOpenFor] = useState<string | null>(null)
+  const solutionsRef = useRef<HTMLDivElement>(null)
+
   const menuOpen = openFor === routeKey
+  const solutionsOpen = solutionsOpenFor === routeKey
+  const isSolutionsActive = pathname === '/solutions' || pathname.startsWith('/solutions/')
+
   const closeMenu = () => setOpenFor(null)
   const toggleMenu = () => setOpenFor((current) => current === routeKey ? null : routeKey)
+  const closeSolutions = () => setSolutionsOpenFor(null)
+  const toggleSolutions = () => setSolutionsOpenFor((current) => current === routeKey ? null : routeKey)
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
@@ -112,9 +139,23 @@ export default function Layout({ children }: { children?: ReactNode }) {
   }, [pathname, search])
 
   useEffect(() => {
-    const close = (event: KeyboardEvent) => { if (event.key === 'Escape') setOpenFor(null) }
-    window.addEventListener('keydown', close)
-    return () => window.removeEventListener('keydown', close)
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setOpenFor(null)
+        setSolutionsOpenFor(null)
+      }
+    }
+    const onPointerDown = (event: MouseEvent) => {
+      if (solutionsRef.current && !solutionsRef.current.contains(event.target as Node)) {
+        setSolutionsOpenFor(null)
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+    document.addEventListener('mousedown', onPointerDown)
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('mousedown', onPointerDown)
+    }
   }, [])
 
   useEffect(() => {
@@ -132,19 +173,76 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <StructuredData data={siteGraph()} />
       <header className="site-header">
         <div className="shell header-main">
-          <Link to="/" className="brand" aria-label="PersonalFitness.id home"><img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" /><span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span></Link>
+          <Link to="/" className="brand" aria-label="PersonalFitness.id home">
+            <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
+            <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
+          </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
-            {navigation.map(([to, label]) => (
-              <NavLink key={to} to={to} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>{label}</NavLink>
-            ))}
+            <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              Services
+            </NavLink>
+            <div
+              className={'nav-dropdown' + (solutionsOpen ? ' is-open' : '')}
+              ref={solutionsRef}
+              onMouseEnter={() => setSolutionsOpenFor(routeKey)}
+              onMouseLeave={closeSolutions}
+            >
+              <button
+                type="button"
+                className={'nav-link nav-dropdown-trigger' + (isSolutionsActive ? ' nav-active' : '')}
+                aria-expanded={solutionsOpen}
+                aria-haspopup="true"
+                aria-controls="solutions-dropdown-menu"
+                onClick={toggleSolutions}
+              >
+                <span>Solutions</span>
+                <ChevronDown size={14} className="nav-dropdown-chevron" aria-hidden="true" />
+              </button>
+              <div
+                id="solutions-dropdown-menu"
+                className="nav-dropdown-menu"
+                role="menu"
+                aria-label="Solutions menu"
+              >
+                {solutionsLinks.map((item, idx) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    role="menuitem"
+                    className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
+                    onClick={closeSolutions}
+                  >
+                    <strong>{item.label}</strong>
+                    <span>{item.desc}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+            <NavLink to="/service-areas" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              Locations
+            </NavLink>
+            <NavLink to="/pricing" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              Pricing
+            </NavLink>
+            <NavLink to="/about" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              About
+            </NavLink>
           </nav>
           <div className="header-actions">
             <Link to="/contact" className="button button-primary header-cta">
-              <span className="header-cta-full">Check availability</span>
-              <span className="header-cta-short">Check</span>
+              <span className="header-cta-full">Get a Quote</span>
+              <span className="header-cta-short">Quote</span>
               <ArrowUpRight size={15} />
             </Link>
-            <button className="icon-button mobile-menu-button" onClick={toggleMenu} aria-expanded={menuOpen} aria-controls="mobile-navigation" aria-label={menuOpen ? 'Close menu' : 'Open menu'}>{menuOpen ? <X /> : <Menu />}</button>
+            <button
+              className="icon-button mobile-menu-button"
+              onClick={toggleMenu}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-navigation"
+              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            >
+              {menuOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
           </div>
         </div>
       </header>
@@ -164,7 +262,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               </div>
             ))}
             <div className="mobile-nav-cta">
-              <Link to="/contact" className="button button-primary" onClick={closeMenu}>Check availability<ArrowUpRight size={16} /></Link>
+              <Link to="/contact" className="button button-primary" onClick={closeMenu}>Get a Quote<ArrowUpRight size={16} /></Link>
               <a className="button button-outline" href={whatsappDraftUrl()} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
@@ -177,27 +275,61 @@ export default function Layout({ children }: { children?: ReactNode }) {
         <RelatedLinks path={pathname} />
       </main>
       <footer className="site-footer">
-        <div className="shell footer-grid footer-grid-wide">
+        <div className="shell footer-grid footer-grid-v2">
           <div className="footer-brand">
-            <Link to="/" className="brand brand-light"><img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" /><span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span></Link>
-            <p>{isId ? 'Sesi privat di villa, rumah, atau hotel Anda di Bali dan Jakarta. Instruktur disebutkan pada kutipan tertulis.' : 'Private sessions at your villa, home or hotel in Bali and Jakarta. Your instructor is named on the written quote.'}</p>
+            <Link to="/" className="brand brand-light">
+              <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
+              <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
+            </Link>
+            <p>{isId ? 'Sesi privat di villa, rumah, atau hotel Anda di Bali dan Jakarta, serta penugasan tim di seluruh Indonesia. Instruktur disebutkan pada kutipan tertulis.' : 'Private training at your villa, home, or hotel in Bali and Jakarta, plus turnkey wellness staffing across Indonesia. Your instructor is named on the written quote.'}</p>
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>
             {partner.INSTAGRAM_URL && <p className="footer-detail"><a href={partner.INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></p>}
             <p className="footer-detail"><Link to="/id">Bahasa Indonesia</Link> · <Link to="/">English</Link></p>
-            <Link to="/contact" className="text-link">{isId ? 'Cek ketersediaan' : 'Check availability'}<ArrowUpRight size={15} /></Link>
+            <Link to="/contact" className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={15} /></Link>
           </div>
-          <div><p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>
+          <div>
+            <p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>
             {publicServices.map(service => <Link to={'/' + service.slug} key={service.slug}>{isId ? serviceNameId(service.slug, service.title) : service.title}</Link>)}
-            <Link to="/travel-personal-trainer">{isId ? 'Trainer perjalanan & yacht' : 'Travel & onboard training'}</Link><Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link><Link to="/programmes">{isId ? 'Paket' : 'Programmes'}</Link><Link to="/pricing">{isId ? 'Harga' : 'Prices'}</Link>
+            <Link to="/travel-personal-trainer">{isId ? 'Trainer perjalanan & yacht' : 'Travel & onboard training'}</Link>
+            <Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link>
+            <Link to="/programmes">{isId ? 'Paket' : 'Programmes'}</Link>
+            <Link to="/pricing">{isId ? 'Harga' : 'Pricing'}</Link>
           </div>
-          <div><p className="footer-heading">{isId ? 'Lokasi' : 'Places'}</p>
-            <Link to="/bali">Bali</Link><Link to="/jakarta">Jakarta</Link><Link to="/jakarta/south-jakarta">{isId ? 'Jakarta Selatan' : 'South Jakarta'}</Link><Link to="/jakarta/central-jakarta">{isId ? 'Jakarta Pusat' : 'Central Jakarta'}</Link><Link to="/jakarta/kemang">Kemang</Link><Link to="/jakarta/menteng">Menteng</Link><Link to="/jakarta/kelapa-gading">Kelapa Gading</Link><Link to="/service-areas">{isId ? 'Semua lokasi' : 'All locations'}</Link><Link to="/how-it-works">{isId ? 'Cara kerja' : 'How it works'}</Link>
+          <div>
+            <p className="footer-heading">{isId ? 'Solusi' : 'Solutions'}</p>
+            {(isId ? solutionsLinksId : solutionsLinks.map((item) => [item.to, item.label])).map(([to, label]) => (
+              <Link key={to} to={to}>{label}</Link>
+            ))}
           </div>
-          <div><p className="footer-heading">{isId ? 'Perusahaan' : 'Company'}</p>
-            <Link to="/about">{isId ? 'Tentang kami' : 'About'}</Link><Link to="/professional-standards">{isId ? 'Standar profesional' : 'Standards'}</Link><Link to={isId ? '/id/mitra-villa' : '/villa-hotel-partners'}>{isId ? 'Untuk pengelola villa: bermitra dengan kami' : 'For villa management: partner with us'}</Link><Link to="/partner-terms">{isId ? 'Ketentuan mitra' : 'Partner terms'}</Link><Link to="/team">{isId ? 'Tim' : 'Team'}</Link><Link to="/resources">{isId ? 'Panduan' : 'Guides'}</Link><Link to="/faq">FAQ</Link>
+          <div>
+            <p className="footer-heading">{isId ? 'Lokasi' : 'Locations'}</p>
+            <Link to="/bali">Bali</Link>
+            <Link to="/jakarta">Jakarta</Link>
+            <Link to="/jakarta/south-jakarta">{isId ? 'Jakarta Selatan' : 'South Jakarta'}</Link>
+            <Link to="/jakarta/central-jakarta">{isId ? 'Jakarta Pusat' : 'Central Jakarta'}</Link>
+            <Link to="/jakarta/kemang">Kemang</Link>
+            <Link to="/jakarta/menteng">Menteng</Link>
+            <Link to="/jakarta/kelapa-gading">Kelapa Gading</Link>
+            <Link to="/service-areas">{isId ? 'Semua lokasi' : 'All locations'}</Link>
+            <Link to="/how-it-works">{isId ? 'Cara kerja' : 'How it works'}</Link>
           </div>
-          <div><p className="footer-heading">{isId ? 'Kebijakan' : 'Policies'}</p>
-            <Link to="/privacy">{isId ? 'Privasi' : 'Privacy'}</Link><Link to="/terms">{isId ? 'Ketentuan' : 'Terms'}</Link><Link to="/refunds-rescheduling">{isId ? 'Pengembalian dana' : 'Refunds'}</Link><Link to="/safety">{isId ? 'Keselamatan' : 'Safety'}</Link><Link to="/editorial-policy">{isId ? 'Editorial' : 'Editorial policy'}</Link>
+          <div>
+            <p className="footer-heading">{isId ? 'Perusahaan' : 'Company'}</p>
+            <Link to="/about">{isId ? 'Tentang kami' : 'About'}</Link>
+            <Link to="/professional-standards">{isId ? 'Standar profesional' : 'Standards'}</Link>
+            <Link to={isId ? '/id/mitra-villa' : '/villa-hotel-partners'}>{isId ? 'Untuk pengelola villa: bermitra dengan kami' : 'For villa management: partner with us'}</Link>
+            <Link to="/partner-terms">{isId ? 'Ketentuan mitra' : 'Partner terms'}</Link>
+            <Link to="/team">{isId ? 'Tim' : 'Team'}</Link>
+            <Link to="/resources">{isId ? 'Panduan' : 'Guides'}</Link>
+            <Link to="/faq">FAQ</Link>
+          </div>
+          <div>
+            <p className="footer-heading">{isId ? 'Kebijakan' : 'Policies'}</p>
+            <Link to="/privacy">{isId ? 'Privasi' : 'Privacy'}</Link>
+            <Link to="/terms">{isId ? 'Ketentuan' : 'Terms'}</Link>
+            <Link to="/refunds-rescheduling">{isId ? 'Pengembalian dana' : 'Refunds'}</Link>
+            <Link to="/safety">{isId ? 'Keselamatan' : 'Safety'}</Link>
+            <Link to="/editorial-policy">{isId ? 'Editorial' : 'Editorial policy'}</Link>
           </div>
         </div>
         <div className="shell footer-bottom">

@@ -121,8 +121,8 @@
  },
  "/how-it-works": {
   "title": "How to Book a Personal Trainer at Home | PersonalFitness.id",
-  "description": "How to book a personal trainer at home in eight steps: WhatsApp enquiry, checks, written quote, deposit, confirmation, the session and aftercare.",
-  "h1": "How to book a personal trainer at home: eight steps",
+  "description": "How to book a personal trainer at home in six steps: WhatsApp enquiry, checks, written quote, deposit, confirmation and your private session.",
+  "h1": "How to book a personal trainer at home: six steps",
   "intro": "Send your area and a two-hour window, get a written quote naming your professional, then train at your villa or home in Bali or Jakarta."
  },
  "/jakarta/boxing-fitness": {
@@ -592,5 +592,35 @@
   "description": "What a written quote includes: service, people, area, total, exclusions and the 24-hour rule. It is the contract for the visit, before you pay.",
   "h1": null,
   "intro": null
+ },
+ "/solutions": {
+  "title": "Wellness & Fitness Staffing Solutions in Indonesia",
+  "description": "Turnkey fitness teams, equipment and wellness staffing solutions across Indonesia for Bali retreats, corporate programs, travel agencies and remote stays.",
+  "h1": "Wellness and fitness staffing solutions across Indonesia",
+  "intro": "Managed fitness teams, portable equipment and on-site wellness coordination for retreats, companies, travel agencies and remote destinations across Indonesia."
+ },
+ "/solutions/retreats": {
+  "title": "Retreat Fitness Teams & Gear in Bali | PersonalFitness.id",
+  "description": "Turnkey retreat fitness teams, portable equipment supply and on-site wellness logistics in Bali and Indonesia. Written proposal from setup to pack-down.",
+  "h1": "Turnkey retreat fitness teams and equipment in Bali",
+  "intro": "Multi-disciplinary coaching teams, commercial-grade portable equipment and on-site coordination for fitness, wellness and leadership retreats across Bali and Indonesia."
+ },
+ "/solutions/corporate": {
+  "title": "Corporate Wellness Programs in Bali & Jakarta",
+  "description": "Managed corporate wellness programs and weekly staff fitness in Bali and Jakarta. Qualified coaches, equipment and monthly invoicing handled in writing.",
+  "h1": "Corporate wellness programs for teams in Bali and Jakarta",
+  "intro": "Ongoing weekly staff training and company wellness programs in Bali and Jakarta, with qualified coaches, backup cover, portable equipment and consolidated billing."
+ },
+ "/solutions/travel-agencies": {
+  "title": "Travel Agency & DMC Wellness Partner in Bali",
+  "description": "Dedicated travel agency and DMC wellness partner in Bali and Indonesia. Coordinated group and family fitness packages across multi-stop guest stays.",
+  "h1": "A dedicated travel agency and DMC wellness partner in Bali",
+  "intro": "One managed wellness partner for travel agencies, DMCs and luxury concierges coordinating group and family fitness packages across single or multi-stop Indonesia itineraries."
+ },
+ "/solutions/remote-indonesia": {
+  "title": "Remote Wellness Staffing Indonesia | PersonalFitness.id",
+  "description": "Deploy qualified personal trainers and remote wellness staffing across Indonesia for private islands, yachts, resorts and estates, short or long term.",
+  "h1": "Remote wellness staffing deployed across Indonesia",
+  "intro": "Qualified personal trainers and wellness specialists deployed to private islands, yachts, remote resorts and estates anywhere in Indonesia for short or extended stays."
  }
 }

@@ -19,6 +19,11 @@ import PartnerTerms from '@/pages/public/PartnerTerms'
 import PartnerMenu from '@/pages/public/PartnerMenu'
 import Team from '@/pages/public/Team'
 import { TravelTrainerPage, YachtTrainerPage } from '@/pages/public/TravelTraining'
+import SolutionsHub from '@/pages/public/SolutionsHub'
+import SolutionsRetreats from '@/pages/public/SolutionsRetreats'
+import SolutionsCorporate from '@/pages/public/SolutionsCorporate'
+import SolutionsTravelAgencies from '@/pages/public/SolutionsTravelAgencies'
+import SolutionsRemoteIndonesia from '@/pages/public/SolutionsRemoteIndonesia'
 
 function DemoRoot() {
   return (
@@ -96,6 +101,11 @@ export default function App() {
           <Route path="/pricing" element={<PricingPage />} />
           <Route path="/travel-personal-trainer" element={<TravelTrainerPage />} />
           <Route path="/yacht-personal-trainer" element={<YachtTrainerPage />} />
+          <Route path="/solutions" element={<SolutionsHub />} />
+          <Route path="/solutions/retreats" element={<SolutionsRetreats />} />
+          <Route path="/solutions/corporate" element={<SolutionsCorporate />} />
+          <Route path="/solutions/travel-agencies" element={<SolutionsTravelAgencies />} />
+          <Route path="/solutions/remote-indonesia" element={<SolutionsRemoteIndonesia />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/reviews" element={<Gone />} />
           <Route path="/faq" element={<FaqPage />} />
