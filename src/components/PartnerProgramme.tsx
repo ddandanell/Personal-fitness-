@@ -22,7 +22,6 @@ const AREAS = ['Canggu', 'Seminyak', 'Ubud', 'Sanur', 'Uluwatu', 'Jakarta', 'Oth
 const guestCards = [
   { to: '/private-yoga', title: 'Private yoga', note: 'up to 2' },
   { to: '/personal-training', title: 'Private Strength Training', note: '1 guest' },
-  { to: '/bodywork-recovery', title: 'Bodywork & Recovery', note: 'relaxation session' },
   { to: '/zumba-dance-fitness', title: 'Zumba & Dance Fitness', note: 'fun cardio' },
   { to: '/mat-pilates', title: 'Mat Pilates', note: 'no reformer' },
   { to: '/mobility-coaching', title: 'Mobility & stretching', note: 'guided movement' },
@@ -33,7 +32,6 @@ const guestCards = [
 const partnerCardId: Record<string, string> = {
   "Private yoga": "Yoga privat",
   "Private Strength Training": "Latihan kekuatan privat",
-  "Bodywork & Recovery": "Bodywork & pemulihan",
   "Zumba & Dance Fitness": "Zumba & kebugaran tari",
   "Mat Pilates": "Mat Pilates",
   "Mobility & stretching": "Mobilitas & peregangan",

@@ -17,6 +17,7 @@ const TRAVEL_SETTINGS = ['Island stay or private residence', 'Hotel or resort', 
 const NOT_SURE_LABEL = 'Not sure, please recommend an option'
 const GROUP = 'group-session'
 const GROUP_GUESTS = '3+'
+const PRIVATE_GUESTS = '1-2'
 const DEFAULT_PACK = 'pack-3'
 
 type Props = { compact?: boolean; initialService?: string; initialCity?: City; initialProgramme?: string }
@@ -41,7 +42,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
   const requestedProgramme = initialProgramme || params.get('programme') || ''
   const startProgramme = requestedProgramme === GROUP || programmes.some((item) => item.slug === requestedProgramme) ? requestedProgramme : DEFAULT_PACK
   const startGroup = startProgramme === GROUP && first.slug !== 'boxing-fitness'
-  const [participants, setParticipants] = useState(startGroup || params.get('participants') === '3+' ? GROUP_GUESTS : first.slug !== 'boxing-fitness' && params.get('participants') === '2' ? '2' : '1')
+  const [participants, setParticipants] = useState(startGroup || params.get('participants') === '3+' ? GROUP_GUESTS : PRIVATE_GUESTS)
   const [programme, setProgramme] = useState(startProgramme === GROUP && !startGroup ? DEFAULT_PACK : startProgramme)
   const [timing, setTiming] = useState('')
   const [goals, setGoals] = useState('')
@@ -57,8 +58,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
   const serviceName = travel ? (isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training') : isId ? serviceNameId(service, selected.title) : selected.title
   const groupLabel = isId ? 'Sesi grup (3+ tamu, satu harga grup)' : 'Group session (3+ guests, one group price)'
   const packTitle = programme === GROUP ? groupLabel : programmes.find((item) => item.slug === programme)?.title || NOT_SURE_LABEL
-  const guestsLabel = participants === GROUP_GUESTS ? (isId ? '3+ (grup)' : '3+ (group)') : participants
-  const choosePack = (value: string) => { setProgramme(value); if (value === GROUP) setParticipants(GROUP_GUESTS); else if (participants === GROUP_GUESTS) setParticipants('1') }
+  const guestsLabel = participants === GROUP_GUESTS ? (isId ? '3+ orang (sesi grup)' : '3+ people (group session)') : (isId ? '1–2 orang (paket privat)' : '1–2 people (private pack)')
+  const choosePack = (value: string) => { setProgramme(value); if (value === GROUP) setParticipants(GROUP_GUESTS); else if (participants === GROUP_GUESTS) setParticipants(PRIVATE_GUESTS) }
   const chooseGuests = (value: string) => { setParticipants(value); if (value === GROUP_GUESTS) setProgramme(GROUP); else if (programme === GROUP) setProgramme(DEFAULT_PACK) }
   const message = travel
     ? [
@@ -85,7 +86,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
         'Mohon kirim kutipan tertulis.',
       ].filter(Boolean).join('\n')
     : [
-        `Hi PersonalFitness.id, I'd like a quote for ${serviceName} in ${areaName || city}${timing ? ' on ' + timing : ''} for ${guestsLabel} ${participants === '1' ? 'guest' : 'guests'}.`,
+        `Hi PersonalFitness.id, I'd like a quote for ${serviceName} in ${areaName || city}${timing ? ' on ' + timing : ''} for ${guestsLabel}.`,
         '',
         'Service: ' + serviceName,
         'City: ' + city,
@@ -113,15 +114,15 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
   }
 
   const t = isId
-    ? { service: 'Layanan', city: 'Kota', area: 'Area', later: 'Konfirmasi nanti', guests: 'Jumlah tamu', one: '1 orang', two: '2 orang', group: '3+ / grup', pack: 'Paket (minimal 3 sesi)', window: 'Jadwal yang diinginkan', pref: 'Preferensi umum', prefHint: 'Tujuan praktis saja. Jangan tulis detail kesehatan di formulir ini.', name: 'Nama Anda', email: 'Email Anda', emailHint: 'Kami membalas ke alamat ini.', result: 'Kutipan tertulis', total: 'Kami kirim kutipan untuk Anda', send: 'Kirim lewat email', sendBusy: 'Mengirim…', wa: 'Lanjutkan di WhatsApp', copy: 'Salin permintaan', note: `Kirim permintaan ini lewat email ke ${COMPANY_EMAIL}, atau buka WhatsApp dan kirim sendiri drafnya. Tidak ada yang dipesan sampai Anda menerima kutipan tertulis.`, travel: city === 'Bali' ? TRAVEL_DISCLAIMER_ID : 'Perjalanan termasuk di Jakarta Selatan dan Pusat. Jakarta Utara, Barat, dan Timur dikutip setelah cek waktu.', avail: AVAILABILITY_NOTE_ID, boxing: 'Boxing hanya untuk satu orang.', pair: 'Yoga dan meditasi termasuk dua orang.' }
-    : { service: 'Service', city: 'City', area: 'Area cluster', later: 'Confirm later', guests: 'Guests', one: '1 Guest', two: '2 Guests', group: '3+ guests / group', pack: 'Package (minimum 3 sessions)', window: 'Preferred window', pref: 'General preference', prefHint: 'Practical goals only. Keep health details out of this form.', name: 'Your name', email: 'Your email', emailHint: 'We reply to this address.', result: 'Written quote', total: 'We send a quote for your request', send: 'Email this request', sendBusy: 'Sending…', wa: 'Continue in WhatsApp', copy: 'Copy request', note: `Email this request to ${COMPANY_EMAIL}, or open WhatsApp when you want to send the draft yourself. Nothing is booked until you accept the written quote.`, travel: city === 'Bali' ? TRAVEL_DISCLAIMER : 'South and Central Jakarta include travel. North, West and East Jakarta are quoted after a timing check.', avail: AVAILABILITY_NOTE, boxing: 'Boxing is for one guest only.', pair: 'Yoga and meditation include up to two people.' }
+    ? { service: 'Layanan', city: 'Kota', area: 'Area', later: 'Konfirmasi nanti', guests: 'Jumlah peserta', one: '1–2 orang · paket privat', two: '2 orang', group: '3+ orang · sesi grup', pack: 'Paket (minimal 3 sesi)', window: 'Jadwal yang diinginkan', pref: 'Preferensi umum', prefHint: 'Tujuan praktis saja. Jangan tulis detail kesehatan di formulir ini.', name: 'Nama Anda', email: 'Email Anda', emailHint: 'Kami membalas ke alamat ini.', result: 'Kutipan tertulis', total: 'Kami kirim kutipan untuk Anda', send: 'Kirim lewat email', sendBusy: 'Mengirim…', wa: 'Lanjutkan di WhatsApp', copy: 'Salin permintaan', note: `Kirim permintaan ini lewat email ke ${COMPANY_EMAIL}, atau buka WhatsApp dan kirim sendiri drafnya. Tidak ada yang dipesan sampai Anda menerima kutipan tertulis.`, travel: city === 'Bali' ? TRAVEL_DISCLAIMER_ID : 'Perjalanan termasuk di Jakarta Selatan dan Pusat. Jakarta Utara, Barat, dan Timur dikutip setelah cek waktu.', avail: AVAILABILITY_NOTE_ID, boxing: 'Boxing hanya satu lawan satu, sebagai paket personal 3, 5 atau 10 sesi.', pair: '1–2 orang: paket personal 3, 5 atau 10 sesi. 3+ orang: sesi grup dengan satu harga grup.' }
+    : { service: 'Service', city: 'City', area: 'Area cluster', later: 'Confirm later', guests: 'People', one: '1–2 people · private pack', two: '2 Guests', group: '3+ people · group session', pack: 'Package (minimum 3 sessions)', window: 'Preferred window', pref: 'General preference', prefHint: 'Practical goals only. Keep health details out of this form.', name: 'Your name', email: 'Your email', emailHint: 'We reply to this address.', result: 'Written quote', total: 'We send a quote for your request', send: 'Email this request', sendBusy: 'Sending…', wa: 'Continue in WhatsApp', copy: 'Copy request', note: `Email this request to ${COMPANY_EMAIL}, or open WhatsApp when you want to send the draft yourself. Nothing is booked until you accept the written quote.`, travel: city === 'Bali' ? TRAVEL_DISCLAIMER : 'South and Central Jakarta include travel. North, West and East Jakarta are quoted after a timing check.', avail: AVAILABILITY_NOTE, boxing: 'Boxing is coached one to one, as a personal pack of 3, 5 or 10 sessions.', pair: '1–2 people: a personal pack of 3, 5 or 10 sessions. 3+ people: a group session at one group price.' }
 
   return (
     <div className={'estimator ' + (compact ? 'estimator-compact' : '')}>
       <form className="estimator-form" onSubmit={(event) => { event.preventDefault(); void sendEmail() }}>
         <div className="form-grid">
           <Field label={t.service}>
-            <select value={service} onChange={(event) => { setService(event.target.value); if (event.target.value === 'boxing-fitness') { setParticipants('1'); if (programme === GROUP) setProgramme(DEFAULT_PACK) } }}>
+            <select value={service} onChange={(event) => { setService(event.target.value); if (event.target.value === 'boxing-fitness') { setParticipants(PRIVATE_GUESTS); if (programme === GROUP) setProgramme(DEFAULT_PACK) } }}>
               {publicServices.map((item) => <option value={item.slug} key={item.slug}>{isId ? serviceNameId(item.slug, item.title) : item.title}</option>)}
               <option value={TRAVEL}>{isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training'}</option>
             </select>
@@ -166,8 +167,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
           <fieldset className="guest-toggle-field">
             <legend>{t.guests}</legend>
             <div className="guest-toggle" role="radiogroup" aria-label={t.guests}>
-              <button type="button" aria-pressed={participants === '1'} onClick={() => chooseGuests('1')}>{t.one}</button>
-              {service !== 'boxing-fitness' && <button type="button" aria-pressed={participants === '2'} onClick={() => chooseGuests('2')}>{t.two}</button>}
+              <button type="button" aria-pressed={participants === PRIVATE_GUESTS} onClick={() => chooseGuests(PRIVATE_GUESTS)}>{t.one}</button>
               {service !== 'boxing-fitness' && <button type="button" aria-pressed={participants === GROUP_GUESTS} onClick={() => chooseGuests(GROUP_GUESTS)}>{t.group}</button>}
             </div>
             <p className="small muted">{service === 'boxing-fitness' ? t.boxing : t.pair}</p>
@@ -188,7 +188,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
                 <input value={timing} onChange={(event) => setTiming(event.target.value)} placeholder={travel ? (isId ? 'mis. 3 sampai 10 Maret' : 'e.g. 3 to 10 March, flexible by a day') : isId ? 'mis. 18 Des, 07:00-09:00' : 'e.g. 18 Dec, 07:00-09:00'} maxLength={120} />
               </Field>
               <Field label={t.pref} hint={t.prefHint}>
-                <input value={goals} onChange={(event) => setGoals(event.target.value)} placeholder={isId ? 'mis. kekuatan pemula, jam pemulihan yang tenang' : 'e.g. beginner strength, a calm recovery hour'} maxLength={200} />
+                <input value={goals} onChange={(event) => setGoals(event.target.value)} placeholder={isId ? 'mis. kekuatan pemula, mobilitas yang tenang' : 'e.g. beginner strength, a calm mobility session'} maxLength={200} />
               </Field>
             </>
           )}
@@ -201,7 +201,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
       <aside className="estimator-result">
         <p className="eyebrow eyebrow-light">{t.result}</p>
         <p className="estimate-total estimate-total-small">{t.total}</p>
-        <p>{travel ? serviceName + ' · ' + setting : serviceName + ' · ' + participants + ' · ' + (areaName || city)}</p>
+        <p>{travel ? serviceName + ' · ' + setting : serviceName + ' · ' + guestsLabel + ' · ' + (areaName || city)}</p>
         <p className="small muted">{travel ? (isId ? 'Kelayakan dicek untuk setiap tujuan. Tujuan, jadwal, profesional, pengaturan dan harga lengkap disepakati secara tertulis dalam proposal.' : 'Feasibility is checked for each destination. The destination, schedule, professional, arrangements and full price are agreed in writing in the proposal.') : t.travel}</p>
         <p className="small muted">{t.avail}</p>
         <div className="cluster">

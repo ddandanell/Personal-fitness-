@@ -2719,6 +2719,41 @@
     "old": "Private Zumba classes and dance fitness at your villa or home: a fun cardio hour with simple steps for one or two guests. WhatsApp us.",
     "new": "Private Zumba classes and dance fitness at your villa or home: a fun cardio session with simple steps for one or two guests. WhatsApp us."
    }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "page-removed",
+   "page": "/bodywork-recovery",
+   "primary": "bodywork and recovery at your villa",
+   "reason": "Owner decision 2026-12-16: Bodywork & Recovery removed completely from the site. Old URLs 301 to /services. Freed keywords (no longer locked to any page): \"bodywork and recovery at your villa\" (/bodywork-recovery) and \"prepare for a bodywork session at your villa\" (queued guide, removed); recorded under freedKeywords in keyword-map.json.",
+   "redirect": "/services"
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/services",
+   "primary": "private fitness services at home",
+   "description": {
+    "old": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation, bodywork and dance.",
+    "new": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation and dance."
+   },
+   "reason": "Bodywork & Recovery removed; meta now lists the remaining disciplines. Primary unchanged."
   }
  ]
 }

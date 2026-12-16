@@ -85,7 +85,7 @@ if (refreshPng) {
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' })
 const { getService, programmes } = await server.ssrLoadModule('/src/data/catalog.ts')
 await server.close()
-const menuServices = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'].map(slug => getService(slug).title)
+const menuServices = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'].map(slug => getService(slug).title)
 const sourceHash = createHash('sha256').update(JSON.stringify([menuServices, programmes])).update(await fs.readFile(sourcePath)).update(await fs.readFile(photoPath)).update(await fs.readFile(jpgPath)).digest('hex')
 const doc = await PDFDocument.create()
 doc.setTitle('Personal Fitness Bali Villa Wellness Partner Menu')
@@ -184,7 +184,6 @@ const rows = [
   ['Mobility coaching', '60 minutes', '1 guest'],
   ['Boxing fitness', '60 minutes', '1 guest only'],
   ['Guided meditation', '60 minutes', 'Up to 2 guests'],
-  ['Bodywork & recovery', '60 minutes', '1 guest'],
   ['Zumba & dance fitness', '60 minutes', '1 guest'],
 ]
 rows.forEach(([name, rate, guests], index) => {

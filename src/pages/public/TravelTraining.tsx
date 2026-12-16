@@ -63,7 +63,7 @@ const yachtFaqs: Array<[string, string]> = [
   ['Can the trainer also work with crew?', 'Crew sessions are a separate arrangement agreed with the captain or management company. They are not mixed into guest sessions by default.'],
   ['Where does the trainer sleep and what hours apply?', 'Private accommodation, meals, rest periods and working hours for the professional are agreed with the vessel before the proposal is final.'],
   ['What happens in bad weather or an itinerary change?', 'Sessions move or pause. The proposal explains how weather, delays and itinerary changes affect the schedule and the agreed terms. The captain keeps full authority over the vessel.'],
-  ['Can the trainer provide yoga, Pilates or bodywork?', 'Other disciplines can be added only if they are reviewed for the vessel and written into the proposal, sometimes with a second professional.'],
+  ['Can the trainer provide yoga or Pilates?', 'Other disciplines can be added only if they are reviewed for the vessel and written into the proposal, sometimes with a second professional.'],
   ['What should the captain, broker or assistant send first?', 'Embarkation port, charter dates, itinerary, guest count, preferred rhythm, facilities on board and the contact for the vessel. Keep passports, medical details and confidential vessel documents out of WhatsApp.'],
 ]
 

@@ -453,7 +453,7 @@ export const AGENCY_SERVICES: string[] = [
   'Mat Pilates and core conditioning with portable props supplied',
   'Mobility coaching, assisted stretching, and post-flight recovery',
   'Pad-only boxing fitness for one-on-one high-output sessions',
-  'Guided meditation, breathwork, and bodywork recovery sessions',
+  'Guided meditation and breathwork sessions',
   'Dedicated touring trainer accompanying multi-stop itineraries on request',
 ]
 

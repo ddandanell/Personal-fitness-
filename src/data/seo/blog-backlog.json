@@ -83,16 +83,6 @@
    "status": "next"
   },
   {
-   "rank": 9,
-   "id": "NEW-03",
-   "keyword": "recovery session after surfing in bali",
-   "language": "en",
-   "target": "/bodywork-recovery",
-   "angle": "Post-surf recovery at the villa: assisted stretching and myofascial release, non-clinical scope.",
-   "why": "Core service; only a queued guide supports it",
-   "status": "next"
-  },
-  {
    "rank": 10,
    "id": "KW024",
    "keyword": "bali fitness retreat at your villa",
@@ -231,6 +221,15 @@
    "angle": "Bali rainy season starting: in-house private sessions at your villa, home or hotel keep you consistent when rain makes outdoor plans and gym trips hard; build a home routine and feel better through the wet months.",
    "why": "Founder topic for 25 Nov 2026 (seasonal: rainy season starting); supports P1 /bali/personal-training",
    "status": "published"
+  }
+ ],
+ "dropped": [
+  {
+   "id": "NEW-03",
+   "keyword": "recovery session after surfing in bali",
+   "formerTarget": "/bodywork-recovery",
+   "date": "2026-12-16",
+   "note": "Dropped: Bodywork & Recovery removed from the site."
   }
  ]
 }

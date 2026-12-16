@@ -39,7 +39,7 @@ try {
   assert.equal(sessionQuote(2,getService('private-strength').maxGuests,'private-strength').extraGuests,1)
   const { publicServices } = await server.ssrLoadModule('/src/data/publicOffer.ts')
   const { programmes } = await server.ssrLoadModule('/src/data/catalog.ts')
-  assert.equal(publicServices.length, 8)
+  assert.equal(publicServices.length, 7)
   for (const service of publicServices) {
     assert.equal(service.status, 'core', service.slug + ': published service availability')
     assert.doesNotMatch(service.statusNote, /(?:on|by) request/i)

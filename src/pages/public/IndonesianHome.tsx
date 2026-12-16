@@ -45,7 +45,7 @@ export default function IndonesianHome() {
         <div className="shell hero-facts">
           <div><strong>Tempat Anda</strong><span>Villa, rumah, atau hotel.</span></div>
           <div><strong>Pesan lewat WhatsApp</strong><span>Kirim area dan jendela waktu. Kami balas dengan kutipan tertulis.</span></div>
-          <div><strong>Delapan pilihan</strong><span>Latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, bodywork, tari kebugaran, dan meditasi terpandu.</span></div>
+          <div><strong>Tujuh pilihan</strong><span>Latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, dan meditasi terpandu.</span></div>
         </div>
       </section>
 
@@ -56,7 +56,7 @@ export default function IndonesianHome() {
           <div>
             <Eyebrow>Untuk paket Anda</Eyebrow>
             <h2>Anda berlatih di villa, rumah, atau hotel, dengan instruktur privat.</h2>
-            <p className="large-copy">Jamnya privat: strength training, yoga, Pilates, mobilitas, boxing, bodywork, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan keanggotaan studio atau diagnosis klinis.</p>
+            <p className="large-copy">Jamnya privat: strength training, yoga, Pilates, mobilitas, boxing, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan keanggotaan studio atau diagnosis klinis.</p>
             <p>Instruktur disebut di kutipan tertulis. Cadangan disebut jika tersedia. Sesi tergantung ketersediaan instruktur dan konfirmasi lokasi.</p>
           </div>
           <ul className="check-list large-list">
@@ -69,7 +69,7 @@ export default function IndonesianHome() {
 
       <section className="section section-light" lang="id">
         <div className="shell">
-          <SectionTitle eyebrow="Yang kami tawarkan" title="Delapan disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, bodywork, tari kebugaran, atau meditasi terpandu. Yoga dan meditasi termasuk dua orang jika lantai muat. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
+          <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Yoga dan meditasi termasuk dua orang jika lantai muat. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
           <div className="service-card-grid">
             {publicServices.map((service) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>

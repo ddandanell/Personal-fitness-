@@ -1,4 +1,4 @@
-Sixty minutes and ninety minutes are different commercial hours, not a vibe. PersonalFitness.id quotes 60 minutes as the standard session for the live services, including private strength training, bodywork and recovery, and Zumba and dance fitness. The commercial pages are [pricing](/pricing) and [how it works](/how-it-works). This article is the investigation layer: when to extend, when not to, and how the quote is built.
+Sixty minutes and ninety minutes are different commercial hours, not a vibe. PersonalFitness.id quotes 60 minutes as the standard session for the live services, including private strength training and Zumba and dance fitness. The commercial pages are [pricing](/pricing) and [how it works](/how-it-works). This article is the investigation layer: when to extend, when not to, and how the quote is built.
 
 If you searched whether a personal trainer at home should stay for 90 minutes, start with the floor and the goal, not a round number. Extra time does not fix a wet deck, a locked gate or a clinical request.
 

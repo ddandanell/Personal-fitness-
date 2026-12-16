@@ -1,6 +1,6 @@
 import { getArea, getService, type City } from '@/data/catalog'
 
-export const PACK_SERVICES = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness']
+export const PACK_SERVICES = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness']
 
 export const weekDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'] as const
 export type PlanVisit = { id: string; service: string; day: string; time: string; participants: number }

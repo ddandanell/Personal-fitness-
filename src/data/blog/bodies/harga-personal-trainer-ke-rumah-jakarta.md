@@ -8,7 +8,7 @@ Penawaran Anda bergantung pada jenis sesi, jumlah orang, durasi, area dan apakah
 
 Harga sesi privat di rumah atau apartemen berbeda dari kelas umum, karena Anda membeli satu jam yang disiapkan khusus. Beberapa hal yang paling menentukan penawaran:
 
-- **Jenis sesi:** latihan kekuatan privat, yoga privat, mat Pilates, mobilitas dan peregangan berbantu, boxing fitness, meditasi terpandu, Bodywork & Recovery, serta Zumba & Dance Fitness punya format dan kebutuhan yang berbeda.
+- **Jenis sesi:** latihan kekuatan privat, yoga privat, mat Pilates, mobilitas dan peregangan berbantu, boxing fitness, meditasi terpandu, serta Zumba & Dance Fitness punya format dan kebutuhan yang berbeda.
 - **Jumlah orang:** yoga privat dan meditasi terpandu sudah mencakup hingga dua orang. Sesi lain dihitung untuk satu orang, lalu orang tambahan dituliskan di penawaran bila formatnya memungkinkan.
 - **Durasi:** sesi standar berlangsung 60 menit. Durasi 90 menit dituliskan sebagai perpanjangan di penawaran.
 - **Area dan gedung:** akses lobi, tower dan aturan tamu menentukan seberapa cepat jadwal bisa dikonfirmasi.
@@ -107,7 +107,7 @@ Ya, untuk Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, SCBD, Ke
 
 ### Bagaimana jika saya berlatih berdua?
 
-Yoga privat dan meditasi terpandu sudah mencakup dua orang. Untuk latihan kekuatan, mat Pilates, mobilitas, boxing fitness, Bodywork & Recovery dan Zumba, orang tambahan dituliskan di penawaran bila formatnya memungkinkan.
+Yoga privat dan meditasi terpandu sudah mencakup dua orang. Untuk latihan kekuatan, mat Pilates, mobilitas, boxing fitness dan Zumba, orang tambahan dituliskan di penawaran bila formatnya memungkinkan.
 
 ### Apakah ada sesi percobaan gratis?
 

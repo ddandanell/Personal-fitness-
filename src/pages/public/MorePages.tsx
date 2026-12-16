@@ -420,14 +420,14 @@ export function ServicesHub() {
         data={collectionJsonLd(
           'Private fitness sessions at home',
           '/services',
-          'Private Strength Training, private yoga, mat Pilates, mobility coaching, boxing fitness, bodywork recovery, dance fitness and guided meditation at your villa or home in Bali and Jakarta.',
+          'Private Strength Training, private yoga, mat Pilates, mobility coaching, boxing fitness, dance fitness and guided meditation at your villa or home in Bali and Jakarta.',
           publicServices.map((service) => ({ name: service.title, url: '/' + service.slug })),
         )}
       />
       <PageIntro
         eyebrow="Private disciplines"
         title="Private sessions at your villa or home."
-        description="Eight tailored disciplines—strength training, private yoga, mat Pilates, mobility coaching, bodywork and recovery, dance fitness, pad-only boxing and guided meditation. Portable equipment brought to you, quoted in writing before payment."
+        description="Seven tailored disciplines: strength training, private yoga, mat Pilates, mobility coaching, dance fitness, pad-only boxing and guided meditation. Portable equipment brought to you, quoted in writing before payment."
       >
         <div className="cluster">
           <Link to="/pricing" className="btn-primary">
@@ -480,7 +480,7 @@ export function ServicesHub() {
               A shaded terrace, garden lawn, living area or residential gym is all you need. Your coach brings the agreed mats, bands or portable gear for the discipline you choose.
             </p>
             <p>
-              Private strength training is coached one-to-one or for a pair. Private yoga and guided meditation include up to two guests. Mat Pilates runs on an even floor without a reformer. Mobility coaching and bodywork focus on non-clinical movement and recovery. Boxing fitness is pad work for one guest only.
+              Private strength training is coached one-to-one or for a pair. Private yoga and guided meditation include up to two guests. Mat Pilates runs on an even floor without a reformer. Mobility coaching focuses on non-clinical movement. Boxing fitness is pad work for one guest only.
             </p>
             <div className="cluster" style={{ marginTop: '1.25rem' }}>
               <Link to="/bali" className="text-link">Bali areas<ArrowUpRight size={15} /></Link>
@@ -646,7 +646,7 @@ export function PricingPage() {
           </div>
           <ProgrammeGrid />
           <div className="cluster" style={{ marginTop: '1.5rem' }}>
-            <Link to="/services" className="text-link">Explore all 8 disciplines<ArrowUpRight size={15} /></Link>
+            <Link to="/services" className="text-link">Explore all 7 disciplines<ArrowUpRight size={15} /></Link>
             <Link to="/resources/what-your-quote-contains" className="text-link">What your written quote contains<ArrowUpRight size={15} /></Link>
           </div>
         </div>
@@ -1008,7 +1008,7 @@ export function AboutPage() {
               <p className="sol-card-tag">Personal Packs &amp; Group Sessions</p>
               <h3>Bali &amp; Jakarta</h3>
               <p>
-                Eight core disciplines delivered to villas, homes and hotels. Travel is included across Canggu, Seminyak, Sanur and Ubud, plus South and Central Jakarta (Kemang, Senopati, Menteng, Thamrin and surrounds).
+                Seven core disciplines delivered to villas, homes and hotels. Travel is included across Canggu, Seminyak, Sanur and Ubud, plus South and Central Jakarta (Kemang, Senopati, Menteng, Thamrin and surrounds).
               </p>
               <Link to="/services" className="sol-card-link">
                 Explore disciplines

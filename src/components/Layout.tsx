@@ -61,7 +61,6 @@ const mobileGroups = [
       ['/private-yoga', 'Private Yoga'],
       ['/mat-pilates', 'Mat Pilates'],
       ['/mobility-coaching', 'Mobility Coaching'],
-      ['/bodywork-recovery', 'Bodywork & Recovery'],
       ['/zumba-dance-fitness', 'Zumba & Dance Fitness'],
       ['/boxing-fitness', 'Boxing Fitness'],
       ['/guided-meditation', 'Guided Meditation'],

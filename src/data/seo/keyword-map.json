@@ -236,20 +236,6 @@
       ],
       "anchor": "personal trainer in Uluwatu"
     },
-    "/bodywork-recovery": {
-      "type": "service",
-      "money": true,
-      "status": "live",
-      "priority": "P3",
-      "primary": "bodywork and recovery at your villa",
-      "secondary": [
-        "bodywork bali villa",
-        "myofascial release at home",
-        "recovery stretching after training",
-        "post-workout recovery bali"
-      ],
-      "anchor": "bodywork and recovery at your villa"
-    },
     "/boxing-fitness": {
       "type": "service",
       "money": true,
@@ -1429,15 +1415,6 @@
       "secondary": [],
       "target": "/pricing"
     },
-    "/resources/how-to-prepare-for-a-bodywork-and-recovery-session-at-your-villa": {
-      "type": "support",
-      "money": false,
-      "status": "queued",
-      "priority": "P3",
-      "primary": "prepare for a bodywork session at your villa",
-      "secondary": [],
-      "target": "/bodywork-recovery"
-    },
     "/resources/can-a-yoga-teacher-come-to-my-villa-bali": {
       "type": "support",
       "money": false,
@@ -1949,5 +1926,28 @@
       ],
       "anchor": "group fitness sessions at your villa"
     }
-  }
+  },
+  "freedKeywords": [
+    {
+      "keyword": "bodywork and recovery at your villa",
+      "formerPage": "/bodywork-recovery",
+      "secondary": [
+        "bodywork bali villa",
+        "myofascial release at home",
+        "recovery stretching after training",
+        "post-workout recovery bali"
+      ],
+      "date": "2026-12-16",
+      "reason": "Owner decision 2026-12-16: Bodywork & Recovery removed from the site; old URLs 301 to /services. Keyword is free and no longer locked to any page.",
+      "redirect": "/services"
+    },
+    {
+      "keyword": "prepare for a bodywork session at your villa",
+      "formerPage": "/resources/how-to-prepare-for-a-bodywork-and-recovery-session-at-your-villa",
+      "secondary": [],
+      "date": "2026-12-16",
+      "reason": "Owner decision 2026-12-16: Bodywork & Recovery removed from the site; old URLs 301 to /services. Keyword is free and no longer locked to any page.",
+      "redirect": "/services"
+    }
+  ]
 }

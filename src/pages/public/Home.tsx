@@ -106,7 +106,7 @@ export default function Home() {
               {HOME_SEO?.intro ? (
                 <IntroText text={HOME_SEO.intro} />
               ) : (
-                'Private strength training, yoga, Pilates, mobility and recovery delivered to your villa, residence or hotel—plus team, retreat and partner programmes across Indonesia.'
+                'Private strength training, yoga, Pilates and mobility delivered to your villa, residence or hotel—plus team, retreat and partner programmes across Indonesia.'
               )}
             </p>
             <div className="cluster">
@@ -146,7 +146,7 @@ export default function Home() {
         <div className="shell">
           <SectionTitle
             eyebrow="What we offer"
-            title="Eight disciplines at your villa, home or hotel."
+            title="Seven disciplines at your villa, home or hotel."
             copy="Each discipline is planned around your goals, setting and schedule. Book it as a group session or a personal pack. Pad-only boxing is coached one to one."
             action={<TextLink to="/services">All services & scope</TextLink>}
           />

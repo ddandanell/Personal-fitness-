@@ -209,6 +209,46 @@
       "permanent": true
     },
     {
+      "source": "/bodywork-recovery",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/bodywork-recovery/",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/bodywork-recovery",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/bali/bodywork-recovery",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/jakarta/bodywork-recovery",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/id/bodywork-recovery",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/bodywork",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/recovery",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
       "source": "/small-group-training",
       "destination": "/410",
       "statusCode": 410

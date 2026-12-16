@@ -191,12 +191,6 @@
   "h1": "Private meditation sessions at home: guided meditation packs",
   "intro": "Guided meditation at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session."
  },
- "/bodywork-recovery": {
-  "title": "Bodywork & Recovery at Your Villa: Stretching & Relaxation",
-  "description": "Bodywork and recovery at your villa or home: assisted stretching, myofascial release and relaxation. Written quote first, then WhatsApp us to book.",
-  "h1": "Bodywork and recovery at your villa: assisted stretching and relaxation",
-  "intro": "Bodywork and recovery at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session."
- },
  "/zumba-dance-fitness": {
   "title": "Private Zumba Classes & Dance Fitness at Your Villa",
   "description": "Private Zumba classes and dance fitness at your villa or home: a fun cardio session with simple steps for one or two guests. WhatsApp us.",
@@ -205,9 +199,9 @@
  },
  "/services": {
   "title": "Private Fitness Services at Your Villa or Home",
-  "description": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation, bodywork and dance.",
+  "description": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation and dance.",
   "h1": "Private fitness services at your villa or home",
-  "intro": "Eight disciplines at your villa, home or hotel in Bali and Jakarta, as personal packs or group sessions. Book on WhatsApp and get a written quote."
+  "intro": "Seven disciplines at your villa, home or hotel in Bali and Jakarta, as personal packs or group sessions. Book on WhatsApp and get a written quote."
  },
  "/service-areas": {
   "title": "Areas We Cover in Bali & Jakarta | PersonalFitness.id",
@@ -554,12 +548,6 @@
  "/resources/how-to-prepare-a-quiet-room-for-guided-meditation-at-home": {
   "title": "How to prepare a quiet room for guided meditation at home",
   "description": "Prepare a quiet room for guided meditation in a Bali villa or Jakarta apartment: seating, phones, access, temperature and what the written quote needs.",
-  "h1": null,
-  "intro": null
- },
- "/resources/how-to-prepare-for-a-bodywork-and-recovery-session-at-your-villa": {
-  "title": "How to Prepare for a Bodywork Session at Your Villa",
-  "description": "Prepare for a bodywork session at your villa or home: room, clothing, consent, access, scope and a clear checklist before your recovery hour.",
   "h1": null,
   "intro": null
  },

@@ -82,7 +82,7 @@ export const programmes: Programme[] = [
   { slug: 'pack-10', title: '10-Session Pack (Extended Stay)', sessions: 10, blurb: 'Ten private strength training sessions for an extended stay.', includes: ['60 minutes per session'] },
 ]
 
-const JAKARTA_LIVE = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness']
+const JAKARTA_LIVE = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness']
 
 const jakartaPockets: Area[] = [
   {
@@ -340,7 +340,7 @@ export const areas: Area[] = [
     copy: 'Canggu is the first Bali cluster we coordinate: villas, compounds and rented homes around Berawa, Batu Bolong, Pererenan and Echo Beach. Sessions run in private spaces with permission, not on packed beach clubs.',
     venues: ['Private villas', 'Rented homes with a clear indoor floor', 'Compound gym rooms', 'Shaded decks with neighbour-aware noise'],
     bestFor: ['Sunrise private strength training', 'Couple yoga before the heat', 'Mat Pilates in a living room'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness', 'swimming'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness', 'swimming'],
   },
   {
     slug: 'seminyak',
@@ -352,7 +352,7 @@ export const areas: Area[] = [
     copy: 'Seminyak and nearby Petitenget work for guests who want a private session without leaving the villa. Access, one-way streets and villa-staff rules are checked before we send a professional.',
     venues: ['Villa living rooms', 'Upper-floor suites with lift access', 'Private gardens with shade'],
     bestFor: ['Private yoga for two', 'Short-stay private strength training', 'Evening mobility after dinner plans'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'ubud',
@@ -365,7 +365,7 @@ export const areas: Area[] = [
     copy: 'Ubud sessions are coordinated for villas and houses with a usable floor and realistic access. We do not sell “yoga in the jungle” as a product. The session happens in your space after a travel and timing check.',
     venues: ['Valley villas with a clear indoor room', 'Family compounds', 'Quiet guesthouse suites with owner permission'],
     bestFor: ['Private yoga', 'Mobility after long walks', 'Private Strength Training for longer stays'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'sanur',
@@ -378,7 +378,7 @@ export const areas: Area[] = [
     copy: 'Sanur works for families and longer-stay guests who want a calmer shoreline base. Travel is included, while the exact address and timing still need confirmation.',
     venues: ['Family villas', 'Apartment living rooms', 'Hotel suites only with written venue permission'],
     bestFor: ['Morning training before the heat', 'Mat Pilates with a partner'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'uluwatu',
@@ -392,7 +392,7 @@ export const areas: Area[] = [
     copy: 'Uluwatu, Pecatu, Bingin and nearby Bukit addresses need a longer travel window. We only confirm when the professional can arrive, set up and leave inside a realistic block; not a clifftop photo promise.',
     venues: ['Clifftop villas with indoor floors', 'Private gym rooms', 'Pools with owner permission for swim enquiries'],
     bestFor: ['Stay-put villa training', 'Private yoga for two', 'Pad-only boxing after a space check'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness', 'swimming'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness', 'swimming'],
   },
   {
     slug: 'south-jakarta',
@@ -404,7 +404,7 @@ export const areas: Area[] = [
     copy: 'South Jakarta is the first Jakarta cluster: apartments, townhouses and houses where a professional can reach you inside a planned window. Building access, parking and lift rules go on the quote.',
     venues: ['Apartments with a clear living-room floor', 'Landed-house gyms', 'Townhouse courtyards that can take a mat'],
     bestFor: ['Before-office private strength training', 'Lunch-hour Pilates', 'Weekly resident programmes'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'central-jakarta',
@@ -416,7 +416,7 @@ export const areas: Area[] = [
     copy: 'Central Jakarta sessions are built around building access. Lobby, parking and security names are collected before confirmation so the professional is not left downstairs.',
     venues: ['Serviced apartments', 'Family houses', 'Office-adjacent residences with written access'],
     bestFor: ['Early private strength training', 'Private yoga at home', 'Three- and four-week resident blocks'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'north-jakarta', name: 'North Jakarta', city: 'Jakarta', cluster: 'North Jakarta · by request', travelFee: 0, travelQuote: true,
@@ -424,7 +424,7 @@ export const areas: Area[] = [
     copy: 'Request private wellness at homes and apartments around Kelapa Gading, Sunter, Pluit and other North Jakarta addresses. Your coordinator checks local professional availability, building permission and travel before confirming any session.',
     venues: ['Apartments with visiting-professional permission', 'Private houses with a clear practice space', 'Hotel rooms and gyms with management approval'],
     bestFor: ['At-home yoga', 'A recurring household fitness enquiry', 'A private wellness schedule with realistic travel windows'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'west-jakarta', name: 'West Jakarta', city: 'Jakarta', cluster: 'West Jakarta · by request', travelFee: 0, travelQuote: true,
@@ -432,7 +432,7 @@ export const areas: Area[] = [
     copy: 'Plan a private training, yoga or Pilates enquiry for a home, apartment or approved hotel in West Jakarta. Puri Indah, Kebon Jeruk and nearby addresses are reviewed individually so your schedule is based on a professional who can reach the property.',
     venues: ['Landed homes with suitable indoor floors', 'Apartments with security and lift access agreed', 'Private gyms approved for an outside professional'],
     bestFor: ['A before-work fitness enquiry', 'Private yoga at home', 'A multi-week plan for residents'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   {
     slug: 'east-jakarta', name: 'East Jakarta', city: 'Jakarta', cluster: 'East Jakarta · by request', travelFee: 0, travelQuote: true,
@@ -440,7 +440,7 @@ export const areas: Area[] = [
     copy: 'Ask about a private wellness routine for your East Jakarta home or apartment. Rawamangun, Pulomas and surrounding addresses are considered after a local supply and access check. An enquiry does not imply guaranteed coverage across the municipality.',
     venues: ['Private family homes', 'Apartment living rooms with clear floor space', 'Approved residential fitness rooms'],
     bestFor: ['A resident yoga or training enquiry', 'A family wellness schedule', 'A regular time window near home'],
-    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'bodywork-recovery', 'zumba-dance-fitness'],
+    services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'],
   },
   ...jakartaPockets,
 ]
@@ -456,7 +456,7 @@ export const cities: Record<City, {
   Bali: {
     slug: 'bali',
     headline: 'Personal trainer in Bali, at your villa or home.',
-    lede: 'Book strength training, yoga, mat Pilates, mobility coaching, boxing fitness, guided meditation, bodywork or dance fitness. Travel is included in Canggu, Seminyak, Sanur and Ubud.',
+    lede: 'Book strength training, yoga, mat Pilates, mobility coaching, boxing fitness, guided meditation or dance fitness. Travel is included in Canggu, Seminyak, Sanur and Ubud.',
     audience: ['Villa guests keeping a routine', 'Month-long residents', 'Couples and small groups', 'Hosts arranging sessions for guests'],
     clusters: ['Canggu to Seminyak, travel included', 'Sanur and Ubud, travel included; Uluwatu and other Bali areas on request'],
     notes: [

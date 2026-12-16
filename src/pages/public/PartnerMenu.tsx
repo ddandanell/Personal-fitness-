@@ -8,7 +8,6 @@ import { guestMenuMessage, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/what
 const lines = [
   ['Private yoga', 'up to 2 people'],
   ['Private Strength Training', '1 guest'],
-  ['Bodywork & Recovery', 'relaxation session'],
   ['Zumba & Dance Fitness', 'fun cardio'],
   ['Mat Pilates', 'no reformer'],
   ['Mobility & stretching', 'guided movement'],
@@ -19,7 +18,6 @@ const lines = [
 const partnerCardId: Record<string, string> = {
   "Private yoga": "Yoga privat",
   "Private Strength Training": "Latihan kekuatan privat",
-  "Bodywork & Recovery": "Bodywork & pemulihan",
   "Zumba & Dance Fitness": "Zumba & kebugaran tari",
   "Mat Pilates": "Mat Pilates",
   "Mobility & stretching": "Mobilitas & peregangan",
