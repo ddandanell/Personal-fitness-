@@ -283,6 +283,7 @@ export function IndonesianPersonalPacks() {
           <div style={{ marginTop: 28 }}>
             <h2>Harga paket per disiplin</h2>
             <PackPriceTable lang="id" />
+            <p className="small muted mix-note">Ingin menggabungkan beberapa disiplin dalam satu paket? Bisa, atas permintaan.</p>
           </div>
           <p className="small muted" style={{ marginTop: 18 }}>Latihan personal hanya dijual dalam paket, minimal {MIN_PERSONAL_SESSIONS} sesi. Untuk 3 orang atau lebih sekaligus, pesan <Link to="/id/sesi-grup">sesi grup</Link> dengan satu harga tetap.</p>
         </div>
@@ -363,6 +364,7 @@ export function IndonesianPricing() {
           <div className="price-tables-stack">
             <h3>Paket latihan personal</h3>
             <PackPriceTable lang="id" />
+            <p className="small muted mix-note">Ingin menggabungkan beberapa disiplin dalam satu paket? Bisa, atas permintaan.</p>
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
               {PACK_SIZES.map((size) => <span className="cluster" key={size}><a href="#quote-request" className="text-link">Penawaran paket {size} sesi<ArrowUpRight size={15} /></a><a href={waPack({ size }, 'id')} target="_blank" rel="noopener noreferrer" className="text-link booking-wa" onClick={() => trackWhatsApp('id_pricing_pack_' + size)}>WhatsApp</a></span>)}
             </div>

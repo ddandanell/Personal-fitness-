@@ -60,7 +60,7 @@ export function Programmes() {
       <PageIntro eyebrow="Personal packs · Minimum 3 sessions" title="Personal training packs: 3, 5 or 10 sessions." description="Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Every pack is quoted in writing for your dates.">
         <a href="#schedule-builder" className="button button-primary">Plan my sessions<ArrowUpRight size={16} /></a>
       </PageIntro>
-      <section className="section"><div className="shell"><ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
+      <section className="section"><div className="shell"><ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /><p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
       <section className="section-compact section-light">
         <div className="shell split-feature">
           <div>
@@ -614,6 +614,7 @@ export function PricingPage() {
           <div className="price-tables-stack">
             <h3>Personal training packs</h3>
             <PackPriceTable />
+            <p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p>
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
               {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link to={'/contact?programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
             </div>

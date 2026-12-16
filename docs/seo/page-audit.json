@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:19:27.370Z",
+  "generatedAt": "2026-12-16T08:55:12.716Z",
   "pages": [
     {
       "path": "/",
@@ -179,7 +179,7 @@
     },
     {
       "path": "/id/harga",
-      "mainWords": 613,
+      "mainWords": 623,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/harga",
       "localMinimum": false,
@@ -195,7 +195,7 @@
     },
     {
       "path": "/id/paket-personal",
-      "mainWords": 608,
+      "mainWords": 618,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/paket-personal",
       "localMinimum": false,
@@ -547,7 +547,7 @@
     },
     {
       "path": "/pricing",
-      "mainWords": 1898,
+      "mainWords": 1908,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/pricing",
       "localMinimum": false,
@@ -579,7 +579,7 @@
     },
     {
       "path": "/programmes",
-      "mainWords": 763,
+      "mainWords": 848,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,

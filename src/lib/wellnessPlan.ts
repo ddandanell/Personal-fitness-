@@ -1,10 +1,13 @@
 import { getArea, getService, type City } from '@/data/catalog'
+import { packMessage } from '@/data/whatsapp'
+import type { PackSize } from '@/data/pricing'
 
 export const PACK_SERVICES = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness']
 
 export const weekDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'] as const
 export type PlanVisit = { id: string; service: string; day: string; time: string; participants: number }
-export type PlanInput = { city: City; area: string; weeks: number; startDate: string; visits: PlanVisit[] }
+export type PlanInput = { city: City; area: string; packSize: PackSize; startDate: string; visits: PlanVisit[] }
+export const PLAN_PACK_SIZES: PackSize[] = [3, 5, 10]
 export const planServices = [...PACK_SERVICES]
 export const defaultVisits: PlanVisit[] = [
   { id: 'yoga', service: 'private-yoga', day: 'Tuesday', time: '08:00', participants: 2 },
@@ -12,36 +15,44 @@ export const defaultVisits: PlanVisit[] = [
 ]
 
 export function estimateWellnessPlan(input: PlanInput) {
-  const validWeeks = [1, 2, 3, 4].includes(input.weeks)
+  const validPack = PLAN_PACK_SIZES.includes(input.packSize)
   const area = getArea(input.area)
   const lines = input.visits.map((visit) => {
     const service = getService(visit.service)
-    const valid = planServices.includes(visit.service) && weekDays.some((day) => day === visit.day) && /^([01]\d|2[0-3]):[0-5]\d$/.test(visit.time) && Number.isInteger(visit.participants) && visit.participants >= 1 && visit.participants <= 20
+    const valid = planServices.includes(visit.service) && weekDays.some((day) => day === visit.day) && /^([01]\d|2[0-3]):[0-5]\d$/.test(visit.time) && Number.isInteger(visit.participants) && visit.participants >= 1 && visit.participants <= (visit.service === 'boxing-fitness' ? 1 : 2)
     return { visit, service, valid }
   })
-  const totalVisits = input.visits.length * input.weeks
+  const weeklySessions = input.visits.length
+  const spreadWeeks = weeklySessions ? Math.ceil(input.packSize / weeklySessions) : 0
+  const disciplines = [...new Set(input.visits.map((visit) => visit.service))]
+  const mixed = disciplines.length > 1
   const collisions = lines.some((line, index) => lines.some((other, otherIndex) => {
     if (otherIndex <= index || other.visit.day !== line.visit.day) return false
     const minutes = (time: string) => Number(time.split(':')[0]) * 60 + Number(time.split(':')[1])
     const a = minutes(line.visit.time), b = minutes(other.visit.time)
     return a < b + (other.service?.durationMin || 60) && b < a + (line.service?.durationMin || 60)
   }))
-  const invalid = !validWeeks || !area || area.city !== input.city || !lines.length || lines.some((line) => !line.valid) || collisions
-  return { lines, totalVisits, invalid, collisions }
+  const invalid = !validPack || !area || area.city !== input.city || !lines.length || lines.some((line) => !line.valid) || collisions
+  return { lines, weeklySessions, spreadWeeks, disciplines, mixed, invalid, collisions }
 }
 
 export function wellnessPlanMessage(input: PlanInput) {
   const estimate = estimateWellnessPlan(input)
+  const areaName = getArea(input.area)?.name || input.city
+  const serviceNames = estimate.disciplines.map((slug) => getService(slug)?.title || slug)
+  const rhythm = estimate.weeklySessions + (estimate.weeklySessions === 1 ? ' session' : ' sessions') + ' a week'
   return [
-    'Hello PersonalFitness.id, please help me plan a private wellness schedule.',
+    packMessage({ size: input.packSize, service: serviceNames.join(' + ') || undefined, area: areaName }),
+    '',
+    'Pack: ' + input.packSize + ' sessions',
+    'Weekly rhythm: ' + rhythm + ' (about ' + estimate.spreadWeeks + (estimate.spreadWeeks === 1 ? ' week' : ' weeks') + ')',
+    estimate.mixed ? 'Disciplines: ' + serviceNames.join(', ') + ' (mixing disciplines in one pack, on request)' : '',
     'City: ' + input.city,
     'Area: ' + (getArea(input.area)?.name || 'Please confirm'),
     'Start date: ' + (input.startDate || 'To agree'),
-    'Duration: ' + input.weeks + (input.weeks === 1 ? ' week' : ' weeks') + '; ' + estimate.totalVisits + ' requested visits',
-    ...input.visits.map((visit) => visit.day + ' at ' + visit.time + ': ' + (getService(visit.service)?.title || visit.service) + ', ' + visit.participants + (visit.participants === 1 ? ' person' : ' people')),
-    'Please send a written quote for this schedule.',
-    'Travel is included across Canggu, Seminyak, Sanur and Ubud. Please confirm instructor availability and any agreed external costs. I would like to discuss one paid first visit before committing to a prepaid plan.',
-    'Please explain the coordinator-managed wellness brief and how I can choose which non-clinical notes are shared with my coaches.',
+    'Preferred weekly sessions:',
+    ...input.visits.map((visit) => '- ' + visit.day + ' at ' + visit.time + ': ' + (getService(visit.service)?.title || visit.service) + ', ' + visit.participants + (visit.participants === 1 ? ' person' : ' people')),
+    'Please send a written quote for this ' + input.packSize + '-session pack.',
     'This is a schedule enquiry, not a confirmed booking or payment authorisation.',
-  ].join('\n')
+  ].filter((line, index, list) => line !== '' || list[index - 1] !== '').join('\n')
 }
