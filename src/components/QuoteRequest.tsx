@@ -9,6 +9,7 @@ import { PRICING, formatPrice } from '@/data/pricing'
 import { trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { whatsappDraftUrl } from '@/lib/whatsapp'
+import { groupMessage } from '@/data/whatsapp'
 import { EnquiryNote, HoneypotField } from './EnquiryFields'
 import { CopyButton, Field } from './Primitives'
 
@@ -62,13 +63,25 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
   const serviceName = travel ? (isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training') : isId ? serviceNameId(service, selected.title) : selected.title
   const groupLabel = isId ? 'Sesi grup (3+ tamu, satu harga grup)' : 'Group session (3+ guests, one group price)'
   const packTitle = programme === GROUP ? groupLabel : programmes.find((item) => item.slug === programme)?.title || NOT_SURE_LABEL
-  const groupMode = groupOnly ? !travel : programme === GROUP && !travel && service !== 'boxing-fitness'
+  // Shared form: the people choice decides the mode. 1-2 people = private pack (pack dropdown), 3+ people = group session (group size choice, no package dropdown).
+  const groupMode = !travel && service !== 'boxing-fitness' && (groupOnly || participants === GROUP_GUESTS)
   const groupSizeLabel = groupSize === '3-5' ? (isId ? '3–5 orang' : '3–5 people') : groupSize === '6-10' ? (isId ? '6–10 orang' : '6–10 people') : (isId ? 'Lebih dari 10 orang (atas permintaan)' : 'More than 10 (on request)')
   const groupPrice = groupSize === '3-5' ? PRICING.groupSession.tiers[0].price : groupSize === '6-10' ? PRICING.groupSession.tiers[1].price : null
   const groupPriceLabel = groupPrice == null ? (isId ? 'Atas permintaan' : 'On request') : formatPrice(groupPrice)
   const guestsLabel = groupMode ? groupSizeLabel : participants === GROUP_GUESTS ? (isId ? '3+ orang (sesi grup)' : '3+ people (group session)') : (isId ? '1–2 orang (paket privat)' : '1–2 people (private pack)')
-  const choosePack = (value: string) => { setProgramme(value); if (value === GROUP) setParticipants(GROUP_GUESTS); else if (participants === GROUP_GUESTS) setParticipants(PRIVATE_GUESTS) }
-  const chooseGuests = (value: string) => { setParticipants(value); if (value === GROUP_GUESTS) setProgramme(GROUP); else if (programme === GROUP) setProgramme(DEFAULT_PACK) }
+  const choosePack = (value: string) => { setProgramme(value) }
+  const chooseGuests = (value: string) => { setParticipants(value); if (value === PRIVATE_GUESTS && programme === GROUP) setProgramme(DEFAULT_PACK) }
+  const groupPeople = groupSize === '3-5' ? '3-5' : groupSize === '6-10' ? '6-10' : isId ? 'lebih dari 10' : 'more than 10'
+  const groupDraft = [
+    groupMessage({ people: groupPeople, area: areaName || city, date: timing.trim() || undefined }, isId ? 'id' : 'en'),
+    '',
+    (isId ? 'Layanan: ' : 'Service: ') + serviceName,
+    (isId ? 'Kota: ' : 'City: ') + city,
+    (isId ? 'Area: ' : 'Area: ') + (areaName || (isId ? 'Mohon konfirmasi' : 'Please confirm')),
+    (isId ? 'Jumlah orang: ' : 'Group size: ') + groupSizeLabel,
+    goals ? (isId ? 'Catatan: ' : 'Note: ') + goals : '',
+    isId ? 'Mohon kirim kutipan tertulis.' : 'Please send a written quote.',
+  ].filter(Boolean).join('\n')
   const message = travel
     ? [
         isId ? 'Halo PersonalFitness.id, saya ingin meminta proposal pelatihan perjalanan atau di atas yacht.' : "Hi PersonalFitness.id, I'd like a travel or onboard training proposal.",
@@ -81,6 +94,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
         goals ? (isId ? 'Catatan: ' : 'Note: ') + goals : '',
         isId ? 'Mohon cek kelayakan dan kirim proposal tertulis.' : 'Please check feasibility and send one written proposal.',
       ].filter(Boolean).join('\n')
+    : groupMode
+    ? groupDraft
     : isId
     ? [
         `Halo PersonalFitness.id, saya ingin meminta kutipan untuk ${serviceName} di ${areaName || city}${timing ? ' pada ' + timing : ''}.`,
@@ -174,32 +189,34 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
               })}
             </select>
           </Field>
-          {groupMode ? (
+          {!groupOnly && (
           <fieldset className="guest-toggle-field">
-            <legend>{isId ? 'Jumlah orang' : 'Group size'}</legend>
-            <div className="guest-toggle" role="radiogroup" aria-label={isId ? 'Jumlah orang' : 'Group size'}>
-              <button type="button" aria-pressed={groupSize === '3-5'} onClick={() => setGroupSize('3-5')}>{isId ? '3–5 orang' : '3–5 people'}</button>
-              <button type="button" aria-pressed={groupSize === '6-10'} onClick={() => setGroupSize('6-10')}>{isId ? '6–10 orang' : '6–10 people'}</button>
-              <button type="button" aria-pressed={groupSize === '10+'} onClick={() => setGroupSize('10+')}>{isId ? 'Lebih dari 10 (atas permintaan)' : 'More than 10 (on request)'}</button>
-            </div>
-            <p className="small muted">{(isId ? 'Harga sesi grup: ' : 'Group session price: ') + groupPriceLabel + (isId ? '. ' : '. ')}</p>
-          </fieldset>
-          ) : (
+              <legend>{t.guests}</legend>
+              <div className="guest-toggle" role="radiogroup" aria-label={t.guests}>
+                <button type="button" aria-pressed={participants === PRIVATE_GUESTS} onClick={() => chooseGuests(PRIVATE_GUESTS)}>{t.one}</button>
+                {service !== 'boxing-fitness' && <button type="button" aria-pressed={participants === GROUP_GUESTS} onClick={() => chooseGuests(GROUP_GUESTS)}>{t.group}</button>}
+              </div>
+              <p className="small muted">{service === 'boxing-fitness' ? t.boxing : t.pair}</p>
+            </fieldset>
+
+          )}
+          {groupMode && (
           <fieldset className="guest-toggle-field">
-            <legend>{t.guests}</legend>
-            <div className="guest-toggle" role="radiogroup" aria-label={t.guests}>
-              <button type="button" aria-pressed={participants === PRIVATE_GUESTS} onClick={() => chooseGuests(PRIVATE_GUESTS)}>{t.one}</button>
-              {service !== 'boxing-fitness' && <button type="button" aria-pressed={participants === GROUP_GUESTS} onClick={() => chooseGuests(GROUP_GUESTS)}>{t.group}</button>}
-            </div>
-            <p className="small muted">{service === 'boxing-fitness' ? t.boxing : t.pair}</p>
-          </fieldset>
+              <legend>{isId ? 'Jumlah orang' : 'Group size'}</legend>
+              <div className="guest-toggle" role="radiogroup" aria-label={isId ? 'Jumlah orang' : 'Group size'}>
+                <button type="button" aria-pressed={groupSize === '3-5'} onClick={() => setGroupSize('3-5')}>{isId ? '3–5 orang' : '3–5 people'}</button>
+                <button type="button" aria-pressed={groupSize === '6-10'} onClick={() => setGroupSize('6-10')}>{isId ? '6–10 orang' : '6–10 people'}</button>
+                <button type="button" aria-pressed={groupSize === '10+'} onClick={() => setGroupSize('10+')}>{isId ? 'Lebih dari 10 (atas permintaan)' : 'More than 10 (on request)'}</button>
+              </div>
+              <p className="small muted">{(isId ? 'Harga sesi grup: ' : 'Group session price: ') + groupPriceLabel + (isId ? '. ' : '. ')}</p>
+            </fieldset>
+
           )}
           </>)}
           {!travel && !groupMode && (
             <Field label={t.pack}>
               <select value={programme} onChange={(event) => choosePack(event.target.value)}>
                 {programmes.map((item) => <option value={item.slug} key={item.slug}>{isId ? 'Paket ' + item.sessions + ' sesi' : item.title}</option>)}
-                {service !== 'boxing-fitness' && <option value={GROUP}>{groupLabel}</option>}
                 <option value={NOT_SURE}>{isId ? 'Belum yakin, mohon rekomendasi' : NOT_SURE_LABEL}</option>
               </select>
             </Field>
