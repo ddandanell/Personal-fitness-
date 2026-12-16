@@ -81,7 +81,7 @@ A few practical notes help the day run smoothly. Tell the coordinator about stai
 
 One visit is a good way to understand the approach. If you are in Bali for a while, a pack keeps a steady rhythm, for example two or three mornings a week.
 
-Packs come in blocks of 3, 5 and 10 sessions. There is no public price list. Each pack is quoted for your people, place and dates, and the written quote shows one clear total before you pay. You can see how this works on our [packages and quotes](/pricing) page.
+Packs come in blocks of 3, 5 and 10 sessions. Our [pricing page](/pricing) lists the pack prices by discipline. Each pack is quoted for your people, place and dates, and the written quote shows one clear total before you pay. You can see how this works on our [packages and quotes](/pricing) page.
 
 Mat Pilates also mixes well with other sessions. Some guests pair it with [private yoga in Bali](/bali/private-yoga) on alternate days, so the week has both mobility and control.
 

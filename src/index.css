@@ -2365,3 +2365,9 @@ body.print-a5 .related-links { display: none !important; }
 .booking-path-note a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
 .price-table { display: grid; gap: clamp(18px, 2vw, 24px); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .jakarta-company-band { margin-top: 0; }
+
+/* Price tables (B2C prices, approved 2026-12-16) */
+.price-scroll { overflow-x: auto; }
+.price-block { margin-top: 8px; }
+.price-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 0.66rem; font-weight: 600; white-space: nowrap; vertical-align: middle; }
+.pack-price-table td strong, .group-price-table td strong { color: var(--brand); }

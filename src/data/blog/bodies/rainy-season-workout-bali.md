@@ -67,7 +67,7 @@ Keep it realistic. A routine you can repeat in a small, dry space is worth far m
 
 ## How it is priced
 
-There is no public rate card. The quote depends on the service, the number of people, the duration and whether you choose a package. Your written quote shows the final total before you pay.
+Our [pricing page](/pricing) lists the personal pack and group session prices. The written quote depends on the service, the number of people, the duration and whether you choose a package. Your written quote shows the final total before you pay.
 
 There is no free first session; the first visit is quoted in writing, so the quote and the hour match. You can see how packages and quotes work on our page of [personal trainer prices in Bali and Jakarta](/pricing).
 

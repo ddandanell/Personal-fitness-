@@ -18,7 +18,8 @@ import { collectionJsonLd, contactPageJsonLd, faqJsonLd } from '@/lib/schema'
 import { trackWhatsApp } from '@/lib/analytics'
 import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
 import NotFound from './NotFound'
-import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
+import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
+import { GroupPriceTable, PackPriceTable } from '@/components/PriceTables'
 import { seoOverride } from '@/data/seoOverrides'
 
 const PRICING_SEO = seoOverride('/pricing')
@@ -58,7 +59,7 @@ export function Programmes() {
       <PageIntro eyebrow="Personal packs · Minimum 3 sessions" title="Personal training packs: 3, 5 or 10 sessions." description="Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Every pack is quoted in writing for your dates.">
         <a href="#schedule-builder" className="button button-primary">Plan my sessions<ArrowUpRight size={16} /></a>
       </PageIntro>
-      <section className="section"><div className="shell"><ProgrammeGrid /><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
+      <section className="section"><div className="shell"><ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
       <section className="section-compact section-light">
         <div className="shell split-feature">
           <div>
@@ -609,21 +610,15 @@ export function PricingPage() {
               <p className="sol-lead">Book a group session one at a time, or personal training in packs of 3, 5 or 10 sessions. Minimum {MIN_PERSONAL_SESSIONS} sessions for personal training.</p>
             </div>
           </div>
-          <div className="price-table">
-            <article className="sol-card sol-card--featured">
-              <p className="sol-card-tag">Group session</p>
-              <h3>Up to {PRICING.groupSession.maxGuests} people</h3>
-              <p className="booking-price"><span>Per group session</span><strong>{formatPrice(PRICING.groupSession.price)}</strong></p>
-              <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
-            </article>
-            {PACK_SIZES.map((size) => (
-              <article className="sol-card" key={size}>
-                <p className="sol-card-tag">Personal pack</p>
-                <h3>{size} sessions</h3>
-                <p className="booking-price"><span>Pack price</span><strong>{formatPrice(PRICING.packs[size])}</strong></p>
-                <Link to={'/contact?programme=pack-' + size} className="sol-card-link">Quote this pack<ArrowUpRight size={15} /></Link>
-              </article>
-            ))}
+          <div className="price-tables-stack">
+            <h3>Personal training packs</h3>
+            <PackPriceTable />
+            <div className="cluster" style={{ margin: '6px 0 26px' }}>
+              {PACK_SIZES.map((size) => <Link to={'/contact?programme=pack-' + size} className="text-link" key={size}>Quote a {size}-session pack<ArrowUpRight size={15} /></Link>)}
+            </div>
+            <h3>Group sessions</h3>
+            <GroupPriceTable />
+            <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
           </div>
           <p className="small muted" style={{ marginTop: 18 }}>Travel is included in Canggu, Seminyak, Sanur and Ubud, and in South and Central Jakarta. Your written quote confirms the total before you pay.</p>
         </div>

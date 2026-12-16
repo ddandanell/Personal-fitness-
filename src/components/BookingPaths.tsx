@@ -1,6 +1,7 @@
 import { ArrowUpRight, Users, User } from 'lucide-react'
 import { Link } from 'react-router'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
+import { PackPriceTable } from './PriceTables'
 
 type Lang = 'en' | 'id'
 
@@ -72,7 +73,10 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             <ul className="sol-card-list">
               {t.group.list.map((item) => <li key={item}>{item}</li>)}
             </ul>
-            <p className="booking-price"><span>{t.group.price}</span><strong>{formatPrice(PRICING.groupSession.price, lang)}</strong></p>
+            <ul className="booking-pack-list">
+              {PRICING.groupSession.tiers.map((tier) => <li key={tier.label}><span>{lang === 'id' ? tier.labelId : tier.label}</span><strong>{formatPrice(tier.price)}</strong></li>)}
+              <li><span>{lang === 'id' ? 'Lebih dari 10 orang' : 'More than 10 people'}</span><strong>{lang === 'id' ? 'Atas permintaan' : 'On request'}</strong></li>
+            </ul>
             <Link to="/group-sessions" className="sol-card-link">{t.group.cta}<ArrowUpRight size={15} /></Link>
             <p className="booking-path-note"><Link to="/solutions/corporate">{t.group.note}</Link></p>
           </article>
@@ -83,9 +87,10 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             <p className="booking-min">{t.packs.min}</p>
             <ul className="booking-pack-list">
               {PACK_SIZES.map((size) => (
-                <li key={size}><span>{t.packs.pack(size)}</span><strong>{formatPrice(PRICING.packs[size], lang)}</strong></li>
+                <li key={size}><span>{t.packs.pack(size)}</span><strong>{(lang === 'id' ? 'mulai ' : 'from ') + formatPrice(PRICING.tiers[1].perSession[size])}{lang === 'id' ? ' / sesi' : ' / session'}</strong></li>
               ))}
             </ul>
+            <p className="small muted">{lang === 'id' ? 'Harga per orang, tergantung disiplin. Lihat ' : 'Per person, depending on the discipline. See '}<Link to="/pricing" className="inline-link">{lang === 'id' ? 'semua harga' : 'all prices'}</Link>.</p>
             <Link to="/programmes" className="sol-card-link">{t.packs.cta}<ArrowUpRight size={15} /></Link>
           </article>
         </div>
@@ -116,6 +121,7 @@ export function WaysToBook({ serviceTitle, serviceSlug }: { serviceTitle: string
             <p className="sol-card-tag">Personal pack</p>
             <h3>3, 5 or 10 sessions</h3>
             <p>Private {name.replace(/^private /, '')} with your own instructor. Minimum {MIN_PERSONAL_SESSIONS} sessions.</p>
+            <PackPriceTable serviceSlug={serviceSlug} />
             <Link to={'/contact?service=' + serviceSlug + '&programme=pack-3'} className="sol-card-link">Quote a personal pack<ArrowUpRight size={15} /></Link>
           </article>
           <article className="sol-card">

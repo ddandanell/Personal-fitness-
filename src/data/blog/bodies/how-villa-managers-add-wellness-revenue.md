@@ -33,7 +33,7 @@ If you want the operational detail for your reception team, our guide on [how vi
 
 Guests can book a private 60-minute session at the villa: strength training, yoga, mat Pilates, mobility, boxing fitness or guided meditation. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas are on request.
 
-Pricing depends on the package, so there is no public rate card. Every guest receives a written quote before paying, and longer stays can use a package. How packages and quotes work is on our [packages and quotes page](/pricing).
+Guests can see the personal pack and group session prices on our [pricing page](/pricing), and every guest receives a written quote before paying, and longer stays can use a package. How packages and quotes work is on our [packages and quotes page](/pricing).
 
 A few rules are worth knowing before you offer it. Rescheduling is free up to 24 hours before the session, if supply allows; inside 24 hours, the session is charged. Payment instructions are on the written quote, and we never ask for card or bank details in WhatsApp.
 

@@ -1,5 +1,4 @@
 import { ArrowUpRight } from 'lucide-react'
-import { PRICING, formatPrice, type PackSize } from '@/data/pricing'
 import { Link } from 'react-router'
 import { type ReactNode } from 'react'
 import { areaPockets, areas, programmes, quoteAreas, type City } from '@/data/catalog'
@@ -117,7 +116,6 @@ export function ProgrammeGrid() {
           <h3>{item.title}</h3>
           <p>{item.blurb}</p>
           <ul className="check-mini">{item.includes.map((line) => <li key={line}>{line}</li>)}</ul>
-          <p className="booking-price"><span>Pack price</span><strong>{formatPrice(PRICING.packs[item.sessions as PackSize] ?? null)}</strong></p>
           <Link to={'/contact?programme=' + item.slug} className="text-link">Quote this pack<ArrowUpRight size={15} /></Link>
         </article>
       ))}

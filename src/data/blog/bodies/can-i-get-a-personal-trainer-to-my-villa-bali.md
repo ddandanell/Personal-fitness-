@@ -24,7 +24,7 @@ You can request English or Bahasa Indonesia. We reply between 08:00 and 20:00 Ba
 
 ## How is a trainer at your Bali villa priced?
 
-There is no public rate card. Every session is quoted in writing, so you know exactly where you stand before you pay. The quote depends on the service, the number of people, the duration and whether you choose a package. Travel in Canggu, Seminyak, Sanur or Ubud is included.
+Our [pricing page](/pricing) lists the personal pack and group session prices, and every booking is confirmed in a written quote, so you know exactly where you stand before you pay. The quote depends on the service, the number of people, the duration and whether you choose a package. Travel in Canggu, Seminyak, Sanur or Ubud is included.
 
 Staying for a week or longer? Ask about a package. See all [personal trainer prices in Bali and Jakarta](/pricing), or compare [personal training packages](/programmes) if you're planning a longer stay.
 

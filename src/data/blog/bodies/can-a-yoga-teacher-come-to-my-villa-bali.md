@@ -24,7 +24,7 @@ We reply between 08:00 and 20:00 Bali time, so a message sent in the evening is 
 
 ## How private villa yoga is priced
 
-There is no public rate card. A 60-minute session of [private yoga in Bali](/bali/private-yoga) already includes two people, so couples and friends sharing a villa are quoted for the same session as one person.
+Our [pricing page](/pricing) lists the personal pack and group session prices. A 60-minute session of [private yoga in Bali](/bali/private-yoga) already includes two people, so couples and friends sharing a villa are quoted for the same session as one person.
 
 Travel is included across Canggu, Seminyak, Sanur and Ubud; for other parts of Bali, send the address and we check availability. There is no free intro class: the first visit is quoted in writing, so the quote and the hour always match. You can compare every service on our page of [personal trainer prices in Bali and Jakarta](/pricing), which explains how packages and quotes work for yoga, Pilates, meditation and training, and the written quote is always the final amount you pay.
 

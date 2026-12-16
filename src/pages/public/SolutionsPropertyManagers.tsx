@@ -5,7 +5,7 @@ import { PolicySummary } from '@/components/PolicyLines'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
 import { PHOTO_CAPTION } from '@/data/offerCopy'
-import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
+import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 import { SOLUTION_PHOTOS, solutionServiceJsonLd } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -109,7 +109,7 @@ export default function SolutionsPropertyManagers() {
               <p className="sol-card-tag">Group session</p>
               <h3>Up to {PRICING.groupSession.maxGuests} guests, one flat price</h3>
               <p>Yoga, Pilates, strength circuits or dance fitness for the whole villa, booked one session at a time.</p>
-              <p className="booking-price"><span>Per group session</span><strong>{formatPrice(PRICING.groupSession.price)}</strong></p>
+              <p className="booking-price"><span>Per group session</span><strong>Custom quote</strong></p>
               <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
             </article>
             <article className="sol-card">
@@ -117,7 +117,7 @@ export default function SolutionsPropertyManagers() {
               <h3>3, 5 or 10-session packs</h3>
               <p className="booking-min">Minimum {MIN_PERSONAL_SESSIONS} sessions</p>
               <ul className="booking-pack-list">
-                {PACK_SIZES.map((size) => <li key={size}><span>{size} sessions</span><strong>{formatPrice(PRICING.packs[size])}</strong></li>)}
+                {PACK_SIZES.map((size) => <li key={size}><span>{size} sessions</span><strong>Custom quote</strong></li>)}
               </ul>
               <Link to="/programmes" className="sol-card-link">Personal packs<ArrowUpRight size={15} /></Link>
             </article>

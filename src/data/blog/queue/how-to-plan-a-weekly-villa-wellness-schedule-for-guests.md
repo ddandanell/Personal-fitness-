@@ -79,7 +79,7 @@ Photography is also separate. Do not treat a booked session as permission to mak
 
 ## Make the quote clear before the guest chooses
 
-The [pricing page](/pricing) explains how packages and written quotes work. There is no public rate card.
+The [pricing page](/pricing) lists the personal pack and group session prices and explains how written quotes work.
 
 Yoga and guided meditation include up to two people. Boxing remains one person.
 

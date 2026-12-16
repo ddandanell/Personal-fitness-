@@ -8,8 +8,14 @@ import { execFileSync } from 'node:child_process'
 // Owner brief 2026-12-16: B2C prices may be published, but only the amounts set in src/data/pricing.ts.
 // Each configured value renders as "IDR 1,234,000"; those exact labels are allowed, every other amount still fails.
 const pricingSource = await fs.readFile('src/data/pricing.ts', 'utf8')
-const allowed = [...pricingSource.matchAll(/(?:\bprice|\b3|\b5|\b10):\s*(\d[\d_]*)/g)]
-  .map((match) => 'IDR ' + Number(match[1].replace(/_/g, '')).toLocaleString('en-US'))
+// Every whole-rupiah amount written in pricing.ts (per-session prices, pack totals are computed, group prices, second-person fee).
+const amounts = new Set([...pricingSource.matchAll(/\b\d{6,}\b/g)].map((m) => Number(m[0])))
+for (const m of pricingSource.matchAll(/perSession: \{ 3: (\d+), 5: (\d+), 10: (\d+) \}/g)) {
+  amounts.add(Number(m[1]) * 3); amounts.add(Number(m[2]) * 5); amounts.add(Number(m[3]) * 10)
+}
+const fmt = (n) => n.toLocaleString('id-ID')
+const allowed = [...amounts].flatMap((n) => ['Rp ' + fmt(n), 'Rp' + fmt(n), 'IDR ' + n.toLocaleString('en-US')])
+  .sort((a, b) => b.length - a.length)
 const stripAllowed = (text) => allowed.reduce((out, label) => out.split(label).join(' '), text)
 
 const AMOUNT = /Rp\s?\d|IDR\s?\d|\d{1,3}(?:\.\d{3}){2}/

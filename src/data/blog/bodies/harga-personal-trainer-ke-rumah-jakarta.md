@@ -99,7 +99,7 @@ Yang perlu Anda siapkan cukup sederhana: lantai ruang tamu yang lapang, teras ya
 
 ### Berapa harga personal trainer ke rumah di Jakarta?
 
-Harga bergantung pada paket, jenis sesi, jumlah orang, durasi dan area. Kami tidak memasang daftar harga di situs. Kirim area, jenis sesi dan jadwal Anda lewat WhatsApp, lalu kami kirim penawaran tertulis sebelum Anda membayar apa pun.
+Harga bergantung pada paket, jenis sesi, jumlah orang, durasi dan area. Harga paket personal dan sesi grup tercantum di [halaman harga](/pricing). Kirim area, jenis sesi dan jadwal Anda lewat WhatsApp, lalu kami kirim penawaran tertulis sebelum Anda membayar apa pun.
 
 ### Apakah transport sudah termasuk?
 
