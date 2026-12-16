@@ -5,7 +5,7 @@ import { createServer } from 'vite'
 const manifest = JSON.parse(await fs.readFile('dist/route-manifest.json', 'utf8'))
 const textOf = html => html.replace(/<script\b[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
 let checked = 0
-const COMMISSION_PAGES = new Set(['/solutions/property-managers'])
+const COMMISSION_PAGES = new Set(['/solutions/property-managers', '/id/solusi/property-manager'])
 for (const page of manifest) {
   const html = await fs.readFile(page.path === '/' ? 'dist/index.html' : 'dist' + page.path + '.html', 'utf8')
   const text = textOf(html)
@@ -50,4 +50,4 @@ try {
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.pdf')).size>100000,true)
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.png')).size>100000,true)
 } finally {await server.close()}
-console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'no percentage public; wording only on /solutions/property-managers',designedPartnerAssets:2}))
+console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'no percentage public; wording only on /solutions/property-managers and /id/solusi/property-manager',designedPartnerAssets:2}))

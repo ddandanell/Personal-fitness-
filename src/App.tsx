@@ -15,6 +15,7 @@ import { BlogArticle, BlogIndex } from '@/pages/public/Blog'
 import HowItWorksPage from '@/pages/public/WellnessHowItWorks'
 import Partners from '@/pages/public/Partners'
 import IndonesianPartners from '@/pages/public/IndonesianPartners'
+import { IndonesianGroupSessions, IndonesianPersonalPacks, IndonesianPricing, IndonesianSolutionsHub, IndonesianCorporate, IndonesianRetreats, IndonesianPropertyManagers, IndonesianTravelAgencies, IndonesianRemoteIndonesia } from '@/pages/public/IndonesianPages'
 import PartnerTerms from '@/pages/public/PartnerTerms'
 import PartnerMenu from '@/pages/public/PartnerMenu'
 import Team from '@/pages/public/Team'
@@ -69,6 +70,15 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/id" element={<IndonesianHome />} />
           <Route path="/id/mitra-villa" element={<IndonesianPartners />} />
+          <Route path="/id/harga" element={<IndonesianPricing />} />
+          <Route path="/id/sesi-grup" element={<IndonesianGroupSessions />} />
+          <Route path="/id/paket-personal" element={<IndonesianPersonalPacks />} />
+          <Route path="/id/solusi" element={<IndonesianSolutionsHub />} />
+          <Route path="/id/solusi/perusahaan" element={<IndonesianCorporate />} />
+          <Route path="/id/solusi/retreat" element={<IndonesianRetreats />} />
+          <Route path="/id/solusi/property-manager" element={<IndonesianPropertyManagers />} />
+          <Route path="/id/solusi/agen-perjalanan" element={<IndonesianTravelAgencies />} />
+          <Route path="/id/solusi/remote-indonesia" element={<IndonesianRemoteIndonesia />} />
           <Route path="/410" element={<Gone />} />
           <Route path="/services" element={<ServicesHub />} />
           <Route path="/services/:slug" element={<ServiceGate />} />

@@ -622,5 +622,59 @@
   "description": "Wellness partner for property managers in Bali: we deliver group sessions and personal packs to your guests, you earn commission, paid monthly.",
   "h1": "Wellness partner for property managers in Bali",
   "intro": "You recommend us to your guests. We deliver the sessions at your properties. You earn commission, paid monthly."
+ },
+ "/id/harga": {
+  "title": "Harga Paket Personal Trainer Bali & Jakarta",
+  "description": "Harga paket personal trainer Bali & Jakarta: paket 3, 5 atau 10 sesi dan sesi grup dengan satu harga tetap. Penawaran tertulis sebelum Anda membayar.",
+  "h1": "Harga paket personal trainer Bali & Jakarta",
+  "intro": "Sesi grup dengan satu harga tetap, dan latihan personal dalam paket 3, 5 atau 10 sesi. Penawaran tertulis mengonfirmasi totalnya."
+ },
+ "/id/sesi-grup": {
+  "title": "Sesi Kebugaran Grup di Villa Bali | PersonalFitness.id",
+  "description": "Sesi kebugaran grup di villa Bali untuk hingga 10 orang: yoga, Pilates, kekuatan atau dance fitness dengan satu harga grup tetap. Instruktur datang ke Anda.",
+  "h1": "Sesi kebugaran grup di villa Bali",
+  "intro": "Satu sesi untuk seluruh grup Anda, dengan satu harga tetap. Instruktur kami datang ke villa atau rumah Anda."
+ },
+ "/id/paket-personal": {
+  "title": "Paket Latihan Personal Bali & Jakarta: 3, 5, 10 Sesi",
+  "description": "Paket latihan personal Bali & Jakarta: paket 3, 5 atau 10 sesi untuk masa tinggal Anda, dengan penawaran tertulis sebelum membayar. Hubungi kami via WhatsApp.",
+  "h1": "Paket latihan personal Bali & Jakarta: 3, 5 atau 10 sesi",
+  "intro": "Latihan personal tersedia dalam paket 3, 5 atau 10 sesi. Minimal 3 sesi. Instruktur kami datang ke villa atau rumah Anda di Bali dan Jakarta."
+ },
+ "/id/solusi": {
+  "title": "Solusi Kebugaran & Wellness Indonesia | PersonalFitness.id",
+  "description": "Solusi kebugaran dan wellness Indonesia untuk perusahaan: sesi tim, retreat, sesi tamu pengelola properti, paket agen perjalanan dan lokasi terpencil.",
+  "h1": "Solusi kebugaran dan wellness untuk perusahaan dan mitra di Indonesia",
+  "intro": "Instruktur kami sendiri menjalankan sesi tim, program retreat dan sesi tamu untuk pengelola properti, agen perjalanan dan masa tinggal terpencil."
+ },
+ "/id/solusi/perusahaan": {
+  "title": "Program Wellness Perusahaan Jakarta & Bali",
+  "description": "Program wellness perusahaan Jakarta dan Bali: sesi tim rutin di kantor, mulai dengan sesi percobaan lalu langganan bulanan dengan faktur gabungan.",
+  "h1": "Program wellness perusahaan untuk tim di Jakarta dan Bali",
+  "intro": "Sesi tim rutin di kantor Anda di Jakarta atau Bali: mulai dengan sesi percobaan, lalu lanjut ke langganan bulanan."
+ },
+ "/id/solusi/retreat": {
+  "title": "Tim Fitness Retreat Bali | PersonalFitness.id",
+  "description": "Tim fitness retreat Bali dan Indonesia: instruktur dari beberapa disiplin, peralatan portabel dan pengaturan di lokasi. Proposal tertulis untuk retreat Anda.",
+  "h1": "Tim fitness retreat dan peralatan di Bali",
+  "intro": "Tim instruktur dari beberapa disiplin, peralatan portabel dan pengaturan di lokasi untuk retreat di Bali dan Indonesia."
+ },
+ "/id/solusi/property-manager": {
+  "title": "Mitra Wellness Pengelola Properti Bali",
+  "description": "Mitra wellness pengelola properti Bali: kami menjalankan sesi grup dan paket personal untuk tamu Anda, dan Anda mendapat komisi yang dibayar bulanan.",
+  "h1": "Mitra wellness pengelola properti di Bali",
+  "intro": "Anda merekomendasikan kami ke tamu Anda. Kami menjalankan sesi di properti Anda. Anda mendapat komisi, dibayar setiap bulan."
+ },
+ "/id/solusi/agen-perjalanan": {
+  "title": "Mitra Wellness Agen Perjalanan Bali | PersonalFitness.id",
+  "description": "Mitra wellness agen perjalanan Bali dan DMC: paket kebugaran grup dan keluarga selama perjalanan tamu di satu atau beberapa lokasi di Indonesia.",
+  "h1": "Mitra wellness agen perjalanan dan DMC di Bali",
+  "intro": "Satu mitra wellness untuk agen perjalanan, DMC dan concierge yang mengatur paket kebugaran grup dan keluarga di Indonesia."
+ },
+ "/id/solusi/remote-indonesia": {
+  "title": "Personal Trainer Lokasi Terpencil Indonesia",
+  "description": "Personal trainer lokasi terpencil Indonesia untuk pulau pribadi, yacht, resor dan estate. Instruktur kami datang untuk masa tinggal singkat atau panjang.",
+  "h1": "Personal trainer lokasi terpencil Indonesia untuk yacht, pulau dan estate",
+  "intro": "Instruktur kami yang berpengalaman dan berbahasa Inggris bepergian ke pulau pribadi, yacht, resor terpencil dan estate di seluruh Indonesia."
  }
 }

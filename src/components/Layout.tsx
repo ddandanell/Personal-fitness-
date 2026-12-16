@@ -14,6 +14,7 @@ import { capturePartnerRef, partnerRef, WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
+import { isIndonesianPath, languageSwitchTargets } from '@/data/languagePairs'
 
 const solutionsLinks = [
   { to: '/solutions', label: 'All Solutions', desc: 'For companies & partners across Indonesia' },
@@ -25,12 +26,60 @@ const solutionsLinks = [
 ]
 
 const solutionsLinksId = [
-  ['/solutions', 'Semua Solusi'],
-  ['/solutions/corporate', 'Kebugaran Perusahaan'],
-  ['/solutions/retreats', 'Retreat'],
-  ['/solutions/property-managers', 'Pengelola Properti'],
-  ['/solutions/travel-agencies', 'Agen Perjalanan & DMC'],
-  ['/solutions/remote-indonesia', 'Penugasan Indonesia'],
+  { to: '/id/solusi', label: 'Semua Solusi', desc: 'Solusi untuk perusahaan dan mitra di Indonesia' },
+  { to: '/id/solusi/perusahaan', label: 'Wellness Perusahaan', desc: 'Sesi tim rutin di Jakarta & Bali: sesi percobaan, lalu langganan' },
+  { to: '/id/solusi/retreat', label: 'Retreat', desc: 'Tim instruktur, peralatan & pengaturan di lokasi' },
+  { to: '/id/solusi/property-manager', label: 'Pengelola Properti', desc: 'Sesi untuk tamu properti Anda, tanpa pekerjaan bagi tim Anda' },
+  { to: '/id/solusi/agen-perjalanan', label: 'Agen Perjalanan & DMC', desc: 'Paket wellness grup & keluarga selama perjalanan' },
+  { to: '/id/solusi/remote-indonesia', label: 'Indonesia Terpencil', desc: 'Instruktur kami di yacht, pulau & estate' },
+]
+
+const mobileGroupsId = [
+  {
+    heading: 'Pesan',
+    links: [
+      ['/id/sesi-grup', 'Sesi grup'],
+      ['/id/paket-personal', 'Paket personal'],
+      ['/id/harga', 'Harga'],
+      ['/contact', 'Kontak'],
+    ],
+  },
+  {
+    heading: 'Solusi',
+    links: solutionsLinksId.map((item) => [item.to, item.label]),
+  },
+  {
+    heading: 'Layanan',
+    links: [
+      ['/services', 'Semua layanan'],
+      ['/personal-training', 'Latihan kekuatan privat'],
+      ['/private-yoga', 'Yoga privat'],
+      ['/mat-pilates', 'Mat Pilates'],
+      ['/mobility-coaching', 'Mobilitas'],
+      ['/zumba-dance-fitness', 'Zumba & dance fitness'],
+      ['/boxing-fitness', 'Tinju kebugaran'],
+      ['/guided-meditation', 'Meditasi terpandu'],
+    ],
+  },
+  {
+    heading: 'Info',
+    links: [
+      ['/how-it-works', 'Cara kerja'],
+      ['/about', 'Tentang kami'],
+      ['/faq', 'FAQ'],
+      ['/id/mitra-villa', 'Program mitra villa'],
+    ],
+  },
+  {
+    heading: 'Lokasi',
+    links: [
+      ['/service-areas', 'Semua lokasi'],
+      ['/bali', 'Bali'],
+      ['/jakarta', 'Jakarta'],
+      ['/jakarta/south-jakarta', 'Jakarta Selatan'],
+      ['/jakarta/central-jakarta', 'Jakarta Pusat'],
+    ],
+  },
 ]
 
 const mobileGroups = [
@@ -92,7 +141,9 @@ const mobileGroups = [
 
 export default function Layout({ children }: { children?: ReactNode }) {
   const { pathname, search } = useLocation()
-  const isId = pathname === '/id' || pathname.startsWith('/id/')
+  const isId = isIndonesianPath(pathname)
+  const switchTo = languageSwitchTargets(pathname)
+  const isSolutionsActive = isId ? pathname === '/id/solusi' || pathname.startsWith('/id/solusi/') : pathname === '/solutions' || pathname.startsWith('/solutions/')
   const routeKey = pathname + search
   const [openFor, setOpenFor] = useState<string | null>(null)
   const [solutionsOpenFor, setSolutionsOpenFor] = useState<string | null>(null)
@@ -100,7 +151,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
 
   const menuOpen = openFor === routeKey
   const solutionsOpen = solutionsOpenFor === routeKey
-  const isSolutionsActive = pathname === '/solutions' || pathname.startsWith('/solutions/')
 
   const closeMenu = () => setOpenFor(null)
   const toggleMenu = () => setOpenFor((current) => current === routeKey ? null : routeKey)
@@ -191,11 +241,11 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Layanan' : 'Services'}
             </NavLink>
-            <NavLink to="/group-sessions" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+            <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Sesi grup' : 'Group sessions'}
             </NavLink>
-            <NavLink to="/programmes" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Paket privat' : 'Personal packs'}
+            <NavLink to={isId ? '/id/paket-personal' : '/programmes'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              {isId ? 'Paket personal' : 'Personal packs'}
             </NavLink>
             <div
               className={'nav-dropdown' + (solutionsOpen ? ' is-open' : '')}
@@ -220,7 +270,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 role="menu"
                 aria-label="Solutions menu"
               >
-                {solutionsLinks.map((item, idx) => (
+                {(isId ? solutionsLinksId : solutionsLinks).map((item, idx) => (
                   <Link
                     key={item.to}
                     to={item.to}
@@ -234,7 +284,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 ))}
               </div>
             </div>
-            <NavLink to="/pricing" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+            <NavLink to={isId ? '/id/harga' : '/pricing'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Harga' : 'Pricing'}
             </NavLink>
             <NavLink to="/contact" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
@@ -242,9 +292,14 @@ export default function Layout({ children }: { children?: ReactNode }) {
             </NavLink>
           </nav>
           <div className="header-actions">
+            <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
+              <Link to={switchTo.en} hrefLang="en" lang="en" className={isId ? undefined : 'is-current'} aria-current={isId ? undefined : 'true'} onClick={closeMenu}>EN</Link>
+              <span aria-hidden="true">|</span>
+              <Link to={switchTo.id} hrefLang="id" lang="id" className={isId ? 'is-current' : undefined} aria-current={isId ? 'true' : undefined} onClick={closeMenu}>ID</Link>
+            </div>
             <Link to="/contact" className="button button-primary header-cta">
-              <span className="header-cta-full">Get a Quote</span>
-              <span className="header-cta-short">Quote</span>
+              <span className="header-cta-full">{isId ? 'Minta penawaran' : 'Get a Quote'}</span>
+              <span className="header-cta-short">{isId ? 'Penawaran' : 'Quote'}</span>
               <ArrowUpRight size={15} />
             </Link>
             <button
@@ -265,8 +320,13 @@ export default function Layout({ children }: { children?: ReactNode }) {
           <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
             <div className="mobile-nav-head">
               <p className="eyebrow" id="mobile-navigation-title">Menu</p>
+              <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
+                <Link to={switchTo.en} hrefLang="en" lang="en" className={isId ? undefined : 'is-current'} aria-current={isId ? undefined : 'true'} onClick={closeMenu}>EN</Link>
+                <span aria-hidden="true">|</span>
+                <Link to={switchTo.id} hrefLang="id" lang="id" className={isId ? 'is-current' : undefined} aria-current={isId ? 'true' : undefined} onClick={closeMenu}>ID</Link>
+              </div>
             </div>
-            {mobileGroups.map((group) => (
+            {(isId ? mobileGroupsId : mobileGroups).map((group) => (
               <div className="mobile-nav-group" key={group.heading}>
                 <p className="footer-heading">{group.heading}</p>
                 {group.links.map(([to, label]) => (
@@ -275,7 +335,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               </div>
             ))}
             <div className="mobile-nav-cta">
-              <Link to="/contact" className="button button-primary" onClick={closeMenu}>Get a Quote<ArrowUpRight size={16} /></Link>
+              <Link to="/contact" className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={16} /></Link>
               <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
@@ -297,7 +357,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <p>{isId ? 'Sesi privat di villa, rumah, atau hotel Anda di Bali dan Jakarta, serta penugasan tim di seluruh Indonesia. Instruktur disebutkan pada kutipan tertulis.' : 'Private training at your villa, home, or hotel in Bali and Jakarta, plus team and partner programmes across Indonesia. Your instructor is named on the written quote.'}</p>
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>
             {partner.INSTAGRAM_URL && <p className="footer-detail"><a href={partner.INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></p>}
-            <p className="footer-detail"><Link to="/id">Bahasa Indonesia</Link> · <Link to="/">English</Link></p>
+            <p className="footer-detail"><Link to={switchTo.id} hrefLang="id">Bahasa Indonesia</Link> · <Link to={switchTo.en} hrefLang="en">English</Link></p>
             <Link to="/contact" className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={15} /></Link>
           </div>
           <div>
@@ -305,13 +365,13 @@ export default function Layout({ children }: { children?: ReactNode }) {
             {publicServices.map(service => <Link to={'/' + service.slug} key={service.slug}>{isId ? serviceNameId(service.slug, service.title) : service.title}</Link>)}
             <Link to="/travel-personal-trainer">{isId ? 'Trainer perjalanan & yacht' : 'Travel & onboard training'}</Link>
             <Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link>
-            <Link to="/group-sessions">{isId ? 'Sesi grup' : 'Group sessions'}</Link>
-            <Link to="/programmes">{isId ? 'Paket privat' : 'Personal packs'}</Link>
-            <Link to="/pricing">{isId ? 'Harga' : 'Pricing'}</Link>
+            <Link to={isId ? '/id/sesi-grup' : '/group-sessions'}>{isId ? 'Sesi grup' : 'Group sessions'}</Link>
+            <Link to={isId ? '/id/paket-personal' : '/programmes'}>{isId ? 'Paket personal' : 'Personal packs'}</Link>
+            <Link to={isId ? '/id/harga' : '/pricing'}>{isId ? 'Harga' : 'Pricing'}</Link>
           </div>
           <div>
             <p className="footer-heading">{isId ? 'Solusi' : 'Solutions'}</p>
-            {(isId ? solutionsLinksId : solutionsLinks.map((item) => [item.to, item.label])).map(([to, label]) => (
+            {(isId ? solutionsLinksId : solutionsLinks).map(({ to, label }) => (
               <Link key={to} to={to}>{label}</Link>
             ))}
           </div>

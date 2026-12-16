@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:29:04.383Z",
+  "generatedAt": "2026-12-16T07:48:01.169Z",
   "pages": [
     {
       "path": "/",
@@ -178,10 +178,82 @@
       "primaryImage": null
     },
     {
+      "path": "/id/harga",
+      "mainWords": 620,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/harga",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
       "path": "/id/mitra-villa",
       "mainWords": 684,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/mitra-villa",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/paket-personal",
+      "mainWords": 615,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/paket-personal",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/sesi-grup",
+      "mainWords": 572,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/sesi-grup",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/solusi",
+      "mainWords": 625,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/solusi",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/solusi/agen-perjalanan",
+      "mainWords": 311,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/solusi/agen-perjalanan",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/solusi/perusahaan",
+      "mainWords": 553,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/solusi/perusahaan",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/solusi/property-manager",
+      "mainWords": 392,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/solusi/property-manager",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/solusi/remote-indonesia",
+      "mainWords": 281,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/solusi/remote-indonesia",
+      "localMinimum": false,
+      "primaryImage": null
+    },
+    {
+      "path": "/id/solusi/retreat",
+      "mainWords": 319,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/id/solusi/retreat",
       "localMinimum": false,
       "primaryImage": null
     },

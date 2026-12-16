@@ -1,5 +1,6 @@
 import { CheckCircle2, Mail, MessageCircle, Send } from 'lucide-react'
 import { useRef, useState, type FormEvent } from 'react'
+import { useLocation } from 'react-router'
 import { HoneypotField } from '@/components/EnquiryFields'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { REPLY_HOURS } from '@/data/offerCopy'
@@ -67,13 +68,66 @@ const LABELS: Record<SolutionSlug, { title: string; orgPlaceholder: string; loca
   },
 }
 
+
+const LABELS_ID: Record<SolutionSlug, { title: string; orgPlaceholder: string; locationPlaceholder: string; datesPlaceholder: string; headcountPlaceholder: string; notesPlaceholder: string }> = {
+  general: {
+    title: 'Proposal B2B / Solusi',
+    orgPlaceholder: 'Perusahaan, penyelenggara retreat, agen, atau kapal',
+    locationPlaceholder: 'Bali, Jakarta, Lombok, Komodo, Raja Ampat…',
+    datesPlaceholder: 'Tanggal atau jadwal rutin',
+    headcountPlaceholder: 'mis. 12 tamu atau 25 karyawan',
+    notesPlaceholder: 'Jenis sesi, jenis tempat, kebutuhan peralatan, atau target jadwal.',
+  },
+  retreats: {
+    title: 'Proposal Retreat',
+    orgPlaceholder: 'Penyelenggara retreat atau venue',
+    locationPlaceholder: 'mis. Ubud, Canggu, Uluwatu, Sumba',
+    datesPlaceholder: 'mis. 14–21 Mei (7 hari)',
+    headcountPlaceholder: 'mis. 16 tamu retreat',
+    notesPlaceholder: 'Jadwal sesi harian, jenis sesi (kekuatan, yoga, Pilates, mobilitas), dan kebutuhan peralatan.',
+  },
+  corporate: {
+    title: 'Proposal Wellness Perusahaan',
+    orgPlaceholder: 'Nama perusahaan',
+    locationPlaceholder: 'mis. Jakarta Selatan (SCBD / Kemang) atau Canggu',
+    datesPlaceholder: 'mis. 2x seminggu mulai bulan depan',
+    headcountPlaceholder: 'mis. 20–35 karyawan',
+    notesPlaceholder: 'Hari/jam yang diinginkan, ruang kantor atau halaman, dan tujuan program wellness.',
+  },
+  'travel-agencies': {
+    title: 'Proposal Paket Agen Perjalanan / DMC',
+    orgPlaceholder: 'Agen perjalanan, DMC, concierge, atau grup villa',
+    locationPlaceholder: 'mis. Ubud -> Seminyak -> Uluwatu -> Lombok',
+    datesPlaceholder: 'mis. itinerary 10 hari di bulan Juli',
+    headcountPlaceholder: 'mis. keluarga 6 orang atau grup insentif 30 orang',
+    notesPlaceholder: 'Profil tamu, jenis sesi, dan apakah tamu menginap di satu atau beberapa lokasi.',
+  },
+  'property-managers': {
+    title: 'Rate Card Pengelola Properti',
+    orgPlaceholder: 'Perusahaan pengelola properti atau villa',
+    locationPlaceholder: 'mis. Canggu, Seminyak, Ubud',
+    datesPlaceholder: 'mis. mulai bulan ini',
+    headcountPlaceholder: 'mis. 12 villa',
+    notesPlaceholder: 'Profil tamu, jumlah orang per grup, dan cara Anda menawarkan layanan ke tamu.',
+  },
+  'remote-indonesia': {
+    title: 'Proposal Penugasan Indonesia Terpencil',
+    orgPlaceholder: 'Kapal, broker charter, resor, estate, atau perusahaan',
+    locationPlaceholder: 'mis. Komodo, Raja Ampat, Sumba, Mentawai',
+    datesPlaceholder: 'mis. charter 10 hari atau 3 bulan',
+    headcountPlaceholder: 'mis. 8 tamu charter / program resor',
+    notesPlaceholder: 'Tempat (yacht, pulau pribadi, estate), akomodasi instruktur, dan jenis sesi.',
+  },
+}
+
 export function SolutionsInquiry({
   solutionType,
   heading = 'Request a written proposal',
   subheading = 'Share the practical brief below. Our coordination team reviews feasibility, roster, and logistics, then replies with a clear written proposal.',
   id = 'proposal-form',
 }: SolutionsInquiryProps) {
-  const meta = LABELS[solutionType]
+  const isId = useLocation().pathname.startsWith('/id')
+  const meta = isId ? LABELS_ID[solutionType] : LABELS[solutionType]
   const [name, setName] = useState('')
   const [organization, setOrganization] = useState('')
   const [email, setEmail] = useState('')
@@ -90,26 +144,26 @@ export function SolutionsInquiry({
   // WhatsApp drafts open with the approved section template (src/data/whatsapp.ts); the form details follow.
   const waOpening =
     solutionType === 'corporate'
-      ? corporateMessage(/jakarta/i.test(location) ? 'Jakarta' : /bali|canggu|seminyak|ubud|sanur|uluwatu/i.test(location) ? 'Bali' : undefined)
+      ? corporateMessage(/jakarta/i.test(location) ? 'Jakarta' : /bali|canggu|seminyak|ubud|sanur|uluwatu/i.test(location) ? 'Bali' : undefined, isId ? 'id' : 'en')
       : solutionType === 'property-managers'
-        ? propertyManagerMessage()
+        ? propertyManagerMessage(isId ? 'id' : 'en')
         : solutionType === 'general'
-          ? generalMessage()
-          : retreatMessage()
+          ? generalMessage(isId ? 'id' : 'en')
+          : retreatMessage(isId ? 'id' : 'en')
   const briefDetails = [
-    `Hi PersonalFitness.id, I'd like to request a ${meta.title}.`,
+    isId ? `Halo PersonalFitness.id, saya ingin meminta ${meta.title}.` : `Hi PersonalFitness.id, I'd like to request a ${meta.title}.`,
     '',
-    `Solution track: ${meta.title}`,
-    name.trim() ? `Contact name: ${name.trim()}` : '',
-    organization.trim() ? `Organization: ${organization.trim()}` : '',
+    (isId ? 'Jenis solusi: ' : 'Solution track: ') + meta.title,
+    name.trim() ? (isId ? 'Nama: ' : 'Contact name: ') + name.trim() : '',
+    organization.trim() ? (isId ? 'Organisasi: ' : 'Organization: ') + organization.trim() : '',
     email.trim() ? `Email: ${email.trim()}` : '',
-    phone.trim() ? `WhatsApp / Phone: ${phone.trim()}` : '',
-    `Location / Island(s): ${location.trim() || 'To confirm'}`,
-    `Target dates / Duration: ${dates.trim() || 'To confirm'}`,
-    `Group size / Headcount: ${headcount.trim() || 'To confirm'}`,
-    notes.trim() ? `Program scope / Notes: ${notes.trim()}` : '',
+    phone.trim() ? (isId ? 'WhatsApp / Telepon: ' : 'WhatsApp / Phone: ') + phone.trim() : '',
+    (isId ? 'Lokasi / Pulau: ' : 'Location / Island(s): ') + (location.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+    (isId ? 'Tanggal / Durasi: ' : 'Target dates / Duration: ') + (dates.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+    (isId ? 'Jumlah orang: ' : 'Group size / Headcount: ') + (headcount.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+    notes.trim() ? (isId ? 'Catatan: ' : 'Program scope / Notes: ') + notes.trim() : '',
     '',
-    'Please review feasibility and send a written proposal.',
+    isId ? 'Mohon cek kelayakan dan kirim proposal tertulis.' : 'Please review feasibility and send a written proposal.',
   ].filter(Boolean)
   const structuredBrief = briefDetails.join('\n')
   const whatsappBrief = [waOpening, '', ...briefDetails.slice(2)].join('\n')
@@ -118,12 +172,12 @@ export function SolutionsInquiry({
     event.preventDefault()
     if (!name.trim()) {
       setStatusTone('error')
-      setStatusMessage('Please add your name so we know who to address.')
+      setStatusMessage(isId ? 'Mohon isi nama Anda.' : 'Please add your name so we know who to address.')
       return
     }
     if (!email.trim()) {
       setStatusTone('error')
-      setStatusMessage('Please add a valid email address so we can send the written proposal.')
+      setStatusMessage(isId ? 'Mohon isi alamat email yang valid agar kami dapat mengirim proposal tertulis.' : 'Please add a valid email address so we can send the written proposal.')
       return
     }
     setSending(true)
@@ -144,7 +198,9 @@ export function SolutionsInquiry({
       trackEvent('solutions_proposal_submit', { solution_type: solutionType })
       setStatusTone('success')
       setStatusMessage(
-        `Proposal brief received. Our coordination team will reply to ${email.trim()} during ${REPLY_HOURS.replace('We reply between ', '').replace('.', '')}. Nothing is committed until you approve a written proposal.`,
+        isId
+          ? `Permintaan diterima. Tim kami akan membalas ke ${email.trim()}. Tidak ada komitmen sampai Anda menyetujui proposal tertulis.`
+          : `Proposal brief received. Our coordination team will reply to ${email.trim()} during ${REPLY_HOURS.replace('We reply between ', '').replace('.', '')}. Nothing is committed until you approve a written proposal.`,
       )
       return
     }
@@ -165,19 +221,19 @@ export function SolutionsInquiry({
           <form onSubmit={(event) => void handleSubmit(event)} noValidate>
             <div className="sol-form-grid">
               <label className="sol-field">
-                <span>Your name *</span>
+                <span>{isId ? 'Nama Anda *' : 'Your name *'}</span>
                 <input
                   type="text"
                   required
                   autoComplete="name"
-                  placeholder="Full name"
+                  placeholder={isId ? "Nama lengkap" : "Full name"}
                   value={name}
                   onChange={(event) => setName(event.target.value)}
                 />
               </label>
 
               <label className="sol-field">
-                <span>Organization / Company / Agency</span>
+                <span>{isId ? 'Organisasi / Perusahaan / Agen' : 'Organization / Company / Agency'}</span>
                 <input
                   type="text"
                   autoComplete="organization"
@@ -188,19 +244,19 @@ export function SolutionsInquiry({
               </label>
 
               <label className="sol-field">
-                <span>Work email *</span>
+                <span>{isId ? 'Email kerja *' : 'Work email *'}</span>
                 <input
                   type="email"
                   required
                   autoComplete="email"
-                  placeholder="Work email"
+                  placeholder={isId ? "Email kerja" : "Work email"}
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                 />
               </label>
 
               <label className="sol-field">
-                <span>WhatsApp / Phone</span>
+                <span>WhatsApp / {isId ? 'Telepon' : 'Phone'}</span>
                 <input
                   type="tel"
                   autoComplete="tel"
@@ -211,7 +267,7 @@ export function SolutionsInquiry({
               </label>
 
               <label className="sol-field">
-                <span>Location / Island(s)</span>
+                <span>{isId ? 'Lokasi / Pulau' : 'Location / Island(s)'}</span>
                 <input
                   type="text"
                   placeholder={meta.locationPlaceholder}
@@ -221,7 +277,7 @@ export function SolutionsInquiry({
               </label>
 
               <label className="sol-field">
-                <span>Target dates / Duration</span>
+                <span>{isId ? 'Tanggal / Durasi' : 'Target dates / Duration'}</span>
                 <input
                   type="text"
                   placeholder={meta.datesPlaceholder}
@@ -231,7 +287,7 @@ export function SolutionsInquiry({
               </label>
 
               <label className="sol-field">
-                <span>Group size / Headcount</span>
+                <span>{isId ? 'Jumlah orang' : 'Group size / Headcount'}</span>
                 <input
                   type="text"
                   placeholder={meta.headcountPlaceholder}
@@ -241,7 +297,7 @@ export function SolutionsInquiry({
               </label>
 
               <label className="sol-field" style={{ gridColumn: '1 / -1' }}>
-                <span>Program scope / Practical notes</span>
+                <span>{isId ? 'Kebutuhan program / Catatan' : 'Program scope / Practical notes'}</span>
                 <textarea
                   rows={4}
                   placeholder={meta.notesPlaceholder}
@@ -256,7 +312,7 @@ export function SolutionsInquiry({
             <div className="sol-actions" style={{ marginTop: 24 }}>
               <button type="submit" className="btn-primary" disabled={sending}>
                 <Send size={16} aria-hidden="true" />
-                {sending ? 'Sending brief…' : 'Send proposal brief'}
+                {sending ? (isId ? 'Mengirim…' : 'Sending brief…') : isId ? 'Kirim permintaan proposal' : 'Send proposal brief'}
               </button>
               <a
                 className="btn-whatsapp"
@@ -266,7 +322,7 @@ export function SolutionsInquiry({
                 onClick={() => trackWhatsApp('solutions_' + solutionType)}
               >
                 <MessageCircle size={16} aria-hidden="true" />
-                Send via WhatsApp ({WHATSAPP_DISPLAY})
+                {isId ? 'Kirim via WhatsApp' : 'Send via WhatsApp'} ({WHATSAPP_DISPLAY})
               </a>
             </div>
 
@@ -282,7 +338,7 @@ export function SolutionsInquiry({
 
             <p className="sol-lead" style={{ marginTop: 18, fontSize: '0.9rem' }}>
               <Mail size={14} aria-hidden="true" style={{ display: 'inline', verticalAlign: '-2px', marginRight: 6 }} />
-              Prefer email directly? Write to <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>. {REPLY_HOURS} Please keep personal medical records and payment details out of enquiry messages.
+              {isId ? <>Lebih suka email? Tulis ke <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>. Kami membalas pukul 08:00-20:00 waktu Bali. Mohon jangan kirim data medis pribadi atau data pembayaran dalam pesan.</> : <>Prefer email directly? Write to <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>. {REPLY_HOURS} Please keep personal medical records and payment details out of enquiry messages.</>}
             </p>
           </form>
         </div>

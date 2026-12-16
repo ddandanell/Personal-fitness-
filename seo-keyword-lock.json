@@ -727,6 +727,51 @@
       "primaryKeyword": "group fitness session villa Bali",
       "role": "hub-or-service",
       "commercialOwner": "/group-sessions"
+    },
+    "/id/harga": {
+      "primaryKeyword": "harga paket personal trainer bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/harga"
+    },
+    "/id/sesi-grup": {
+      "primaryKeyword": "sesi kebugaran grup di villa bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/sesi-grup"
+    },
+    "/id/paket-personal": {
+      "primaryKeyword": "paket latihan personal bali jakarta",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/paket-personal"
+    },
+    "/id/solusi": {
+      "primaryKeyword": "solusi kebugaran wellness indonesia",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/solusi"
+    },
+    "/id/solusi/perusahaan": {
+      "primaryKeyword": "program wellness perusahaan jakarta",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/solusi/perusahaan"
+    },
+    "/id/solusi/retreat": {
+      "primaryKeyword": "tim fitness retreat bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/solusi/retreat"
+    },
+    "/id/solusi/property-manager": {
+      "primaryKeyword": "mitra wellness pengelola properti bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/solusi/property-manager"
+    },
+    "/id/solusi/agen-perjalanan": {
+      "primaryKeyword": "mitra wellness agen perjalanan bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/solusi/agen-perjalanan"
+    },
+    "/id/solusi/remote-indonesia": {
+      "primaryKeyword": "personal trainer lokasi terpencil indonesia",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/solusi/remote-indonesia"
     }
   }
 }

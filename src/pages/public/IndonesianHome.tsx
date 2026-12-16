@@ -34,7 +34,7 @@ export default function IndonesianHome() {
             <p className="hero-lede">{ID_SEO?.intro ? <IntroText text={ID_SEO.intro} /> : 'Private strength training, yoga, Pilates, dan lainnya diantar ke villa, rumah, atau hotel Anda di Bali dan Jakarta. Pesan lewat WhatsApp dan dapatkan kutipan tertulis.'}</p>
             <div className="cluster">
               <Link to="/contact" className="button button-primary">Cek ketersediaan<ArrowUpRight size={17} /></Link>
-              <Link to="/solutions" className="button button-outline-light">Untuk perusahaan &amp; mitra</Link>
+              <Link to="/id/solusi" className="button button-outline-light">Untuk perusahaan &amp; mitra</Link>
             </div>
             <p className="hero-micro">Kutipan tertulis sebelum Anda bayar. WhatsApp {WHATSAPP_DISPLAY}.</p>
           </div>
@@ -56,7 +56,7 @@ export default function IndonesianHome() {
           <div>
             <Eyebrow>Untuk paket Anda</Eyebrow>
             <h2>Anda berlatih di villa, rumah, atau hotel, dengan instruktur privat.</h2>
-            <p className="large-copy">Jamnya privat: strength training, yoga, Pilates, mobilitas, boxing, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan keanggotaan studio atau diagnosis klinis.</p>
+            <p className="large-copy">Paketnya privat: strength training, yoga, Pilates, mobilitas, boxing, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan keanggotaan studio atau diagnosis klinis.</p>
             <p>Instruktur disebut di kutipan tertulis. Cadangan disebut jika tersedia. Sesi tergantung ketersediaan instruktur dan konfirmasi lokasi.</p>
           </div>
           <ul className="check-list large-list">

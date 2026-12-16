@@ -7,6 +7,7 @@ import { SITE_ORIGIN } from '@/data/company'
 import { pageImage } from '@/components/EditorialPhoto'
 import { villaDemoPage } from '@/villa-demo/data'
 import { seoOverride } from '@/data/seoOverrides'
+import { languagePairFor } from '@/data/languagePairs'
 
 const OG_BY_PATH: Record<string, { src: string; alt: string; width: string; height: string }> = {
   '/services': { src: '/images/editorial/core-personal-training.webp', alt: 'Private private strength training at home', width: '1440', height: '960' },
@@ -101,18 +102,12 @@ export function pageMetadata(pathname: string) {
 }
 
 export function hreflangFor(pathname: string) {
-  if (pathname === '/' || pathname === '/id') {
+  const pair = languagePairFor(pathname)
+  if (pair) {
     return [
-      { hreflang: 'en-ID', href: SITE_ORIGIN + '/' },
-      { hreflang: 'id-ID', href: SITE_ORIGIN + '/id' },
-      { hreflang: 'x-default', href: SITE_ORIGIN + '/' },
-    ]
-  }
-  if (pathname === '/villa-hotel-partners' || pathname === '/id/mitra-villa') {
-    return [
-      { hreflang: 'en-ID', href: SITE_ORIGIN + '/villa-hotel-partners' },
-      { hreflang: 'id-ID', href: SITE_ORIGIN + '/id/mitra-villa' },
-      { hreflang: 'x-default', href: SITE_ORIGIN + '/villa-hotel-partners' },
+      { hreflang: 'en-ID', href: SITE_ORIGIN + pair[0] },
+      { hreflang: 'id-ID', href: SITE_ORIGIN + pair[1] },
+      { hreflang: 'x-default', href: SITE_ORIGIN + pair[0] },
     ]
   }
   const canonical = SITE_ORIGIN + (seoCanonical(pathname) === '/' ? '/' : seoCanonical(pathname))

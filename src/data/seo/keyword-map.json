@@ -1925,6 +1925,96 @@
         "villa group workout Bali"
       ],
       "anchor": "group fitness sessions at your villa"
+    },
+    "/id/harga": {
+      "type": "pricing",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "harga paket personal trainer bali",
+      "secondary": [],
+      "anchor": "harga paket personal trainer Bali & Jakarta",
+      "hreflangPair": "/pricing"
+    },
+    "/id/sesi-grup": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "sesi kebugaran grup di villa bali",
+      "secondary": [],
+      "anchor": "sesi kebugaran grup di villa Bali",
+      "hreflangPair": "/group-sessions"
+    },
+    "/id/paket-personal": {
+      "type": "pricing",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "paket latihan personal bali jakarta",
+      "secondary": [],
+      "anchor": "paket latihan personal Bali & Jakarta: 3, 5 atau 10 sesi",
+      "hreflangPair": "/programmes"
+    },
+    "/id/solusi": {
+      "type": "hub",
+      "money": true,
+      "status": "live",
+      "priority": "P3",
+      "primary": "solusi kebugaran wellness indonesia",
+      "secondary": [],
+      "anchor": "solusi kebugaran dan wellness untuk perusahaan dan mitra di Indonesia",
+      "hreflangPair": "/solutions"
+    },
+    "/id/solusi/perusahaan": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "program wellness perusahaan jakarta",
+      "secondary": [],
+      "anchor": "program wellness perusahaan untuk tim di Jakarta dan Bali",
+      "hreflangPair": "/solutions/corporate"
+    },
+    "/id/solusi/retreat": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "tim fitness retreat bali",
+      "secondary": [],
+      "anchor": "tim fitness retreat dan peralatan di Bali",
+      "hreflangPair": "/solutions/retreats"
+    },
+    "/id/solusi/property-manager": {
+      "type": "partners",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "mitra wellness pengelola properti bali",
+      "secondary": [],
+      "anchor": "mitra wellness pengelola properti di Bali",
+      "hreflangPair": "/solutions/property-managers"
+    },
+    "/id/solusi/agen-perjalanan": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "mitra wellness agen perjalanan bali",
+      "secondary": [],
+      "anchor": "mitra wellness agen perjalanan dan DMC di Bali",
+      "hreflangPair": "/solutions/travel-agencies"
+    },
+    "/id/solusi/remote-indonesia": {
+      "type": "service",
+      "money": true,
+      "status": "live",
+      "priority": "P2",
+      "primary": "personal trainer lokasi terpencil indonesia",
+      "secondary": [],
+      "anchor": "personal trainer lokasi terpencil Indonesia untuk yacht, pulau dan estate",
+      "hreflangPair": "/solutions/remote-indonesia"
     }
   },
   "freedKeywords": [

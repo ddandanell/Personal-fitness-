@@ -2754,6 +2754,141 @@
     "new": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation and dance."
    },
    "reason": "Bodywork & Recovery removed; meta now lists the remaining disciplines. Primary unchanged."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/harga",
+   "primary": "harga paket personal trainer bali",
+   "title": {
+    "old": null,
+    "new": "Harga Paket Personal Trainer Bali & Jakarta"
+   },
+   "description": {
+    "old": null,
+    "new": "Harga paket personal trainer Bali & Jakarta: paket 3, 5 atau 10 sesi dan sesi grup dengan satu harga tetap. Penawaran tertulis sebelum Anda membayar."
+   },
+   "reason": "Indonesian version of /pricing for Indonesian-speaking clients and companies; hreflang pair with /pricing."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/sesi-grup",
+   "primary": "sesi kebugaran grup di villa bali",
+   "title": {
+    "old": null,
+    "new": "Sesi Kebugaran Grup di Villa Bali | PersonalFitness.id"
+   },
+   "description": {
+    "old": null,
+    "new": "Sesi kebugaran grup di villa Bali untuk hingga 10 orang: yoga, Pilates, kekuatan atau dance fitness dengan satu harga grup tetap. Instruktur datang ke Anda."
+   },
+   "reason": "Indonesian version of /group-sessions for Indonesian-speaking clients and companies; hreflang pair with /group-sessions."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/paket-personal",
+   "primary": "paket latihan personal bali jakarta",
+   "title": {
+    "old": null,
+    "new": "Paket Latihan Personal Bali & Jakarta: 3, 5, 10 Sesi"
+   },
+   "description": {
+    "old": null,
+    "new": "Paket latihan personal Bali & Jakarta: paket 3, 5 atau 10 sesi untuk masa tinggal Anda, dengan penawaran tertulis sebelum membayar. Hubungi kami via WhatsApp."
+   },
+   "reason": "Indonesian version of /programmes for Indonesian-speaking clients and companies; hreflang pair with /programmes."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/solusi",
+   "primary": "solusi kebugaran wellness indonesia",
+   "title": {
+    "old": null,
+    "new": "Solusi Kebugaran & Wellness Indonesia | PersonalFitness.id"
+   },
+   "description": {
+    "old": null,
+    "new": "Solusi kebugaran dan wellness Indonesia untuk perusahaan: sesi tim, retreat, sesi tamu pengelola properti, paket agen perjalanan dan lokasi terpencil."
+   },
+   "reason": "Indonesian version of /solutions for Indonesian-speaking clients and companies; hreflang pair with /solutions."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/solusi/perusahaan",
+   "primary": "program wellness perusahaan jakarta",
+   "title": {
+    "old": null,
+    "new": "Program Wellness Perusahaan Jakarta & Bali"
+   },
+   "description": {
+    "old": null,
+    "new": "Program wellness perusahaan Jakarta dan Bali: sesi tim rutin di kantor, mulai dengan sesi percobaan lalu langganan bulanan dengan faktur gabungan."
+   },
+   "reason": "Indonesian version of /solutions/corporate for Indonesian-speaking clients and companies; hreflang pair with /solutions/corporate."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/solusi/retreat",
+   "primary": "tim fitness retreat bali",
+   "title": {
+    "old": null,
+    "new": "Tim Fitness Retreat Bali | PersonalFitness.id"
+   },
+   "description": {
+    "old": null,
+    "new": "Tim fitness retreat Bali dan Indonesia: instruktur dari beberapa disiplin, peralatan portabel dan pengaturan di lokasi. Proposal tertulis untuk retreat Anda."
+   },
+   "reason": "Indonesian version of /solutions/retreats for Indonesian-speaking clients and companies; hreflang pair with /solutions/retreats."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/solusi/property-manager",
+   "primary": "mitra wellness pengelola properti bali",
+   "title": {
+    "old": null,
+    "new": "Mitra Wellness Pengelola Properti Bali"
+   },
+   "description": {
+    "old": null,
+    "new": "Mitra wellness pengelola properti Bali: kami menjalankan sesi grup dan paket personal untuk tamu Anda, dan Anda mendapat komisi yang dibayar bulanan."
+   },
+   "reason": "Indonesian version of /solutions/property-managers for Indonesian-speaking clients and companies; hreflang pair with /solutions/property-managers."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/solusi/agen-perjalanan",
+   "primary": "mitra wellness agen perjalanan bali",
+   "title": {
+    "old": null,
+    "new": "Mitra Wellness Agen Perjalanan Bali | PersonalFitness.id"
+   },
+   "description": {
+    "old": null,
+    "new": "Mitra wellness agen perjalanan Bali dan DMC: paket kebugaran grup dan keluarga selama perjalanan tamu di satu atau beberapa lokasi di Indonesia."
+   },
+   "reason": "Indonesian version of /solutions/travel-agencies for Indonesian-speaking clients and companies; hreflang pair with /solutions/travel-agencies."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "new-page",
+   "page": "/id/solusi/remote-indonesia",
+   "primary": "personal trainer lokasi terpencil indonesia",
+   "title": {
+    "old": null,
+    "new": "Personal Trainer Lokasi Terpencil Indonesia"
+   },
+   "description": {
+    "old": null,
+    "new": "Personal trainer lokasi terpencil Indonesia untuk pulau pribadi, yacht, resor dan estate. Instruktur kami datang untuk masa tinggal singkat atau panjang."
+   },
+   "reason": "Indonesian version of /solutions/remote-indonesia for Indonesian-speaking clients and companies; hreflang pair with /solutions/remote-indonesia."
   }
  ]
 }

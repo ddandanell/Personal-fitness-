@@ -64,7 +64,7 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             <p className="sol-eyebrow">{t.eyebrow}</p>
             <h2>{t.title}</h2>
           </div>
-          <Link to="/solutions" className="text-link booking-paths-biz">{t.forBiz}<ArrowUpRight size={15} /></Link>
+          <Link to={lang === 'id' ? '/id/solusi' : '/solutions'} className="text-link booking-paths-biz">{t.forBiz}<ArrowUpRight size={15} /></Link>
         </div>
         <div className="sol-grid-2">
           <article className="sol-card sol-card--featured booking-path">
@@ -78,9 +78,9 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
               {PRICING.groupSession.tiers.map((tier) => <li key={tier.label}><span>{lang === 'id' ? tier.labelId : tier.label}</span><strong>{formatPrice(tier.price)}</strong></li>)}
               <li><span>{lang === 'id' ? 'Lebih dari 10 orang' : 'More than 10 people'}</span><strong>{lang === 'id' ? 'Atas permintaan' : 'On request'}</strong></li>
             </ul>
-            <Link to="/group-sessions" className="sol-card-link">{t.group.cta}<ArrowUpRight size={15} /></Link>
+            <Link to={lang === 'id' ? '/id/sesi-grup' : '/group-sessions'} className="sol-card-link">{t.group.cta}<ArrowUpRight size={15} /></Link>
             <p className="booking-wa-line"><a href={waGroup({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya sesi grup di WhatsApp' : 'Ask about a group session on WhatsApp'}</a></p>
-            <p className="booking-path-note"><Link to="/solutions/corporate">{t.group.note}</Link> · <a href={waCorporate(undefined, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{t.group.note}</a></p>
+            <p className="booking-path-note"><Link to={lang === 'id' ? '/id/solusi/perusahaan' : '/solutions/corporate'}>{t.group.note}</Link> · <a href={waCorporate(undefined, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{t.group.note}</a></p>
           </article>
           <article className="sol-card booking-path">
             <p className="sol-card-tag"><User size={15} aria-hidden="true" /> {t.packs.tag}</p>
@@ -92,8 +92,8 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
                 <li key={size}><span>{t.packs.pack(size)}</span><strong>{(lang === 'id' ? 'mulai ' : 'from ') + formatPrice(PRICING.tiers[1].perSession[size])}{lang === 'id' ? ' / sesi' : ' / session'}</strong></li>
               ))}
             </ul>
-            <p className="small muted">{lang === 'id' ? 'Harga per orang, tergantung disiplin. Lihat ' : 'Per person, depending on the discipline. See '}<Link to="/pricing" className="inline-link">{lang === 'id' ? 'semua harga' : 'all prices'}</Link>.</p>
-            <Link to="/programmes" className="sol-card-link">{t.packs.cta}<ArrowUpRight size={15} /></Link>
+            <p className="small muted">{lang === 'id' ? 'Harga per orang, tergantung disiplin. Lihat ' : 'Per person, depending on the discipline. See '}<Link to={lang === 'id' ? '/id/harga' : '/pricing'} className="inline-link">{lang === 'id' ? 'semua harga' : 'all prices'}</Link>.</p>
+            <Link to={lang === 'id' ? '/id/paket-personal' : '/programmes'} className="sol-card-link">{t.packs.cta}<ArrowUpRight size={15} /></Link>
             <p className="booking-wa-line"><a href={waPack({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya paket sesi di WhatsApp' : 'Ask about a session pack on WhatsApp'}</a></p>
           </article>
         </div>
