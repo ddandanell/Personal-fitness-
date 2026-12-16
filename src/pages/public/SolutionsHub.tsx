@@ -12,10 +12,7 @@ import {
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
 import { collectionJsonLd } from '@/lib/schema'
-import { whatsappDraftUrl } from '@/lib/whatsapp'
-
-const HUB_WA_DRAFT =
-  "Hi PersonalFitness.id, I'd like a quote for a 3+ session package or a group/corporate program.\nOrganization: \nSolution track (Corporate / Retreat / Property Manager / Travel Agency / Remote Indonesia): \nLocation(s): \nDates & headcount: "
+import { waGeneral } from '@/data/whatsapp'
 
 export function SolutionsHub() {
   const photo = SOLUTION_PHOTOS.general
@@ -55,7 +52,7 @@ export function SolutionsHub() {
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a
-                href={whatsappDraftUrl(HUB_WA_DRAFT)}
+                href={waGeneral()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-whatsapp"

@@ -7,6 +7,7 @@ import type { SolutionSlug } from '@/data/solutions'
 import { trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
+import { corporateMessage, generalMessage, propertyManagerMessage, retreatMessage } from '@/data/whatsapp'
 
 export type SolutionsInquiryProps = {
   solutionType: SolutionSlug
@@ -86,7 +87,16 @@ export function SolutionsInquiry({
   const [statusMessage, setStatusMessage] = useState('')
   const honeypot = useRef<HTMLInputElement>(null)
 
-  const structuredBrief = [
+  // WhatsApp drafts open with the approved section template (src/data/whatsapp.ts); the form details follow.
+  const waOpening =
+    solutionType === 'corporate'
+      ? corporateMessage(/jakarta/i.test(location) ? 'Jakarta' : /bali|canggu|seminyak|ubud|sanur|uluwatu/i.test(location) ? 'Bali' : undefined)
+      : solutionType === 'property-managers'
+        ? propertyManagerMessage()
+        : solutionType === 'general'
+          ? generalMessage()
+          : retreatMessage()
+  const briefDetails = [
     `Hi PersonalFitness.id, I'd like to request a ${meta.title}.`,
     '',
     `Solution track: ${meta.title}`,
@@ -100,9 +110,9 @@ export function SolutionsInquiry({
     notes.trim() ? `Program scope / Notes: ${notes.trim()}` : '',
     '',
     'Please review feasibility and send a written proposal.',
-  ]
-    .filter(Boolean)
-    .join('\n')
+  ].filter(Boolean)
+  const structuredBrief = briefDetails.join('\n')
+  const whatsappBrief = [waOpening, '', ...briefDetails.slice(2)].join('\n')
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -250,7 +260,7 @@ export function SolutionsInquiry({
               </button>
               <a
                 className="btn-whatsapp"
-                href={whatsappDraftUrl(structuredBrief)}
+                href={whatsappDraftUrl(whatsappBrief)}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsApp('solutions_' + solutionType)}
