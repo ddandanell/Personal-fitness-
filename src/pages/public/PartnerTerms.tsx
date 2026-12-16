@@ -25,7 +25,7 @@ export default function PartnerTerms() {
           <p>{liability}</p>
           <h2>7. Contact</h2>
           <p>Email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>. WhatsApp {WHATSAPP_DISPLAY}.</p>
-          <p><Link to="/villa-hotel-partners">Back to the partner programme</Link></p>
+          <p><Link to="/solutions/property-managers">Back to the partner programme</Link></p>
         </div>
       </section>
     </>

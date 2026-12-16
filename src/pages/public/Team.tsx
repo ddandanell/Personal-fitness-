@@ -181,7 +181,7 @@ export default function Team() {
                 <p style={{ marginBottom: 0 }}>
                   For retreats, corporate teams, travel agencies or remote Indonesia deployments, explore{' '}
                   <Link to="/solutions">Solutions</Link>. Villa managers can start on the{' '}
-                  <Link to="/villa-hotel-partners">partner programme</Link>, and private clients can start on{' '}
+                  <Link to="/solutions/property-managers">partner programme</Link>, and private clients can start on{' '}
                   <Link to="/contact">Contact</Link>.
                 </p>
               </div>

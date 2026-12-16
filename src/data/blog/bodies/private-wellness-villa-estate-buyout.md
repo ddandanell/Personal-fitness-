@@ -1,6 +1,6 @@
 Private wellness for a villa estate or resort buyout is a different planning task from a single guest's session. When a group books a whole estate or resort for a wedding week, a family reunion, a retreat or a celebration, the host often wants wellness sessions that feel part of the stay rather than bolted on. That means a schedule across several days, more than one space, possibly more than one discipline and one clear proposal.
 
-Estate and resort managers can arrange this through our [villa and hotel partner programme](/villa-hotel-partners). Groups organising their own stay can also ask directly. Either way, the sessions, spaces, professionals, schedule and full price are agreed in one written proposal before anything is confirmed.
+Estate and resort managers can arrange this through our [villa and hotel partner programme](/solutions/property-managers). Groups organising their own stay can also ask directly. Either way, the sessions, spaces, professionals, schedule and full price are agreed in one written proposal before anything is confirmed.
 
 [Ask about wellness for an estate or resort buyout on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20to%20plan%20wellness%20sessions%20for%20an%20estate%20or%20resort%20buyout.%0AProperty%3A%20%0AArea%3A%20%0ADates%3A%20%0AGuests%3A%20%0AOccasion%3A%20%0ARef%3A%20blog-private-wellness-villa-estate-buyout)
 
@@ -16,7 +16,7 @@ Estate and resort managers can arrange this through our [villa and hotel partner
 
 ### Estate and resort managers
 
-Managers who want to offer wellness to buyout groups can work through the [villa and hotel partner programme](/villa-hotel-partners). The manager passes the group's request, and we send a written proposal for the sessions.
+Managers who want to offer wellness to buyout groups can work through the [villa and hotel partner programme](/solutions/property-managers). The manager passes the group's request, and we send a written proposal for the sessions.
 
 ### Group organisers
 
@@ -142,6 +142,6 @@ Managers who host buyouts regularly can share standard information once: the usu
 
 ## Next step
 
-Estate and resort managers can start through the [villa and hotel partner programme](/villa-hotel-partners). Organisers can send group details through the [enquiry form](/contact). We send one written proposal covering every session.
+Estate and resort managers can start through the [villa and hotel partner programme](/solutions/property-managers). Organisers can send group details through the [enquiry form](/contact). We send one written proposal covering every session.
 
 [Send buyout details on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20propose%20wellness%20sessions%20for%20our%20estate%20or%20resort%20buyout.%0AProperty%3A%20%0AArea%3A%20%0ADates%3A%20%0AGuests%3A%20%0ADisciplines%20of%20interest%3A%20%0AEvents%20to%20avoid%3A%20%0ARef%3A%20blog-private-wellness-villa-estate-buyout)

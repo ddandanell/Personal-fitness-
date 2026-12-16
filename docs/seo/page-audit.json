@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:55:12.716Z",
+  "generatedAt": "2026-12-16T09:50:52.427Z",
   "pages": [
     {
       "path": "/",
@@ -19,7 +19,7 @@
     },
     {
       "path": "/about",
-      "mainWords": 386,
+      "mainWords": 387,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/about",
       "localMinimum": false,
@@ -186,14 +186,6 @@
       "primaryImage": null
     },
     {
-      "path": "/id/mitra-villa",
-      "mainWords": 684,
-      "indexable": true,
-      "canonical": "https://www.personalfitness.id/id/mitra-villa",
-      "localMinimum": false,
-      "primaryImage": null
-    },
-    {
       "path": "/id/paket-personal",
       "mainWords": 618,
       "indexable": true,
@@ -227,7 +219,7 @@
     },
     {
       "path": "/id/solusi/perusahaan",
-      "mainWords": 553,
+      "mainWords": 554,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/solusi/perusahaan",
       "localMinimum": false,
@@ -235,7 +227,7 @@
     },
     {
       "path": "/id/solusi/property-manager",
-      "mainWords": 392,
+      "mainWords": 390,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/solusi/property-manager",
       "localMinimum": false,
@@ -251,7 +243,7 @@
     },
     {
       "path": "/id/solusi/retreat",
-      "mainWords": 319,
+      "mainWords": 320,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/solusi/retreat",
       "localMinimum": false,
@@ -515,7 +507,7 @@
     },
     {
       "path": "/partner-terms",
-      "mainWords": 154,
+      "mainWords": 155,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/partner-terms",
       "localMinimum": false,
@@ -1115,7 +1107,7 @@
     },
     {
       "path": "/solutions",
-      "mainWords": 680,
+      "mainWords": 677,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions",
       "localMinimum": false,
@@ -1131,7 +1123,7 @@
     },
     {
       "path": "/solutions/property-managers",
-      "mainWords": 494,
+      "mainWords": 530,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/property-managers",
       "localMinimum": false,
@@ -1171,7 +1163,7 @@
     },
     {
       "path": "/team",
-      "mainWords": 492,
+      "mainWords": 494,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/team",
       "localMinimum": false,
@@ -1192,14 +1184,6 @@
       "canonical": "https://www.personalfitness.id/travel-personal-trainer",
       "localMinimum": false,
       "primaryImage": "/images/editorial/travel-personal-trainer.webp"
-    },
-    {
-      "path": "/villa-hotel-partners",
-      "mainWords": 769,
-      "indexable": true,
-      "canonical": "https://www.personalfitness.id/villa-hotel-partners",
-      "localMinimum": false,
-      "primaryImage": "/images/editorial/villa-hotel-partners-20261118.webp"
     },
     {
       "path": "/villademo",
@@ -1388,5 +1372,5 @@
   ],
   "locationPages": 41,
   "minimumLocationWords": 1406,
-  "uniquePrimaryImages": 117
+  "uniquePrimaryImages": 116
 }

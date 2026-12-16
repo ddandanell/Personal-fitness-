@@ -17,22 +17,22 @@ export const RATE_CARD_WA_DRAFT = "Hi PersonalFitness.id, I manage holiday prope
 
 const benefits = [
   ['Commission', 'You earn commission on the sessions your guests book with us, paid monthly with a clear statement.'],
-  ['An extra service for your guests', 'Group sessions and personal training packs at the property, delivered by our own instructors.'],
+  ['An extra service for your villa guests', 'Group sessions and personal training packs at the villa or property, delivered by our own instructors.'],
   ['No work for your team', 'Guests book with us directly. We handle scheduling, equipment, the session and payment.'],
 ] as const
 
 const steps = [
   ['01', 'You recommend us', 'Share our link, QR card or WhatsApp with your guests before or during their stay.'],
   ['02', 'The guest books', 'Your guest books a group session or a personal pack with us and gets a written quote.'],
-  ['03', 'We deliver', 'Our instructor arrives at the property with equipment and runs the session.'],
+  ['03', 'We deliver', 'Our instructor arrives at the villa or property with equipment and runs the session.'],
   ['04', 'Commission is paid monthly', 'Each month you receive a statement of your guest bookings and your commission.'],
 ] as const
 
 export default function SolutionsPropertyManagers() {
   const photo = SOLUTION_PHOTOS['property-managers']
   const structuredData = solutionServiceJsonLd({
-    name: 'Wellness partner for property managers in Bali',
-    description: 'In-villa group sessions and personal training packs for guests of Bali property managers, delivered by PersonalFitness.id instructors, with commission paid monthly.',
+    name: 'Wellness partner for villa & property managers in Bali',
+    description: 'In-villa group sessions and personal training packs for guests of Bali villa and property managers, delivered by PersonalFitness.id instructors, with commission paid monthly.',
     path: '/solutions/property-managers',
     serviceType: 'Guest wellness sessions for property managers',
     areaServed: ['Bali'],
@@ -44,7 +44,7 @@ export default function SolutionsPropertyManagers() {
       <section className="sol-hero">
         <div className="shell sol-hero-grid">
           <div>
-            <p className="sol-eyebrow">Property managers · Villa companies · Holiday rentals</p>
+            <p className="sol-eyebrow">Villa managers · Property managers · Villa companies · Holiday rentals</p>
             <h1>{SEO?.h1 || 'Wellness partner for property managers in Bali'}</h1>
             <p className="sol-lead">{SEO?.intro || 'You recommend us to your guests. We deliver the sessions at your properties. You earn commission, paid monthly.'}</p>
             <div className="sol-actions">
@@ -129,8 +129,8 @@ export default function SolutionsPropertyManagers() {
         <div className="shell sol-split">
           <div>
             <p className="sol-eyebrow">Rate card</p>
-            <h2>Get the rate card for your properties</h2>
-            <p className="sol-lead">Tell us your company, number of properties and areas. We send the rate card and partner terms.</p>
+            <h2>Get the rate card for your villas and properties</h2>
+            <p className="sol-lead">Tell us your company, number of villas or properties and areas. We send the rate card and partner terms.</p>
             <ul className="sol-checklist">
               {['Our own instructors deliver every booking', 'One written quote per guest booking', 'Monthly statement and commission payment'].map((item) => (
                 <li key={item}><Check size={18} aria-hidden="true" /><span>{item}</span></li>
@@ -142,7 +142,6 @@ export default function SolutionsPropertyManagers() {
               <MessageCircle size={16} aria-hidden="true" />
               Request rate card
             </a>
-            <Link to="/villa-hotel-partners" className="btn-secondary">Villa partner programme<ArrowRight size={15} aria-hidden="true" /></Link>
             <Link to="/partner-terms" className="btn-ghost">Partner terms<ArrowRight size={15} aria-hidden="true" /></Link>
           </div>
         </div>
@@ -152,7 +151,7 @@ export default function SolutionsPropertyManagers() {
       <SolutionsInquiry
         solutionType="property-managers"
         heading="Request the rate card"
-        subheading="Share your company, properties and areas. We reply with the rate card and partner terms in writing."
+        subheading="Share your company, villas or properties and areas. We reply with the rate card and partner terms in writing."
       />
     </>
   )

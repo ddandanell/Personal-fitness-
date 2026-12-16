@@ -1,7 +1,6 @@
 /** EN <-> ID page pairs for hreflang and the header language switcher. */
 export const LANGUAGE_PAIRS: ReadonlyArray<readonly [string, string]> = [
   ['/', '/id'],
-  ['/villa-hotel-partners', '/id/mitra-villa'],
   ['/pricing', '/id/harga'],
   ['/group-sessions', '/id/sesi-grup'],
   ['/programmes', '/id/paket-personal'],
@@ -13,7 +12,7 @@ export const LANGUAGE_PAIRS: ReadonlyArray<readonly [string, string]> = [
   ['/solutions/remote-indonesia', '/id/solusi/remote-indonesia'],
 ]
 
-export const ID_PAGE_PATHS = LANGUAGE_PAIRS.map(([, id]) => id).filter((path) => path !== '/id' && path !== '/id/mitra-villa')
+export const ID_PAGE_PATHS = LANGUAGE_PAIRS.map(([, id]) => id).filter((path) => path !== '/id')
 
 const clean = (pathname: string) => (pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname) || '/'
 

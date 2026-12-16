@@ -341,8 +341,8 @@
     },
     "/id/mitra-villa": {
       "type": "partners",
-      "money": true,
-      "status": "live",
+      "money": false,
+      "status": "redirected",
       "priority": "P2",
       "primary": "program mitra villa bali",
       "secondary": [
@@ -350,7 +350,9 @@
         "layanan yoga untuk tamu villa",
         "wellness untuk villa"
       ],
-      "anchor": "program mitra villa di Bali"
+      "anchor": "program mitra villa di Bali",
+      "redirectTo": "/id/solusi/property-manager",
+      "mergedNote": "Owner-approved 2026-12-16: page taken offline with 301 to /id/solusi/property-manager; locked keywords merged into that page as secondary keywords."
     },
     "/jakarta": {
       "type": "area",
@@ -1007,7 +1009,7 @@
       "priority": "P3",
       "primary": "how to book fitness sessions for villa guests",
       "secondary": [],
-      "target": "/villa-hotel-partners"
+      "target": "/solutions/property-managers"
     },
     "/resources/jakarta-apartment-session": {
       "type": "support",
@@ -1312,8 +1314,8 @@
     },
     "/villa-hotel-partners": {
       "type": "partners",
-      "money": true,
-      "status": "live",
+      "money": false,
+      "status": "redirected",
       "priority": "P2",
       "primary": "villa wellness partner programme bali",
       "secondary": [
@@ -1327,7 +1329,9 @@
         "impressions": 3,
         "clicks": 0,
         "position": 3.7
-      }
+      },
+      "redirectTo": "/solutions/property-managers",
+      "mergedNote": "Owner-approved 2026-12-16: page taken offline with 301 to /solutions/property-managers; locked keywords merged into that page as secondary keywords."
     },
     "/zumba-dance-fitness": {
       "type": "service",
@@ -1404,7 +1408,7 @@
       "priority": "P3",
       "primary": "villa wellness schedule for guests",
       "secondary": [],
-      "target": "/villa-hotel-partners"
+      "target": "/solutions/property-managers"
     },
     "/resources/single-session-deposit-or-full-upfront-pack-how-payment-confirmation-works": {
       "type": "support",
@@ -1480,7 +1484,7 @@
         "villa upsell ideas bali",
         "in-villa yoga for guests revenue"
       ],
-      "target": "/villa-hotel-partners"
+      "target": "/solutions/property-managers"
     },
     "/resources/pilates-without-a-reformer-bali-villa": {
       "type": "support",
@@ -1649,7 +1653,7 @@
         "villa estate group fitness",
         "private estate wellness sessions"
       ],
-      "target": "/villa-hotel-partners"
+      "target": "/solutions/property-managers"
     },
     "/resources/raja-ampat-remote-wellness-logistics": {
       "type": "support",
@@ -1908,7 +1912,13 @@
       "secondary": [
         "guest wellness sessions for property managers",
         "villa rental guest activities Bali",
-        "holiday rental fitness partner Bali"
+        "holiday rental fitness partner Bali",
+        "villa wellness partner programme bali",
+        "villa wellness partner Bali",
+        "wellness services for villa guests",
+        "villa guest activities bali",
+        "in-villa yoga for guests",
+        "villa management partnership bali"
       ],
       "anchor": "wellness partner for property managers in Bali"
     },
@@ -1992,7 +2002,13 @@
       "status": "live",
       "priority": "P2",
       "primary": "mitra wellness pengelola properti bali",
-      "secondary": [],
+      "secondary": [
+        "program mitra villa bali",
+        "program mitra wellness villa bali",
+        "kerja sama villa wellness bali",
+        "layanan yoga untuk tamu villa",
+        "wellness untuk villa"
+      ],
       "anchor": "mitra wellness pengelola properti di Bali",
       "hreflangPair": "/solutions/property-managers"
     },

@@ -1,6 +1,6 @@
 A weekly villa wellness schedule works best when it is a simple guest option, not a timetable that promises an instructor before anybody has checked availability. A villa manager can offer private yoga, private strength training, mat Pilates, mobility coaching, boxing fitness and guided meditation through one clear process. Each guest still chooses a named session, an address, a participant count and a realistic time window.
 
-This guide answers one practical question: how can a villa manager plan a recurring wellness rhythm without turning reception into a booking agency? The commercial programme is explained on the [villa wellness partner page](/villa-hotel-partners). The guide below focuses on the weekly operating plan, the room, the guest message and the information a coordinator needs before a visit can be confirmed.
+This guide answers one practical question: how can a villa manager plan a recurring wellness rhythm without turning reception into a booking agency? The commercial programme is explained on the [villa wellness partner page](/solutions/property-managers). The guide below focuses on the weekly operating plan, the room, the guest message and the information a coordinator needs before a visit can be confirmed.
 
 It does not create a guaranteed daily class, publish an unconfirmed group rate or replace the written quote for each accepted booking.
 
@@ -105,6 +105,6 @@ The useful measure is whether the request reaches the coordinator with enough in
 
 ## Send the villa details
 
-When the property is ready, open the [villa wellness partner programme](/villa-hotel-partners). The page includes the guest menu, partner terms and a WhatsApp form. Send the company name, number of villas, areas, villas to start with, space for two mats and preferred guest-menu language.
+When the property is ready, open the [villa wellness partner programme](/solutions/property-managers). The page includes the guest menu, partner terms and a WhatsApp form. Send the company name, number of villas, areas, villas to start with, space for two mats and preferred guest-menu language.
 
 There is no sales meeting and no calendar booking. A person reviews the details and replies. WhatsApp +62 811-3803-488 or email hello@personalfitness.id. The next step is a clear operating brief for the first villa, not an unsupported promise across the whole portfolio.

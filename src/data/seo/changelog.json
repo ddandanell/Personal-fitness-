@@ -2889,6 +2889,65 @@
     "new": "Personal trainer lokasi terpencil Indonesia untuk pulau pribadi, yacht, resor dan estate. Instruktur kami datang untuk masa tinggal singkat atau panjang."
    },
    "reason": "Indonesian version of /solutions/remote-indonesia for Indonesian-speaking clients and companies; hreflang pair with /solutions/remote-indonesia."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "merge-redirect",
+   "page": "/villa-hotel-partners",
+   "redirectTo": "/solutions/property-managers",
+   "mergedKeywords": [
+    "villa wellness partner programme bali",
+    "villa wellness partner Bali",
+    "wellness services for villa guests",
+    "villa guest activities bali",
+    "in-villa yoga for guests",
+    "villa management partnership bali"
+   ],
+   "reason": "Owner-approved 2026-12-16: villa partner page taken offline with permanent 301 to /solutions/property-managers. Locked keywords merged into /solutions/property-managers as secondary keywords; primary of /solutions/property-managers unchanged."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "merge-redirect",
+   "page": "/id/mitra-villa",
+   "redirectTo": "/id/solusi/property-manager",
+   "mergedKeywords": [
+    "program mitra villa bali",
+    "program mitra wellness villa bali",
+    "kerja sama villa wellness bali",
+    "layanan yoga untuk tamu villa",
+    "wellness untuk villa"
+   ],
+   "reason": "Owner-approved 2026-12-16: villa partner page taken offline with permanent 301 to /id/solusi/property-manager. Locked keywords merged into /id/solusi/property-manager as secondary keywords; primary of /id/solusi/property-manager unchanged."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "title-meta",
+   "page": "/solutions/property-managers",
+   "primary": "property manager wellness partner Bali",
+   "title": {
+    "old": "Wellness Partner for Property Managers in Bali",
+    "new": "Villa & Property Manager Wellness Partner Bali"
+   },
+   "description": {
+    "old": "Wellness partner for property managers in Bali: we deliver group sessions and personal packs to your guests, you earn commission, paid monthly.",
+    "new": "Wellness partner for villa & property managers in Bali: in-villa group sessions and personal packs for your guests. You earn commission, paid monthly."
+   },
+   "reason": "Owner-approved 2026-12-16: make villa clear after merging /villa-hotel-partners."
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "title-meta",
+   "page": "/id/solusi/property-manager",
+   "primary": "mitra wellness pengelola properti bali",
+   "title": {
+    "old": "Mitra Wellness Pengelola Properti Bali",
+    "new": "Mitra Wellness Pengelola Villa & Properti Bali"
+   },
+   "description": {
+    "old": "Mitra wellness pengelola properti Bali: kami menjalankan sesi grup dan paket personal untuk tamu Anda, dan Anda mendapat komisi yang dibayar bulanan.",
+    "new": "Mitra wellness pengelola villa & properti di Bali: kami menjalankan sesi grup dan paket personal untuk tamu villa Anda, dan Anda mendapat komisi bulanan."
+   },
+   "reason": "Owner-approved 2026-12-16: make villa clear after merging /id/mitra-villa."
   }
  ]
 }

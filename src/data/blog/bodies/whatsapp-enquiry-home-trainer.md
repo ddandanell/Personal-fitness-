@@ -54,7 +54,7 @@ If the window is not available, we say so. That is cheaper than a professional s
 
 Do not ask for a free intro in the first message. We do not run one. The first session is quoted in writing. Packages live on 3, 5 and 10 session [programmes](/programmes) after you know the hour fitted. Mixing six different session types in week one is a bad first message. Pick one hour. Add a block later.
 
-If you are a villa manager booking for a guest, say so. Include the guest-facing contact, the entrance instruction and whether the guest will be present. Do not put personal session notes on a public reception timetable. Partner enquiries can start on [villa and hotel partnerships](/villa-hotel-partners) and still use the same five-line WhatsApp once the session is named.
+If you are a villa manager booking for a guest, say so. Include the guest-facing contact, the entrance instruction and whether the guest will be present. Do not put personal session notes on a public reception timetable. Partner enquiries can start on [villa and hotel partnerships](/solutions/property-managers) and still use the same five-line WhatsApp once the session is named.
 
 If two households want two hours, send two windows. Do not hide a second address inside one message and expect one quote to cover both. Canggu and Ubud are not the same cluster. South Jakarta and BSD are not the same cluster.
 

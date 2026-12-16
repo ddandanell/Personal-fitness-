@@ -116,6 +116,10 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/villa-hotel-partners", "destination": "/solutions/property-managers", "statusCode": 301 },
+    { "source": "/villa-hotel-partners/", "destination": "/solutions/property-managers", "statusCode": 301 },
+    { "source": "/id/mitra-villa", "destination": "/id/solusi/property-manager", "statusCode": 301 },
+    { "source": "/id/mitra-villa/", "destination": "/id/solusi/property-manager", "statusCode": 301 },
     {
       "source": "/locations",
       "destination": "/service-areas",

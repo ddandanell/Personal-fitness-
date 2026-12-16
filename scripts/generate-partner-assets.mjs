@@ -201,7 +201,7 @@ text(first, 'Reschedule up to 24h before if supply allows. Changes inside 24h ar
 rect(first, M, 34, W, 42, C.sage)
 link(first, 'WhatsApp +62 811-3803-488', 'https://wa.me/628113803488', M + 12, 57, 10.3)
 link(first, 'hello@personalfitness.id', 'mailto:hello@personalfitness.id', 333, 58, 9)
-link(first, 'personalfitness.id/villa-hotel-partners', 'https://www.personalfitness.id/villa-hotel-partners', M + 12, 43, 8.7)
+link(first, 'personalfitness.id/solutions/property-managers', 'https://www.personalfitness.id/solutions/property-managers', M + 12, 43, 8.7)
 text(first, 'Replies 08:00-20:00 Bali time', 333, 43, 8)
 
 // Page two holds the commercial and operating details.

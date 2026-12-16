@@ -67,7 +67,7 @@ const mobileGroupsId = [
       ['/how-it-works', 'Cara kerja'],
       ['/about', 'Tentang kami'],
       ['/faq', 'FAQ'],
-      ['/id/mitra-villa', 'Program mitra villa'],
+      ['/id/solusi/property-manager', 'Pengelola villa & properti'],
     ],
   },
   {
@@ -391,7 +391,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <p className="footer-heading">{isId ? 'Perusahaan' : 'Company'}</p>
             <Link to="/about">{isId ? 'Tentang kami' : 'About'}</Link>
             <Link to="/professional-standards">{isId ? 'Standar profesional' : 'Standards'}</Link>
-            <Link to={isId ? '/id/mitra-villa' : '/villa-hotel-partners'}>{isId ? 'Untuk pengelola villa: bermitra dengan kami' : 'For villa management: partner with us'}</Link>
+            <Link to={isId ? '/id/solusi/property-manager' : '/solutions/property-managers'}>{isId ? 'Untuk pengelola villa & properti: bermitra dengan kami' : 'For villa & property managers: partner with us'}</Link>
             <Link to="/partner-terms">{isId ? 'Ketentuan mitra' : 'Partner terms'}</Link>
             <Link to="/team">{isId ? 'Tim' : 'Team'}</Link>
             <Link to="/resources">{isId ? 'Panduan' : 'Guides'}</Link>

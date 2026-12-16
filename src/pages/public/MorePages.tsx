@@ -925,7 +925,7 @@ export function ContactPage() {
             </details>
           ))}
           <div className="cluster" style={{ marginTop: '1.25rem' }}>
-            <Link to="/villa-hotel-partners" className="text-link">Villa partner programme<ArrowUpRight size={15} /></Link>
+            <Link to="/solutions/property-managers" className="text-link">Villa partner programme<ArrowUpRight size={15} /></Link>
             <Link to="/pricing" className="text-link">Packages &amp; quotes<ArrowUpRight size={15} /></Link>
             <Link to="/how-it-works" className="text-link">How it works<ArrowUpRight size={15} /></Link>
           </div>
@@ -1048,7 +1048,7 @@ export function AboutPage() {
           </p>
           <h2>Villa &amp; hospitality partners</h2>
           <p>
-            Villa managers and boutique hotels looking to offer a curated guest wellness menu can explore our <Link to="/villa-hotel-partners">partner programme</Link> and <Link to="/partner-terms">partner terms</Link>.
+            Villa managers and boutique hotels looking to offer a curated guest wellness menu can explore our <Link to="/solutions/property-managers">partner programme</Link> and <Link to="/partner-terms">partner terms</Link>.
           </p>
           <h2>Direct contact</h2>
           <p>

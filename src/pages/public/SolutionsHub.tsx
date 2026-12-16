@@ -150,7 +150,7 @@ export function SolutionsHub() {
             </p>
           </div>
           <div className="sol-actions">
-            <Link to="/villa-hotel-partners" className="btn-secondary">
+            <Link to="/solutions/property-managers" className="btn-secondary">
               Villa & hotel partners
               <ArrowRight size={15} aria-hidden="true" />
             </Link>

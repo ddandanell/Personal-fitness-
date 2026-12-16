@@ -263,7 +263,7 @@ export default function Home() {
               <li>
                 <Check size={17} />
                 <span>
-                  Managing a villa? View the <Link to="/villa-hotel-partners">partner programme</Link> or{' '}
+                  Managing a villa? View the <Link to="/solutions/property-managers">partner programme</Link> or{' '}
                   <Link to="/id">Bahasa Indonesia</Link>
                 </span>
               </li>

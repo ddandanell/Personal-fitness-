@@ -1,6 +1,6 @@
 Here is how villa managers add wellness revenue in Bali without hiring staff or building a gym: guests book a group session or personal pack in their own villa and the guest pays us. A coordinator handles the quote, the professional and the payment, so your team only shares the villa and the time.
 
-That is the whole idea behind our [villa wellness partner programme](/villa-hotel-partners). This guide shows what it looks like in practice, what your guests can book, how the partner terms work, and how to test it at one or two villas before you roll it out.
+That is the whole idea behind our [villa wellness partner programme](/solutions/property-managers). This guide shows what it looks like in practice, what your guests can book, how the partner terms work, and how to test it at one or two villas before you roll it out.
 
 [Ask about a 30-day partner pilot on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%20manage%20villas%20in%20Bali%20and%20would%20like%20to%20hear%20about%20the%20partner%20programme.%0AVillas%3A%20%0AAreas%3A%20%0ARef%3A%20blog-how-villa-managers-add-wellness-revenue)
 
@@ -75,7 +75,7 @@ You do not need to commit your whole portfolio. The partner terms start with a 3
 
 A pilot answers the practical questions quickly. Which villas have the right space? Do guests prefer yoga or training? Does the menu card work better in the living room or the bedroom? After a month, you have real bookings from your own guests to judge by, rather than someone else's forecast.
 
-To start, send the villas, the areas and the week you want to begin. There is no sales meeting. A person replies by email at hello@personalfitness.id or on WhatsApp, between 08:00 and 20:00 Bali time. The short [villa partner terms](/partner-terms) set out attribution, the pilot and guest privacy in plain English, and the [villa wellness partner programme in Bali](/villa-hotel-partners) page has the full menu.
+To start, send the villas, the areas and the week you want to begin. There is no sales meeting. A person replies by email at hello@personalfitness.id or on WhatsApp, between 08:00 and 20:00 Bali time. The short [villa partner terms](/partner-terms) set out attribution, the pilot and guest privacy in plain English, and the [villa wellness partner programme in Bali](/solutions/property-managers) page has the full menu.
 
 ## Questions people ask
 

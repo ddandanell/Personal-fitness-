@@ -13,8 +13,6 @@ import { CityPage, CityOrAreaOrService } from '@/pages/public/CityPages'
 import { AboutPage, ContactPage, FaqPage, LegalPage, PricingPage, Programmes, ServiceAreas, ServicesHub, Standards } from '@/pages/public/MorePages'
 import { BlogArticle, BlogIndex } from '@/pages/public/Blog'
 import HowItWorksPage from '@/pages/public/WellnessHowItWorks'
-import Partners from '@/pages/public/Partners'
-import IndonesianPartners from '@/pages/public/IndonesianPartners'
 import { IndonesianGroupSessions, IndonesianPersonalPacks, IndonesianPricing, IndonesianSolutionsHub, IndonesianCorporate, IndonesianRetreats, IndonesianPropertyManagers, IndonesianTravelAgencies, IndonesianRemoteIndonesia } from '@/pages/public/IndonesianPages'
 import PartnerTerms from '@/pages/public/PartnerTerms'
 import PartnerMenu from '@/pages/public/PartnerMenu'
@@ -69,7 +67,6 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/id" element={<IndonesianHome />} />
-          <Route path="/id/mitra-villa" element={<IndonesianPartners />} />
           <Route path="/id/harga" element={<IndonesianPricing />} />
           <Route path="/id/sesi-grup" element={<IndonesianGroupSessions />} />
           <Route path="/id/paket-personal" element={<IndonesianPersonalPacks />} />
@@ -95,7 +92,6 @@ export default function App() {
           <Route path="/programmes" element={<Programmes />} />
           <Route path="/wellness-plan" element={<Navigate to="/programmes" replace />} />
           <Route path="/fitness-programmes" element={<Navigate to="/programmes" replace />} />
-          <Route path="/villa-hotel-partners" element={<Partners />} />
           <Route path="/partner-terms" element={<PartnerTerms />} />
           <Route path="/partners/menu" element={<PartnerMenu />} />
           <Route path="/team" element={<Team />} />

@@ -131,7 +131,7 @@ export default function IndonesianHome() {
           </div>
           <div className="cluster">
             <a href="https://villademo.personalfitness.id/" target="_blank" rel="noopener noreferrer" className="button button-primary">Lihat demo<ArrowUpRight size={16} /></a>
-            <Link to="/id/mitra-villa" className="button button-outline">Halaman mitra villa</Link>
+            <Link to="/id/solusi/property-manager" className="button button-outline">Halaman mitra villa</Link>
           </div>
         </div>
       </section>

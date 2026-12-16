@@ -476,7 +476,7 @@ export function IndonesianSolutionsHub() {
         ['Cadangan & keselamatan', 'Instruktur cadangan disiapkan jika tersedia, dan sesi menyesuaikan kondisi cuaca dan tempat.'],
       ]} />
 
-      <LinkBand eyebrow="Mitra villa & perjalanan privat" title="Mencari menu tamu di villa atau latihan di charter privat?" lead="Selain lima jalur di atas, kami menjalankan program mitra villa dan latihan perjalanan di yacht atau pulau privat." links={[['/id/mitra-villa', 'Program mitra villa'], ['/travel-personal-trainer', 'Latihan perjalanan privat']]} />
+      <LinkBand eyebrow="Mitra villa & perjalanan privat" title="Mencari menu tamu di villa atau latihan di charter privat?" lead="Selain lima jalur di atas, kami bekerja sama dengan pengelola villa dan menawarkan latihan perjalanan di yacht atau pulau privat." links={[['/id/solusi/property-manager', 'Pengelola villa & properti'], ['/travel-personal-trainer', 'Latihan perjalanan privat']]} />
 
       <SolutionsInquiry solutionType="general" heading="Minta proposal B2B yang sesuai kebutuhan" subheading="Sebutkan organisasi, lokasi, tanggal dan jumlah orang. Kami cek kelayakan dan membalas dengan proposal tertulis yang jelas sebelum ada komitmen." />
     </div>
@@ -613,14 +613,14 @@ export function IndonesianPropertyManagers() {
   return (
     <div lang="id">
       <StructuredData data={solutionServiceJsonLd({
-        name: 'Mitra wellness pengelola properti di Bali',
-        description: 'Sesi grup dan paket latihan personal di properti untuk tamu pengelola properti di Bali, dijalankan oleh instruktur PersonalFitness.id, dengan komisi dibayar bulanan.',
+        name: 'Mitra wellness pengelola villa & properti di Bali',
+        description: 'Sesi grup dan paket latihan personal di properti untuk tamu pengelola villa dan properti di Bali, dijalankan oleh instruktur PersonalFitness.id, dengan komisi dibayar bulanan.',
         path: '/id/solusi/property-manager', serviceType: 'Sesi wellness tamu untuk pengelola properti', areaServed: ['Bali'], photo,
       })} />
       <Hero
         path="/id/solusi/property-manager"
-        eyebrow="Pengelola properti · Perusahaan villa · Sewa liburan"
-        fallbackH1="Mitra wellness pengelola properti di Bali"
+        eyebrow="Pengelola villa · Pengelola properti · Perusahaan villa · Sewa liburan"
+        fallbackH1="Mitra wellness pengelola villa & properti di Bali"
         fallbackIntro="Anda merekomendasikan kami ke tamu Anda. Kami menjalankan sesi di properti Anda. Anda mendapat komisi, dibayar setiap bulan."
         photo={photo}
         actions={<>
@@ -630,13 +630,13 @@ export function IndonesianPropertyManagers() {
       />
       <Cards eyebrow="Yang Anda dapatkan" title="Lebih banyak untuk tamu Anda, tanpa pekerjaan tambahan bagi tim Anda" cols={3} featuredFirst items={[
         ['Komisi', 'Anda mendapat komisi atas sesi yang dipesan tamu Anda, dibayar setiap bulan dengan laporan yang jelas.'],
-        ['Layanan tambahan untuk tamu', 'Sesi grup dan paket latihan personal di properti, dijalankan oleh instruktur kami sendiri.'],
+        ['Layanan tambahan untuk tamu villa', 'Sesi grup dan paket latihan personal di villa atau properti, dijalankan oleh instruktur kami sendiri.'],
         ['Tanpa pekerjaan bagi tim Anda', 'Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
       ]} />
       <Steps eyebrow="Cara kerja" title="Tamu memesan, kami menjalankan, Anda dibayar setiap bulan" dark steps={[
         ['01', 'Anda merekomendasikan kami', 'Bagikan tautan, kartu QR atau WhatsApp kami ke tamu sebelum atau selama masa tinggal.'],
         ['02', 'Tamu memesan', 'Tamu Anda memesan sesi grup atau paket personal ke kami dan menerima penawaran tertulis.'],
-        ['03', 'Kami menjalankan sesi', 'Instruktur kami datang ke properti membawa peralatan dan menjalankan sesi.'],
+        ['03', 'Kami menjalankan sesi', 'Instruktur kami datang ke villa atau properti membawa peralatan dan menjalankan sesi.'],
         ['04', 'Komisi dibayar bulanan', 'Setiap bulan Anda menerima laporan pemesanan tamu dan komisi Anda.'],
       ]} />
       <section className="sol-section sol-section--stone" lang="id">
@@ -666,8 +666,8 @@ export function IndonesianPropertyManagers() {
           </div>
         </div>
       </section>
-      <LinkBand eyebrow="Rate card" title="Dapatkan rate card untuk properti Anda" lead="Sebutkan perusahaan, jumlah properti dan area Anda. Kami mengirim rate card dan ketentuan mitra. Mengelola villa dan ingin program tamu di villa? Lihat juga program mitra villa kami." links={[['/id/mitra-villa', 'Program mitra villa'], ['/partner-terms', 'Ketentuan mitra']]} />
-      <SolutionsInquiry solutionType="property-managers" heading="Minta rate card" subheading="Sebutkan perusahaan, properti dan area Anda. Kami membalas dengan rate card dan ketentuan mitra secara tertulis." />
+      <LinkBand eyebrow="Rate card" title="Dapatkan rate card untuk properti Anda" lead="Sebutkan perusahaan, jumlah villa atau properti dan area Anda. Kami mengirim rate card dan ketentuan mitra." links={[['/partner-terms', 'Ketentuan mitra']]} />
+      <SolutionsInquiry solutionType="property-managers" heading="Minta rate card" subheading="Sebutkan perusahaan, villa atau properti dan area Anda. Kami membalas dengan rate card dan ketentuan mitra secara tertulis." />
     </div>
   )
 }

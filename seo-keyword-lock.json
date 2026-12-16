@@ -70,8 +70,8 @@
     },
     "/villa-hotel-partners": {
       "primaryKeyword": "villa wellness partner Bali",
-      "role": "hub-or-service",
-      "commercialOwner": "/villa-hotel-partners"
+      "role": "redirected",
+      "commercialOwner": "/solutions/property-managers"
     },
     "/partner-terms": {
       "primaryKeyword": "villa partner terms Bali",
@@ -85,8 +85,8 @@
     },
     "/id/mitra-villa": {
       "primaryKeyword": "program mitra wellness villa bali",
-      "role": "hub-or-service",
-      "commercialOwner": "/id/mitra-villa"
+      "role": "redirected",
+      "commercialOwner": "/id/solusi/property-manager"
     },
     "/professional-standards": {
       "primaryKeyword": "private trainer vetting Bali",

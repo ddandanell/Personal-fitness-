@@ -1,4 +1,4 @@
-Villa managers and hotel hosts can book private fitness for guests without turning the reception desk into a clinic or a marketplace. PersonalFitness.id coordinates private strength training, private yoga, mat Pilates, mobility, boxing fitness and guided meditation at properties in published Bali and Jakarta clusters. The commercial pages are [villa and hotel partnerships](/villa-hotel-partners) and [contact](/contact). This article is the investigation layer: what the host sends, what the guest never puts on a public timetable, and how the quote is built.
+Villa managers and hotel hosts can book private fitness for guests without turning the reception desk into a clinic or a marketplace. PersonalFitness.id coordinates private strength training, private yoga, mat Pilates, mobility, boxing fitness and guided meditation at properties in published Bali and Jakarta clusters. The commercial pages are [villa and hotel partnerships](/solutions/property-managers) and [contact](/contact). This article is the investigation layer: what the host sends, what the guest never puts on a public timetable, and how the quote is built.
 
 If you searched how to arrange a personal trainer for villa guests, start with permission and a named session. Give your guest a choice of sessions, then confirm the service, number of guests and preferred time with the coordinator.
 
@@ -52,10 +52,10 @@ If the guest checks out early, unused prepaid visits follow the validity window.
 4. Name a two-hour window.
 5. Keep medical and ID files out.
 6. Tell the gate staff.
-7. Open [villa and hotel partnerships](/villa-hotel-partners) if you want a repeating menu.
+7. Open [villa and hotel partnerships](/solutions/property-managers) if you want a repeating menu.
 8. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-A guest hour is useful when the property, the guest and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on [partnerships](/villa-hotel-partners) or the [homepage](/) and send the cluster.
+A guest hour is useful when the property, the guest and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on [partnerships](/solutions/property-managers) or the [homepage](/) and send the cluster.
 
 ## Who speaks to WhatsApp
 

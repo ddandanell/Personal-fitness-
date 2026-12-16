@@ -64,8 +64,6 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 - https://www.personalfitness.id/jakarta/guided-meditation
 - https://www.personalfitness.id/service-areas
 - https://www.personalfitness.id/resources
-- https://www.personalfitness.id/villa-hotel-partners
-- https://www.personalfitness.id/id/mitra-villa
 - https://www.personalfitness.id/partner-terms
 - https://www.personalfitness.id/team
 
@@ -73,8 +71,8 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 
 Built for villa managers and hospitality teams who want a wellness menu in the villas they manage. Guests still book on the public site. An instructor comes to the villa, as supply allows, the guest pays from the written quote. Partner terms are short and in writing.
 
-- Partner programme: https://www.personalfitness.id/villa-hotel-partners
-- Bahasa: https://www.personalfitness.id/id/mitra-villa
+- Villa & property managers: https://www.personalfitness.id/solutions/property-managers
+- Bahasa: https://www.personalfitness.id/id/solusi/property-manager
 - Partner terms: https://www.personalfitness.id/partner-terms
 - Printable menu: https://www.personalfitness.id/partners/menu
 - PDF: https://www.personalfitness.id/partners/villa-wellness-menu.pdf
