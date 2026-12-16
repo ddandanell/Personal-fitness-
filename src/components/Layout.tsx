@@ -9,34 +9,46 @@ import { installAnalytics, trackEvent, trackPageView, trackWhatsApp } from '@/li
 import { partner } from '@/config/partner'
 import WhatsAppFloat from '@/components/WhatsAppFloat'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF, SITE_ORIGIN } from '@/data/company'
-import { capturePartnerRef, partnerRef, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
+import { capturePartnerRef, DEFAULT_WHATSAPP_MESSAGE_ID, partnerRef, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
 import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
 
 const solutionsLinks = [
-  { to: '/solutions', label: 'All Solutions', desc: 'Turnkey fitness & wellness operations across Indonesia' },
-  { to: '/solutions/retreats', label: 'Retreats', desc: 'Training teams, equipment supply & on-site coordination' },
-  { to: '/solutions/corporate', label: 'Corporate Wellness', desc: 'Ongoing company fitness programs in Bali & Jakarta' },
+  { to: '/solutions', label: 'All Solutions', desc: 'For companies & partners across Indonesia' },
+  { to: '/solutions/corporate', label: 'Corporate Wellness', desc: 'Regular team sessions in Bali & Jakarta: pilot, then subscription' },
+  { to: '/solutions/retreats', label: 'Retreats', desc: 'Coaching team, equipment & on-site coordination' },
+  { to: '/solutions/property-managers', label: 'Property Managers', desc: 'Guest sessions at your properties, no work for your team' },
   { to: '/solutions/travel-agencies', label: 'Travel Agencies & DMCs', desc: 'Group & family wellness packages across itineraries' },
-  { to: '/solutions/remote-indonesia', label: 'Remote Indonesia', desc: 'Short & long-term staff dispatch nationwide' },
+  { to: '/solutions/remote-indonesia', label: 'Remote Indonesia', desc: 'Our instructors on yachts, islands & estates' },
 ]
 
 const solutionsLinksId = [
   ['/solutions', 'Semua Solusi'],
-  ['/solutions/retreats', 'Retreat'],
   ['/solutions/corporate', 'Kebugaran Perusahaan'],
+  ['/solutions/retreats', 'Retreat'],
+  ['/solutions/property-managers', 'Pengelola Properti'],
   ['/solutions/travel-agencies', 'Agen Perjalanan & DMC'],
   ['/solutions/remote-indonesia', 'Penugasan Indonesia'],
 ]
 
 const mobileGroups = [
   {
+    heading: 'Book',
+    links: [
+      ['/group-sessions', 'Group sessions'],
+      ['/programmes', 'Personal packs'],
+      ['/pricing', 'Pricing'],
+      ['/contact', 'Contact'],
+    ],
+  },
+  {
     heading: 'Solutions',
     links: [
       ['/solutions', 'All Solutions'],
-      ['/solutions/retreats', 'Retreats'],
       ['/solutions/corporate', 'Corporate Wellness'],
+      ['/solutions/retreats', 'Retreats'],
+      ['/solutions/property-managers', 'Property Managers'],
       ['/solutions/travel-agencies', 'Travel Agencies & DMCs'],
       ['/solutions/remote-indonesia', 'Remote Indonesia'],
     ],
@@ -58,9 +70,7 @@ const mobileGroups = [
   {
     heading: 'Plan & Info',
     links: [
-      ['/pricing', 'Pricing'],
       ['/how-it-works', 'How It Works'],
-      ['/programmes', 'Programmes'],
       ['/about', 'About'],
       ['/resources', 'Guides'],
       ['/faq', 'FAQ'],
@@ -179,7 +189,13 @@ export default function Layout({ children }: { children?: ReactNode }) {
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
             <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              Services
+              {isId ? 'Layanan' : 'Services'}
+            </NavLink>
+            <NavLink to="/group-sessions" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              {isId ? 'Sesi grup' : 'Group sessions'}
+            </NavLink>
+            <NavLink to="/programmes" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              {isId ? 'Paket privat' : 'Personal packs'}
             </NavLink>
             <div
               className={'nav-dropdown' + (solutionsOpen ? ' is-open' : '')}
@@ -195,7 +211,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 aria-controls="solutions-dropdown-menu"
                 onClick={toggleSolutions}
               >
-                <span>Solutions</span>
+                <span>{isId ? 'Solusi' : 'Solutions'}</span>
                 <ChevronDown size={14} className="nav-dropdown-chevron" aria-hidden="true" />
               </button>
               <div
@@ -218,14 +234,11 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 ))}
               </div>
             </div>
-            <NavLink to="/service-areas" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              Locations
-            </NavLink>
             <NavLink to="/pricing" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              Pricing
+              {isId ? 'Harga' : 'Pricing'}
             </NavLink>
-            <NavLink to="/about" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              About
+            <NavLink to="/contact" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              {isId ? 'Kontak' : 'Contact'}
             </NavLink>
           </nav>
           <div className="header-actions">
@@ -263,7 +276,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             ))}
             <div className="mobile-nav-cta">
               <Link to="/contact" className="button button-primary" onClick={closeMenu}>Get a Quote<ArrowUpRight size={16} /></Link>
-              <a className="button button-outline" href={whatsappDraftUrl()} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
+              <a className="button button-outline" href={whatsappDraftUrl(isId ? DEFAULT_WHATSAPP_MESSAGE_ID : undefined)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
           </nav>
@@ -281,7 +294,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
               <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
             </Link>
-            <p>{isId ? 'Sesi privat di villa, rumah, atau hotel Anda di Bali dan Jakarta, serta penugasan tim di seluruh Indonesia. Instruktur disebutkan pada kutipan tertulis.' : 'Private training at your villa, home, or hotel in Bali and Jakarta, plus turnkey wellness staffing across Indonesia. Your instructor is named on the written quote.'}</p>
+            <p>{isId ? 'Sesi privat di villa, rumah, atau hotel Anda di Bali dan Jakarta, serta penugasan tim di seluruh Indonesia. Instruktur disebutkan pada kutipan tertulis.' : 'Private training at your villa, home, or hotel in Bali and Jakarta, plus team and partner programmes across Indonesia. Your instructor is named on the written quote.'}</p>
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>
             {partner.INSTAGRAM_URL && <p className="footer-detail"><a href={partner.INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></p>}
             <p className="footer-detail"><Link to="/id">Bahasa Indonesia</Link> · <Link to="/">English</Link></p>
@@ -292,7 +305,8 @@ export default function Layout({ children }: { children?: ReactNode }) {
             {publicServices.map(service => <Link to={'/' + service.slug} key={service.slug}>{isId ? serviceNameId(service.slug, service.title) : service.title}</Link>)}
             <Link to="/travel-personal-trainer">{isId ? 'Trainer perjalanan & yacht' : 'Travel & onboard training'}</Link>
             <Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link>
-            <Link to="/programmes">{isId ? 'Paket' : 'Programmes'}</Link>
+            <Link to="/group-sessions">{isId ? 'Sesi grup' : 'Group sessions'}</Link>
+            <Link to="/programmes">{isId ? 'Paket privat' : 'Personal packs'}</Link>
             <Link to="/pricing">{isId ? 'Harga' : 'Pricing'}</Link>
           </div>
           <div>

@@ -8,7 +8,7 @@ Mobility coaching is assisted stretching and movement practice. The professional
 
 A standard session is 60 minutes. Extra people are quoted. Unlike [private yoga](/private-yoga), a second person is not included.
 
-A video of someone folding in half is not a session plan. A WhatsApp “can you fix my back” is a reason to stop and send you to a clinician. PersonalFitness.id owns the request, the match, the quote and the confirmation.
+A video of someone folding in half is not a session plan. A WhatsApp “can you fix my back” is a reason to stop and send you to a clinician. PersonalFitness.id owns the request, the quote, the confirmation and the session itself.
 
 ## What it is not
 

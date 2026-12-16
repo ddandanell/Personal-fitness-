@@ -116,6 +116,21 @@ export function CityPage({ city }: { city: City }) {
           </ul>
         </div>
       </section>
+      {city === 'Jakarta' && (
+        <section className="section-compact section-light jakarta-company-band">
+          <div className="shell split-feature">
+            <div>
+              <Eyebrow>For companies</Eyebrow>
+              <h2>Office &amp; company sessions in Jakarta</h2>
+              <p className="large-copy">Regular team sessions at your office in South or Central Jakarta: yoga, strength circuits, mobility or Pilates. Start with a pilot session, then move to a monthly subscription.</p>
+            </div>
+            <div className="cluster">
+              <Link to="/solutions/corporate" className="button button-dark">Corporate team sessions<ArrowUpRight size={16} /></Link>
+              <Link to="/group-sessions" className="button button-outline">Group sessions at home</Link>
+            </div>
+          </div>
+        </section>
+      )}
       {guides.length > 0 && (
         <section className="section-compact section-light">
           <div className="shell">

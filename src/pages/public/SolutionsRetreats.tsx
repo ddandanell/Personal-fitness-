@@ -26,7 +26,7 @@ export function SolutionsRetreats() {
       description:
         'Complete training teams, commercial-grade portable equipment supply, and on-site wellness coordination for retreats across Bali and Indonesia.',
       path: '/solutions/retreats',
-      serviceType: 'Retreat Fitness Staffing and Equipment Supply',
+      serviceType: 'Retreat Fitness Team and Equipment Supply',
       areaServed: ['Bali', 'Lombok', 'Sumba', 'Indonesia'],
       photo,
     }),
@@ -121,7 +121,7 @@ export function SolutionsRetreats() {
             <p className="sol-eyebrow">Retreat Formats</p>
             <h2>Built around your curriculum, guest profile, and venue</h2>
             <p className="sol-lead">
-              From single-day leadership intensives to 14-day residential camps, our staffing and equipment manifests adapt to your retreat rhythm.
+              From single-day leadership intensives to 14-day residential camps, our coaching team and equipment manifests adapt to your retreat rhythm.
             </p>
           </div>
 
@@ -160,7 +160,7 @@ export function SolutionsRetreats() {
         <div className="shell">
           <div className="sol-section-head">
             <p className="sol-eyebrow">Common Questions</p>
-            <h2>Retreat staffing and equipment, answered clearly</h2>
+            <h2>Retreat coaching and equipment, answered clearly</h2>
           </div>
 
           <div className="sol-faq-list">
@@ -176,7 +176,7 @@ export function SolutionsRetreats() {
 
       <SolutionsInquiry
         solutionType="retreats"
-        heading="Request a retreat staffing and equipment proposal"
+        heading="Request a retreat coaching and equipment proposal"
         subheading="Share your venue, retreat dates, expected guest count, and desired disciplines. We return a structured written proposal with roster, equipment manifest, and logistics."
       />
     </>

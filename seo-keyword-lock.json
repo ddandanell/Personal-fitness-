@@ -704,7 +704,7 @@
       "commercialOwner": "/yacht-personal-trainer"
     },
     "/solutions": {
-      "primaryKeyword": "wellness staffing solutions Indonesia",
+      "primaryKeyword": "fitness and wellness solutions Indonesia",
       "role": "hub-or-service",
       "commercialOwner": "/solutions"
     },
@@ -724,9 +724,19 @@
       "commercialOwner": "/solutions/travel-agencies"
     },
     "/solutions/remote-indonesia": {
-      "primaryKeyword": "remote wellness staffing Indonesia",
+      "primaryKeyword": "remote personal trainer Indonesia",
       "role": "hub-or-service",
       "commercialOwner": "/solutions/remote-indonesia"
+    },
+    "/solutions/property-managers": {
+      "primaryKeyword": "property manager wellness partner Bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/solutions/property-managers"
+    },
+    "/group-sessions": {
+      "primaryKeyword": "group fitness session villa Bali",
+      "role": "hub-or-service",
+      "commercialOwner": "/group-sessions"
     }
   }
 }

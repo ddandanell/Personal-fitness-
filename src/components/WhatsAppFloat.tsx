@@ -1,5 +1,6 @@
 import { trackWhatsApp } from '@/lib/analytics'
-import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
+import { useLocation } from 'react-router'
+import { DEFAULT_WHATSAPP_MESSAGE_ID, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
 
 function WhatsAppMark() {
   return (
@@ -13,11 +14,13 @@ function WhatsAppMark() {
 }
 
 export default function WhatsAppFloat() {
+  const { pathname } = useLocation()
+  const isId = pathname === '/id' || pathname.startsWith('/id/')
   return (
     <div className="wa-float-stack">
       <a
         className="wa-float"
-        href={whatsappDraftUrl()}
+        href={whatsappDraftUrl(isId ? DEFAULT_WHATSAPP_MESSAGE_ID : undefined)}
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => trackWhatsApp('float')}

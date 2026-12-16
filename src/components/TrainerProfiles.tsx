@@ -19,7 +19,7 @@ export default function TrainerProfiles({ headingLevel = 'h2' }: { headingLevel?
           <div>
             <Eyebrow>Lead coaches</Eyebrow>
             <Title id="trainer-profiles-heading">{TRAINERS_HEADING}</Title>
-            <p className="sol-lead">{TRAINERS_INTRO} Every coach is matched by discipline and area, and named on your written quote before you confirm.</p>
+            <p className="sol-lead">{TRAINERS_INTRO} Every coach is assigned by discipline and area, and named on your written quote before you confirm.</p>
           </div>
           <Link to="/professional-standards" className="text-link">
             How we select coaches

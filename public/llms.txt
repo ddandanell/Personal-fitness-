@@ -1,6 +1,6 @@
 # PersonalFitness.id
 
-PersonalFitness.id sends an instructor to your villa, home or hotel in published Bali and Jakarta clusters. You book a private session and pay from the written quote. It is a managed private service.
+PersonalFitness.id delivers fitness sessions with its own instructors at your villa, home or hotel in published Bali and Jakarta clusters. You book a group session or a personal training pack and pay from the written quote.
 
 Canonical host: https://www.personalfitness.id/
 Language: English (en-ID). Indonesian landing page: https://www.personalfitness.id/id
@@ -16,7 +16,9 @@ Language: English (en-ID). Indonesian landing page: https://www.personalfitness.
 - Bodywork & Recovery: 60 minutes
 - Zumba & Dance Fitness: 60 minutes
 
-We do not publish prices. Packages are 3, 5 or 10 sessions for villas, retreats and private clients, each quoted individually. Availability, access and the payable total are confirmed in a written quote. There is no free introduction session.
+Two ways to book: group sessions (one session at a time, one flat price for up to 10 people) and personal training packs of 3, 5 or 10 sessions (minimum 3 sessions). Rates are on https://www.personalfitness.id/pricing. Availability, access and the payable total are confirmed in a written quote. There is no free introduction session.
+
+For companies and partners: https://www.personalfitness.id/solutions (corporate team sessions, retreats, property managers, travel agencies, remote Indonesia).
 
 ## Areas
 
@@ -34,6 +36,8 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 ## Indexable money pages
 
 - https://www.personalfitness.id/
+- https://www.personalfitness.id/group-sessions
+- https://www.personalfitness.id/solutions/property-managers
 - https://www.personalfitness.id/personal-training
 - https://www.personalfitness.id/private-yoga
 - https://www.personalfitness.id/mat-pilates

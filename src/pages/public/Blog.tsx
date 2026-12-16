@@ -151,7 +151,7 @@ export function BlogArticle() {
               <div className="cluster">
                 <Link to={post.landingPage} className="button button-dark">Explore this service<ArrowUpRight size={16} /></Link>
                 <Link to="/contact" className="button button-outline">Check availability</Link>
-                <a className="button button-primary" href={whatsappDraftUrl(`Hello PersonalFitness.id. I read “${post.title}” and I would like to check a session.`)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('article')}>WhatsApp us</a>
+                <a className="button button-primary" href={whatsappDraftUrl(`Hi PersonalFitness.id, I read “${post.title}”. I'd like a quote for a 3+ session package or a group/corporate program.`)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('article')}>WhatsApp us</a>
               </div>
             </div>
           </article>
@@ -198,7 +198,7 @@ export function BlogArticle() {
           </div>
         </div>
       </section>
-      <CtaBand dark title="The article is not the booking." copy="Send the area, the window and the headcount. We match, quote and confirm from there." to="/contact" />
+      <CtaBand dark title="The article is not the booking." copy="Send the area, the window and the headcount. We quote, confirm and deliver from there." to="/contact" />
     </>
   )
 }

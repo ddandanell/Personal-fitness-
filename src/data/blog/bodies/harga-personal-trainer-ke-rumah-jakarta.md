@@ -20,7 +20,7 @@ Perhatikan bagian "sudah mencakup". Pasangan atau dua anggota keluarga bisa berl
 
 Layanan kami adalah kunjungan yang dikelola, bukan sekadar nomor pelatih lepas. Saat Anda menerima penawaran, Anda mendapatkan beberapa hal sekaligus:
 
-- **Satu koordinator** yang menerima permintaan Anda, lalu mencocokkan profesional dengan jenis sesi, area dan jam yang Anda inginkan.
+- **Satu koordinator** yang menerima permintaan Anda, lalu menyiapkan instruktur kami untuk jenis sesi, area dan jam yang Anda inginkan.
 - **Pengecekan akses gedung** sebelum konfirmasi. Di Jakarta, tower, lobi dan aturan tamu sering menentukan apakah sesi bisa mulai tepat waktu.
 - **Penawaran tertulis** yang menyebut nama profesional dan total yang harus dibayar, sebelum Anda membayar apa pun.
 - **Profesional yang datang ke tempat Anda.** Tidak perlu menembus macet ke gym, tidak perlu antre alat. Sesi berlangsung di ruang tamu, teras atau gym pribadi Anda.

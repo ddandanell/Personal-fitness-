@@ -5,6 +5,7 @@ import { createServer } from 'vite'
 const manifest = JSON.parse(await fs.readFile('dist/route-manifest.json', 'utf8'))
 const textOf = html => html.replace(/<script\b[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
 let checked = 0
+const COMMISSION_PAGES = new Set(['/solutions/property-managers'])
 for (const page of manifest) {
   const html = await fs.readFile(page.path === '/' ? 'dist/index.html' : 'dist' + page.path + '.html', 'utf8')
   const text = textOf(html)
@@ -14,7 +15,11 @@ for (const page of manifest) {
     const paragraph = textOf(match[1])
     assert.ok(!/travel (?:is|of|charge(?: is)?|fee(?: is)?) Rp (?:50|100|150|200)\.000/i.test(paragraph), page.path + ': old guest travel amount')
   }
-  assert.doesNotMatch(html.replace(/<script\b[^>]*src=[^>]*><\/script>/g, ' '), /\b10 ?%|ten percent|\bcommission\b|\bkomisi\b|single[ \u00a0-]sessions?|sesi tunggal/i, page.path + ': commission or single-session wording is not public')
+  // Owner brief 2026-12-16: the Property Managers page may say partners earn commission (never a percentage).
+  const commissionPage = COMMISSION_PAGES.has(page.path)
+  const policyHtml = html.replace(/<script\b[^>]*src=[^>]*><\/script>/g, ' ')
+  assert.doesNotMatch(policyHtml, /\b10 ?%|ten percent|single[ \u00a0-]sessions?|sesi tunggal/i, page.path + ': commission percentage or single-session wording is not public')
+  if (!commissionPage) assert.doesNotMatch(policyHtml, /\bcommission\b|\bkomisi\b/i, page.path + ': commission wording is only public on the Property Managers page')
   assert.doesNotMatch(html, /\[company legal name\]|Tukad Barito|Denpasar office|Kantor Denpasar|request-status/i, page.path + ': retired public copy')
   if (!page.path.startsWith('/villademo')) {
     assert.ok(/24 (?:hours|jam)/.test(text), page.path + ': 24-hour policy absent')
@@ -45,4 +50,4 @@ try {
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.pdf')).size>100000,true)
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.png')).size>100000,true)
 } finally {await server.close()}
-console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'none public',designedPartnerAssets:2}))
+console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'no percentage public; wording only on /solutions/property-managers',designedPartnerAssets:2}))

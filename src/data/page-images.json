@@ -985,5 +985,19 @@
     "width": 1440,
     "height": 960,
     "origin": "generated-illustration"
+  },
+  "/group-sessions": {
+    "src": "/images/editorial/personal-trainer-for-family-holiday-2.webp",
+    "alt": "Indonesian instructor coaching a father and teenage son on mats on a Bali villa terrace during a family group session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/solutions/property-managers": {
+    "src": "/images/editorial/villa-yoga-instructor-ubud-pavilion.webp",
+    "alt": "Indonesian yoga instructor guiding a guest through a seated stretch in an open villa pavilion above Ubud rice terraces",
+    "width": 1440,
+    "height": 1080,
+    "origin": "generated-illustration"
   }
 }

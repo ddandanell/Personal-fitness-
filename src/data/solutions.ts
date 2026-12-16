@@ -1,6 +1,6 @@
 import { SITE_ORIGIN } from '@/data/company'
 
-export type SolutionSlug = 'general' | 'retreats' | 'corporate' | 'travel-agencies' | 'remote-indonesia'
+export type SolutionSlug = 'general' | 'retreats' | 'corporate' | 'travel-agencies' | 'remote-indonesia' | 'property-managers'
 
 export type SolutionPhoto = {
   src: string
@@ -67,6 +67,12 @@ export const SOLUTION_PHOTOS: Record<SolutionSlug, SolutionPhoto> = {
     width: 1440,
     height: 960,
   },
+  'property-managers': {
+    src: '/images/editorial/villa-yoga-instructor-ubud-pavilion.webp',
+    alt: 'Indonesian yoga instructor guiding a guest through a seated stretch in an open villa pavilion above Ubud rice terraces',
+    width: 1440,
+    height: 1080,
+  },
 }
 
 export function solutionBreadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
@@ -117,6 +123,20 @@ export function solutionServiceJsonLd(opts: {
 
 export const HUB_PILLARS: SolutionPillar[] = [
   {
+    slug: 'corporate',
+    path: '/solutions/corporate',
+    tag: 'HR, People Ops & Founders',
+    title: 'Corporate Wellness & Company Training',
+    summary:
+      'Structured weekly staff fitness integrated into company health policy in Bali and Jakarta, with every logistical detail managed for you.',
+    deliverables: [
+      '1x or 2x/week recurring schedules or custom company cadences',
+      'Consistent lead coach with screened backup cover and portable gear brought on site',
+      'Inclusive mixed-level scaling with consolidated monthly invoicing',
+    ],
+    ctaLabel: 'Explore Corporate Wellness',
+  },
+  {
     slug: 'retreats',
     path: '/solutions/retreats',
     tag: 'Retreat Hosts & Venues',
@@ -132,18 +152,18 @@ export const HUB_PILLARS: SolutionPillar[] = [
     featured: true,
   },
   {
-    slug: 'corporate',
-    path: '/solutions/corporate',
-    tag: 'HR, People Ops & Founders',
-    title: 'Corporate Wellness & Company Training',
+    slug: 'property-managers',
+    path: '/solutions/property-managers',
+    tag: 'Property Managers & Villa Companies',
+    title: 'Guest Sessions for Property Managers',
     summary:
-      'Structured weekly staff fitness integrated into company health policy in Bali and Jakarta, with every logistical detail managed for you.',
+      'You recommend us to your guests. We deliver group sessions and personal training packs at your properties, with a monthly statement for you.',
     deliverables: [
-      '1x or 2x/week recurring schedules or custom company cadences',
-      'Consistent lead coach with screened backup cover and portable gear brought on site',
-      'Inclusive mixed-level scaling with consolidated monthly invoicing',
+      'An extra service for your guests at no work for your team',
+      'Group sessions for up to 10 guests and 3, 5 or 10-session personal packs',
+      'Monthly statement and payment to you',
     ],
-    ctaLabel: 'Explore Corporate Wellness',
+    ctaLabel: 'Explore Property Manager Partnership',
   },
   {
     slug: 'travel-agencies',
@@ -151,7 +171,7 @@ export const HUB_PILLARS: SolutionPillar[] = [
     tag: 'Travel Agencies, DMCs & Concierges',
     title: 'Travel Agency & Group Packages',
     summary:
-      'A single wellness operations partner for agencies, DMCs, and villa managers coordinating trainers and health services across guest itineraries.',
+      'One wellness partner for agencies, DMCs and concierges, with our own instructors delivering sessions across guest itineraries.',
     deliverables: [
       'Custom package proposals for families, private groups, and incentive trips',
       'Seamless continuity across single-villa stays or multi-stop itineraries',
@@ -163,15 +183,15 @@ export const HUB_PILLARS: SolutionPillar[] = [
     slug: 'remote-indonesia',
     path: '/solutions/remote-indonesia',
     tag: 'Yachts, Islands & Remote Estates',
-    title: 'Remote Indonesia Staff Dispatch',
+    title: 'Remote Indonesia Assignments',
     summary:
-      'Experienced, English-speaking trainers and wellness staff deployed anywhere across the Indonesian archipelago for short- or long-term assignments.',
+      'Our experienced, English-speaking instructors travel anywhere across the Indonesian archipelago for short- or long-term assignments.',
     deliverables: [
       'Short charters (3–14 days), seasonal residencies (1–3 months), or embedded placements',
       'Built for phinisi yachts, private islands, remote resorts, and project sites',
       'Travel logistics, portable equipment kits, and discretion protocols coordinated end to end',
     ],
-    ctaLabel: 'Explore Remote Dispatch',
+    ctaLabel: 'Explore Remote Assignments',
   },
 ]
 
@@ -287,7 +307,7 @@ export const RETREAT_STEPS: SolutionStep[] = [
 
 export const RETREAT_FAQS: SolutionFaq[] = [
   [
-    'What group sizes can you staff and equip for a retreat?',
+    'What group sizes can you coach and equip for a retreat?',
     'We support intimate villa retreats of 6–12 guests as well as larger resort buyouts of 30–60+ participants. Coach-to-guest ratios and equipment counts are scaled in the written proposal so every guest receives attentive form coaching.',
   ],
   [
@@ -446,7 +466,7 @@ export const AGENCY_SCENARIOS: SolutionCardItem[] = [
   {
     tag: 'Multi-Stop · 10–14 Days',
     title: 'Ubud -> Seminyak -> Uluwatu -> Lombok',
-    body: 'One coordinated itinerary sheet across four properties. Either matched local coaches at each stop or one accompanying trainer travelling with the party.',
+    body: 'One coordinated itinerary sheet across four properties. Either our local instructors at each stop or one accompanying trainer travelling with the party.',
   },
   {
     tag: 'Incentive Group · 20–50 Guests',
@@ -487,7 +507,7 @@ export const AGENCY_FAQS: SolutionFaq[] = [
 ]
 
 /* -------------------------------------------------------------------------- */
-/*  REMOTE INDONESIA DISPATCH (/solutions/remote-indonesia)                   */
+/*  REMOTE INDONESIA ASSIGNMENTS (/solutions/remote-indonesia)                   */
 /* -------------------------------------------------------------------------- */
 
 export const REMOTE_ENVIRONMENTS: SolutionCardItem[] = [
@@ -523,12 +543,12 @@ export const REMOTE_DURATIONS: SolutionCardItem[] = [
   {
     tag: '1 – 3 Months',
     title: 'Seasonal Residencies & Peak Cover',
-    body: 'Resident wellness staff deployed for high-season resort programmes, extended estate residencies, or multi-leg yacht itineraries.',
+    body: 'Resident instructors on site for high-season resort programmes, extended estate residencies, or multi-leg yacht itineraries.',
   },
   {
     tag: '3 – 12+ Months',
     title: 'Long-Term Embedded Placements',
-    body: 'Full-cycle staffing with scheduled rotation cover, performance continuity, and ongoing remote management from our Bali coordination hub.',
+    body: 'Full-cycle instructor cover with scheduled rotation, performance continuity, and ongoing remote management from our Bali coordination hub.',
   },
 ]
 
@@ -536,7 +556,7 @@ export const REMOTE_PROTOCOL: string[] = [
   'Thorough screening for technical certifications, remote adaptability, hospitality etiquette, and fluent English.',
   'Discretion and NDA readiness for high-profile guests, private families, and ultra-luxury vessels.',
   'Portable equipment kits curated to weight and luggage limits (suspension systems, bands, travel mats, mobility tools, or freighted free weights).',
-  'Domestic flight, speedboat transfer, accommodation, meal, and working-hour boundaries agreed clearly in writing before dispatch.',
+  'Domestic flight, speedboat transfer, accommodation, meal, and working-hour boundaries agreed clearly in writing before travel.',
   'Continuous coordinator support from Bali for itinerary shifts, weather delays, or rotation planning.',
 ]
 
@@ -549,34 +569,34 @@ export const REMOTE_STEPS: SolutionStep[] = [
   {
     number: '02',
     title: 'Curated profile shortlist & written proposal',
-    body: 'We match qualified professionals suited to the terrain and disciplines required, presenting one written proposal covering fees, travel, kit, and terms.',
+    body: 'We choose from our own qualified instructors for the terrain and disciplines required, presenting one written proposal covering fees, travel, kit, and terms.',
   },
   {
     number: '03',
-    title: 'Confirmed dispatch & ongoing support',
+    title: 'Confirmed travel & ongoing support',
     body: 'Your assigned professional arrives briefed and equipped, backed by our Bali coordinator throughout the deployment.',
   },
 ]
 
 export const REMOTE_FAQS: SolutionFaq[] = [
   [
-    'Which regions of Indonesia can you deploy trainers and wellness staff to?',
-    'We coordinate deployments nationwide — including Komodo and Flores, Raja Ampat, Sumba, Sumbawa, Lombok, Mentawai, Java, Kalimantan, Sulawesi, and private islands subject to transport feasibility.',
+    'Which regions of Indonesia can your instructors travel to?',
+    'We plan assignments nationwide — including Komodo and Flores, Raja Ampat, Sumba, Sumbawa, Lombok, Mentawai, Java, Kalimantan, Sulawesi, and private islands subject to transport feasibility.',
   ],
   [
-    'Who arranges flights, transfers, and accommodation for dispatched staff?',
+    'Who arranges flights, transfers, and accommodation for travelling instructors?',
     'Travel, transfers, private staff accommodation, and meals are scoped explicitly in the written proposal. They can either be arranged directly by the vessel/property or coordinated and itemized by PersonalFitness.id.',
   ],
   [
-    'Can a dispatched trainer work on a yacht without an onboard gym?',
+    'Can a travelling trainer work on a yacht without an onboard gym?',
     'Yes. We design deck, salon, and shore-based programmes using compact travel kits (bands, suspension trainers, mats, and bodyweight progressions), always following the captain’s approved spaces and timings.',
   ],
   [
-    'Are dispatched professionals available 24/7 while on site?',
+    'Are travelling instructors available 24/7 while on site?',
     'No. Every remote placement specifies clear daily session windows, working hours, and rest periods in the written proposal so coaching quality remains high throughout the trip or residency.',
   ],
   [
     'Can you provide rotation cover for multi-month placements?',
-    'Yes. For 3- to 12-month resort, estate, or project placements, we build planned rotation handovers and continuity notes into the staffing agreement.',
+    'Yes. For 3- to 12-month resort, estate, or project placements, we build planned rotation handovers and continuity notes into the written agreement.',
   ],
 ]

@@ -22,7 +22,7 @@ export default function Team() {
       <PageIntro
         eyebrow="Team & coordination"
         title="The people behind a confirmed hour."
-        description="PersonalFitness.id is a company-managed service, not a public directory. Your coordinator matches the discipline, location and access notes, then names the qualified professional on your written quote."
+        description="PersonalFitness.id is a company-managed service, not a public directory. We deliver every session ourselves: we check the discipline, location and access notes, then name your instructor on the written quote."
       >
         <div className="cluster">
           <Link to="/contact" className="btn-primary">
@@ -54,7 +54,7 @@ export default function Team() {
                 {founder.whatsapp && (
                   <a
                     className="btn-primary"
-                    href={whatsappDraftUrl('Hi PersonalFitness.id, I would like to speak with the founder about a villa partnership.')}
+                    href={whatsappDraftUrl('Hi PersonalFitness.id, I would like to talk about a villa partnership.')}
                     onClick={() => trackWhatsApp('team_founder')}
                   >
                     WhatsApp
@@ -78,7 +78,7 @@ export default function Team() {
               </ul>
               <div className="sol-actions" style={{ marginTop: '1.25rem' }}>
                 <a
-                  href={whatsappDraftUrl('Hi PersonalFitness.id, I would like to check coach availability for a private session.')}
+                  href={whatsappDraftUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-whatsapp"
@@ -193,7 +193,7 @@ export default function Team() {
         dark
         eyebrow="Next step"
         title="Ask who is available for your dates."
-        copy="Share your city, area, discipline and preferred window. We match an experienced coach and reply with a written quote."
+        copy="Share your city, area, discipline and preferred window. We reply with your instructor's availability and a written quote."
         to="/contact"
         label="Request a written quote"
       />

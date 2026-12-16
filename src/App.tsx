@@ -24,6 +24,8 @@ import SolutionsRetreats from '@/pages/public/SolutionsRetreats'
 import SolutionsCorporate from '@/pages/public/SolutionsCorporate'
 import SolutionsTravelAgencies from '@/pages/public/SolutionsTravelAgencies'
 import SolutionsRemoteIndonesia from '@/pages/public/SolutionsRemoteIndonesia'
+import SolutionsPropertyManagers from '@/pages/public/SolutionsPropertyManagers'
+import GroupSessions from '@/pages/public/GroupSessions'
 
 function DemoRoot() {
   return (
@@ -106,6 +108,8 @@ export default function App() {
           <Route path="/solutions/corporate" element={<SolutionsCorporate />} />
           <Route path="/solutions/travel-agencies" element={<SolutionsTravelAgencies />} />
           <Route path="/solutions/remote-indonesia" element={<SolutionsRemoteIndonesia />} />
+          <Route path="/solutions/property-managers" element={<SolutionsPropertyManagers />} />
+          <Route path="/group-sessions" element={<GroupSessions />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/reviews" element={<Gone />} />
           <Route path="/faq" element={<FaqPage />} />

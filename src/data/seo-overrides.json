@@ -25,9 +25,9 @@
  },
  "/pricing": {
   "title": "Personal Trainer Prices Bali & Jakarta: How Quotes Work",
-  "description": "How personal trainer prices work in Bali and Jakarta: packages of 3, 5 or 10 sessions, each quoted in writing before you pay. No public price list.",
+  "description": "Personal trainer prices in Bali and Jakarta: one flat price per group session and personal packs of 3, 5 or 10 sessions, confirmed in a written quote.",
   "h1": "Personal trainer prices in Bali and Jakarta",
-  "intro": "We quote packages for villas, retreats and private clients. Tell us what you need, then get a written quote before you pay."
+  "intro": "Group sessions at one flat price, and personal training in packs of 3, 5 or 10 sessions. Your written quote confirms the total."
  },
  "/bali/private-yoga": {
   "title": "Private Yoga Bali at Your Villa | PersonalFitness.id",
@@ -57,7 +57,7 @@
   "title": "Personal Training Packages Bali & Jakarta: 3, 5, 10",
   "description": "Personal training packages in Bali and Jakarta: packs of 3, 5 or 10 sessions for your stay, quoted in writing before you pay. WhatsApp us to start.",
   "h1": "Personal training packages in Bali and Jakarta: 3, 5 or 10 sessions",
-  "intro": "Packs of 3, 5 or 10 sessions bring a private professional to your villa or home in Bali and Jakarta. Get a written quote before you pay."
+  "intro": "Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Your instructor comes to your villa or home in Bali and Jakarta."
  },
  "/bali/seminyak": {
   "title": "Personal Trainer Seminyak & Private Yoga at Your Villa",
@@ -231,7 +231,7 @@
   "title": "About PersonalFitness.id: A Managed Private Fitness Service",
   "description": "Why PersonalFitness.id exists, how professionals are chosen, where we work in Bali and Jakarta, and how villa managers work with us.",
   "h1": "About PersonalFitness.id",
-  "intro": "PersonalFitness.id is a managed private fitness service for villas, homes and hotels in Bali and Jakarta. A coordinator matches you with a professional for your hour."
+  "intro": "PersonalFitness.id is a private fitness service for villas, homes and hotels in Bali and Jakarta. Our own instructors deliver every booking."
  },
  "/jakarta/kemang": {
   "title": "Personal Trainer Kemang: Home Sessions | PersonalFitness.id",
@@ -594,10 +594,10 @@
   "intro": null
  },
  "/solutions": {
-  "title": "Wellness & Fitness Staffing Solutions in Indonesia",
-  "description": "Turnkey fitness teams, equipment and wellness staffing solutions across Indonesia for Bali retreats, corporate programs, travel agencies and remote stays.",
-  "h1": "Wellness and fitness staffing solutions across Indonesia",
-  "intro": "Managed fitness teams, portable equipment and on-site wellness coordination for retreats, companies, travel agencies and remote destinations across Indonesia."
+  "title": "Fitness & Wellness Solutions in Indonesia",
+  "description": "Fitness and wellness solutions across Indonesia: team sessions, retreats, guest sessions for property managers, travel agency packages and remote stays.",
+  "h1": "Fitness and wellness solutions for companies and partners across Indonesia",
+  "intro": "Our own instructors deliver team sessions, retreat programmes and guest sessions for property managers, travel agencies and remote stays."
  },
  "/solutions/retreats": {
   "title": "Retreat Fitness Teams & Gear in Bali | PersonalFitness.id",
@@ -618,9 +618,21 @@
   "intro": "One managed wellness partner for travel agencies, DMCs and luxury concierges coordinating group and family fitness packages across single or multi-stop Indonesia itineraries."
  },
  "/solutions/remote-indonesia": {
-  "title": "Remote Wellness Staffing Indonesia | PersonalFitness.id",
-  "description": "Deploy qualified personal trainers and remote wellness staffing across Indonesia for private islands, yachts, resorts and estates, short or long term.",
-  "h1": "Remote wellness staffing deployed across Indonesia",
-  "intro": "Qualified personal trainers and wellness specialists deployed to private islands, yachts, remote resorts and estates anywhere in Indonesia for short or extended stays."
+  "title": "Remote Personal Trainer Indonesia | PersonalFitness.id",
+  "description": "Remote personal trainer in Indonesia for private islands, yachts, resorts and estates. Our own instructors travel to you for short or long stays.",
+  "h1": "Remote personal trainer for yachts, islands and estates across Indonesia",
+  "intro": "Our experienced, English-speaking instructors travel to private islands, yachts, remote resorts and estates anywhere in Indonesia, for short or long stays."
+ },
+ "/group-sessions": {
+  "title": "Group Fitness Sessions at Your Villa in Bali",
+  "description": "Group fitness session at your villa in Bali for up to 10 people: yoga, Pilates, strength or dance at one flat group price. Our instructor comes to you.",
+  "h1": "Group fitness sessions at your villa in Bali",
+  "intro": "One session for your whole group, at one flat price. Our instructor comes to your villa or home."
+ },
+ "/solutions/property-managers": {
+  "title": "Wellness Partner for Property Managers in Bali",
+  "description": "Wellness partner for property managers in Bali: we deliver group sessions and personal packs to your guests, you earn commission, paid monthly.",
+  "h1": "Wellness partner for property managers in Bali",
+  "intro": "You recommend us to your guests. We deliver the sessions at your properties. You earn commission, paid monthly."
  }
 }

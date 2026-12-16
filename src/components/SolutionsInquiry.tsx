@@ -48,8 +48,16 @@ const LABELS: Record<SolutionSlug, { title: string; orgPlaceholder: string; loca
     headcountPlaceholder: 'e.g. Family of 6 or incentive group of 30',
     notesPlaceholder: 'Guest profile, disciplines requested, and whether single-stop or multi-location continuity is needed.',
   },
+  'property-managers': {
+    title: 'Property Manager Rate Card',
+    orgPlaceholder: 'Property management or villa company',
+    locationPlaceholder: 'e.g. Canggu, Seminyak, Ubud',
+    datesPlaceholder: 'e.g. start this month',
+    headcountPlaceholder: 'e.g. 12 villas',
+    notesPlaceholder: 'Guest profile, typical group sizes, and how you share services with guests.',
+  },
   'remote-indonesia': {
-    title: 'Remote Indonesia Staff Dispatch Proposal',
+    title: 'Remote Indonesia Assignment Proposal',
     orgPlaceholder: 'Vessel, charter broker, resort, estate, or company',
     locationPlaceholder: 'e.g. Komodo, Raja Ampat, Sumba, Mentawai',
     datesPlaceholder: 'e.g. 10-day charter or 3-month residency',
@@ -175,7 +183,7 @@ export function SolutionsInquiry({
                   type="email"
                   required
                   autoComplete="email"
-                  placeholder="name@organization.com"
+                  placeholder="Work email"
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                 />

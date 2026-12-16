@@ -2,7 +2,9 @@ export const WHATSAPP_E164 = '628113803488'
 export const WHATSAPP_DISPLAY = '+62 811-3803-488'
 
 const REF_KEY = 'pf_partner_ref'
-const defaultMessage = "Hi PersonalFitness.id, I'd like a private session in Bali or Jakarta."
+export const DEFAULT_WHATSAPP_MESSAGE = "Hi PersonalFitness.id, I'd like a quote for a 3+ session package or a group/corporate program."
+export const DEFAULT_WHATSAPP_MESSAGE_ID = 'Halo PersonalFitness.id, saya ingin penawaran untuk paket minimal 3 sesi atau program grup/perusahaan.'
+const defaultMessage = DEFAULT_WHATSAPP_MESSAGE
 
 export function partnerRef() {
   if (typeof window === 'undefined') return ''

@@ -18,6 +18,8 @@ const SOLUTIONS_PATHS = [
   '/solutions/corporate',
   '/solutions/travel-agencies',
   '/solutions/remote-indonesia',
+  '/solutions/property-managers',
+  '/group-sessions',
 ] as const
 
 export function staticRoutes() {

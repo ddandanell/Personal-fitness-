@@ -15,7 +15,7 @@ In-villa yoga in Bali also works well for people who feel shy in group classes. 
 The process is designed so you know exactly what you are getting before you pay anything.
 
 1. **Send one WhatsApp message.** Tell us your area, your dates, how many people will practise and a two-hour window that suits you, for example "Ubud, 22–25 November, two people, 07:00–09:00".
-2. **We check who is free.** A coordinator matches a teacher to your area, your dates and the style you want.
+2. **We check who is free.** We assign one of our own teachers for your area, your dates and the style you want.
 3. **You get a written quote.** It names your teacher, the session format, the total and the cancellation rule. Nothing is booked until you accept it.
 Payment instructions are on the written quote, and we never ask for card or bank details in WhatsApp.
 5. **Your teacher arrives.** You practise. That is it.

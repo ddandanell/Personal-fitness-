@@ -32,7 +32,7 @@ The [pricing page](/pricing) uses the same blocks operations uses. Travel is inc
 
 A longer stay can use an eligible 3, 5 or 10-session pack. The written quote states the dates and validity window; unused sessions follow those terms.
 
-If you want a named professional, say so in WhatsApp. Preference is allowed. Instant assignment is not. If that person is already booked, we offer a second match for the same service and cluster.
+If you want a named professional, say so in WhatsApp. Preference is allowed. Instant assignment is not. If that person is already booked, we offer another of our instructors for the same service and cluster.
 
 ## What we will not sell you
 

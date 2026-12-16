@@ -2430,6 +2430,158 @@
     "position": null
    },
    "evaluateOn": "2027-01-06"
+  },
+  {
+   "date": "2026-12-16",
+   "page": "/group-sessions",
+   "primary": "group fitness session villa Bali",
+   "kind": "new-page",
+   "reason": "Owner brief 2026-12-16 (higher-value deals): new Group sessions page, one session at a time at a flat group price for up to 10 people. New unique locked primary keyword; intent-overlap reviewed against /programmes, /private-yoga and /resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained (individual/pair intents).",
+   "title": {
+    "old": null,
+    "new": "Group Fitness Sessions at Your Villa in Bali"
+   },
+   "description": {
+    "old": null,
+    "new": "Group fitness session at your villa in Bali for up to 10 people: yoga, Pilates, strength or dance at one flat group price. Our instructor comes to you."
+   },
+   "h1": {
+    "old": null,
+    "new": "Group fitness sessions at your villa in Bali"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-13"
+  },
+  {
+   "date": "2026-12-16",
+   "page": "/solutions/property-managers",
+   "primary": "property manager wellness partner Bali",
+   "kind": "new-page",
+   "reason": "Owner brief 2026-12-16: new Property Managers solution page (commission without percentage, guest books, we deliver, monthly payment, rate card). Intent reviewed against /villa-hotel-partners (villa wellness partner programme bali); distinct property-manager B2B intent.",
+   "title": {
+    "old": null,
+    "new": "Wellness Partner for Property Managers in Bali"
+   },
+   "description": {
+    "old": null,
+    "new": "Wellness partner for property managers in Bali: we deliver group sessions and personal packs to your guests, you earn commission, paid monthly."
+   },
+   "h1": {
+    "old": null,
+    "new": "Wellness partner for property managers in Bali"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-13"
+  },
+  {
+   "date": "2026-12-16",
+   "page": "/solutions",
+   "primary": "fitness and wellness solutions Indonesia",
+   "kind": "primary-title-meta-h1",
+   "reason": "Owner brief 2026-12-16: remove staffing/dispatch wording from Solutions pages; we deliver sessions ourselves. Page launched 2026-12-15 with no GSC data, so the primary keyword was replaced.",
+   "primaryOld": "wellness staffing solutions Indonesia",
+   "title": {
+    "old": "Wellness & Fitness Staffing Solutions in Indonesia",
+    "new": "Fitness & Wellness Solutions in Indonesia"
+   },
+   "description": {
+    "old": "Turnkey fitness teams, equipment and wellness staffing solutions across Indonesia for Bali retreats, corporate programs, travel agencies and remote stays.",
+    "new": "Fitness and wellness solutions across Indonesia: team sessions, retreats, guest sessions for property managers, travel agency packages and remote stays."
+   },
+   "h1": {
+    "old": "Turnkey fitness and wellness staffing solutions across Indonesia",
+    "new": "Fitness and wellness solutions for companies and partners across Indonesia"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-13"
+  },
+  {
+   "date": "2026-12-16",
+   "page": "/solutions/remote-indonesia",
+   "primary": "remote personal trainer Indonesia",
+   "kind": "primary-title-meta-h1",
+   "reason": "Owner brief 2026-12-16: remove staffing/dispatch wording. Page launched 2026-12-15 with no GSC data; promoted its own secondary keyword to primary.",
+   "primaryOld": "remote wellness staffing Indonesia",
+   "title": {
+    "old": "Remote Wellness Staffing Indonesia | PersonalFitness.id",
+    "new": "Remote Personal Trainer Indonesia | PersonalFitness.id"
+   },
+   "description": {
+    "old": "Deploy qualified personal trainers and remote wellness staffing across Indonesia for private islands, yachts, resorts and estates, short or long term.",
+    "new": "Remote personal trainer in Indonesia for private islands, yachts, resorts and estates. Our own instructors travel to you for short or long stays."
+   },
+   "h1": {
+    "old": "Remote wellness staffing deployed anywhere in Indonesia",
+    "new": "Remote personal trainer for yachts, islands and estates across Indonesia"
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-13"
+  },
+  {
+   "date": "2026-12-16",
+   "page": "/pricing",
+   "primary": "personal trainer bali price",
+   "kind": "title-meta",
+   "reason": "Owner brief 2026-12-16: B2C prices will be shown (group session and 3/5/10 packs) from src/data/pricing.ts, so the meta no longer says there is no public price list. Title, H1 and primary unchanged.",
+   "description": {
+    "old": "How personal trainer prices work in Bali and Jakarta: packages of 3, 5 or 10 sessions, each quoted in writing before you pay. No public price list.",
+    "new": "Personal trainer prices in Bali and Jakarta: one flat price per group session and personal packs of 3, 5 or 10 sessions, confirmed in a written quote."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-13"
+  },
+  {
+   "date": "2026-12-16",
+   "page": "/team",
+   "primary": "PersonalFitness.id team",
+   "kind": "title-meta",
+   "reason": "Owner brief 2026-12-16: remove matching wording; we deliver sessions with our own instructors. Primary unchanged.",
+   "title": {
+    "old": "PersonalFitness.id Team: How Coaches Are Matched",
+    "new": "PersonalFitness.id Team: Our Own Instructors"
+   },
+   "description": {
+    "old": "PersonalFitness.id team: company-managed matching for villa and home sessions in Bali and Jakarta. The coach who arrives is named on your quote.",
+    "new": "PersonalFitness.id team: our own instructors deliver villa and home sessions in Bali and Jakarta. The coach who arrives is named on your written quote."
+   },
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-13"
   }
  ]
 }

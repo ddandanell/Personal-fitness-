@@ -15,7 +15,7 @@ And the biggest win is that you keep your routine. Many people arrive in Bali pl
 We built the process around one idea: you should never have to chase five trainers on WhatsApp and hope one turns up. PersonalFitness.id is a company-managed service, not a marketplace, so one coordinator handles your request from the first message to the session.
 
 1. **Send a WhatsApp message.** Tell us your area (for example Canggu, Seminyak or Ubud), your dates, a two-hour window that suits you, how many people are training and a one-line goal such as "keep fit on holiday" or "get back into training".
-2. **We check supply and access.** A coordinator matches a suitable professional who is free for your window and checks your villa's access and space.
+2. **We check supply and access.** We assign one of our own instructors who is free for your window and checks your villa's access and space.
 3. **You get a written quote.** It shows the session, the number of people, the duration, the complete total and the name of your professional. A backup is named where available.
 Payment terms for a pack are set out in your written quote. We never ask for card or bank details in WhatsApp.
 5. **Train.** Your coach arrives, checks the space, talks through your goal and gets to work.

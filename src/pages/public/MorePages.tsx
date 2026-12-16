@@ -18,6 +18,7 @@ import { collectionJsonLd, contactPageJsonLd, faqJsonLd } from '@/lib/schema'
 import { trackWhatsApp } from '@/lib/analytics'
 import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
 import NotFound from './NotFound'
+import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 
 const PRICING_SEO = seoOverride('/pricing')
@@ -54,10 +55,10 @@ const priceFaqKeys = [
 export function Programmes() {
   return (
     <>
-      <PageIntro eyebrow="Packages" title="Session packs for a villa stay." description="Session blocks of 3, 5 and 10 sessions for a villa stay. Every package is quoted in writing for your dates, so you see one clear total before you pay.">
+      <PageIntro eyebrow="Personal packs · Minimum 3 sessions" title="Personal training packs: 3, 5 or 10 sessions." description="Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Every pack is quoted in writing for your dates.">
         <a href="#schedule-builder" className="button button-primary">Plan my sessions<ArrowUpRight size={16} /></a>
       </PageIntro>
-      <section className="section"><div className="shell"><ProgrammeGrid /></div></section>
+      <section className="section"><div className="shell"><ProgrammeGrid /><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
       <section className="section-compact section-light">
         <div className="shell split-feature">
           <div>
@@ -186,13 +187,13 @@ export function ServiceAreas() {
         <div className="shell sol-split">
           <div>
             <Eyebrow>Nationwide &amp; Archipelago</Eyebrow>
-            <h2>Nationwide &amp; Remote Indonesia Dispatch.</h2>
+            <h2>Nationwide &amp; Remote Indonesia Assignments.</h2>
             <p className="sol-lead">
               Beyond Bali and Jakarta, we deploy qualified personal trainers and wellness specialists to private islands, superyachts, phinisi charters, remote eco-resorts and private estates across Lombok, Sumba, Komodo, Raja Ampat, Sumbawa and Mentawai.
             </p>
             <div className="cluster" style={{ marginTop: '1.5rem' }}>
               <Link to="/solutions/remote-indonesia" className="btn-primary">
-                Explore Remote Indonesia Dispatch
+                Explore Remote Indonesia Assignments
                 <ArrowUpRight size={16} />
               </Link>
               <Link to="/travel-personal-trainer" className="btn-secondary">
@@ -209,7 +210,7 @@ export function ServiceAreas() {
             <ul className="sol-checklist">
               <li><Check size={17} /><span>3–14 day private yacht charters and island stays</span></li>
               <li><Check size={17} /><span>1–3 month seasonal residencies for boutique resorts and retreats</span></li>
-              <li><Check size={17} /><span>Long-term embedded wellness staffing for private estates and remote sites</span></li>
+              <li><Check size={17} /><span>Long-stay instructors for private estates and remote sites</span></li>
               <li><Check size={17} /><span>Travel, accommodation, portable equipment kit and schedule agreed in one written proposal</span></li>
             </ul>
           </div>
@@ -292,8 +293,8 @@ const solutionsFaqs: [string, string][] = [
     'Travel agencies, DMCs and villa management groups receive one dedicated trade coordinator for private family stays, group packages and multi-stop itineraries across Bali and Indonesia, with clear written proposals and agency-friendly billing.',
   ],
   [
-    'Can you deploy personal trainers or wellness staff to yachts, private islands or remote resorts?',
-    'Yes. Through Remote Indonesia Dispatch, we deploy qualified, English-speaking coaches for short-term charters (3–14 days), seasonal residencies (1–3 months) or long-term embedded placements anywhere in Indonesia, including Komodo, Raja Ampat, Sumba and Lombok.',
+    'Can your personal trainers travel to yachts, private islands or remote resorts?',
+    'Yes. Through Remote Indonesia Assignments, our qualified, English-speaking instructors travel for short-term charters (3–14 days), seasonal residencies (1–3 months) or long-term embedded placements anywhere in Indonesia, including Komodo, Raja Ampat, Sumba and Lombok.',
   ],
 ]
 
@@ -321,10 +322,10 @@ const b2bSolutionCards = [
   },
   {
     tag: 'Archipelago',
-    title: 'Remote Indonesia Dispatch',
-    copy: 'Short- or long-term wellness staffing for yachts, private islands, remote resorts and private estates.',
+    title: 'Remote Indonesia Assignments',
+    copy: 'Our instructors on yachts, private islands, remote resorts and private estates, short or long term.',
     to: '/solutions/remote-indonesia',
-    cta: 'Remote dispatch',
+    cta: 'Remote assignments',
   },
 ]
 
@@ -375,7 +376,7 @@ export function FaqPage() {
           <div className="section-title">
             <div>
               <Eyebrow>B2B &amp; Group Operations</Eyebrow>
-              <h2>Solutions, Retreats, Corporate &amp; Remote Dispatch.</h2>
+              <h2>Solutions, Retreats, Corporate &amp; Remote Assignments.</h2>
               <p>Common questions for retreat hosts, HR leads, travel agencies, DMCs and remote property or yacht operators.</p>
             </div>
           </div>
@@ -491,7 +492,7 @@ export function ServicesHub() {
             <p className="sol-card-tag">What is coordinated for you</p>
             <ul className="sol-checklist">
               {[
-                'Qualified instructor matched to your discipline and named on the written quote',
+                'A qualified instructor for your discipline, named on the written quote',
                 'Portable mats, bands, pads or recovery tools brought as agreed',
                 'Venue suitability and villa or apartment access checked before confirmation',
                 'Yoga and guided meditation include up to two guests; boxing is one guest',
@@ -593,20 +594,49 @@ export function PricingPage() {
             <span>Full total, named instructor and terms before you pay.</span>
           </div>
           <div>
-            <strong>B2B &amp; Custom Programs</strong>
-            <span>Consolidated proposals for retreats, offices and DMCs.</span>
+            <strong>Group Sessions</strong>
+            <span>One flat price for up to {PRICING.groupSession.maxGuests} people.</span>
           </div>
         </div>
       </section>
 
-      <section className="sol-section">
+      <section className="sol-section" id="rates">
         <div className="shell">
           <div className="sol-section-head">
             <div>
-              <Eyebrow>Private clients</Eyebrow>
-              <h2>Private Session Packs for your stay or routine.</h2>
+              <Eyebrow>Rates</Eyebrow>
+              <h2>Group sessions and personal training packs.</h2>
+              <p className="sol-lead">Book a group session one at a time, or personal training in packs of 3, 5 or 10 sessions. Minimum {MIN_PERSONAL_SESSIONS} sessions for personal training.</p>
+            </div>
+          </div>
+          <div className="price-table">
+            <article className="sol-card sol-card--featured">
+              <p className="sol-card-tag">Group session</p>
+              <h3>Up to {PRICING.groupSession.maxGuests} people</h3>
+              <p className="booking-price"><span>Per group session</span><strong>{formatPrice(PRICING.groupSession.price)}</strong></p>
+              <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
+            </article>
+            {PACK_SIZES.map((size) => (
+              <article className="sol-card" key={size}>
+                <p className="sol-card-tag">Personal pack</p>
+                <h3>{size} sessions</h3>
+                <p className="booking-price"><span>Pack price</span><strong>{formatPrice(PRICING.packs[size])}</strong></p>
+                <Link to={'/contact?programme=pack-' + size} className="sol-card-link">Quote this pack<ArrowUpRight size={15} /></Link>
+              </article>
+            ))}
+          </div>
+          <p className="small muted" style={{ marginTop: 18 }}>Travel is included in Canggu, Seminyak, Sanur and Ubud, and in South and Central Jakarta. Your written quote confirms the total before you pay.</p>
+        </div>
+      </section>
+
+      <section className="sol-section sol-section--stone">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow>Personal training</Eyebrow>
+              <h2>Personal training packs for your stay or routine.</h2>
               <p className="sol-lead">
-                Choose a 3-session, 5-session or 10-session pack for your villa, residence or hotel. Every pack is quoted in writing for your location, discipline and headcount so you see one clear total before paying.
+                Choose a 3-session, 5-session or 10-session pack for your villa, residence or hotel. Minimum 3 sessions. Every pack is confirmed in writing for your location, discipline and headcount.
               </p>
             </div>
             <Link to="/programmes" className="text-link">
@@ -622,7 +652,7 @@ export function PricingPage() {
         </div>
       </section>
 
-      <section className="sol-section sol-section--stone">
+      <section className="sol-section">
         <div className="shell">
           <div className="sol-section-head">
             <div>
@@ -777,7 +807,7 @@ export function ContactPage() {
       <PageIntro
         eyebrow="Contact & enquiries"
         title="Check availability for your session."
-        description={`Begin with a short brief for private sessions in Bali and Jakarta, or connect directly with our B2B desk for retreats, corporate programs, travel agencies and remote Indonesia staffing. Reply hours: 08:00–20:00 Bali time.`}
+        description={`Begin with a short brief for private sessions in Bali and Jakarta, or connect directly with our B2B desk for retreats, corporate programs, travel agencies and remote Indonesia assignments. Reply hours: 08:00–20:00 Bali time.`}
       >
         <div className="cluster">
           <a href="#private-enquiry" className="btn-primary">
@@ -1000,12 +1030,12 @@ export function AboutPage() {
 
             <article className="sol-card">
               <p className="sol-card-tag">Archipelago Reach</p>
-              <h3>Remote Indonesia Dispatch</h3>
+              <h3>Remote Indonesia Assignments</h3>
               <p>
                 Short-term yacht charters, private island stays, remote eco-resorts and long-term embedded wellness placements anywhere across Indonesia, coordinated in one written proposal.
               </p>
               <Link to="/solutions/remote-indonesia" className="sol-card-link">
-                Remote Indonesia dispatch
+                Remote Indonesia assignments
                 <ArrowUpRight size={15} />
               </Link>
             </article>
@@ -1015,9 +1045,9 @@ export function AboutPage() {
 
       <section className="sol-section">
         <div className="content-shell privacy-prose">
-          <h2>How coaches are matched &amp; how photos work</h2>
+          <h2>How we choose your instructor &amp; how photos work</h2>
           <p>
-            Matching follows our <Link to="/professional-standards">professional standards</Link>: a published fitness format, a suitable private space and a qualified instructor who can honour your window, with a backup named where available. Photographs on this site illustrate the setting and session type; the professional assigned to your hour is always named on your written quote. Read our <Link to="/team">team page</Link> for how we handle coach profiles.
+            We follow our <Link to="/professional-standards">professional standards</Link>: a published fitness format, a suitable private space and a qualified instructor who can honour your window, with a backup named where available. Photographs on this site illustrate the setting and session type; the professional assigned to your hour is always named on your written quote. Read our <Link to="/team">team page</Link> for how we handle coach profiles.
           </p>
           <h2>Villa &amp; hospitality partners</h2>
           <p>
@@ -1084,7 +1114,7 @@ const legalCopy = {
     lede: 'The contract for a session is the written quote you accept, plus these terms.',
     cta: 'Ask about a quote',
     blocks: [
-      ['Parties', 'PersonalFitness.id sells a coordinated session. The professional is dispatched for a named service and cluster. They are not offering you a separate studio membership through this site.'],
+      ['Parties', 'PersonalFitness.id sells a coordinated session. Our professional delivers a named service in a named cluster. They are not offering you a separate studio membership through this site.'],
       ['Scope', 'The selected service and written quote define the scope. General fitness and relaxation visits do not include clinical diagnosis or treatment. Clinical or qualified health requests require an appropriately authorised professional and any separate clinical agreement. Swimming requires a suitable permitted pool; chef and equipment requests are itemised separately.'],
       ['Quotes and payment', 'A deposit confirms each booking after the written quote is accepted, as set out in that quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp. Free rescheduling is available up to 24 hours before the session, if supply allows. Inside 24 hours, the session is charged. Chat messages are not settlement.'],
       ['Prepaid wellness plans', 'Payment terms for a pack are set out in your written quote. A monthly wellness plan is a four-week block paid ahead with an agreed session count, dates and validity window. There is no automatic renewal. Held services, food, rentals and external costs are quoted separately.'],

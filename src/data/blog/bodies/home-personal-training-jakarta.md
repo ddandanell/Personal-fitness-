@@ -14,7 +14,7 @@ Recurring programmes need a standing access note. We keep that on the booking re
 
 ## What the first session is for
 
-The first home session is a working hour, not a medical exam. Write one honest line: beginner, returning after a long gap, or already training. That is enough to match a professional. Wear clothes you can squat in. Have water. If you only have bodyweight space, say so. A good coach does not need a villa gym to start, and a Jakarta living room is usually smaller than a Canggu deck.
+The first home session is a working hour, not a medical exam. Write one honest line: beginner, returning after a long gap, or already training. That is enough for us to plan the session. Wear clothes you can squat in. Have water. If you only have bodyweight space, say so. A good coach does not need a villa gym to start, and a Jakarta living room is usually smaller than a Canggu deck.
 
 In-zone means South Jakarta and Central Jakarta clusters we can time: Kebayoran, Senopati, SCBD, Kemang, Cilandak, Menteng, Thamrin and nearby streets. North, West, East and BSD are available by request after a timing check. We do not claim city-wide 24/7 coverage.
 
@@ -59,7 +59,7 @@ We also will not overpromise coverage. If you are in BSD, expect a separate quot
 
 If the hour worked, the next decision is cadence: a weekly pattern, or an eligible 3, 5 or 10-session pack. The [homepage](/) shows the services. The [how it works](/how-it-works) page explains the request, written quote and confirmation process.
 
-Ask for the same professional if the match was good. Ask for a different one if it was not. That is a normal operations request, not a complaint until you make it one.
+Ask for the same professional if the session suited you. Ask for a different one if it was not. That is a normal operations request, not a complaint until you make it one.
 
 If the first hour should be yoga for two, use [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing). If you are still writing the message, use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer).
 

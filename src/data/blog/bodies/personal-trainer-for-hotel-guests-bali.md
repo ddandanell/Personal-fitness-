@@ -65,7 +65,7 @@ There is no public rate card. The quote depends on the service, the number of pe
 
 There is no free first session. The first visit is quoted in writing, so the quote and the hour match. You can see how packages and quotes work on our page of [personal trainer prices in Bali and Jakarta](/pricing).
 
-The session covers more than an hour of exercise. A coordinator matches the professional, checks access, confirms the time and puts everything in writing, which matters even more when a hotel front desk is involved.
+The session covers more than an hour of exercise. We assign your instructor, check access, confirms the time and puts everything in writing, which matters even more when a hotel front desk is involved.
 
 ## Which Bali areas we cover
 

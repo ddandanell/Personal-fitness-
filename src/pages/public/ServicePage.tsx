@@ -11,6 +11,7 @@ import StructuredData from '@/components/StructuredData'
 import { faqJsonLd, serviceJsonLd } from '@/lib/schema'
 import { faqs } from '@/data/content'
 import { DetailedServiceGuide } from '@/components/DetailedServiceGuide'
+import { WaysToBook } from '@/components/BookingPaths'
 import NotFound from './NotFound'
 
 export default function ServicePage({ slug: slugProp }: { slug?: string }) {
@@ -124,6 +125,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
         </section>
       )}
       <CtaBand dark title={'Check ' + service.title.toLowerCase() + ' availability.'} copy="Share the city, area and a two-hour window via Contact or WhatsApp +62 811-3803-488. The written quote confirms the payable total." to={request} label="Check availability" />
+      <WaysToBook serviceTitle={service.title} serviceSlug={service.slug} />
     </>
   )
 }

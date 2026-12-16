@@ -20,8 +20,8 @@ const steps = [
   },
   {
     id: '03',
-    name: 'Coach & equipment match',
-    text: 'A coordinator assigns a qualified instructor for your discipline and area—plus a backup where available—and confirms any mats or portable gear to bring.',
+    name: 'Instructor & equipment',
+    text: 'We assign one of our own qualified instructors for your discipline and area—plus a backup where available—and confirms any mats or portable gear to bring.',
   },
   {
     id: '04',
@@ -136,11 +136,11 @@ export default function WellnessHowItWorks() {
         <div className="shell sol-split">
           <div>
             <Eyebrow light>Planning for a group or organization?</Eyebrow>
-            <h2>Retreats, corporate schedules &amp; remote Indonesia dispatch.</h2>
+            <h2>Retreats, corporate schedules &amp; remote Indonesia assignments.</h2>
           </div>
           <div>
             <p className="sol-lead" style={{ color: 'rgba(245, 242, 236, 0.84)' }}>
-              For multi-coach retreats, ongoing office wellness programs, travel agency itineraries or remote island and yacht staffing, we provide one turnkey proposal covering roster, gear and on-site logistics.
+              For multi-coach retreats, ongoing office wellness programs, travel agency itineraries or remote island and yacht assignments, we provide one turnkey proposal covering roster, gear and on-site logistics.
             </p>
             <div className="cluster" style={{ marginTop: '1.25rem' }}>
               <Link to="/solutions" className="button button-light">

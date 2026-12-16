@@ -2330,3 +2330,38 @@ body.print-a5 .related-links { display: none !important; }
   }
   .session-image img { transform: none !important; }
 }
+
+/* Booking paths (group sessions / personal packs) and price rows */
+.booking-paths-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+.booking-paths-biz { font-size: 0.9rem; }
+.booking-path .sol-card-tag svg { margin-right: 6px; }
+.booking-price,
+.booking-pack-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+.booking-price strong,
+.booking-pack-list strong { font-weight: 600; color: var(--brand); text-align: right; }
+.booking-pack-list { list-style: none; margin: 0 0 18px; padding: 0; }
+.booking-price { margin: 0 0 18px; }
+.booking-min {
+  display: inline-block;
+  width: fit-content;
+  margin: 0 0 14px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.booking-path-note { margin: 14px 0 0; font-size: 0.82rem; color: var(--muted); }
+.booking-path-note a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+.price-table { display: grid; gap: clamp(18px, 2vw, 24px); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.jakarta-company-band { margin-top: 0; }

@@ -5,6 +5,13 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 
+// Owner brief 2026-12-16: B2C prices may be published, but only the amounts set in src/data/pricing.ts.
+// Each configured value renders as "IDR 1,234,000"; those exact labels are allowed, every other amount still fails.
+const pricingSource = await fs.readFile('src/data/pricing.ts', 'utf8')
+const allowed = [...pricingSource.matchAll(/(?:\bprice|\b3|\b5|\b10):\s*(\d[\d_]*)/g)]
+  .map((match) => 'IDR ' + Number(match[1].replace(/_/g, '')).toLocaleString('en-US'))
+const stripAllowed = (text) => allowed.reduce((out, label) => out.split(label).join(' '), text)
+
 const AMOUNT = /Rp\s?\d|IDR\s?\d|\d{1,3}(?:\.\d{3}){2}/
 const CODE_AMOUNT = /Rp\s?\d|IDR\s?\d/ // bundles hold SVG path data that can look like 1.099.092
 const SCHEMA_KEYS = /"(?:price|lowPrice|highPrice|priceRange|priceCurrency|priceSpecification|currenciesAccepted)"\s*:/
@@ -34,6 +41,7 @@ for await (const file of walk('dist')) {
   let text = await fs.readFile(file, 'utf8')
   files++
   if (ext === '.html') text = text.replace(/\sd="[^"]*"/g, ' ') // SVG path data
+  text = stripAllowed(text)
   const amount = text.match(ext === '.js' || ext === '.mjs' ? CODE_AMOUNT : AMOUNT)
   if (amount) hits.push(file + ': "' + text.slice(Math.max(0, amount.index - 30), amount.index + 40).replace(/\s+/g, ' ') + '"')
   if (SCHEMA_KEYS.test(text)) hits.push(file + ': price key in structured data')
@@ -44,4 +52,4 @@ if (hits.length) {
   for (const hit of hits.slice(0, 40)) console.error('  ' + hit)
   process.exit(1)
 }
-console.log(JSON.stringify({ passed: true, filesChecked: files, prices: 0 }))
+console.log(JSON.stringify({ passed: true, filesChecked: files, prices: 0, configuredPricesAllowed: allowed.length }))

@@ -18,17 +18,17 @@ import { faqJsonLd } from '@/lib/schema'
 import { whatsappDraftUrl } from '@/lib/whatsapp'
 
 const REMOTE_WA_DRAFT =
-  "Hi PersonalFitness.id, I'd like to discuss remote Indonesia staff dispatch.\nSetting (yacht / private island / remote resort / estate / project site): \nLocation or embarkation port: \nDates & duration: \nGuest or team profile: \nStaff accommodation details: "
+  "Hi PersonalFitness.id, I'd like to discuss a remote Indonesia training assignment.\nSetting (yacht / private island / remote resort / estate / project site): \nLocation or embarkation port: \nDates & duration: \nGuest or team profile: \nStaff accommodation details: "
 
 export function SolutionsRemoteIndonesia() {
   const photo = SOLUTION_PHOTOS['remote-indonesia']
   const structuredData = [
     solutionServiceJsonLd({
-      name: 'Remote Wellness Staffing and Trainer Dispatch Across Indonesia',
+      name: 'Remote Personal Trainer Assignments Across Indonesia',
       description:
         'Experienced personal trainers and wellness professionals deployed across Indonesia to phinisi yachts, private islands, remote luxury resorts, estates, and project sites for short- or long-term assignments.',
       path: '/solutions/remote-indonesia',
-      serviceType: 'Remote Wellness Staffing and Trainer Dispatch',
+      serviceType: 'Remote Personal Trainer Assignments',
       areaServed: ['Indonesia', 'Komodo', 'Raja Ampat', 'Sumba', 'Lombok', 'Sumbawa', 'Mentawai'],
       photo,
     }),
@@ -43,13 +43,13 @@ export function SolutionsRemoteIndonesia() {
         <div className="shell sol-hero-grid">
           <div>
             <p className="sol-eyebrow">Yachts · Private Islands · Remote Resorts · Estates</p>
-            <h1>Remote wellness staffing deployed anywhere in Indonesia</h1>
+            <h1>Remote personal trainer for yachts, islands and estates across Indonesia</h1>
             <p className="sol-lead">
-              Experienced, English-speaking trainers and wellness specialists dispatched nationwide for short charters, seasonal residencies, or long-term embedded placements — with travel logistics, portable equipment kits, and clear written scope handled from Bali.
+              Our experienced, English-speaking instructors travel to you for short charters, seasonal residencies or long stays, with travel, portable equipment and a clear written scope handled from Bali.
             </p>
             <div className="sol-actions">
               <a href="#proposal-form" className="btn-primary">
-                Inquire about staff dispatch
+                Ask about a remote assignment
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a
@@ -60,7 +60,7 @@ export function SolutionsRemoteIndonesia() {
                 onClick={() => trackWhatsApp('solutions_remote_hero')}
               >
                 <MessageCircle size={16} aria-hidden="true" />
-                Speak with dispatch coordinator
+                Speak with our team
               </a>
             </div>
           </div>
@@ -88,7 +88,7 @@ export function SolutionsRemoteIndonesia() {
             <p className="sol-eyebrow">Deployment Environments</p>
             <h2>Built for remote destinations where reliability matters most</h2>
             <p className="sol-lead">
-              We match professionals who thrive outside conventional gyms — adapting smoothly to vessel schedules, island transfers, and secluded private hospitality.
+              Our instructors thrive outside conventional gyms — adapting smoothly to vessel schedules, island transfers, and secluded private hospitality.
             </p>
           </div>
 
@@ -159,7 +159,7 @@ export function SolutionsRemoteIndonesia() {
       <section className="sol-section">
         <div className="shell">
           <div className="sol-section-head">
-            <p className="sol-eyebrow">Dispatch Process</p>
+            <p className="sol-eyebrow">Assignment Process</p>
             <h2>From assignment brief to on-site arrival</h2>
           </div>
 
@@ -195,7 +195,7 @@ export function SolutionsRemoteIndonesia() {
 
       <SolutionsInquiry
         solutionType="remote-indonesia"
-        heading="Request a remote Indonesia staffing proposal"
+        heading="Request a remote Indonesia training proposal"
         subheading="Share the island, resort, or embarkation port, target dates, guest profile, and staff accommodation setup. We check feasibility and reply with a written proposal."
       />
     </>

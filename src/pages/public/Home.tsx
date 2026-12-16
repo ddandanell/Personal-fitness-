@@ -4,6 +4,7 @@ import { ArrowUpRight, Check, MapPin, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, IntroText, ParallaxImage, SectionTitle, TextLink } from '@/components/Primitives'
 import TrainerProfiles from '@/components/TrainerProfiles'
+import { BookingPaths } from '@/components/BookingPaths'
 import QuoteRequest from '@/components/QuoteRequest'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { publicServices, sessionPhoto } from '@/data/publicOffer'
@@ -18,7 +19,7 @@ const standardsBar = [
   ['Qualified coaches', 'English-speaking instructors named on your written quote.'],
   ['Equipment delivered', 'Mats, bands and portable gear brought to your space.'],
   ['Written quote first', 'Full total, inclusions and 24-hour terms before payment.'],
-  ['Bali, Jakarta & beyond', 'In-villa sessions plus nationwide Indonesia dispatch.'],
+  ['Bali, Jakarta & beyond', 'In-villa sessions plus assignments across Indonesia.'],
 ]
 
 const solutionsSpotlight = [
@@ -45,16 +46,16 @@ const solutionsSpotlight = [
   },
   {
     tag: 'Archipelago',
-    title: 'Remote Indonesia Dispatch',
-    copy: 'Experienced fitness and wellness staff deployed to yachts, private islands, resorts and remote estates—short or long term.',
+    title: 'Remote Indonesia Assignments',
+    copy: 'Our experienced instructors travel to yachts, private islands, resorts and remote estates—short or long term.',
     to: '/solutions/remote-indonesia',
-    cta: 'Explore remote dispatch',
+    cta: 'Explore remote assignments',
   },
 ]
 
 const steps = [
   ['01', 'Share your brief', 'Send your city, area, discipline, headcount and preferred two-hour window via our form or WhatsApp.'],
-  ['02', 'Confirm space & written quote', 'A coordinator checks coach availability and venue suitability, then sends one written quote naming your instructor before you pay.'],
+  ['02', 'Confirm space & written quote', 'We check instructor availability and venue suitability, then send one written quote naming your instructor before you pay.'],
   ['03', 'Seamless arrival at your door', 'Your coach arrives on time with agreed equipment. Free rescheduling up to 24 hours before your session, as supply allows.'],
 ]
 
@@ -105,7 +106,7 @@ export default function Home() {
               {HOME_SEO?.intro ? (
                 <IntroText text={HOME_SEO.intro} />
               ) : (
-                'Private strength training, yoga, Pilates, mobility and recovery delivered to your villa, residence or hotel—plus turnkey wellness staffing for retreats, companies and remote destinations across Indonesia.'
+                'Private strength training, yoga, Pilates, mobility and recovery delivered to your villa, residence or hotel—plus team, retreat and partner programmes across Indonesia.'
               )}
             </p>
             <div className="cluster">
@@ -114,7 +115,7 @@ export default function Home() {
                 <ArrowUpRight size={17} />
               </Link>
               <Link to="/solutions" className="button button-outline-light">
-                Explore Solutions
+                For companies &amp; partners
               </Link>
             </div>
             <p className="hero-micro">
@@ -139,12 +140,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sol-section">
+      <BookingPaths />
+
+      <section className="sol-section sol-section--stone">
         <div className="shell">
           <SectionTitle
-            eyebrow="Private Disciplines"
-            title="Eight tailored sessions at your villa, home or hotel."
-            copy="Every session is coordinated around your goals, setting and schedule. Private yoga and guided meditation include up to two guests; pad-only boxing is tailored for one guest."
+            eyebrow="What we offer"
+            title="Eight disciplines at your villa, home or hotel."
+            copy="Each discipline is planned around your goals, setting and schedule. Book it as a group session or a personal pack. Pad-only boxing is coached one to one."
             action={<TextLink to="/services">All services & scope</TextLink>}
           />
           <div className="service-card-grid">
@@ -156,14 +159,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sol-section sol-section--stone">
+      <section className="sol-section">
         <div className="shell">
           <div className="sol-section-head">
             <div>
               <Eyebrow>Solutions for Organizations & Groups</Eyebrow>
               <h2>Turnkey fitness and wellness operations, at any scale.</h2>
               <p className="sol-lead">
-                Beyond private villa sessions, we provide managed coaching teams, portable equipment and on-site coordination for retreats, corporate offices, travel partners and remote Indonesia assignments.
+                Beyond villa sessions, our own instructors deliver team programmes, retreat schedules, guest sessions for property managers and remote Indonesia assignments.
               </p>
             </div>
             <TextLink to="/solutions">Explore all solutions</TextLink>
@@ -312,7 +315,7 @@ export default function Home() {
         <div className="shell final-cta-inner">
           <Eyebrow light>Begin with a brief</Eyebrow>
           <h2>Check availability for your next session or program.</h2>
-          <p>Share your location, dates and goals. A coordinator replies with availability and a written quote.</p>
+          <p>Share your location, dates and group size. We reply with availability and a written quote for a group session or a 3, 5 or 10-session pack.</p>
           <div className="cluster">
             <Link to="/contact" className="btn-primary">
               Request a Written Quote

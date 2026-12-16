@@ -114,7 +114,7 @@ We reply between 08:00 and 20:00 Bali time. A first reply is often questions rat
 
 ## How to describe the training you want
 
-You do not need fitness vocabulary. One practical line is enough, and it helps the coordinator match the right professional. Useful examples:
+You do not need fitness vocabulary. One practical line is enough, and it helps us choose the right instructor. Useful examples:
 
 - "Keep my strength up while I'm away; I train three times a week at home."
 - "Gentle movement and stretching most mornings; I'm out of practice."
