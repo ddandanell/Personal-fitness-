@@ -172,7 +172,7 @@ export default function GroupSessions() {
             <h2>Quote a group session</h2>
             <p className="sol-lead">Choose the session type and area. We reply with one written quote for the whole group.</p>
           </div>
-          <QuoteRequest initialProgramme="group-session" />
+          <QuoteRequest initialProgramme="group-session" groupOnly />
           <div style={{ marginTop: '1.25rem' }}><PolicySummary /></div>
         </div>
       </section>

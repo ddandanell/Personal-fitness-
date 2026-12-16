@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:22:55.979Z",
+  "generatedAt": "2026-12-16T07:25:23.717Z",
   "pages": [
     {
       "path": "/",
@@ -147,7 +147,7 @@
     },
     {
       "path": "/group-sessions",
-      "mainWords": 669,
+      "mainWords": 654,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/group-sessions",
       "localMinimum": false,
