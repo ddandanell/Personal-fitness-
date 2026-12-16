@@ -211,42 +211,42 @@
     {
       "source": "/bodywork-recovery",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/bodywork-recovery/",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/bodywork-recovery",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/bali/bodywork-recovery",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/jakarta/bodywork-recovery",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/id/bodywork-recovery",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/bodywork",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/recovery",
       "destination": "/services",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/small-group-training",

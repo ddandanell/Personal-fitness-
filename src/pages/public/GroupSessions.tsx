@@ -1,3 +1,4 @@
+import { waGroup } from '@/data/whatsapp'
 import { ArrowRight, ArrowUpRight, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -9,7 +10,6 @@ import { PRICING, formatPrice } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 import { solutionServiceJsonLd } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
-import { whatsappDraftUrl } from '@/lib/whatsapp'
 
 const SEO = seoOverride('/group-sessions')
 const MAX = PRICING.groupSession.maxGuests
@@ -21,7 +21,6 @@ const PHOTO = {
   height: 960,
 }
 
-const GROUP_WA_DRAFT = "Hi PersonalFitness.id, I'd like a quote for a group session.\nDate and time: \nVilla or area: \nNumber of people (up to " + MAX + "): \nSession type (yoga / Pilates / strength / dance): "
 
 const audiences = [
   ['Villa groups', 'Everyone staying at the villa trains together on the terrace, lawn or pool deck.'],
@@ -65,7 +64,7 @@ export default function GroupSessions() {
             <p className="sol-lead">{SEO?.intro || 'One session for your whole group, at one flat price. Our instructor comes to your villa or home.'}</p>
             <div className="sol-actions">
               <a href="#quote-request" className="btn-primary">Quote a group session<ArrowRight size={16} aria-hidden="true" /></a>
-              <a href={whatsappDraftUrl(GROUP_WA_DRAFT)} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" onClick={() => trackWhatsApp('group_sessions_hero')}>
+              <a href={waGroup()} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" onClick={() => trackWhatsApp('group_sessions_hero')}>
                 <MessageCircle size={16} aria-hidden="true" />
                 Ask on WhatsApp
               </a>

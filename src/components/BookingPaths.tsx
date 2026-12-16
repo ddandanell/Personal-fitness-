@@ -1,3 +1,4 @@
+import { waCorporate, waGroup, waPack } from '@/data/whatsapp'
 import { ArrowUpRight, Users, User } from 'lucide-react'
 import { Link } from 'react-router'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
@@ -78,7 +79,8 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
               <li><span>{lang === 'id' ? 'Lebih dari 10 orang' : 'More than 10 people'}</span><strong>{lang === 'id' ? 'Atas permintaan' : 'On request'}</strong></li>
             </ul>
             <Link to="/group-sessions" className="sol-card-link">{t.group.cta}<ArrowUpRight size={15} /></Link>
-            <p className="booking-path-note"><Link to="/solutions/corporate">{t.group.note}</Link></p>
+            <p className="booking-wa-line"><a href={waGroup({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya sesi grup di WhatsApp' : 'Ask about a group session on WhatsApp'}</a></p>
+            <p className="booking-path-note"><Link to="/solutions/corporate">{t.group.note}</Link> · <a href={waCorporate(undefined, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{t.group.note}</a></p>
           </article>
           <article className="sol-card booking-path">
             <p className="sol-card-tag"><User size={15} aria-hidden="true" /> {t.packs.tag}</p>
@@ -92,6 +94,7 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             </ul>
             <p className="small muted">{lang === 'id' ? 'Harga per orang, tergantung disiplin. Lihat ' : 'Per person, depending on the discipline. See '}<Link to="/pricing" className="inline-link">{lang === 'id' ? 'semua harga' : 'all prices'}</Link>.</p>
             <Link to="/programmes" className="sol-card-link">{t.packs.cta}<ArrowUpRight size={15} /></Link>
+            <p className="booking-wa-line"><a href={waPack({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya paket sesi di WhatsApp' : 'Ask about a session pack on WhatsApp'}</a></p>
           </article>
         </div>
       </div>
@@ -116,6 +119,7 @@ export function WaysToBook({ serviceTitle, serviceSlug }: { serviceTitle: string
             <h3>{groupOk ? 'Your group, one flat price' : 'Boxing stays one guest only'}</h3>
             <p>{groupOk ? 'One session at a time for up to ' + PRICING.groupSession.maxGuests + ' people at your villa or home.' : 'Pad-only boxing is coached one to one. For a group, pick yoga, Pilates, strength or dance fitness.'}</p>
             <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
+            {groupOk && <p className="booking-wa-line"><a href={waGroup()} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a group session on WhatsApp</a></p>}
           </article>
           <article className="sol-card">
             <p className="sol-card-tag">Personal pack</p>
@@ -123,12 +127,14 @@ export function WaysToBook({ serviceTitle, serviceSlug }: { serviceTitle: string
             <p>Private {name.replace(/^private /, '')} with your own instructor. Minimum {MIN_PERSONAL_SESSIONS} sessions.</p>
             <PackPriceTable serviceSlug={serviceSlug} />
             <Link to={'/contact?service=' + serviceSlug + '&programme=pack-3'} className="sol-card-link">Quote a personal pack<ArrowUpRight size={15} /></Link>
+            <p className="booking-wa-line"><a href={waPack({ service: serviceTitle })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a {name} pack on WhatsApp</a></p>
           </article>
           <article className="sol-card">
             <p className="sol-card-tag">Companies & partners</p>
             <h3>Teams, retreats and properties</h3>
             <p>Regular team sessions, retreat programmes and guest sessions for property managers.</p>
             <Link to="/solutions" className="sol-card-link">Solutions<ArrowUpRight size={15} /></Link>
+            <p className="booking-wa-line"><a href={waCorporate()} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">For companies: WhatsApp</a></p>
           </article>
         </div>
       </div>

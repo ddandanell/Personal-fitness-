@@ -1,3 +1,4 @@
+import { waCorporate } from '@/data/whatsapp'
 import { ArrowUpRight, Check, MapPin } from 'lucide-react'
 import { Link, Navigate, useLocation, useParams } from 'react-router'
 import { Eyebrow, PageIntro, TextLink } from '@/components/Primitives'
@@ -127,6 +128,7 @@ export function CityPage({ city }: { city: City }) {
             <div className="cluster">
               <Link to="/solutions/corporate" className="button button-dark">Corporate team sessions<ArrowUpRight size={16} /></Link>
               <Link to="/group-sessions" className="button button-outline">Group sessions at home</Link>
+              <a href={waCorporate('Jakarta')} target="_blank" rel="noopener noreferrer" className="button button-outline">Ask on WhatsApp</a>
             </div>
           </div>
         </section>

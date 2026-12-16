@@ -5,6 +5,7 @@ import { areaPockets, programmes, quoteAreas, type City } from '@/data/catalog'
 import { COMPANY_EMAIL } from '@/data/company'
 import { AVAILABILITY_NOTE, AVAILABILITY_NOTE_ID, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID, serviceNameId } from '@/data/offerCopy'
 import { publicServices } from '@/data/publicOffer'
+import { PRICING, formatPrice } from '@/data/pricing'
 import { trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { whatsappDraftUrl } from '@/lib/whatsapp'
@@ -17,6 +18,8 @@ const TRAVEL_SETTINGS = ['Island stay or private residence', 'Hotel or resort', 
 const NOT_SURE_LABEL = 'Not sure, please recommend an option'
 const GROUP = 'group-session'
 const GROUP_GUESTS = '3+'
+const GROUP_SIZES = ['3-5', '6-10', '10+'] as const
+type GroupSize = typeof GROUP_SIZES[number]
 const PRIVATE_GUESTS = '1-2'
 const DEFAULT_PACK = 'pack-3'
 
@@ -43,6 +46,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
   const startProgramme = requestedProgramme === GROUP || programmes.some((item) => item.slug === requestedProgramme) ? requestedProgramme : DEFAULT_PACK
   const startGroup = startProgramme === GROUP && first.slug !== 'boxing-fitness'
   const [participants, setParticipants] = useState(startGroup || params.get('participants') === '3+' ? GROUP_GUESTS : PRIVATE_GUESTS)
+  const [groupSize, setGroupSize] = useState<GroupSize>('3-5')
   const [programme, setProgramme] = useState(startProgramme === GROUP && !startGroup ? DEFAULT_PACK : startProgramme)
   const [timing, setTiming] = useState('')
   const [goals, setGoals] = useState('')
@@ -58,7 +62,11 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
   const serviceName = travel ? (isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training') : isId ? serviceNameId(service, selected.title) : selected.title
   const groupLabel = isId ? 'Sesi grup (3+ tamu, satu harga grup)' : 'Group session (3+ guests, one group price)'
   const packTitle = programme === GROUP ? groupLabel : programmes.find((item) => item.slug === programme)?.title || NOT_SURE_LABEL
-  const guestsLabel = participants === GROUP_GUESTS ? (isId ? '3+ orang (sesi grup)' : '3+ people (group session)') : (isId ? '1–2 orang (paket privat)' : '1–2 people (private pack)')
+  const groupMode = programme === GROUP && !travel && service !== 'boxing-fitness'
+  const groupSizeLabel = groupSize === '3-5' ? (isId ? '3–5 orang' : '3–5 people') : groupSize === '6-10' ? (isId ? '6–10 orang' : '6–10 people') : (isId ? 'Lebih dari 10 orang (atas permintaan)' : 'More than 10 (on request)')
+  const groupPrice = groupSize === '3-5' ? PRICING.groupSession.tiers[0].price : groupSize === '6-10' ? PRICING.groupSession.tiers[1].price : null
+  const groupPriceLabel = groupPrice == null ? (isId ? 'Atas permintaan' : 'On request') : formatPrice(groupPrice)
+  const guestsLabel = groupMode ? groupSizeLabel : participants === GROUP_GUESTS ? (isId ? '3+ orang (sesi grup)' : '3+ people (group session)') : (isId ? '1–2 orang (paket privat)' : '1–2 people (private pack)')
   const choosePack = (value: string) => { setProgramme(value); if (value === GROUP) setParticipants(GROUP_GUESTS); else if (participants === GROUP_GUESTS) setParticipants(PRIVATE_GUESTS) }
   const chooseGuests = (value: string) => { setParticipants(value); if (value === GROUP_GUESTS) setProgramme(GROUP); else if (programme === GROUP) setProgramme(DEFAULT_PACK) }
   const message = travel
@@ -81,7 +89,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
         'Kota: ' + city,
         'Area: ' + (areaName || 'Mohon konfirmasi'),
         'Paket: ' + packTitle,
-        'Jumlah tamu: ' + guestsLabel,
+        (groupMode ? 'Jumlah orang: ' : 'Jumlah tamu: ') + guestsLabel,
+        groupMode ? 'Harga sesi grup: ' + groupPriceLabel : '',
         goals ? 'Catatan: ' + goals : '',
         'Mohon kirim kutipan tertulis.',
       ].filter(Boolean).join('\n')
@@ -92,7 +101,8 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
         'City: ' + city,
         'Area: ' + (areaName || 'Please confirm'),
         'Package: ' + packTitle,
-        'Guests: ' + guestsLabel,
+        (groupMode ? 'Group size: ' : 'Guests: ') + guestsLabel,
+        groupMode ? 'Group session price: ' + groupPriceLabel : '',
         goals ? 'Note: ' + goals : '',
         'Please send a written quote.',
       ].filter(Boolean).join('\n')
@@ -164,6 +174,17 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
               })}
             </select>
           </Field>
+          {groupMode ? (
+          <fieldset className="guest-toggle-field">
+            <legend>{isId ? 'Jumlah orang' : 'Group size'}</legend>
+            <div className="guest-toggle" role="radiogroup" aria-label={isId ? 'Jumlah orang' : 'Group size'}>
+              <button type="button" aria-pressed={groupSize === '3-5'} onClick={() => setGroupSize('3-5')}>{isId ? '3–5 orang' : '3–5 people'}</button>
+              <button type="button" aria-pressed={groupSize === '6-10'} onClick={() => setGroupSize('6-10')}>{isId ? '6–10 orang' : '6–10 people'}</button>
+              <button type="button" aria-pressed={groupSize === '10+'} onClick={() => setGroupSize('10+')}>{isId ? 'Lebih dari 10 (atas permintaan)' : 'More than 10 (on request)'}</button>
+            </div>
+            <p className="small muted">{(isId ? 'Harga sesi grup: ' : 'Group session price: ') + groupPriceLabel + (isId ? '. ' : '. ')}<button type="button" className="inline-link link-button" onClick={() => choosePack(DEFAULT_PACK)}>{isId ? 'Untuk 1–2 orang, pilih paket privat' : 'For 1–2 people, choose a private pack'}</button></p>
+          </fieldset>
+          ) : (
           <fieldset className="guest-toggle-field">
             <legend>{t.guests}</legend>
             <div className="guest-toggle" role="radiogroup" aria-label={t.guests}>
@@ -172,8 +193,9 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
             </div>
             <p className="small muted">{service === 'boxing-fitness' ? t.boxing : t.pair}</p>
           </fieldset>
+          )}
           </>)}
-          {!travel && (
+          {!travel && !groupMode && (
             <Field label={t.pack}>
               <select value={programme} onChange={(event) => choosePack(event.target.value)}>
                 {programmes.map((item) => <option value={item.slug} key={item.slug}>{isId ? 'Paket ' + item.sessions + ' sesi' : item.title}</option>)}
@@ -201,7 +223,7 @@ function QuoteRequestForm({ compact = false, isId, initialService, initialCity, 
       <aside className="estimator-result">
         <p className="eyebrow eyebrow-light">{t.result}</p>
         <p className="estimate-total estimate-total-small">{t.total}</p>
-        <p>{travel ? serviceName + ' · ' + setting : serviceName + ' · ' + guestsLabel + ' · ' + (areaName || city)}</p>
+        <p>{travel ? serviceName + ' · ' + setting : serviceName + ' · ' + guestsLabel + ' · ' + (areaName || city) + (groupMode ? ' · ' + (isId ? 'Harga sesi grup: ' : 'Group session price: ') + groupPriceLabel : '')}</p>
         <p className="small muted">{travel ? (isId ? 'Kelayakan dicek untuk setiap tujuan. Tujuan, jadwal, profesional, pengaturan dan harga lengkap disepakati secara tertulis dalam proposal.' : 'Feasibility is checked for each destination. The destination, schedule, professional, arrangements and full price are agreed in writing in the proposal.') : t.travel}</p>
         <p className="small muted">{t.avail}</p>
         <div className="cluster">

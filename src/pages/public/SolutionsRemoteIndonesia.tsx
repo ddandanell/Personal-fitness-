@@ -1,3 +1,4 @@
+import { waRetreat } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -15,10 +16,7 @@ import {
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
 import { faqJsonLd } from '@/lib/schema'
-import { whatsappDraftUrl } from '@/lib/whatsapp'
 
-const REMOTE_WA_DRAFT =
-  "Hi PersonalFitness.id, I'd like to discuss a remote Indonesia training assignment.\nSetting (yacht / private island / remote resort / estate / project site): \nLocation or embarkation port: \nDates & duration: \nGuest or team profile: \nStaff accommodation details: "
 
 export function SolutionsRemoteIndonesia() {
   const photo = SOLUTION_PHOTOS['remote-indonesia']
@@ -53,7 +51,7 @@ export function SolutionsRemoteIndonesia() {
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a
-                href={whatsappDraftUrl(REMOTE_WA_DRAFT)}
+                href={waRetreat()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-whatsapp"

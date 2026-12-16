@@ -1,3 +1,4 @@
+import { waRetreat } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
@@ -14,10 +15,7 @@ import {
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
 import { faqJsonLd } from '@/lib/schema'
-import { whatsappDraftUrl } from '@/lib/whatsapp'
 
-const AGENCY_WA_DRAFT =
-  "Hi PersonalFitness.id, I'm reaching out from a travel agency / DMC to discuss guest wellness packages.\nAgency / DMC name: \nLocations / itinerary stops: \nDates: \nGroup or family size: \nServices requested: "
 
 export function SolutionsTravelAgencies() {
   const photo = SOLUTION_PHOTOS['travel-agencies']
@@ -52,7 +50,7 @@ export function SolutionsTravelAgencies() {
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a
-                href={whatsappDraftUrl(AGENCY_WA_DRAFT)}
+                href={waRetreat()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-whatsapp"

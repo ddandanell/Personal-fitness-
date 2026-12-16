@@ -1,3 +1,4 @@
+import { waPropertyManager } from '@/data/whatsapp'
 import { ArrowRight, ArrowUpRight, Check, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -9,7 +10,6 @@ import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 import { SOLUTION_PHOTOS, solutionServiceJsonLd } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
-import { whatsappDraftUrl } from '@/lib/whatsapp'
 
 const SEO = seoOverride('/solutions/property-managers')
 
@@ -48,7 +48,7 @@ export default function SolutionsPropertyManagers() {
             <h1>{SEO?.h1 || 'Wellness partner for property managers in Bali'}</h1>
             <p className="sol-lead">{SEO?.intro || 'You recommend us to your guests. We deliver the sessions at your properties. You earn commission, paid monthly.'}</p>
             <div className="sol-actions">
-              <a href={whatsappDraftUrl(RATE_CARD_WA_DRAFT)} target="_blank" rel="noopener noreferrer" className="btn-primary" onClick={() => trackWhatsApp('property_managers_rate_card')}>
+              <a href={waPropertyManager()} target="_blank" rel="noopener noreferrer" className="btn-primary" onClick={() => trackWhatsApp('property_managers_rate_card')}>
                 Request rate card
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
@@ -138,7 +138,7 @@ export default function SolutionsPropertyManagers() {
             </ul>
           </div>
           <div className="sol-actions">
-            <a href={whatsappDraftUrl(RATE_CARD_WA_DRAFT)} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" onClick={() => trackWhatsApp('property_managers_rate_card_band')}>
+            <a href={waPropertyManager()} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" onClick={() => trackWhatsApp('property_managers_rate_card_band')}>
               <MessageCircle size={16} aria-hidden="true" />
               Request rate card
             </a>

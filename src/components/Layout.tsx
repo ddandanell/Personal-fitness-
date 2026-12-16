@@ -1,3 +1,4 @@
+import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
 import { publicServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
@@ -9,7 +10,7 @@ import { installAnalytics, trackEvent, trackPageView, trackWhatsApp } from '@/li
 import { partner } from '@/config/partner'
 import WhatsAppFloat from '@/components/WhatsAppFloat'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF, SITE_ORIGIN } from '@/data/company'
-import { capturePartnerRef, DEFAULT_WHATSAPP_MESSAGE_ID, partnerRef, WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
+import { capturePartnerRef, partnerRef, WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
@@ -275,7 +276,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             ))}
             <div className="mobile-nav-cta">
               <Link to="/contact" className="button button-primary" onClick={closeMenu}>Get a Quote<ArrowUpRight size={16} /></Link>
-              <a className="button button-outline" href={whatsappDraftUrl(isId ? DEFAULT_WHATSAPP_MESSAGE_ID : undefined)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
+              <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
           </nav>
@@ -348,7 +349,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
         <div className="shell footer-bottom">
           <p>{isId ? TRAVEL_DISCLAIMER_ID : TRAVEL_DISCLAIMER}</p>
           <PolicySummary lang={isId ? 'id' : 'en'} />
-          <p>{isId ? 'WhatsApp' : 'WhatsApp'} {WHATSAPP_DISPLAY}. Email {COMPANY_EMAIL}. {isId ? 'Jangan kirim data kartu, rekening bank, identitas pribadi, atau informasi kesehatan terperinci melalui chat.' : 'Never send payment-card, bank, personal-ID or detailed health information in chat.'}</p>
+          <p>WhatsApp <a href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('footer')}>{WHATSAPP_DISPLAY}</a>. Email {COMPANY_EMAIL}. {isId ? 'Jangan kirim data kartu, rekening bank, identitas pribadi, atau informasi kesehatan terperinci melalui chat.' : 'Never send payment-card, bank, personal-ID or detailed health information in chat.'}</p>
         </div>
       </footer>
       <WhatsAppFloat />

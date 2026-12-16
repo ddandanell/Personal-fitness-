@@ -47,6 +47,7 @@ for await (const file of walk('dist')) {
   let text = await fs.readFile(file, 'utf8')
   files++
   if (ext === '.html') text = text.replace(/\sd="[^"]*"/g, ' ') // SVG path data
+  text = text.replace(/%20/g, ' ').replace(/%2C/gi, ',').replace(/%2E/gi, '.') // URL-encoded WhatsApp drafts
   text = stripAllowed(text)
   const amount = text.match(ext === '.js' || ext === '.mjs' ? CODE_AMOUNT : AMOUNT)
   if (amount) hits.push(file + ': "' + text.slice(Math.max(0, amount.index - 30), amount.index + 40).replace(/\s+/g, ' ') + '"')

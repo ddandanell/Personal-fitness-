@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T07:20:11.347Z",
+  "generatedAt": "2026-12-16T07:22:55.979Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 1568,
+      "mainWords": 1587,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -115,7 +115,7 @@
     },
     {
       "path": "/boxing-fitness",
-      "mainWords": 1560,
+      "mainWords": 1571,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/boxing-fitness",
       "localMinimum": false,
@@ -147,7 +147,7 @@
     },
     {
       "path": "/group-sessions",
-      "mainWords": 699,
+      "mainWords": 669,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/group-sessions",
       "localMinimum": false,
@@ -155,7 +155,7 @@
     },
     {
       "path": "/guided-meditation",
-      "mainWords": 1576,
+      "mainWords": 1594,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/guided-meditation",
       "localMinimum": false,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/id",
-      "mainWords": 986,
+      "mainWords": 1001,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id",
       "localMinimum": false,
@@ -187,7 +187,7 @@
     },
     {
       "path": "/jakarta",
-      "mainWords": 2165,
+      "mainWords": 2168,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta",
       "localMinimum": true,
@@ -419,7 +419,7 @@
     },
     {
       "path": "/mat-pilates",
-      "mainWords": 1694,
+      "mainWords": 1712,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mat-pilates",
       "localMinimum": false,
@@ -427,7 +427,7 @@
     },
     {
       "path": "/mobility-coaching",
-      "mainWords": 1566,
+      "mainWords": 1586,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mobility-coaching",
       "localMinimum": false,
@@ -459,7 +459,7 @@
     },
     {
       "path": "/personal-training",
-      "mainWords": 1782,
+      "mainWords": 1801,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/personal-training",
       "localMinimum": false,
@@ -475,7 +475,7 @@
     },
     {
       "path": "/pricing",
-      "mainWords": 1886,
+      "mainWords": 1905,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/pricing",
       "localMinimum": false,
@@ -491,7 +491,7 @@
     },
     {
       "path": "/private-yoga",
-      "mainWords": 1762,
+      "mainWords": 1780,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/private-yoga",
       "localMinimum": false,
@@ -507,7 +507,7 @@
     },
     {
       "path": "/programmes",
-      "mainWords": 754,
+      "mainWords": 763,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,
@@ -1307,7 +1307,7 @@
     },
     {
       "path": "/zumba-dance-fitness",
-      "mainWords": 1265,
+      "mainWords": 1284,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/zumba-dance-fitness",
       "localMinimum": false,

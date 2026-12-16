@@ -1,3 +1,4 @@
+import { waGeneral } from '@/data/whatsapp'
 import { ArrowUpRight, Check, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, PageIntro } from '@/components/Primitives'
@@ -78,7 +79,7 @@ export default function Team() {
               </ul>
               <div className="sol-actions" style={{ marginTop: '1.25rem' }}>
                 <a
-                  href={whatsappDraftUrl()}
+                  href={waGeneral()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-whatsapp"

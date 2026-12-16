@@ -2371,3 +2371,6 @@ body.print-a5 .related-links { display: none !important; }
 .price-block { margin-top: 8px; }
 .price-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 0.66rem; font-weight: 600; white-space: nowrap; vertical-align: middle; }
 .pack-price-table td strong, .group-price-table td strong { color: var(--brand); }
+
+.link-button { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.booking-wa-line { margin: 8px 0 0; }

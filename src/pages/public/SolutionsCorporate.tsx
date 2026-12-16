@@ -1,3 +1,4 @@
+import { waCorporate } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
@@ -14,10 +15,7 @@ import {
 } from '@/data/solutions'
 import { trackWhatsApp } from '@/lib/analytics'
 import { faqJsonLd } from '@/lib/schema'
-import { whatsappDraftUrl } from '@/lib/whatsapp'
 
-const CORPORATE_WA_DRAFT =
-  "Hi PersonalFitness.id, I'd like a corporate wellness proposal for our company.\nCompany name: \nOffice location (Bali / Jakarta): \nTarget cadence (1x or 2x/week): \nEstimated participating staff: \nPreferred start window: "
 
 export function SolutionsCorporate() {
   const photo = SOLUTION_PHOTOS.corporate
@@ -52,7 +50,7 @@ export function SolutionsCorporate() {
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a
-                href={whatsappDraftUrl(CORPORATE_WA_DRAFT)}
+                href={waCorporate()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-whatsapp"

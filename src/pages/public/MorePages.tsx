@@ -1,3 +1,4 @@
+import { waGeneral, waGroup, waPack } from '@/data/whatsapp'
 import { PolicySummary } from '@/components/PolicyLines'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import { ArrowUpRight, Check, Plus, ShieldCheck } from 'lucide-react'
@@ -16,7 +17,7 @@ import { faqs, getResource, resources } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
 import { collectionJsonLd, contactPageJsonLd, faqJsonLd } from '@/lib/schema'
 import { trackWhatsApp } from '@/lib/analytics'
-import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
+import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import NotFound from './NotFound'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
 import { GroupPriceTable, PackPriceTable } from '@/components/PriceTables'
@@ -614,11 +615,11 @@ export function PricingPage() {
             <h3>Personal training packs</h3>
             <PackPriceTable />
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
-              {PACK_SIZES.map((size) => <Link to={'/contact?programme=pack-' + size} className="text-link" key={size}>Quote a {size}-session pack<ArrowUpRight size={15} /></Link>)}
+              {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link to={'/contact?programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
             </div>
             <h3>Group sessions</h3>
             <GroupPriceTable />
-            <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
+            <div className="cluster"><Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link><a href={waGroup()} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a group session on WhatsApp</a></div>
           </div>
           <p className="small muted" style={{ marginTop: 18 }}>Travel is included in Canggu, Seminyak, Sanur and Ubud, and in South and Central Jakarta. Your written quote confirms the total before you pay.</p>
         </div>
@@ -825,7 +826,7 @@ export function ContactPage() {
               <div className="sol-actions" style={{ marginTop: '1.25rem' }}>
                 <a
                   className="btn-whatsapp"
-                  href={whatsappDraftUrl()}
+                  href={waGeneral()}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackWhatsApp('contact')}
