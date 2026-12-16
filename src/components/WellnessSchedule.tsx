@@ -59,7 +59,7 @@ export default function WellnessSchedule() {
   return <div className="schedule-builder" id="schedule-builder">
     <div className="schedule-controls">
       <div className="schedule-heading"><CalendarDays size={23} /><div><Eyebrow>Your weekly rhythm</Eyebrow><h2>Make room for feeling good.</h2></div></div>
-      <p>Choose your visits for a typical week. We repeat that rhythm for your chosen number of weeks, then confirm dates and availability with you.</p>
+      <p>Choose your sessions for a typical week. We repeat that rhythm for your chosen number of weeks, then confirm dates and availability with you.</p>
       <div className="plan-settings">
         <Field label="City"><select value={city} onChange={(event) => { const next = event.target.value as City; setCity(next); setArea(quoteAreas(next)[0].slug); setReview(false) }}><option>Bali</option><option>Jakarta</option></select></Field>
         <Field label="Area"><select value={area} onChange={(event) => { setArea(event.target.value); setReview(false) }}>{quoteAreas(city).map((item) => <option key={item.slug} value={item.slug}>{item.name}{item.travelQuote ? ' (by request)' : ''}</option>)}</select></Field>
@@ -68,24 +68,24 @@ export default function WellnessSchedule() {
       </div>
       <div className="plan-visit-list">
         {visits.map((visit, index) => <fieldset className="plan-visit" key={visit.id}>
-          <legend>Visit {index + 1}</legend>
-          <Field label={'Service for visit ' + (index + 1)}><select value={visit.service} onChange={(event) => update(visit.id, { service: event.target.value, participants: event.target.value === 'boxing-fitness' ? 1 : visit.participants })}>{planServices.map((slug) => <option key={slug} value={slug}>{getService(slug)?.title}</option>)}</select></Field>
+          <legend>Session {index + 1}</legend>
+          <Field label={'Service for session ' + (index + 1)}><select value={visit.service} onChange={(event) => update(visit.id, { service: event.target.value, participants: event.target.value === 'boxing-fitness' ? 1 : visit.participants })}>{planServices.map((slug) => <option key={slug} value={slug}>{getService(slug)?.title}</option>)}</select></Field>
           <div className="plan-visit-timing">
-            <Field label={'Day for visit ' + (index + 1)}><select value={visit.day} onChange={(event) => update(visit.id, { day: event.target.value })}>{weekDays.map((day) => <option key={day}>{day}</option>)}</select></Field>
-            <Field label={'Time for visit ' + (index + 1)}><input type="time" value={visit.time} onChange={(event) => update(visit.id, { time: event.target.value })} required /></Field>
-            <Field label={'People for visit ' + (index + 1)}><input type="number" min="1" max={visit.service === 'boxing-fitness' ? 1 : 2} step="1" value={visit.participants} onChange={(event) => update(visit.id, { participants: Number(event.target.value) })} required /></Field>
+            <Field label={'Day for session ' + (index + 1)}><select value={visit.day} onChange={(event) => update(visit.id, { day: event.target.value })}>{weekDays.map((day) => <option key={day}>{day}</option>)}</select></Field>
+            <Field label={'Time for session ' + (index + 1)}><input type="time" value={visit.time} onChange={(event) => update(visit.id, { time: event.target.value })} required /></Field>
+            <Field label={'People for session ' + (index + 1)}><input type="number" min="1" max={visit.service === 'boxing-fitness' ? 1 : 2} step="1" value={visit.participants} onChange={(event) => update(visit.id, { participants: Number(event.target.value) })} required /></Field>
           </div>
-          <button type="button" className="plan-remove" disabled={visits.length === 1} onClick={() => { setVisits((items) => items.filter((item) => item.id !== visit.id)); setReview(false) }} aria-label={'Remove visit ' + (index + 1)}><Trash2 size={16} />Remove</button>
+          <button type="button" className="plan-remove" disabled={visits.length === 1} onClick={() => { setVisits((items) => items.filter((item) => item.id !== visit.id)); setReview(false) }} aria-label={'Remove session ' + (index + 1)}><Trash2 size={16} />Remove</button>
         </fieldset>)}
       </div>
-      <button type="button" className="button button-outline" onClick={add} disabled={visits.length >= 12}><Plus size={16} />Add another weekly visit</button>
+      <button type="button" className="button button-outline" onClick={add} disabled={visits.length >= 12}><Plus size={16} />Add another weekly session</button>
       <p className="small muted">Need a different window or a pair session? <Link className="inline-link" to="/contact">Check availability.</Link></p>
     </div>
     <aside className="plan-summary" aria-label="Your plan summary">
-      <Eyebrow light>Your plan, together</Eyebrow><h3>{estimate.totalVisits} visits.<br />One conversation.</h3>
+      <Eyebrow light>Your plan, together</Eyebrow><h3>{estimate.totalVisits} sessions.<br />One conversation.</h3>
       <div className="plan-week-preview">{[...visits].sort((a, b) => weekDays.indexOf(a.day as typeof weekDays[number]) - weekDays.indexOf(b.day as typeof weekDays[number]) || a.time.localeCompare(b.time)).map((visit) => <div key={visit.id}><span>{visit.day.slice(0, 3)}<small>{visit.time}</small></span><p>{getService(visit.service)?.title}<small>{visit.participants} {visit.participants === 1 ? 'person' : 'people'} · weekly</small></p></div>)}</div>
       <dl className="plan-totals"><div><dt>Travel</dt><dd>{city === 'Bali' ? 'Included in all four named Bali areas' : 'South and Central included; other areas by quote'}</dd></div><div><dt>Quote</dt><dd>Written quote for your schedule</dd></div></dl>
-      {estimate.invalid && <p className="plan-warning" role="status">{estimate.collisions ? 'Some visits overlap. Choose different times to review your plan.' : 'Check your area, visit time and whole participant count.'}</p>}
+      {estimate.invalid && <p className="plan-warning" role="status">{estimate.collisions ? 'Some sessions overlap. Choose different times to review your plan.' : 'Check your area, session time and whole participant count.'}</p>}
       <p className="plan-small">We confirm the package and the total in your written quote. Dates are subject to instructor availability and location confirmation.</p>
       <button type="button" className="button button-light" disabled={estimate.invalid} onClick={() => setReview(true)}>Review my schedule<ArrowUpRight size={16} /></button>
       <p className="plan-small">Payment details are in the written quote. No automatic renewal.</p>

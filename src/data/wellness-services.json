@@ -2,7 +2,7 @@
   {
     "slug": "personal-training",
     "title": "Private Strength Training",
-    "short": "A private hour for strength, a return to exercise, or a routine kept for the length of a stay. Delivered by an instructor.",
+    "short": "Private strength training for general strength, a return to exercise, or a routine kept for the length of a stay, delivered by your instructor in packs of 3, 5 or 10 sessions.",
     "description": "Private strength training at your villa or home. Packages of 3, 5 and 10 sessions are available. The instructor, the address and the total are confirmed in writing.",
     "durationMin": 60,
     "includedParticipants": 1,
@@ -23,7 +23,7 @@
     "goodFor": [
       "People who want to build general strength, return to exercise or keep a routine during a stay",
       "Households and visitors who value privacy and a clear practical plan",
-      "Customers who prefer to agree the full scope before choosing a visit"
+      "Customers who prefer to agree the full scope before choosing a pack or group session"
     ],
     "prepare": [
       "Check that you have a clear living-room floor, shaded terrace or suitable private gym",
@@ -294,7 +294,7 @@
   {
     "slug": "mat-pilates",
     "title": "Mat Pilates",
-    "short": "A private visit to develop strength and movement control with focused instruction, coordinated around your own space.",
+    "short": "Mat Pilates to develop strength and movement control with focused instruction in your own space, in packs of 3, 5 or 10 sessions or as a group session.",
     "description": "Mat Pilates at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
@@ -315,7 +315,7 @@
     "goodFor": [
       "People who want to develop strength and movement control with focused instruction",
       "Households and visitors who value privacy and a clear practical plan",
-      "Customers who prefer to agree the full scope before choosing a visit"
+      "Customers who prefer to agree the full scope before choosing a pack or group session"
     ],
     "prepare": [
       "Check that you have a clean, level floor with a mat and enough room to move arms and legs",
@@ -584,7 +584,7 @@
   {
     "slug": "private-yoga",
     "title": "Private yoga",
-    "short": "A private visit to choose a private practice that reflects your experience, energy and preferences, coordinated around your own space.",
+    "short": "Private yoga shaped around your experience, energy and preferences, in your own space, in packs of 3, 5 or 10 sessions or as a group session.",
     "description": "Private yoga at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 2,
@@ -605,7 +605,7 @@
     "goodFor": [
       "People who want to choose a private practice that reflects your experience, energy and preferences",
       "Households and visitors who value privacy and a clear practical plan",
-      "Customers who prefer to agree the full scope before choosing a visit"
+      "Customers who prefer to agree the full scope before choosing a pack or group session"
     ],
     "prepare": [
       "Check that you have a quiet, comfortable floor or shaded terrace with mats and agreed props",
@@ -863,7 +863,7 @@
   {
     "slug": "mobility-coaching",
     "title": "Mobility and assisted stretching",
-    "short": "A private visit to build a useful movement routine around desk work, travel or training, coordinated around your own space.",
+    "short": "Mobility coaching and assisted stretching to build a useful movement routine around desk work, travel or training, in packs of 3, 5 or 10 sessions or as a group session.",
     "description": "Mobility and assisted stretching at your home, villa or suitable private setting. Explore the formats and preparation below, then confirm the professional, venue and complete quote for your dates.",
     "durationMin": 60,
     "includedParticipants": 1,
@@ -884,7 +884,7 @@
     "goodFor": [
       "People who want to build a useful movement routine around desk work, travel or training",
       "Households and visitors who value privacy and a clear practical plan",
-      "Customers who prefer to agree the full scope before choosing a visit"
+      "Customers who prefer to agree the full scope before choosing a pack or group session"
     ],
     "prepare": [
       "Check that you have a mat-sized clear floor, a stable chair and an optional wall for support",
@@ -1154,7 +1154,7 @@
   {
     "slug": "boxing-fitness",
     "title": "Boxing fitness",
-    "short": "Pad-only boxing fitness in a checked private space. Technique, combinations and fitness work — no sparring.",
+    "short": "Pad-only boxing fitness in a checked private space: technique, combinations and fitness work, no sparring, in packs of 3, 5 or 10 sessions.",
     "description": "Private boxing fitness at your home, villa or a suitable terrace or carport. Pads are brought. The space is checked for clearance and impact noise before confirmation. No sparring, no ring and no contact work.",
     "durationMin": 60,
     "includedParticipants": 1,
@@ -1175,7 +1175,7 @@
     "goodFor": [
       "People who want to enjoy a focused private workout while learning useful movement skills",
       "Households and visitors who value privacy and a clear practical plan",
-      "Customers who prefer to agree the full scope before choosing a visit"
+      "Customers who prefer to agree the full scope before choosing a pack or group session"
     ],
     "prepare": [
       "Check that you have a private gym, carport or terrace with safe clearance and permission for impact noise",
@@ -2351,8 +2351,8 @@
   {
     "slug": "guided-meditation",
     "title": "Guided meditation",
-    "short": "A quiet 60-minute guided sit for one or two people at your villa or home.",
-    "description": "Private guided meditation at your home or villa. One or two people sit with an instructor for sixty minutes. It is a calm, guided hour of attention and relaxation.",
+    "short": "A quiet 60-minute guided sit for one or two people at your villa or home, in packs of 3, 5 or 10 sessions or as a small group session.",
+    "description": "Private guided meditation at your home or villa. One or two people sit with an instructor for sixty minutes. It is a calm, guided session of attention and relaxation.",
     "durationMin": 60,
     "includedParticipants": 2,
     "maxParticipants": 2,
@@ -2372,7 +2372,7 @@
     "goodFor": [
       "People who want to make time for a practical private resting or attention practice",
       "Households and visitors who value privacy and a clear practical plan",
-      "Customers who prefer to agree the full scope before choosing a visit"
+      "Customers who prefer to agree the full scope before choosing a pack or group session"
     ],
     "prepare": [
       "Check that you have a quiet, comfortable room with a chair, cushion or mat",
@@ -4843,7 +4843,7 @@
   {
     "slug": "bodywork-recovery",
     "title": "Bodywork & Recovery",
-    "short": "Assisted stretching, myofascial release and relaxation at the villa. A wellness hour, delivered by an instructor.",
+    "short": "Assisted stretching, myofascial release and relaxation at the villa, delivered by your instructor in packs of 3, 5 or 10 sessions or as a group session.",
     "description": "Bodywork and recovery at your villa or home. Assisted stretching, myofascial release and a quiet finish. The instructor and the total are confirmed in writing.",
     "durationMin": 60,
     "includedParticipants": 1,
@@ -4851,9 +4851,9 @@
     "status": "core",
     "statusNote": "The written quote confirms your instructor, time and location.",
     "includes": [
-      "A 60-minute private session at the villa or home",
+      "Packs of 3, 5 or 10 sessions, each 60 minutes, at your villa or home",
       "An instructor named on the written quote",
-      "A clear start, a guided hour, and a calm finish",
+      "A clear start, a guided session, and a calm finish",
       "Ordinary portable kit when the format needs it"
     ],
     "excludes": [
@@ -4862,9 +4862,9 @@
       "A reservation before availability and the address are confirmed"
     ],
     "goodFor": [
-      "Villa guests who want the hour in their own space",
+      "Villa guests who want training in their own space, as a personal pack or a group session",
       "Couples and friends when the second guest is added on the quote",
-      "Villa managers arranging a session for a stay"
+      "Villa managers recommending a group session or personal pack for a stay"
     ],
     "prepare": [
       "Clear a living-room floor or a shaded terrace",
@@ -4926,7 +4926,7 @@
   {
     "slug": "zumba-dance-fitness",
     "title": "Zumba & Dance Fitness",
-    "short": "High-energy, fun cardio at the villa. Simple dance steps for one or two guests, led by an instructor.",
+    "short": "High-energy, fun cardio at the villa: simple dance steps led by an instructor, in packs of 3, 5 or 10 sessions or as a group session for up to 10.",
     "description": "Zumba and dance fitness at your villa or home. A high-energy hour of simple steps and music. The instructor and the total are confirmed in writing.",
     "durationMin": 60,
     "includedParticipants": 1,
@@ -4934,9 +4934,9 @@
     "status": "core",
     "statusNote": "The written quote confirms your instructor, time and location.",
     "includes": [
-      "A 60-minute private session at the villa or home",
+      "Packs of 3, 5 or 10 sessions, each 60 minutes, at your villa or home",
       "An instructor named on the written quote",
-      "A clear start, a guided hour, and a calm finish",
+      "A clear start, a guided session, and a calm finish",
       "Ordinary portable kit when the format needs it"
     ],
     "excludes": [
@@ -4945,9 +4945,9 @@
       "A reservation before availability and the address are confirmed"
     ],
     "goodFor": [
-      "Villa guests who want the hour in their own space",
+      "Villa guests who want training in their own space, as a personal pack or a group session",
       "Couples and friends when the second guest is added on the quote",
-      "Villa managers arranging a session for a stay"
+      "Villa managers recommending a group session or personal pack for a stay"
     ],
     "prepare": [
       "Clear a living-room floor or a shaded terrace",
@@ -4957,7 +4957,7 @@
     ],
     "expect": [
       "A short check of the space",
-      "Simple dance steps, a steady rhythm and a fun cardio hour.",
+      "Simple dance steps, a steady rhythm and a fun cardio session.",
       "Time to finish without rushing, and a note of what to repeat if you want another session"
     ],
     "image": "/images/editorial/core-zumba-dance-fitness.webp",
@@ -4980,7 +4980,7 @@
         "id": "PF-143",
         "slug": "zumba-dance-fitness",
         "name": "Zumba and dance fitness",
-        "description": "Simple dance steps, a steady rhythm and a fun cardio hour.",
+        "description": "Simple dance steps, a steady rhythm and a fun cardio session.",
         "requirement": "Wellness only. One guest is included. Ask us about a second guest.",
         "durationMin": 60,
         "participants": 1,

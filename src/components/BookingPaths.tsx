@@ -115,7 +115,7 @@ export function WaysToBook({ serviceTitle, serviceSlug }: { serviceTitle: string
           <article className="sol-card">
             <p className="sol-card-tag">Personal pack</p>
             <h3>3, 5 or 10 sessions</h3>
-            <p>Private {name} with your own instructor. Minimum {MIN_PERSONAL_SESSIONS} sessions.</p>
+            <p>Private {name.replace(/^private /, '')} with your own instructor. Minimum {MIN_PERSONAL_SESSIONS} sessions.</p>
             <Link to={'/contact?service=' + serviceSlug + '&programme=pack-3'} className="sol-card-link">Quote a personal pack<ArrowUpRight size={15} /></Link>
           </article>
           <article className="sol-card">

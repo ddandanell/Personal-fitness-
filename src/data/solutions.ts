@@ -358,7 +358,7 @@ export const CORPORATE_CADENCES: SolutionCardItem[] = [
 
 export const CORPORATE_LOGISTICS: string[] = [
   'Consistent lead coach assigned to your team, backed by screened substitute cover so sessions never drop.',
-  'Portable equipment delivered and cleared each visit — no office gym build-out or storage burden required.',
+  'Portable equipment delivered and cleared after each session — no office gym build-out or storage burden required.',
   'Inclusive programming scaled live for beginners, desk-bound staff, and experienced athletes in the same room.',
   'Consolidated monthly corporate invoicing and optional attendance summaries for HR and People Ops reporting.',
   'Pre-launch office space and safety check covering floor surface, ventilation, and acoustic considerations.',

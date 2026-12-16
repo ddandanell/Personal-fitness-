@@ -405,7 +405,7 @@ const hubs: SeoRecord[] = [
       { to: '/solutions/corporate', label: 'Corporate wellness programs' },
       { to: '/solutions/travel-agencies', label: 'Travel agencies & DMCs' },
       { to: '/solutions/remote-indonesia', label: 'Remote Indonesia assignments' },
-      { to: '/services', label: 'Private session disciplines' },
+      { to: '/services', label: 'Session disciplines' },
       { to: '/contact', label: 'Request a retreat proposal' },
     ],
     crumbs: [HOME, { to: '/solutions', label: 'Solutions' }, { to: '/solutions/retreats', label: 'Retreats' }],
@@ -541,7 +541,7 @@ const serviceKeyword: Record<string, { keyword: string; title: string; descripti
   'zumba-dance-fitness': {
     keyword: 'zumba and dance fitness at the villa',
     title: 'Zumba and Dance Fitness at Your Villa',
-    description: 'High-energy dance fitness at your villa or home, 60 minutes. A fun cardio hour, confirmed in writing.',
+    description: 'High-energy dance fitness at your villa or home, 60 minutes. A fun cardio session, confirmed in writing.',
   },
 }
 
@@ -599,7 +599,7 @@ const areaKeyword: Record<string, { keyword: string; title: string; description:
   kemang: {
     keyword: 'personal trainer Kemang',
     title: 'Personal Trainer in Kemang',
-    description: 'Home private strength training and private yoga in Kemang, South Jakarta. In-zone for core sessions when we can time the visit.',
+    description: 'Home private strength training and private yoga in Kemang, South Jakarta. In-zone for core sessions when we can time the session.',
   },
   senopati: {
     keyword: 'personal trainer Senopati',
@@ -614,7 +614,7 @@ const areaKeyword: Record<string, { keyword: string; title: string; description:
   kebayoran: {
     keyword: 'personal trainer Kebayoran',
     title: 'Personal Trainer in Kebayoran',
-    description: 'Home private strength training in Kebayoran Baru and nearby South Jakarta streets. In-zone when we can time the visit.',
+    description: 'Home private strength training in Kebayoran Baru and nearby South Jakarta streets. In-zone when we can time the session.',
   },
   cilandak: {
     keyword: 'personal trainer Cilandak',
@@ -624,7 +624,7 @@ const areaKeyword: Record<string, { keyword: string; title: string; description:
   'pondok-indah': {
     keyword: 'personal trainer Pondok Indah',
     title: 'Personal Trainer in Pondok Indah',
-    description: 'In-home private strength training in Pondok Indah, South Jakarta. Estate access on the quote. In-zone when we can time the visit.',
+    description: 'In-home private strength training in Pondok Indah, South Jakarta. Estate access on the quote. In-zone when we can time the session.',
   },
   kuningan: {
     keyword: 'personal trainer Kuningan Jakarta',
@@ -704,7 +704,7 @@ function serviceRecords(): SeoRecord[] {
     const posts = blogPosts.filter((post) => post.landingPage.includes(service.slug) || post.service.toLowerCase() === service.title.toLowerCase()).slice(0, 3)
     const related: SeoLink[] = [
       ...siblings.map((item) => ({ to: '/' + item.slug, label: item.title })),
-      ...service.cities.map((city) => ({ to: '/' + city.toLowerCase(), label: city + ' private sessions' })),
+      ...service.cities.map((city) => ({ to: '/' + city.toLowerCase(), label: city + ' training packs & group sessions' })),
       ...posts.map((post) => ({ to: '/resources/' + post.slug, label: post.primaryQuery })),
       { to: '/pricing', label: 'Packages and quotes' },
       { to: '/programmes', label: 'Plan my sessions' },

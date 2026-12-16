@@ -467,7 +467,7 @@ export function ServicesHub() {
               </Link>
             ))}
           </div>
-          <p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
+          <p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
         </div>
       </section>
 
@@ -586,7 +586,7 @@ export function PricingPage() {
         </div>
         <div className="shell hero-facts">
           <div>
-            <strong>Private Session Packs</strong>
+            <strong>Personal Training Packs</strong>
             <span>3, 5 or 10-session blocks tailored to your stay.</span>
           </div>
           <div>
@@ -807,11 +807,11 @@ export function ContactPage() {
       <PageIntro
         eyebrow="Contact & enquiries"
         title="Check availability for your session."
-        description={`Begin with a short brief for private sessions in Bali and Jakarta, or connect directly with our B2B desk for retreats, corporate programs, travel agencies and remote Indonesia assignments. Reply hours: 08:00–20:00 Bali time.`}
+        description={`Begin with a short brief for a personal pack or group session in Bali and Jakarta, or connect directly with our B2B desk for retreats, corporate programs, travel agencies and remote Indonesia assignments. Reply hours: 08:00–20:00 Bali time.`}
       >
         <div className="cluster">
           <a href="#private-enquiry" className="btn-primary">
-            Private session quote
+            Pack or group quote
             <ArrowUpRight size={16} />
           </a>
           <a href="#b2b-enquiries" className="btn-secondary">
@@ -858,7 +858,7 @@ export function ContactPage() {
 
           <div className="sol-section-head">
             <div>
-              <Eyebrow>Private session brief</Eyebrow>
+              <Eyebrow>Pack or group brief</Eyebrow>
               <h2>Request a written quote for your villa, home or hotel.</h2>
               <p className="sol-lead">
                 Keep card numbers, ID photos and detailed medical files out of this form and WhatsApp. Your area, window, headcount and a one-line goal are enough.
@@ -976,7 +976,7 @@ export function AboutPage() {
               PersonalFitness.id is a company-managed private training and wellness operations partner—not an uncurated freelancer listing.
             </p>
             <p>
-              Guests in Bali and Jakarta villas kept asking for the same thing: a private hour in the space they already love, with a clear written quote, brought equipment and an experienced instructor named in advance. We built a single coordination desk to deliver that standard consistently.
+              Guests in Bali and Jakarta villas kept asking for the same thing: private training in the space they already love, with a clear written quote, brought equipment and an experienced instructor named in advance. We built a single coordination desk to deliver that standard consistently.
             </p>
           </div>
           <div className="sol-card">
@@ -1005,7 +1005,7 @@ export function AboutPage() {
           </div>
           <div className="sol-grid-3">
             <article className="sol-card">
-              <p className="sol-card-tag">Private Sessions</p>
+              <p className="sol-card-tag">Personal Packs &amp; Group Sessions</p>
               <h3>Bali &amp; Jakarta</h3>
               <p>
                 Eight core disciplines delivered to villas, homes and hotels. Travel is included across Canggu, Seminyak, Sanur and Ubud, plus South and Central Jakarta (Kemang, Senopati, Menteng, Thamrin and surrounds).
@@ -1047,7 +1047,7 @@ export function AboutPage() {
         <div className="content-shell privacy-prose">
           <h2>How we choose your instructor &amp; how photos work</h2>
           <p>
-            We follow our <Link to="/professional-standards">professional standards</Link>: a published fitness format, a suitable private space and a qualified instructor who can honour your window, with a backup named where available. Photographs on this site illustrate the setting and session type; the professional assigned to your hour is always named on your written quote. Read our <Link to="/team">team page</Link> for how we handle coach profiles.
+            We follow our <Link to="/professional-standards">professional standards</Link>: a published fitness format, a suitable private space and a qualified instructor who can honour your window, with a backup named where available. Photographs on this site illustrate the setting and session type; your instructor is always named on your written quote. Read our <Link to="/team">team page</Link> for how we handle coach profiles.
           </p>
           <h2>Villa &amp; hospitality partners</h2>
           <p>
@@ -1115,7 +1115,7 @@ const legalCopy = {
     cta: 'Ask about a quote',
     blocks: [
       ['Parties', 'PersonalFitness.id sells a coordinated session. Our professional delivers a named service in a named cluster. They are not offering you a separate studio membership through this site.'],
-      ['Scope', 'The selected service and written quote define the scope. General fitness and relaxation visits do not include clinical diagnosis or treatment. Clinical or qualified health requests require an appropriately authorised professional and any separate clinical agreement. Swimming requires a suitable permitted pool; chef and equipment requests are itemised separately.'],
+      ['Scope', 'The selected service and written quote define the scope. General fitness and relaxation sessions do not include clinical diagnosis or treatment. Clinical or qualified health requests require an appropriately authorised professional and any separate clinical agreement. Swimming requires a suitable permitted pool; chef and equipment requests are itemised separately.'],
       ['Quotes and payment', 'A deposit confirms each booking after the written quote is accepted, as set out in that quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp. Free rescheduling is available up to 24 hours before the session, if supply allows. Inside 24 hours, the session is charged. Chat messages are not settlement.'],
       ['Prepaid wellness plans', 'Payment terms for a pack are set out in your written quote. A monthly wellness plan is a four-week block paid ahead with an agreed session count, dates and validity window. There is no automatic renewal. Held services, food, rentals and external costs are quoted separately.'],
       ['Your space', 'You confirm permission to use the villa, home, hotel room or pool. Access failures, unsafe floors and missing permission can stop the session under the refund rules.'],

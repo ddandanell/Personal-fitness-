@@ -21,7 +21,7 @@ export default function Team() {
     <>
       <PageIntro
         eyebrow="Team & coordination"
-        title="The people behind a confirmed hour."
+        title="The people behind a confirmed session."
         description="PersonalFitness.id is a company-managed service, not a public directory. We deliver every session ourselves: we check the discipline, location and access notes, then name your instructor on the written quote."
       >
         <div className="cluster">
@@ -41,7 +41,7 @@ export default function Team() {
             <div>
               <Eyebrow>How our team operates</Eyebrow>
               <h2>Managed coordination, named professionals.</h2>
-              <p className="sol-lead">Every private session, retreat roster and corporate schedule runs through one coordination desk.</p>
+              <p className="sol-lead">Every pack, group session, retreat roster and corporate schedule runs through one coordination desk.</p>
             </div>
           </div>
 
@@ -66,7 +66,7 @@ export default function Team() {
 
             <article className="sol-card sol-card--featured">
               <p className="sol-card-tag">Coordination Desk</p>
-              <h3>A named coordinator on every confirmed visit.</h3>
+              <h3>A named coordinator on every confirmed booking.</h3>
               <p>
                 Once you share your city, area, discipline and preferred window, a coordinator confirms coach availability,
                 space suitability and arrival details, then sends one written quote naming the professional assigned to your session.

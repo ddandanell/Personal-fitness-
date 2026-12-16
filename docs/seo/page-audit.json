@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T06:49:57.948Z",
+  "generatedAt": "2026-12-16T07:08:14.941Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 1547,
+      "mainWords": 1540,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -19,7 +19,7 @@
     },
     {
       "path": "/about",
-      "mainWords": 392,
+      "mainWords": 386,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/about",
       "localMinimum": false,
@@ -27,7 +27,7 @@
     },
     {
       "path": "/bali",
-      "mainWords": 1987,
+      "mainWords": 2041,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali",
       "localMinimum": true,
@@ -35,7 +35,7 @@
     },
     {
       "path": "/bali/boxing-fitness",
-      "mainWords": 1560,
+      "mainWords": 1608,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/bali/boxing-fitness",
       "localMinimum": true,
@@ -43,7 +43,7 @@
     },
     {
       "path": "/bali/canggu",
-      "mainWords": 1520,
+      "mainWords": 1517,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/canggu",
       "localMinimum": true,
@@ -51,7 +51,7 @@
     },
     {
       "path": "/bali/guided-meditation",
-      "mainWords": 1568,
+      "mainWords": 1630,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/bali/guided-meditation",
       "localMinimum": true,
@@ -59,7 +59,7 @@
     },
     {
       "path": "/bali/mat-pilates",
-      "mainWords": 1666,
+      "mainWords": 1731,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/mat-pilates",
       "localMinimum": true,
@@ -67,7 +67,7 @@
     },
     {
       "path": "/bali/personal-training",
-      "mainWords": 1907,
+      "mainWords": 1972,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/personal-training",
       "localMinimum": true,
@@ -75,7 +75,7 @@
     },
     {
       "path": "/bali/private-yoga",
-      "mainWords": 1739,
+      "mainWords": 1804,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/private-yoga",
       "localMinimum": true,
@@ -83,7 +83,7 @@
     },
     {
       "path": "/bali/sanur",
-      "mainWords": 1469,
+      "mainWords": 1466,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/sanur",
       "localMinimum": true,
@@ -91,7 +91,7 @@
     },
     {
       "path": "/bali/seminyak",
-      "mainWords": 1485,
+      "mainWords": 1482,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/seminyak",
       "localMinimum": true,
@@ -99,7 +99,7 @@
     },
     {
       "path": "/bali/ubud",
-      "mainWords": 1517,
+      "mainWords": 1514,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/ubud",
       "localMinimum": true,
@@ -107,7 +107,7 @@
     },
     {
       "path": "/bali/uluwatu",
-      "mainWords": 1487,
+      "mainWords": 1484,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/uluwatu",
       "localMinimum": true,
@@ -115,7 +115,7 @@
     },
     {
       "path": "/bodywork-recovery",
-      "mainWords": 1206,
+      "mainWords": 1275,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bodywork-recovery",
       "localMinimum": false,
@@ -123,7 +123,7 @@
     },
     {
       "path": "/boxing-fitness",
-      "mainWords": 1441,
+      "mainWords": 1489,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/boxing-fitness",
       "localMinimum": false,
@@ -131,7 +131,7 @@
     },
     {
       "path": "/contact",
-      "mainWords": 614,
+      "mainWords": 616,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/contact",
       "localMinimum": false,
@@ -147,7 +147,7 @@
     },
     {
       "path": "/faq",
-      "mainWords": 1506,
+      "mainWords": 1504,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/faq",
       "localMinimum": false,
@@ -155,7 +155,7 @@
     },
     {
       "path": "/group-sessions",
-      "mainWords": 678,
+      "mainWords": 675,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/group-sessions",
       "localMinimum": false,
@@ -163,7 +163,7 @@
     },
     {
       "path": "/guided-meditation",
-      "mainWords": 1434,
+      "mainWords": 1503,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/guided-meditation",
       "localMinimum": false,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/how-it-works",
-      "mainWords": 575,
+      "mainWords": 574,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/how-it-works",
       "localMinimum": false,
@@ -187,7 +187,7 @@
     },
     {
       "path": "/id/mitra-villa",
-      "mainWords": 692,
+      "mainWords": 690,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/mitra-villa",
       "localMinimum": false,
@@ -195,7 +195,7 @@
     },
     {
       "path": "/jakarta",
-      "mainWords": 2157,
+      "mainWords": 2209,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta",
       "localMinimum": true,
@@ -203,7 +203,7 @@
     },
     {
       "path": "/jakarta/boxing-fitness",
-      "mainWords": 1682,
+      "mainWords": 1729,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/jakarta/boxing-fitness",
       "localMinimum": true,
@@ -211,7 +211,7 @@
     },
     {
       "path": "/jakarta/central-jakarta",
-      "mainWords": 1497,
+      "mainWords": 1494,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/central-jakarta",
       "localMinimum": true,
@@ -219,7 +219,7 @@
     },
     {
       "path": "/jakarta/cilandak",
-      "mainWords": 1505,
+      "mainWords": 1522,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/cilandak",
       "localMinimum": true,
@@ -227,7 +227,7 @@
     },
     {
       "path": "/jakarta/east-jakarta",
-      "mainWords": 1543,
+      "mainWords": 1540,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/east-jakarta",
       "localMinimum": true,
@@ -235,7 +235,7 @@
     },
     {
       "path": "/jakarta/gondangdia",
-      "mainWords": 1460,
+      "mainWords": 1457,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/gondangdia",
       "localMinimum": true,
@@ -243,7 +243,7 @@
     },
     {
       "path": "/jakarta/guided-meditation",
-      "mainWords": 1697,
+      "mainWords": 1758,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/jakarta/guided-meditation",
       "localMinimum": true,
@@ -251,7 +251,7 @@
     },
     {
       "path": "/jakarta/kebayoran",
-      "mainWords": 1493,
+      "mainWords": 1490,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kebayoran",
       "localMinimum": true,
@@ -259,7 +259,7 @@
     },
     {
       "path": "/jakarta/kebon-jeruk",
-      "mainWords": 1488,
+      "mainWords": 1485,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kebon-jeruk",
       "localMinimum": true,
@@ -267,7 +267,7 @@
     },
     {
       "path": "/jakarta/kelapa-gading",
-      "mainWords": 1542,
+      "mainWords": 1538,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kelapa-gading",
       "localMinimum": true,
@@ -275,7 +275,7 @@
     },
     {
       "path": "/jakarta/kemang",
-      "mainWords": 1499,
+      "mainWords": 1494,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kemang",
       "localMinimum": true,
@@ -283,7 +283,7 @@
     },
     {
       "path": "/jakarta/kuningan",
-      "mainWords": 1488,
+      "mainWords": 1487,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kuningan",
       "localMinimum": true,
@@ -291,7 +291,7 @@
     },
     {
       "path": "/jakarta/mat-pilates",
-      "mainWords": 1771,
+      "mainWords": 1835,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/mat-pilates",
       "localMinimum": true,
@@ -299,7 +299,7 @@
     },
     {
       "path": "/jakarta/menteng",
-      "mainWords": 1457,
+      "mainWords": 1454,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/menteng",
       "localMinimum": true,
@@ -307,7 +307,7 @@
     },
     {
       "path": "/jakarta/north-jakarta",
-      "mainWords": 1548,
+      "mainWords": 1545,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/north-jakarta",
       "localMinimum": true,
@@ -315,7 +315,7 @@
     },
     {
       "path": "/jakarta/personal-training",
-      "mainWords": 2009,
+      "mainWords": 2073,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/personal-training",
       "localMinimum": true,
@@ -323,7 +323,7 @@
     },
     {
       "path": "/jakarta/pik",
-      "mainWords": 1577,
+      "mainWords": 1574,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/pik",
       "localMinimum": true,
@@ -331,7 +331,7 @@
     },
     {
       "path": "/jakarta/pluit",
-      "mainWords": 1477,
+      "mainWords": 1474,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/pluit",
       "localMinimum": true,
@@ -339,7 +339,7 @@
     },
     {
       "path": "/jakarta/pondok-indah",
-      "mainWords": 1549,
+      "mainWords": 1546,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/pondok-indah",
       "localMinimum": true,
@@ -347,7 +347,7 @@
     },
     {
       "path": "/jakarta/private-yoga",
-      "mainWords": 1830,
+      "mainWords": 1894,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/private-yoga",
       "localMinimum": true,
@@ -355,7 +355,7 @@
     },
     {
       "path": "/jakarta/pulomas",
-      "mainWords": 1448,
+      "mainWords": 1445,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/pulomas",
       "localMinimum": true,
@@ -363,7 +363,7 @@
     },
     {
       "path": "/jakarta/puri-indah",
-      "mainWords": 1519,
+      "mainWords": 1516,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/puri-indah",
       "localMinimum": true,
@@ -371,7 +371,7 @@
     },
     {
       "path": "/jakarta/rawamangun",
-      "mainWords": 1506,
+      "mainWords": 1509,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/rawamangun",
       "localMinimum": true,
@@ -379,7 +379,7 @@
     },
     {
       "path": "/jakarta/scbd",
-      "mainWords": 1495,
+      "mainWords": 1492,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/scbd",
       "localMinimum": true,
@@ -387,7 +387,7 @@
     },
     {
       "path": "/jakarta/senopati",
-      "mainWords": 1527,
+      "mainWords": 1524,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/senopati",
       "localMinimum": true,
@@ -395,7 +395,7 @@
     },
     {
       "path": "/jakarta/south-jakarta",
-      "mainWords": 1565,
+      "mainWords": 1566,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/south-jakarta",
       "localMinimum": true,
@@ -403,7 +403,7 @@
     },
     {
       "path": "/jakarta/sunter",
-      "mainWords": 1505,
+      "mainWords": 1502,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/sunter",
       "localMinimum": true,
@@ -411,7 +411,7 @@
     },
     {
       "path": "/jakarta/thamrin",
-      "mainWords": 1459,
+      "mainWords": 1456,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/thamrin",
       "localMinimum": true,
@@ -419,7 +419,7 @@
     },
     {
       "path": "/jakarta/west-jakarta",
-      "mainWords": 1547,
+      "mainWords": 1544,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/west-jakarta",
       "localMinimum": true,
@@ -427,7 +427,7 @@
     },
     {
       "path": "/mat-pilates",
-      "mainWords": 1550,
+      "mainWords": 1623,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mat-pilates",
       "localMinimum": false,
@@ -435,7 +435,7 @@
     },
     {
       "path": "/mobility-coaching",
-      "mainWords": 1423,
+      "mainWords": 1493,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mobility-coaching",
       "localMinimum": false,
@@ -467,7 +467,7 @@
     },
     {
       "path": "/personal-training",
-      "mainWords": 1634,
+      "mainWords": 1709,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/personal-training",
       "localMinimum": false,
@@ -483,7 +483,7 @@
     },
     {
       "path": "/pricing",
-      "mainWords": 1739,
+      "mainWords": 1735,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/pricing",
       "localMinimum": false,
@@ -499,7 +499,7 @@
     },
     {
       "path": "/private-yoga",
-      "mainWords": 1625,
+      "mainWords": 1689,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/private-yoga",
       "localMinimum": false,
@@ -507,7 +507,7 @@
     },
     {
       "path": "/professional-standards",
-      "mainWords": 169,
+      "mainWords": 166,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/professional-standards",
       "localMinimum": false,
@@ -515,7 +515,7 @@
     },
     {
       "path": "/programmes",
-      "mainWords": 638,
+      "mainWords": 635,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,
@@ -531,7 +531,7 @@
     },
     {
       "path": "/resources",
-      "mainWords": 2312,
+      "mainWords": 2315,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources",
       "localMinimum": false,
@@ -539,7 +539,7 @@
     },
     {
       "path": "/resources/beginners-private-training",
-      "mainWords": 836,
+      "mainWords": 833,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/beginners-private-training",
       "localMinimum": false,
@@ -547,7 +547,7 @@
     },
     {
       "path": "/resources/can-a-yoga-teacher-come-to-my-villa-bali",
-      "mainWords": 2418,
+      "mainWords": 2412,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/can-a-yoga-teacher-come-to-my-villa-bali",
       "localMinimum": false,
@@ -555,7 +555,7 @@
     },
     {
       "path": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
-      "mainWords": 1861,
+      "mainWords": 1855,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
       "localMinimum": false,
@@ -563,7 +563,7 @@
     },
     {
       "path": "/resources/captains-brokers-onboard-wellness-brief",
-      "mainWords": 1472,
+      "mainWords": 1466,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/captains-brokers-onboard-wellness-brief",
       "localMinimum": false,
@@ -571,7 +571,7 @@
     },
     {
       "path": "/resources/couples-private-yoga",
-      "mainWords": 890,
+      "mainWords": 887,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/couples-private-yoga",
       "localMinimum": false,
@@ -579,7 +579,7 @@
     },
     {
       "path": "/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
-      "mainWords": 1498,
+      "mainWords": 1495,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
       "localMinimum": false,
@@ -587,7 +587,7 @@
     },
     {
       "path": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
-      "mainWords": 1490,
+      "mainWords": 1487,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
       "localMinimum": false,
@@ -595,7 +595,7 @@
     },
     {
       "path": "/resources/guided-meditation-at-home-what-the-hour-is-and-is-not",
-      "mainWords": 1511,
+      "mainWords": 1508,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/resources/guided-meditation-at-home-what-the-hour-is-and-is-not",
       "localMinimum": false,
@@ -603,7 +603,7 @@
     },
     {
       "path": "/resources/harga-personal-trainer-ke-rumah-jakarta",
-      "mainWords": 1827,
+      "mainWords": 1821,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/harga-personal-trainer-ke-rumah-jakarta",
       "localMinimum": false,
@@ -611,7 +611,7 @@
     },
     {
       "path": "/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
-      "mainWords": 1491,
+      "mainWords": 1488,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
       "localMinimum": false,
@@ -619,7 +619,7 @@
     },
     {
       "path": "/resources/hotel-villa-yacht-training-space",
-      "mainWords": 1611,
+      "mainWords": 1605,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/hotel-villa-yacht-training-space",
       "localMinimum": false,
@@ -627,7 +627,7 @@
     },
     {
       "path": "/resources/how-villa-managers-add-wellness-revenue",
-      "mainWords": 2067,
+      "mainWords": 2073,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/how-villa-managers-add-wellness-revenue",
       "localMinimum": false,
@@ -635,7 +635,7 @@
     },
     {
       "path": "/resources/how-villa-managers-book-guest-fitness-sessions",
-      "mainWords": 1485,
+      "mainWords": 1482,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/how-villa-managers-book-guest-fitness-sessions",
       "localMinimum": false,
@@ -643,7 +643,7 @@
     },
     {
       "path": "/resources/jakarta-apartment-session",
-      "mainWords": 954,
+      "mainWords": 951,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/jakarta-apartment-session",
       "localMinimum": false,
@@ -651,7 +651,7 @@
     },
     {
       "path": "/resources/keep-training-routine-while-travelling",
-      "mainWords": 1561,
+      "mainWords": 1555,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/keep-training-routine-while-travelling",
       "localMinimum": false,
@@ -659,7 +659,7 @@
     },
     {
       "path": "/resources/komodo-yacht-fitness-planning",
-      "mainWords": 1523,
+      "mainWords": 1517,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/komodo-yacht-fitness-planning",
       "localMinimum": false,
@@ -667,7 +667,7 @@
     },
     {
       "path": "/resources/lombok-gili-private-training-stay",
-      "mainWords": 1540,
+      "mainWords": 1534,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/lombok-gili-private-training-stay",
       "localMinimum": false,
@@ -675,7 +675,7 @@
     },
     {
       "path": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not",
-      "mainWords": 1450,
+      "mainWords": 1447,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not",
       "localMinimum": false,
@@ -683,7 +683,7 @@
     },
     {
       "path": "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
-      "mainWords": 1458,
+      "mainWords": 1455,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
       "localMinimum": false,
@@ -691,7 +691,7 @@
     },
     {
       "path": "/resources/mobility-coaching-at-home-what-it-is-and-is-not",
-      "mainWords": 1485,
+      "mainWords": 1482,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/mobility-coaching-at-home-what-it-is-and-is-not",
       "localMinimum": false,
@@ -699,7 +699,7 @@
     },
     {
       "path": "/resources/one-week-vs-two-week-private-training",
-      "mainWords": 1722,
+      "mainWords": 1716,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/one-week-vs-two-week-private-training",
       "localMinimum": false,
@@ -707,7 +707,7 @@
     },
     {
       "path": "/resources/one-week-yacht-wellness-programme",
-      "mainWords": 1510,
+      "mainWords": 1504,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/one-week-yacht-wellness-programme",
       "localMinimum": false,
@@ -715,7 +715,7 @@
     },
     {
       "path": "/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
-      "mainWords": 1523,
+      "mainWords": 1520,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
       "localMinimum": false,
@@ -723,7 +723,7 @@
     },
     {
       "path": "/resources/personal-trainer-for-family-holiday",
-      "mainWords": 1645,
+      "mainWords": 1639,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-for-family-holiday",
       "localMinimum": false,
@@ -731,7 +731,7 @@
     },
     {
       "path": "/resources/personal-trainer-for-hotel-guests-bali",
-      "mainWords": 2510,
+      "mainWords": 2504,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-for-hotel-guests-bali",
       "localMinimum": false,
@@ -739,7 +739,7 @@
     },
     {
       "path": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
-      "mainWords": 1552,
+      "mainWords": 1549,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
       "localMinimum": false,
@@ -747,7 +747,7 @@
     },
     {
       "path": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
-      "mainWords": 1490,
+      "mainWords": 1487,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
       "localMinimum": false,
@@ -755,7 +755,7 @@
     },
     {
       "path": "/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates",
-      "mainWords": 1489,
+      "mainWords": 1486,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates",
       "localMinimum": false,
@@ -763,7 +763,7 @@
     },
     {
       "path": "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
-      "mainWords": 1460,
+      "mainWords": 1457,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
       "localMinimum": false,
@@ -771,7 +771,7 @@
     },
     {
       "path": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
-      "mainWords": 1527,
+      "mainWords": 1524,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
       "localMinimum": false,
@@ -779,7 +779,7 @@
     },
     {
       "path": "/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
-      "mainWords": 1463,
+      "mainWords": 1460,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
       "localMinimum": false,
@@ -787,7 +787,7 @@
     },
     {
       "path": "/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
-      "mainWords": 1479,
+      "mainWords": 1476,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
       "localMinimum": false,
@@ -795,7 +795,7 @@
     },
     {
       "path": "/resources/pilates-without-a-reformer-bali-villa",
-      "mainWords": 2488,
+      "mainWords": 2482,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/pilates-without-a-reformer-bali-villa",
       "localMinimum": false,
@@ -803,7 +803,7 @@
     },
     {
       "path": "/resources/private-boxing-fitness-at-home-what-pad-only-means",
-      "mainWords": 1460,
+      "mainWords": 1457,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/resources/private-boxing-fitness-at-home-what-pad-only-means",
       "localMinimum": false,
@@ -811,7 +811,7 @@
     },
     {
       "path": "/resources/private-island-personal-trainer",
-      "mainWords": 1638,
+      "mainWords": 1632,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-island-personal-trainer",
       "localMinimum": false,
@@ -819,7 +819,7 @@
     },
     {
       "path": "/resources/private-wellness-villa-estate-buyout",
-      "mainWords": 1535,
+      "mainWords": 1529,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-wellness-villa-estate-buyout",
       "localMinimum": false,
@@ -827,7 +827,7 @@
     },
     {
       "path": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
-      "mainWords": 1495,
+      "mainWords": 1492,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
       "localMinimum": false,
@@ -835,7 +835,7 @@
     },
     {
       "path": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained",
-      "mainWords": 1466,
+      "mainWords": 1463,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained",
       "localMinimum": false,
@@ -843,7 +843,7 @@
     },
     {
       "path": "/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
-      "mainWords": 1653,
+      "mainWords": 1650,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
       "localMinimum": false,
@@ -851,7 +851,7 @@
     },
     {
       "path": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
-      "mainWords": 1468,
+      "mainWords": 1465,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
       "localMinimum": false,
@@ -859,7 +859,7 @@
     },
     {
       "path": "/resources/programmes-versus-drop-in",
-      "mainWords": 851,
+      "mainWords": 848,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/programmes-versus-drop-in",
       "localMinimum": false,
@@ -867,7 +867,7 @@
     },
     {
       "path": "/resources/rainy-season-workout-bali",
-      "mainWords": 2336,
+      "mainWords": 2330,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/rainy-season-workout-bali",
       "localMinimum": false,
@@ -875,7 +875,7 @@
     },
     {
       "path": "/resources/raja-ampat-remote-wellness-logistics",
-      "mainWords": 1468,
+      "mainWords": 1462,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/raja-ampat-remote-wellness-logistics",
       "localMinimum": false,
@@ -883,7 +883,7 @@
     },
     {
       "path": "/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted",
-      "mainWords": 1503,
+      "mainWords": 1500,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted",
       "localMinimum": false,
@@ -891,7 +891,7 @@
     },
     {
       "path": "/resources/train-in-a-bali-villa",
-      "mainWords": 1156,
+      "mainWords": 1153,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/train-in-a-bali-villa",
       "localMinimum": false,
@@ -899,7 +899,7 @@
     },
     {
       "path": "/resources/travel-personal-trainer-cost",
-      "mainWords": 1673,
+      "mainWords": 1667,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-personal-trainer-cost",
       "localMinimum": false,
@@ -907,7 +907,7 @@
     },
     {
       "path": "/resources/travel-trainer-accommodation-working-hours",
-      "mainWords": 1631,
+      "mainWords": 1625,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-trainer-accommodation-working-hours",
       "localMinimum": false,
@@ -915,7 +915,7 @@
     },
     {
       "path": "/resources/travel-trainer-vs-local-or-online",
-      "mainWords": 1564,
+      "mainWords": 1558,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-trainer-vs-local-or-online",
       "localMinimum": false,
@@ -923,7 +923,7 @@
     },
     {
       "path": "/resources/travel-training-couples-and-groups",
-      "mainWords": 1607,
+      "mainWords": 1601,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-training-couples-and-groups",
       "localMinimum": false,
@@ -931,7 +931,7 @@
     },
     {
       "path": "/resources/travel-training-enquiry-template",
-      "mainWords": 1685,
+      "mainWords": 1679,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-training-enquiry-template",
       "localMinimum": false,
@@ -939,7 +939,7 @@
     },
     {
       "path": "/resources/travel-training-equipment-packing-list",
-      "mainWords": 1595,
+      "mainWords": 1589,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-training-equipment-packing-list",
       "localMinimum": false,
@@ -947,7 +947,7 @@
     },
     {
       "path": "/resources/travel-training-weather-cancellation-changes",
-      "mainWords": 1529,
+      "mainWords": 1523,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/travel-training-weather-cancellation-changes",
       "localMinimum": false,
@@ -955,7 +955,7 @@
     },
     {
       "path": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
-      "mainWords": 1489,
+      "mainWords": 1486,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
       "localMinimum": false,
@@ -963,7 +963,7 @@
     },
     {
       "path": "/resources/what-a-travel-personal-trainer-does",
-      "mainWords": 1719,
+      "mainWords": 1713,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/what-a-travel-personal-trainer-does",
       "localMinimum": false,
@@ -971,7 +971,7 @@
     },
     {
       "path": "/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer",
-      "mainWords": 1499,
+      "mainWords": 1496,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer",
       "localMinimum": false,
@@ -979,7 +979,7 @@
     },
     {
       "path": "/resources/what-your-quote-contains",
-      "mainWords": 838,
+      "mainWords": 835,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/what-your-quote-contains",
       "localMinimum": false,
@@ -987,7 +987,7 @@
     },
     {
       "path": "/resources/yacht-crew-fitness-wellness",
-      "mainWords": 1499,
+      "mainWords": 1493,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/yacht-crew-fitness-wellness",
       "localMinimum": false,
@@ -995,7 +995,7 @@
     },
     {
       "path": "/resources/yacht-fitness-without-a-gym",
-      "mainWords": 1497,
+      "mainWords": 1491,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/yacht-fitness-without-a-gym",
       "localMinimum": false,
@@ -1003,7 +1003,7 @@
     },
     {
       "path": "/resources/yacht-personal-trainer-cost",
-      "mainWords": 1486,
+      "mainWords": 1480,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/yacht-personal-trainer-cost",
       "localMinimum": false,
@@ -1011,7 +1011,7 @@
     },
     {
       "path": "/resources/yacht-personal-trainer-what-to-expect",
-      "mainWords": 1526,
+      "mainWords": 1520,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/yacht-personal-trainer-what-to-expect",
       "localMinimum": false,
@@ -1019,7 +1019,7 @@
     },
     {
       "path": "/resources/yacht-training-space-safety-checklist",
-      "mainWords": 1507,
+      "mainWords": 1501,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/yacht-training-space-safety-checklist",
       "localMinimum": false,
@@ -1035,7 +1035,7 @@
     },
     {
       "path": "/service-areas",
-      "mainWords": 1409,
+      "mainWords": 1406,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/service-areas",
       "localMinimum": true,
@@ -1043,7 +1043,7 @@
     },
     {
       "path": "/services",
-      "mainWords": 481,
+      "mainWords": 474,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/services",
       "localMinimum": false,
@@ -1051,7 +1051,7 @@
     },
     {
       "path": "/solutions",
-      "mainWords": 683,
+      "mainWords": 680,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions",
       "localMinimum": false,
@@ -1059,7 +1059,7 @@
     },
     {
       "path": "/solutions/corporate",
-      "mainWords": 795,
+      "mainWords": 793,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/corporate",
       "localMinimum": false,
@@ -1067,7 +1067,7 @@
     },
     {
       "path": "/solutions/property-managers",
-      "mainWords": 501,
+      "mainWords": 498,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/property-managers",
       "localMinimum": false,
@@ -1075,7 +1075,7 @@
     },
     {
       "path": "/solutions/remote-indonesia",
-      "mainWords": 768,
+      "mainWords": 765,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/remote-indonesia",
       "localMinimum": false,
@@ -1083,7 +1083,7 @@
     },
     {
       "path": "/solutions/retreats",
-      "mainWords": 771,
+      "mainWords": 767,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/retreats",
       "localMinimum": false,
@@ -1091,7 +1091,7 @@
     },
     {
       "path": "/solutions/travel-agencies",
-      "mainWords": 782,
+      "mainWords": 779,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/travel-agencies",
       "localMinimum": false,
@@ -1107,7 +1107,7 @@
     },
     {
       "path": "/team",
-      "mainWords": 491,
+      "mainWords": 492,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/team",
       "localMinimum": false,
@@ -1123,7 +1123,7 @@
     },
     {
       "path": "/travel-personal-trainer",
-      "mainWords": 1120,
+      "mainWords": 1117,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/travel-personal-trainer",
       "localMinimum": false,
@@ -1131,7 +1131,7 @@
     },
     {
       "path": "/villa-hotel-partners",
-      "mainWords": 778,
+      "mainWords": 775,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/villa-hotel-partners",
       "localMinimum": false,
@@ -1139,7 +1139,7 @@
     },
     {
       "path": "/villademo",
-      "mainWords": 312,
+      "mainWords": 309,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id",
       "localMinimum": false,
@@ -1171,7 +1171,7 @@
     },
     {
       "path": "/villademo/request/bodywork",
-      "mainWords": 186,
+      "mainWords": 183,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/bodywork",
       "localMinimum": false,
@@ -1179,7 +1179,7 @@
     },
     {
       "path": "/villademo/request/boxing",
-      "mainWords": 186,
+      "mainWords": 183,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/boxing",
       "localMinimum": false,
@@ -1187,7 +1187,7 @@
     },
     {
       "path": "/villademo/request/mat-pilates",
-      "mainWords": 189,
+      "mainWords": 186,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/mat-pilates",
       "localMinimum": false,
@@ -1195,7 +1195,7 @@
     },
     {
       "path": "/villademo/request/mobility",
-      "mainWords": 189,
+      "mainWords": 186,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/mobility",
       "localMinimum": false,
@@ -1203,7 +1203,7 @@
     },
     {
       "path": "/villademo/request/private-strength",
-      "mainWords": 189,
+      "mainWords": 186,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/private-strength",
       "localMinimum": false,
@@ -1211,7 +1211,7 @@
     },
     {
       "path": "/villademo/request/private-yoga",
-      "mainWords": 189,
+      "mainWords": 186,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/private-yoga",
       "localMinimum": false,
@@ -1219,7 +1219,7 @@
     },
     {
       "path": "/villademo/request/quieter-hour",
-      "mainWords": 189,
+      "mainWords": 186,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/quieter-hour",
       "localMinimum": false,
@@ -1227,7 +1227,7 @@
     },
     {
       "path": "/villademo/request/zumba",
-      "mainWords": 191,
+      "mainWords": 188,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/request/zumba",
       "localMinimum": false,
@@ -1243,7 +1243,7 @@
     },
     {
       "path": "/villademo/services/bodywork",
-      "mainWords": 216,
+      "mainWords": 213,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/bodywork",
       "localMinimum": false,
@@ -1251,7 +1251,7 @@
     },
     {
       "path": "/villademo/services/boxing",
-      "mainWords": 220,
+      "mainWords": 217,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/boxing",
       "localMinimum": false,
@@ -1259,7 +1259,7 @@
     },
     {
       "path": "/villademo/services/mat-pilates",
-      "mainWords": 225,
+      "mainWords": 222,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/mat-pilates",
       "localMinimum": false,
@@ -1267,7 +1267,7 @@
     },
     {
       "path": "/villademo/services/mobility",
-      "mainWords": 226,
+      "mainWords": 223,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/mobility",
       "localMinimum": false,
@@ -1275,7 +1275,7 @@
     },
     {
       "path": "/villademo/services/private-strength",
-      "mainWords": 232,
+      "mainWords": 229,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/private-strength",
       "localMinimum": false,
@@ -1283,7 +1283,7 @@
     },
     {
       "path": "/villademo/services/private-yoga",
-      "mainWords": 239,
+      "mainWords": 236,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/private-yoga",
       "localMinimum": false,
@@ -1291,7 +1291,7 @@
     },
     {
       "path": "/villademo/services/quieter-hour",
-      "mainWords": 224,
+      "mainWords": 221,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/quieter-hour",
       "localMinimum": false,
@@ -1299,7 +1299,7 @@
     },
     {
       "path": "/villademo/services/zumba",
-      "mainWords": 240,
+      "mainWords": 237,
       "indexable": false,
       "canonical": "https://villademo.personalfitness.id/services/zumba",
       "localMinimum": false,
@@ -1307,7 +1307,7 @@
     },
     {
       "path": "/yacht-personal-trainer",
-      "mainWords": 753,
+      "mainWords": 750,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/yacht-personal-trainer",
       "localMinimum": false,
@@ -1315,7 +1315,7 @@
     },
     {
       "path": "/zumba-dance-fitness",
-      "mainWords": 1121,
+      "mainWords": 1192,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/zumba-dance-fitness",
       "localMinimum": false,
@@ -1323,6 +1323,6 @@
     }
   ],
   "locationPages": 41,
-  "minimumLocationWords": 1409,
+  "minimumLocationWords": 1406,
   "uniquePrimaryImages": 118
 }

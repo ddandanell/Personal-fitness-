@@ -1,4 +1,4 @@
-Here is how villa managers add wellness revenue in Bali without hiring staff or building a gym: guests book a private session in their own villa and the guest pays us. A coordinator handles the quote, the professional and the payment, so your team only shares the villa and the time.
+Here is how villa managers add wellness revenue in Bali without hiring staff or building a gym: guests book a group session or personal pack in their own villa and the guest pays us. A coordinator handles the quote, the professional and the payment, so your team only shares the villa and the time.
 
 That is the whole idea behind our [villa wellness partner programme](/villa-hotel-partners). This guide shows what it looks like in practice, what your guests can book, how the partner terms work, and how to test it at one or two villas before you roll it out.
 
@@ -81,7 +81,7 @@ To start, send the villas, the areas and the week you want to begin. There is no
 
 ### How does the partner programme work for villa managers?
 
-Your guests book private sessions at the villa, by email or WhatsApp, with your partner code or through your team. The guest pays PersonalFitness.id the amount on their written quote, and a coordinator handles the rest.
+Your guests book group sessions or personal packs at the villa, by email or WhatsApp, with your partner code or through your team. The guest pays PersonalFitness.id the amount on their written quote, and a coordinator handles the rest.
 
 ### Do we need staff or equipment to offer wellness sessions?
 

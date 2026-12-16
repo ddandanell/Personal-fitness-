@@ -30,7 +30,7 @@ const citySpace: Record<string, Record<City, string>> = {
   },
   'mat-pilates': {
     Bali: 'Mat work needs a level indoor floor. There is no reformer in the van, and a glossy pool deck is a poor substitute.',
-    Jakarta: 'Rug corners and furniture have to move before the hour starts. Extra people are billed. A reformer is not part of this visit.',
+    Jakarta: 'Rug corners and furniture have to move before the session starts. Extra people are billed. A reformer is not part of these sessions.',
   },
   'boxing-fitness': {
     Bali: 'Pad work needs ceiling clearance and a floor that will not slide. Wet decks and glass corners fail the space check. One person only.',
@@ -38,7 +38,7 @@ const citySpace: Record<string, Record<City, string>> = {
   },
   'guided-meditation': {
     Bali: 'Choose a quiet private room for the agreed session. Tell the coordinator about household activity and any practical noise restrictions.',
-    Jakarta: 'Shared walls and renovation noise should be named before the quote. Two people are included if both can sit without splitting the hour.',
+    Jakarta: 'Shared walls and renovation noise should be named before the quote. Two people are included if both can sit without splitting the session.',
   },
 }
 
@@ -92,7 +92,7 @@ export function CityPage({ city }: { city: City }) {
           <div className="service-card-grid">
             {publicServices.filter((item) => item.cities.includes(city)).map((service, index) => (
               <Link to={CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="service-card" key={service.slug}>
-                <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
+                <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
                 <span className="service-index">0{index + 1}</span>
                 <h3>{service.title}</h3>
                 <p>{service.short}</p>
@@ -108,8 +108,8 @@ export function CityPage({ city }: { city: City }) {
             <Eyebrow>Who books here</Eyebrow>
             <h2>{city === 'Bali' ? 'Villa guests, month-long stays and hosts.' : 'Residents, apartment routines and four-week blocks.'}</h2>
             <p className="large-copy">{city === 'Bali'
-              ? 'The hour happens in your villa or home, not at a walk-in studio in Denpasar. Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request. Beach clubs and public sand are not default venues.'
-              : 'The hour happens in your apartment or house. South and Central Jakarta are in-zone. North, West, East and BSD are available by request after an availability check. A building gym is optional and only useful if it is private.'}</p>
+              ? 'Sessions happen in your villa or home, not at a walk-in studio in Denpasar. Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request. Beach clubs and public sand are not default venues.'
+              : 'Sessions happen in your apartment or house. South and Central Jakarta are in-zone. North, West, East and BSD are available by request after an availability check. A building gym is optional and only useful if it is private.'}</p>
           </div>
           <ul className="check-list large-list">
             {data.audience.map((item) => <li key={item}><Check size={19} />{item}</li>)}
@@ -289,8 +289,8 @@ export function CityServicePage() {
         <div className="shell split-feature">
           <div>
             <Eyebrow>Same city</Eyebrow>
-            <h2>Other private sessions we can quote in {city}.</h2>
-            <p>Each session is a separate hour. Mix them in one package once your instructor is confirmed.</p>
+            <h2>Other disciplines for your pack or group session in {city}.</h2>
+            <p>Personal training comes in packs of 3, 5 or 10 sessions, and groups book group sessions. Mix disciplines across your pack once your instructor is confirmed.</p>
             <div className="cluster" style={{ marginTop: 18 }}>
               <TextLink to={'/' + service.slug}>All {service.title.toLowerCase()} details</TextLink>
               <TextLink to="/pricing">Packages and quotes</TextLink>

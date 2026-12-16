@@ -2,7 +2,7 @@
 
 A bodywork and recovery session at your villa should begin with a simple question: what kind of hour are you trying to arrange? PersonalFitness.id offers a 60-minute [bodywork and recovery session](/bodywork-recovery) built around assisted stretching, light myofascial release and time to relax. It is designed for one adult in a suitable private room. A second adult can be added to the written quote. This is not a diagnosis, physiotherapy appointment, injury treatment or rehabilitation service.
 
-That distinction helps you prepare well. You do not need to assemble a medical file or choose a technique from a long menu. You do need to explain the practical outcome you prefer in ordinary language. You might want a quieter session after a long flight, a general stretch after several active days, or an unhurried wellness hour at the villa. The instructor can then keep the session within the agreed non-clinical scope.
+That distinction helps you prepare well. You do not need to assemble a medical file or choose a technique from a long menu. You do need to explain the practical outcome you prefer in ordinary language. You might want a quieter session after a long flight, a general stretch after several active days, or an unhurried relaxation session at the villa. The instructor can then keep the session within the agreed non-clinical scope.
 
 If your main goal is coached range of motion and movement practice, compare [mobility coaching](/mobility-coaching) before you book. If you want the published assisted-stretching and relaxation format, use the [bodywork and recovery service page](/bodywork-recovery) as the commercial source. This guide explains how to prepare the property and the request. It does not replace the service page or your written quote.
 
@@ -10,7 +10,7 @@ If your main goal is coached range of motion and movement practice, compare [mob
 
 The best room is not necessarily the most photogenic part of the villa. Choose a level, dry floor where one mat can lie flat and the instructor can move around it without stepping into a walkway. A living room often works better than a narrow pool deck. A shaded terrace can also work when it is dry, private and protected from strong wind or direct midday heat.
 
-Move coffee tables, loose rugs, luggage, low lamps and decorative objects before the appointment. Keep at least one clear route from the entrance to the session area. If the instructor needs to carry a mat or small portable item, stairs, steep garden paths and distant parking should be mentioned in advance. The aim is not to make the villa look like a clinic. It is to make one calm wellness hour practical.
+Move coffee tables, loose rugs, luggage, low lamps and decorative objects before the appointment. Keep at least one clear route from the entrance to the session area. If the instructor needs to carry a mat or small portable item, stairs, steep garden paths and distant parking should be mentioned in advance. The aim is not to make the villa look like a clinic. It is to make one calm relaxation session practical.
 
 Privacy matters because the session involves guided movement and appropriate hands-on assistance. Ask other guests and villa staff not to walk through the room during the booked hour. Put pets in another secure area. If children are at the property, arrange adult supervision away from the session space. A booked adult wellness session does not include childcare.
 
@@ -80,7 +80,7 @@ For larger groups, ask what can genuinely be delivered. Do not multiply the two-
 
 When the instructor arrives, show the agreed room and allow a brief setup check. Confirm who is participating, the planned finish time and whether any practical preference has changed. The instructor should explain the general structure before beginning. A normal hour can include an introduction, guided stretching or light release work, position changes and a calm finish, but the exact sequence follows the confirmed professional scope and the client’s ongoing consent.
 
-Stop and ask a question if an instruction is unclear. Ordinary stretching can feel like effort, but the session is not a test of how much discomfort you can tolerate. The purpose is a well-managed wellness hour, not a promised result or a treatment claim.
+Stop and ask a question if an instruction is unclear. Ordinary stretching can feel like effort, but the session is not a test of how much discomfort you can tolerate. The purpose is a well-managed relaxation session, not a promised result or a treatment claim.
 
 At the end, leave a few minutes to sit up, drink water and hear any simple non-clinical suggestions within the instructor’s scope. If you want another visit, request the next date through the normal booking process. Do not assume the same person or time is held until the follow-up quote is confirmed.
 

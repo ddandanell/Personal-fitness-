@@ -14,6 +14,13 @@ import { DetailedServiceGuide } from '@/components/DetailedServiceGuide'
 import { WaysToBook } from '@/components/BookingPaths'
 import NotFound from './NotFound'
 
+/** Heading under the hero: packs of 3, 5 or 10, plus group sessions (boxing stays one to one). */
+export function bookingHeadline(service: { slug: string; title: string }) {
+  const name = service.title.charAt(0).toUpperCase() + service.title.slice(1)
+  if (service.slug === 'boxing-fitness') return name + ' at your villa or home, in packs of 3, 5 or 10 sessions.'
+  return name + ' at your villa or home, in packs of 3, 5 or 10 sessions, or as a group session for up to 10.'
+}
+
 export default function ServicePage({ slug: slugProp }: { slug?: string }) {
   const params = useParams()
   const service = getService(slugProp || params.slug || '')
@@ -33,7 +40,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
     <>
       <StructuredData data={serviceJsonLd(service, seo?.title, seo?.description)} />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
-      <PageIntro eyebrow="Private session" title={seo?.title || service.title} description={seo?.description || service.description}>
+      <PageIntro eyebrow={service.slug === 'boxing-fitness' ? 'Personal packs · Minimum 3 sessions' : 'Personal packs · Group sessions'} title={seo?.title || service.title} description={seo?.description || service.description}>
         <div className="cluster" style={{ marginTop: 22 }}>
           <Link to={request} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
           <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
@@ -44,7 +51,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
           <ParallaxImage src={photo} alt={service.imageAlt} eager />
           <div className="service-detail-copy">
             <Eyebrow>At your location</Eyebrow>
-            <h2>A private {service.title.toLowerCase().replace(/^private /, '')} visit at your villa or home.</h2>
+            <h2>{bookingHeadline(service)}</h2>
             <p className="large-copy">{service.short}</p>
             <ul className="check-list">{service.includes.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
           </div>
@@ -54,7 +61,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
         <div className="shell split-feature">
           <div>
             <Eyebrow>Scope</Eyebrow>
-            <h2>What this hour includes, and what it does not.</h2>
+            <h2>What each pack includes, and what it does not.</h2>
           </div>
           <div>
             <ul className="check-list large-list">{service.excludes.map((item) => <li key={item}><Check size={19} />{item}</li>)}</ul>
@@ -85,7 +92,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
             <div>
               <Eyebrow>Cities</Eyebrow>
               <h2>Open the {service.title.toLowerCase()} page for Bali or Jakarta.</h2>
-              <p className="large-copy">Each city page covers that city’s in-zone clusters and travel rules. The hour is the same session. The logistics are not.</p>
+              <p className="large-copy">Each city page covers that city’s in-zone clusters and travel rules. The packs and group options are the same. The logistics are not.</p>
             </div>
             <div className="cluster">
               <Link to={'/bali/' + service.slug} className="button button-dark">Bali {service.title.toLowerCase()}</Link>
@@ -96,7 +103,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
       )}
       <section className="section-compact">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Your quote</Eyebrow><h2>Ask for a quote for this session.</h2><p>Message us on WhatsApp with the city, the area and your dates. We reply with a written quote that fits your stay or group.</p></div></div>
+          <div className="section-title"><div><Eyebrow>Your quote</Eyebrow><h2>Ask for a quote for a personal pack or a group session.</h2><p>Message us on WhatsApp with the city, the area and your dates. We reply with a written quote that fits your stay or group.</p></div></div>
           <Link to={request} className="button button-primary">Request a quote<ArrowUpRight size={16} /></Link><PolicySummary />
         </div>
       </section>
@@ -105,7 +112,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
           <div className="shell split-feature">
             <div>
               <Eyebrow>Keep reading</Eyebrow>
-              <h2>Related sessions and how this hour is quoted.</h2>
+              <h2>Related disciplines and how packs and groups are quoted.</h2>
               <p>Packages, travel and programmes live on their own pages. Use them before you send the first WhatsApp.</p>
               <div className="cluster" style={{ marginTop: 18 }}>
                 <TextLink to="/pricing">Packages and quotes</TextLink>

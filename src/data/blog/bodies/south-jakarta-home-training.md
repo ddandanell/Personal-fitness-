@@ -4,7 +4,7 @@ If you searched for a personal trainer in Kemang or Senopati, start with the bui
 
 ## What in-zone means in South Jakarta
 
-In-zone means a private strength training session already includes travel for this cluster when we can time the visit. It does not mean every tower is easy. A visitor pass, parking and a security desk that has never seen an outside coach will eat the hour if they are not on the quote.
+In-zone means a private strength training session already includes travel for this cluster when we can time the session. It does not mean every tower is easy. A visitor pass, parking and a security desk that has never seen an outside coach will eat the hour if they are not on the quote.
 
 BSD, North, West and East Jakarta are not this cluster. They are available by request after a timing check, or we decline.
 

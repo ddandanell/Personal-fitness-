@@ -1,9 +1,9 @@
 {
  "/bali/personal-training": {
-  "title": "Personal Trainer Bali: 1-to-1 Sessions at Your Villa",
+  "title": "Personal Trainer Bali: Packs at Your Villa",
   "description": "Personal trainer at your Bali villa or home. Travel included in Canggu, Seminyak, Sanur and Ubud. Written quote first, then WhatsApp us.",
   "h1": "Personal trainer in Bali, at your villa or home",
-  "intro": "A private strength professional comes to your villa or home in Bali. Book on WhatsApp and get a written quote before you pay."
+  "intro": "A private strength professional comes to your villa or home in Bali, with personal packs of 3, 5 or 10 sessions."
  },
  "/": {
   "title": "Personal Trainer at Your Villa or Home | Bali & Jakarta",
@@ -18,10 +18,10 @@
   "intro": "A private professional comes to your villa or home in Bali for strength training, yoga, Pilates and more. Book on WhatsApp and get a written quote."
  },
  "/jakarta/personal-training": {
-  "title": "Personal Trainer Jakarta: Home Visits | PersonalFitness.id",
+  "title": "Personal Trainer Jakarta: Packs at Home | PersonalFitness.id",
   "description": "Personal trainer at your Jakarta home or apartment. South and Central Jakarta in-zone; other areas quoted in writing. Written quote first. WhatsApp us.",
   "h1": "Personal trainer in Jakarta, at your home or apartment",
-  "intro": "A private strength professional comes to your home or apartment in Jakarta. Book on WhatsApp and get a written quote before you pay."
+  "intro": "A private strength professional comes to your home or apartment in Jakarta, with personal packs of 3, 5 or 10 sessions."
  },
  "/pricing": {
   "title": "Personal Trainer Prices Bali & Jakarta: How Quotes Work",
@@ -135,31 +135,31 @@
   "title": "Guided Meditation Bali at Your Villa | PersonalFitness.id",
   "description": "Private guided meditation at your Bali villa for one or two people. Travel included in four areas. Written quote first, then WhatsApp us to book.",
   "h1": "Guided meditation in Bali, at your villa",
-  "intro": "A private guided meditation hour at your villa or home in Bali, for one or two people. Book on WhatsApp and get a written quote."
+  "intro": "Guided meditation at your villa or home in Bali, in packs of 3, 5 or 10 sessions or as a group session."
  },
  "/jakarta/guided-meditation": {
   "title": "Guided Meditation Jakarta at Home | PersonalFitness.id",
   "description": "Private guided meditation at your Jakarta home for one or two people. South & Central Jakarta in-zone. Written quote first, then WhatsApp us to book.",
   "h1": "Guided meditation in Jakarta, at home",
-  "intro": "A private guided meditation hour at your home or apartment in Jakarta, for one or two people. Book on WhatsApp and get a written quote."
+  "intro": "Guided meditation at your home or apartment in Jakarta, in packs of 3, 5 or 10 sessions or as a group session."
  },
  "/personal-training": {
   "title": "Private Strength Training at Home | PersonalFitness.id",
   "description": "Private strength training at your villa or home in Bali and Jakarta. Packs of 3, 5 and 10 sessions are available. Written quote first, then WhatsApp us.",
   "h1": "Private strength training at home, with a personal trainer",
-  "intro": "Private strength training at your villa or home in Bali and Jakarta, with a professional named on a written quote. Book on WhatsApp."
+  "intro": "Private strength training at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session. Book on WhatsApp."
  },
  "/private-yoga": {
-  "title": "Private Yoga Session at Home or Your Villa",
+  "title": "Private Yoga at Home or Your Villa",
   "description": "A private yoga teacher at your home or villa for one or two people in Bali and Jakarta. Written quote first, then WhatsApp us to check availability.",
   "h1": "Private yoga at home: a teacher at your villa or apartment",
-  "intro": "Private yoga at your villa or home in Bali and Jakarta, for one or two people, with your teacher named on a written quote. Book on WhatsApp."
+  "intro": "Private yoga at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session. Book on WhatsApp."
  },
  "/mat-pilates": {
   "title": "Private Mat Pilates at Home: No Reformer Needed",
   "description": "Private mat Pilates at your home or villa in Bali and Jakarta, no reformer needed. Written quote first, then WhatsApp us to check your dates.",
   "h1": "Private mat Pilates at home, no reformer needed",
-  "intro": "Private mat Pilates at your villa or home in Bali and Jakarta, with no reformer needed. Book on WhatsApp and get a written quote."
+  "intro": "Private mat Pilates at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session. No reformer needed."
  },
  "/jakarta/south-jakarta": {
   "title": "Personal Trainer Jakarta Selatan: South Jakarta",
@@ -177,37 +177,37 @@
   "title": "Assisted Stretching & Mobility Coaching at Home",
   "description": "Non-clinical mobility coaching and assisted stretching at your villa or home in Bali and Jakarta. Written quote first, then WhatsApp us to book.",
   "h1": "Assisted stretching and mobility coaching at home",
-  "intro": "Private mobility coaching and assisted stretching at your villa or home in Bali and Jakarta. Book on WhatsApp and get a written quote."
+  "intro": "Mobility coaching and assisted stretching at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session."
  },
  "/boxing-fitness": {
   "title": "Private Boxing Lessons at Home: Pads Only",
   "description": "Private boxing lessons at home or at your villa: pad work only, no sparring, after a space check. Written quote first, then WhatsApp us to book.",
   "h1": "Private boxing lessons at home: pad work, no sparring",
-  "intro": "Private, pad-only boxing fitness at your villa or home in Bali and Jakarta, for one guest, with no sparring. Book on WhatsApp and get a written quote."
+  "intro": "Private, pad-only boxing fitness at your villa or home in Bali and Jakarta, coached one to one in packs of 3, 5 or 10 sessions."
  },
  "/guided-meditation": {
   "title": "Private Meditation Sessions at Home | PersonalFitness.id",
   "description": "Private meditation sessions at home or at your villa: a quiet, guided 60 minutes for one or two people and Jakarta. WhatsApp us.",
-  "h1": "Private meditation sessions at home: a guided hour",
-  "intro": "A private guided meditation hour at your villa or home in Bali and Jakarta, for one or two people. Book on WhatsApp and get a written quote."
+  "h1": "Private meditation sessions at home: guided meditation packs",
+  "intro": "Guided meditation at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session."
  },
  "/bodywork-recovery": {
-  "title": "Recovery Session at Your Villa: Bodywork & Stretching",
+  "title": "Bodywork & Recovery at Your Villa: Stretching & Relaxation",
   "description": "Bodywork and recovery at your villa or home: assisted stretching, myofascial release and relaxation. Written quote first, then WhatsApp us to book.",
-  "h1": "Recovery session at your villa: bodywork and assisted stretching",
-  "intro": "A private bodywork and recovery hour at your villa or home in Bali and Jakarta, for stretching and relaxation. Book on WhatsApp and get a written quote."
+  "h1": "Bodywork and recovery at your villa: assisted stretching and relaxation",
+  "intro": "Bodywork and recovery at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session."
  },
  "/zumba-dance-fitness": {
   "title": "Private Zumba Classes & Dance Fitness at Your Villa",
-  "description": "Private Zumba classes and dance fitness at your villa or home: a fun cardio hour with simple steps for one or two guests. WhatsApp us.",
+  "description": "Private Zumba classes and dance fitness at your villa or home: a fun cardio session with simple steps for one or two guests. WhatsApp us.",
   "h1": "Private Zumba and dance fitness at your villa",
-  "intro": "A private Zumba or dance fitness hour at your villa or home in Bali and Jakarta, led for one or two guests. Book on WhatsApp and get a written quote."
+  "intro": "Zumba and dance fitness at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session for up to 10."
  },
  "/services": {
   "title": "Private Fitness Services at Your Villa or Home",
   "description": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation, bodywork and dance.",
   "h1": "Private fitness services at your villa or home",
-  "intro": "Eight private sessions at your villa, home or hotel in Bali and Jakarta, from strength training and yoga to Pilates and more. Book on WhatsApp and get a written quote."
+  "intro": "Eight disciplines at your villa, home or hotel in Bali and Jakarta, as personal packs or group sessions. Book on WhatsApp and get a written quote."
  },
  "/service-areas": {
   "title": "Areas We Cover in Bali & Jakarta | PersonalFitness.id",
@@ -217,7 +217,7 @@
  },
  "/contact": {
   "title": "Contact & Book on WhatsApp | PersonalFitness.id",
-  "description": "Contact PersonalFitness.id on WhatsApp (+62 811-3803-488) or at hello@personalfitness.id to book a session at your villa or home. Replies 08:00–20:00.",
+  "description": "Contact PersonalFitness.id on WhatsApp (+62 811-3803-488) or at hello@personalfitness.id to quote a personal pack or group session in Bali or Jakarta.",
   "h1": "Contact PersonalFitness.id on WhatsApp and check availability",
   "intro": "Send your city, area, session and a two-hour window on WhatsApp or the form below. You get a written quote before anything is booked."
  },

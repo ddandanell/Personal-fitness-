@@ -159,14 +159,14 @@ function pageBase(number) {
 // Page one is also the single-image WhatsApp menu.
 const first = pageBase(1)
 text(first, 'Wellness for every villa.', M, 753, 28, serif, C.forest)
-text(first, 'Private sessions for your guests. We coordinate the professional.', M, 733, 10.2)
+text(first, 'Group sessions and personal packs for your guests.', M, 733, 10.2)
 const imageY = 497
 const imageH = 220
 first.pushOperators(pushGraphicsState(), rectangle(M, imageY, W, imageH), clip(), endPath())
 const scale = W / photo.width
 first.drawImage(photo, { x: M, y: imageY - (photo.height * scale - imageH) / 2, width: W, height: photo.height * scale })
 first.pushOperators(popGraphicsState())
-text(first, 'Photos are illustrative. The professional for your hour is named on the quote.', M, 485, 7.2, regular, C.muted)
+text(first, 'Photos are illustrative. Your instructor is named on the quote.', M, 485, 7.2, regular, C.muted)
 
 rect(first, M, 419, W, 53, C.forest)
 text(first, 'Simple for your team.', M + 15, 450, 14, serif, C.white)
@@ -246,7 +246,7 @@ function policy(title, body, x, y, width = 242) {
 policy('Booking and payment', 'A deposit confirms each booking, as set out in the written quote. Payment instructions are included in the written quote. Do not send card or bank details over WhatsApp.', M, 382)
 policy('Changes and availability', 'Reschedule up to 24 hours before the session if supply allows. Changes inside 24 hours are charged. All services depend on professional availability. Shared groups are quoted after a space check.', 313, 382)
 policy('Pilot and partner terms', 'Start with a 30-day pilot at one or two villas. Either side can stop with 14 days notice by email or WhatsApp. Our short partner terms are online.', M, 268)
-policy('Travel and professional details', 'Travel is included in Canggu, Seminyak, Sanur and Ubud. Other areas are on request. The professional for the hour is named on the written quote. Insurance and liability notes are shared at onboarding.', 313, 268)
+policy('Travel and professional details', 'Travel is included in Canggu, Seminyak, Sanur and Ubud. Other areas are on request. Your instructor is named on the written quote. Insurance and liability notes are shared at onboarding.', 313, 268)
 rect(second, M, 91, W, 61, C.sage)
 text(second, 'Let us set up your villa wellness menu.', M + 13, 132, 14, serif, C.forest)
 link(second, 'WhatsApp +62 811-3803-488', 'https://wa.me/628113803488', M + 13, 113, 9.2)

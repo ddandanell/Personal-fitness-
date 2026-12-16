@@ -36,7 +36,7 @@ const steps = [
   {
     id: '06',
     name: 'Delivery & ongoing support',
-    text: 'Your coach arrives prepared at your door. Our coordination desk stays reachable for schedule adjustments, pack sessions or follow-up visits.',
+    text: 'Your coach arrives prepared at your door. Our coordination desk stays reachable for schedule adjustments, pack sessions or follow-up bookings.',
   },
 ]
 
@@ -89,7 +89,7 @@ export default function WellnessHowItWorks() {
             <div>
               <Eyebrow>The booking sequence</Eyebrow>
               <h2>Clear coordination, zero guesswork.</h2>
-              <p className="sol-lead">Every private session follows the same calm, documented sequence so both guest and coach arrive aligned.</p>
+              <p className="sol-lead">Every pack and group booking follows the same calm, documented sequence so both guest and coach arrive aligned.</p>
             </div>
           </div>
           <div className="sol-grid-3">

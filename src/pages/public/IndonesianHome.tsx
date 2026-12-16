@@ -54,7 +54,7 @@ export default function IndonesianHome() {
       <section className="section" lang="id">
         <div className="shell split-feature">
           <div>
-            <Eyebrow>Untuk jam Anda</Eyebrow>
+            <Eyebrow>Untuk paket Anda</Eyebrow>
             <h2>Anda berlatih di villa, rumah, atau hotel, dengan instruktur privat.</h2>
             <p className="large-copy">Jamnya privat: strength training, yoga, Pilates, mobilitas, boxing, bodywork, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan keanggotaan studio atau diagnosis klinis.</p>
             <p>Instruktur disebut di kutipan tertulis. Cadangan disebut jika tersedia. Sesi tergantung ketersediaan instruktur dan konfirmasi lokasi.</p>
@@ -139,7 +139,7 @@ export default function IndonesianHome() {
       <section className="section final-cta" lang="id">
         <div className="shell final-cta-inner">
           <Eyebrow light>Pesan sesi</Eyebrow>
-          <h2>Cek ketersediaan<br />untuk jam Anda.</h2>
+          <h2>Cek ketersediaan<br />untuk paket Anda.</h2>
           <p>Kirim kota, area, jumlah orang dan jendela dua jam. Kami membalas dengan kutipan untuk sesi grup atau paket minimal 3 sesi.</p>
           <div className="cluster">
             <Link to="/contact" className="button button-primary">Cek ketersediaan<ArrowUpRight size={17} /></Link>

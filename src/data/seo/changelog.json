@@ -2582,6 +2582,143 @@
     "position": null
    },
    "evaluateOn": "2027-01-13"
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/bali/personal-training",
+   "primary": "personal trainer bali",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "title": {
+    "old": "Personal Trainer Bali: 1-to-1 Sessions at Your Villa",
+    "new": "Personal Trainer Bali: Packs at Your Villa"
+   }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/bodywork-recovery",
+   "primary": "bodywork and recovery at your villa",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "title": {
+    "old": "Recovery Session at Your Villa: Bodywork & Stretching",
+    "new": "Bodywork & Recovery at Your Villa: Stretching & Relaxation"
+   },
+   "h1": {
+    "old": "Recovery session at your villa: bodywork and assisted stretching",
+    "new": "Bodywork and recovery at your villa: assisted stretching and relaxation"
+   }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/contact",
+   "primary": "contact personalfitness.id whatsapp",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "description": {
+    "old": "Contact PersonalFitness.id on WhatsApp (+62 811-3803-488) or at hello@personalfitness.id to book a session at your villa or home. Replies 08:00–20:00.",
+    "new": "Contact PersonalFitness.id on WhatsApp (+62 811-3803-488) or at hello@personalfitness.id to quote a personal pack or group session in Bali or Jakarta."
+   }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/guided-meditation",
+   "primary": "private meditation sessions at home",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "h1": {
+    "old": "Private meditation sessions at home: a guided hour",
+    "new": "Private meditation sessions at home: guided meditation packs"
+   }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/jakarta/personal-training",
+   "primary": "personal trainer jakarta",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "title": {
+    "old": "Personal Trainer Jakarta: Home Visits | PersonalFitness.id",
+    "new": "Personal Trainer Jakarta: Packs at Home | PersonalFitness.id"
+   }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/private-yoga",
+   "primary": "private yoga at home",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "title": {
+    "old": "Private Yoga Session at Home or Your Villa",
+    "new": "Private Yoga at Home or Your Villa"
+   }
+  },
+  {
+   "baseline": {
+    "window": "keyword-map.json snapshot (last GSC pull)",
+    "source": "keyword-map.json gsc field",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "date": "2026-12-16",
+   "evaluateOn": "2027-01-13",
+   "kind": "title-meta",
+   "page": "/zumba-dance-fitness",
+   "primary": "zumba and dance fitness at your villa",
+   "reason": "Owner feedback 2026-12-16: service pages read as single sessions; removed single-session wording and framed packs of 3, 5 or 10 sessions and group sessions. Locked primary keyword unchanged.",
+   "description": {
+    "old": "Private Zumba classes and dance fitness at your villa or home: a fun cardio hour with simple steps for one or two guests. WhatsApp us.",
+    "new": "Private Zumba classes and dance fitness at your villa or home: a fun cardio session with simple steps for one or two guests. WhatsApp us."
+   }
   }
  ]
 }

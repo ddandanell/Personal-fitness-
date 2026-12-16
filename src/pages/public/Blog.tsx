@@ -29,7 +29,7 @@ export function BlogIndex() {
       <PageIntro
         eyebrow="Blog"
         title="Practical guides for a villa or home session."
-        description="Understand private session formats, prices and preparation, with practical guidance for a home or villa visit in Bali and Jakarta."
+        description="Understand private session formats, prices and preparation, with practical guidance for a home or villa session in Bali and Jakarta."
       />
       <section className="section">
         <div className="shell">
@@ -164,7 +164,7 @@ export function BlogArticle() {
               <li>Price it on <Link to="/pricing">pricing</Link>.</li>
               <li>Message {WHATSAPP_DISPLAY} with city, area and window.</li>
             </ol>
-            <p className="small muted">Sessions take place at your villa or home. Email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a> to arrange a visit.</p>
+            <p className="small muted">Sessions take place at your villa or home. Email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a> to arrange a session.</p>
           </aside>
         </div>
       </section>
