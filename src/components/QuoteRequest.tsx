@@ -26,15 +26,29 @@ const DEFAULT_PACK = 'pack-3'
 
 type Props = { compact?: boolean; initialService?: string; initialCity?: City; initialProgramme?: string; groupOnly?: boolean }
 
-/** A quote request form. It collects the practical details and sends them by email or WhatsApp. It never shows a price. */
-export default function QuoteRequest(props: Props) {
-  const [params] = useSearchParams()
-  const isId = useLocation().pathname.startsWith('/id')
-  return <QuoteRequestForm key={(props.initialService || '') + (props.initialCity || '') + (props.initialProgramme || '') + String(props.groupOnly || '') + params.toString()} isId={isId} {...props} />
+function readQuoteParams(hash: string, searchParams: URLSearchParams): URLSearchParams {
+  const cleanHash = hash.startsWith('#') ? hash.slice(1) : hash
+  if (cleanHash && cleanHash.includes('=')) {
+    const merged = new URLSearchParams(cleanHash)
+    for (const [key, value] of searchParams.entries()) {
+      if (!merged.has(key)) merged.set(key, value)
+    }
+    return merged
+  }
+  return searchParams
 }
 
-function QuoteRequestForm({ compact = false, isId, initialService, initialCity, initialProgramme, groupOnly = false }: Props & { isId: boolean }) {
-  const [params] = useSearchParams()
+/** A quote request form. It collects the practical details and sends them by email or WhatsApp. It never shows a price. */
+export default function QuoteRequest(props: Props) {
+  const [searchParams] = useSearchParams()
+  const { pathname, hash } = useLocation()
+  const isId = pathname.startsWith('/id')
+  const params = useMemo(() => readQuoteParams(hash, searchParams), [hash, searchParams])
+  const paramKey = ['city', 'area', 'service', 'programme', 'participants'].map((key) => key + '=' + (params.get(key) || '')).join('&')
+  return <QuoteRequestForm key={(props.initialService || '') + (props.initialCity || '') + (props.initialProgramme || '') + String(props.groupOnly || '') + paramKey} isId={isId} params={params} {...props} />
+}
+
+function QuoteRequestForm({ compact = false, isId, params, initialService, initialCity, initialProgramme, groupOnly = false }: Props & { isId: boolean; params: URLSearchParams }) {
   const first = publicServices.find((item) => item.slug === (initialService || params.get('service'))) || publicServices[0]
   const [service, setService] = useState((initialService || params.get('service')) === TRAVEL ? TRAVEL : first.slug)
   const [setting, setSetting] = useState(TRAVEL_SETTINGS[0])

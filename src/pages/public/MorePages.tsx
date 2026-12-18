@@ -10,7 +10,7 @@ import QuoteRequest from '@/components/QuoteRequest'
 import WellnessSchedule from '@/components/WellnessSchedule'
 import { DirectoryPlanningGuide } from '@/components/DirectoryPlanningGuide'
 import { areas, cancellationRules } from '@/data/catalog'
-import { publicServices, sessionPhoto } from '@/data/publicOffer'
+import { indexableServices, sessionPhoto } from '@/data/publicOffer'
 
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { faqs, getResource, resources } from '@/data/content'
@@ -70,6 +70,43 @@ export function Programmes() {
           <ul className="check-list large-list">
             {['A named session count, not an open membership', 'The instructor is named on the written quote', 'A validity window for unused sessions, written on the quote', 'Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. A deposit confirms each booking, as set out in your written quote.'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
           </ul>
+        </div>
+      </section>
+      <section className="section-compact">
+        <div className="shell split-feature">
+          <div>
+            <Eyebrow>Packs vs. ad-hoc drop-ins</Eyebrow>
+            <h2>Why structured packs deliver better results than isolated drop-ins.</h2>
+            <p className="large-copy">Booking 3, 5 or 10 sessions as one written pack lets your assigned instructor track loads, posture, and recovery from visit one instead of restarting an intake every time.</p>
+          </div>
+          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Factor</th>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Personal Pack (3, 5 or 10)</th>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Ad-Hoc Drop-In Approach</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Coach continuity</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Same assigned instructor confirmed across your dates, with backup cover if needed.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Rotating availability and repeated warm-up assessments.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Progression &amp; value</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Lower per-session price on 5- and 10-session packs with planned progression.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Higher administrative overhead per visit and no multi-week arc.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>3+ guests together</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Book a flat-price <Link to="/group-sessions">group session</Link> for 3–10 guests instead.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Often billed unpredictably per head on arrival.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
       <TravelTeaser light={false} eyebrow="Travel assignment" title="One week, two weeks or a custom travel assignment." copy="For an island stay, private residence or yacht charter, a travel assignment replaces a session pack: one professional, one plan for the whole stay, with sessions planned around arrival days and excursions. Everything is agreed in writing in one proposal." />
@@ -423,7 +460,7 @@ export function ServicesHub() {
           'Private fitness sessions at home',
           '/services',
           'Private Strength Training, private yoga, mat Pilates, mobility coaching, boxing fitness, dance fitness and guided meditation at your villa or home in Bali and Jakarta.',
-          publicServices.map((service) => ({ name: service.title, url: '/' + service.slug })),
+          indexableServices.map((service) => ({ name: service.title, url: '/' + service.slug })),
         )}
       />
       <PageIntro
@@ -445,7 +482,7 @@ export function ServicesHub() {
       <section className="sol-section">
         <div className="shell">
           <div className="service-card-grid">
-            {publicServices.map((service, index) => (
+            {indexableServices.map((service, index) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
                 <div className="service-card-image">
                   <img
@@ -616,13 +653,18 @@ export function PricingPage() {
             <PackPriceTable />
             <p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p>
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
-              {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link to={'/contact?programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
+              {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link to={'/contact#programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
             </div>
             <h3>Group sessions</h3>
             <GroupPriceTable />
             <div className="cluster"><Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link><a href={waGroup()} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a group session on WhatsApp</a></div>
           </div>
-          <p className="small muted" style={{ marginTop: 18 }}>Travel is included in Canggu, Seminyak, Sanur and Ubud, and in South and Central Jakarta. Your written quote confirms the total before you pay.</p>
+          <p className="small muted" style={{ marginTop: 18 }}>
+            Travel is included in Canggu, Seminyak, Sanur and Ubud, and in South and Central Jakarta. Your written quote confirms the total before you pay. Comparing options? Read our guides to{' '}
+            <Link to="/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like">comparing Bali trainer quotes like for like</Link>,{' '}
+            <Link to="/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs">Jakarta studio vs. managed home pricing</Link>, and{' '}
+            <Link to="/resources/beginners-private-training">starting as a beginner</Link>.
+          </p>
         </div>
       </section>
 
@@ -807,11 +849,25 @@ export function ContactPage() {
         description={`Begin with a short brief for a personal pack or group session in Bali and Jakarta, or connect directly with our B2B desk for retreats, corporate programs, travel agencies and remote Indonesia assignments. Reply hours: 08:00–20:00 Bali time.`}
       >
         <div className="cluster">
-          <a href="#private-enquiry" className="btn-primary">
+          <a
+            href="/contact#private-enquiry"
+            className="btn-primary"
+            onClick={(event) => {
+              event.preventDefault()
+              document.getElementById('private-enquiry')?.scrollIntoView({ behavior: 'smooth' })
+            }}
+          >
             Pack or group quote
             <ArrowUpRight size={16} />
           </a>
-          <a href="#b2b-enquiries" className="btn-secondary">
+          <a
+            href="/contact#b2b-enquiries"
+            className="btn-secondary"
+            onClick={(event) => {
+              event.preventDefault()
+              document.getElementById('b2b-enquiries')?.scrollIntoView({ behavior: 'smooth' })
+            }}
+          >
             B2B &amp; Solutions desk
           </a>
         </div>
@@ -988,6 +1044,32 @@ export function AboutPage() {
               Read our selection standards
               <ArrowUpRight size={15} />
             </Link>
+          </div>
+        </div>
+        <div className="shell" style={{ marginTop: '2.5rem' }}>
+          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.8rem', borderBottom: '2px solid currentColor' }}>Operating Fact</th>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.8rem', borderBottom: '2px solid currentColor' }}>How PersonalFitness.id Works</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Service Footprint</strong></td>
+                  <td style={{ padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Travel included in Canggu, Seminyak, Sanur, Ubud, and South &amp; Central Jakarta; extended areas and remote Indonesia deployments quoted in writing.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Coordination Desk SLA</strong></td>
+                  <td style={{ padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Daily 08:00–20:00 Bali time (WITA) via WhatsApp and email; written quote confirms coach name, total, and terms before any payment.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Instructors &amp; Rescheduling</strong></td>
+                  <td style={{ padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Our own screened, English-speaking instructors (never an open directory). Free rescheduling up to 24 hours before your session, as supply allows.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>

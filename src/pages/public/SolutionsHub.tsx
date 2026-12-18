@@ -115,6 +115,55 @@ export function SolutionsHub() {
               </article>
             ))}
           </div>
+
+          <div style={{ marginTop: '3rem' }}>
+            <p className="sol-eyebrow">Track Comparison</p>
+            <h2 style={{ marginBottom: '1rem' }}>Compare scope, billing, and lead time across all five tracks</h2>
+            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+              <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+                <thead>
+                  <tr>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Solution Track</th>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Typical Scale</th>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Commercial Setup</th>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Recommended Lead Time</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong><Link to="/solutions/corporate">Corporate Wellness</Link></strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>8–40+ staff per office session</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Paid pilot session, then monthly consolidated company invoice.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>5–10 business days</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong><Link to="/solutions/retreats">Retreats</Link></strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>6–40+ guests · 2–14 days</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Turnkey proposal covering multi-coach roster, portable kit, and setup.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>2–6 weeks ahead</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong><Link to="/solutions/property-managers">Property Managers</Link></strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>1 to 50+ managed villas</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Direct guest booking via WhatsApp with monthly partner settlement.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>3–5 days to onboard</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong><Link to="/solutions/travel-agencies">Travel Agencies &amp; DMCs</Link></strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Families &amp; private multi-stop groups</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Net trade rates on agency invoice or direct guest quote tracking.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Same day (Bali/JKT) · 7–14 days (multi-island)</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong><Link to="/solutions/remote-indonesia">Remote Indonesia</Link></strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Yachts, private islands &amp; remote estates</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>All-inclusive written deployment proposal (coaching, transit, quarters, kit).</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>2–4 weeks ahead</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </section>
 

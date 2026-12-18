@@ -14,7 +14,7 @@ A building gym with other residents walking through is not a private yoga room u
 
 A quiet room with a door beats a balcony over a main road. Rugs have to move. A coffee table has to move. Two mats need clearance so nobody steps into a walkway. Indoor tile or wood is the default. A glass-walled corner with a construction site next door will eat the hour.
 
-Tell us if neighbours share walls. Tell us if renovation is happening on your floor. Tell us if a helper will cross the room. Yoga is quieter than [boxing fitness](/jakarta/boxing-fitness), but it is not silent, and it is not [guided meditation](/jakarta/guided-meditation). Those are separate sessions.
+Tell us if neighbours share walls. Tell us if renovation is happening on your floor. Tell us if a helper will cross the room. Yoga is quieter than boxing fitness, but it is not silent, and it is not guided meditation. Those are separate sessions.
 
 You do not need a shala, a reformer or a full-length mirror. You do need permission to use the unit and a rectangle that can hold the people you named.
 
@@ -50,7 +50,7 @@ Message WhatsApp +62 811-3803-488 or hello@personalfitness.id with five lines: p
 
 Use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer) if you want the template. Keep medical files out. If pain is the reason you want yoga, speak to a clinician first. We will not treat injury under a yoga label.
 
-The sequence is on [how it works](/how-it-works). The city hub is [home personal trainer Jakarta](/jakarta). The Bali villa version of this hour is [private yoga in Bali](/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained).
+The sequence is on [how it works](/how-it-works). The city hub is [home personal trainer Jakarta](/jakarta). The Bali villa version of this hour is [private yoga in Bali](/bali/private-yoga).
 
 ## A checklist you can actually use
 

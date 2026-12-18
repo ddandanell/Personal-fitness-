@@ -146,6 +146,6 @@ Repeat or adjust depending on the itinerary and how you feel.
 
 ## Next step
 
-For a professional on board, send the vessel or operator, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment).
+For a professional on board, send the vessel or operator, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment).
 
 [Ask about a yacht trainer on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20we%27d%20like%20a%20professional%20to%20plan%20fitness%20on%20our%20charter.%0AVessel%20or%20operator%3A%20%0ADeparture%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ARef%3A%20blog-yacht-fitness-without-a-gym)

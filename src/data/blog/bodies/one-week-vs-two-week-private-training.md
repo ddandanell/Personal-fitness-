@@ -106,6 +106,6 @@ Count the mornings or evenings you would genuinely give to training, subtract tr
 
 ## Next step
 
-Send your destination, dates, number of people and setting through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility, then propose the length and rhythm that fit, in writing.
+Send your destination, dates, number of people and setting through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility, then propose the length and rhythm that fit, in writing.
 
 [Request a one- or two-week proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20propose%20a%20one-%20or%20two-week%20travel%20training%20plan.%0ADestination%3A%20%0ADates%3A%20%0APeople%3A%20%0ASetting%3A%20%0APreferred%20rhythm%3A%20%0ARef%3A%20blog-one-week-vs-two-week-private-training)

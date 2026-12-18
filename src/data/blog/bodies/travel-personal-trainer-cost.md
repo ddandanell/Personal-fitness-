@@ -101,6 +101,6 @@ Prices can change if the arrangement changes. Extra days, extra people, a new lo
 
 ## Next step
 
-Send your brief through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility, then send one written proposal with every line and the payable total before you decide.
+Send your brief through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility, then send one written proposal with every line and the payable total before you decide.
 
 [Request a full written proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20quote%20a%20travel%20training%20assignment%20with%20all%20lines%20shown.%0ADestination%3A%20%0ADates%3A%20%0APeople%3A%20%0ASetting%3A%20%0ACan%20the%20property%20host%20the%20trainer%20(yes%2Fno%2Funknown)%3A%20%0ARef%3A%20blog-travel-personal-trainer-cost)

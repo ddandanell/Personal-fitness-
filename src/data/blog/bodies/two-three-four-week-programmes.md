@@ -34,6 +34,17 @@ A larger pack is the wrong choice if the guest leaves before the appointments ca
 
 Building access must be solved once. A four-week Jakarta block without a standing visitor note is four weeks of lobby roulette.
 
+## One week, two weeks, or four weeks: matching your stay to the right pack
+
+Many visitors decide between a short one-week holiday burst and a two-to-four-week stay rhythm. Comparing your actual calendar against realistic rest and travel days avoids paying for unused hours.
+
+| Stay Length | Realistic Cadence | Best-Fit Format | What Works Best |
+| --- | --- | --- | --- |
+| **1 week (5–7 nights)** | 3 sessions across the week | **3-session pack** | Two strength or Pilates hours plus one yoga/mobility recovery hour around excursions. |
+| **2 weeks (10–14 nights)** | 2–3 sessions per week | **5-session pack** | Enough continuity to progress loads and refine movement technique with the same coach. |
+| **3–4 weeks (21–30 nights)** | 2–3 sessions per week | **10-session pack** | Best per-session rate on a steady morning slot before heat or work calls begin. |
+| **Multi-stop island / yacht trip** | Daily tailored rhythm | [Travel personal trainer](/travel-personal-trainer) | One dedicated coach on a single written proposal covering transit, accommodation, and daily sessions. |
+
 ## How to choose in one pass
 
 1. Count the mornings you can actually keep.

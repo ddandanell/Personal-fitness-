@@ -1,6 +1,6 @@
 The secret to keep training routine while travelling is to keep less, not more. Trips change everything that makes a home routine easy: your sleep, your schedule, your equipment and your energy. Trying to copy a full home programme usually ends with skipped sessions and guilt. A smaller, flexible routine that survives jet lag, a long lunch and a hotel room is what actually lasts.
 
-At home in Bali and Jakarta, our [private strength training at home](/personal-training) sessions are built around your space and schedule. This guide shows how to carry that approach on the road, alone or with a professional.
+At home in Bali and Jakarta, our [private strength training at home](/personal-training) sessions are built around your space and schedule. For trips further afield, a dedicated [travel personal trainer](/travel-personal-trainer) or onboard [yacht personal trainer](/yacht-personal-trainer) keeps one coordinated plan moving with your itinerary. This guide shows how to carry that approach on the road, alone or with a professional.
 
 [Ask about training on your next trip on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20help%20keeping%20my%20training%20routine%20on%20a%20trip.%0ADestination%3A%20%0ADates%3A%20%0ASetting%3A%20%0AHow%20often%20I%20train%20at%20home%3A%20%0ARef%3A%20blog-keep-training-routine-while-travelling)
 
@@ -87,7 +87,7 @@ Doing it yourself works for many people. A professional helps when:
 - You are travelling as a couple or family with mixed levels.
 - You want the planning done for you around a complex itinerary.
 
-At home in Bali or Jakarta, a professional comes to your villa or home. Further afield, a [travel personal trainer](/travel-personal-trainer) arrangement can bring one coordinated plan with you, with the destination, schedule, professional and full price agreed in writing. For a comparison of options, read [travel trainer vs local sessions vs online coaching](/resources/travel-trainer-vs-local-or-online).
+At home in Bali or Jakarta, a professional comes to your villa or home. Further afield, a [travel personal trainer](/travel-personal-trainer) arrangement can bring one coordinated plan with you, with the destination, schedule, professional and full price agreed in writing — including a direct comparison of dedicated travel coaching, local sessions, and online coaching.
 
 ## Coming home
 

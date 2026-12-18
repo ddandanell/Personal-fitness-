@@ -139,6 +139,6 @@ A professional on board adjusts every session to the conditions, coaches techniq
 
 ## Next step
 
-Send your vessel or operator, route, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We will adapt the rhythm and send one written proposal.
+Send your vessel or operator, route, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We will adapt the rhythm and send one written proposal.
 
 [Request an adapted charter plan on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20adapt%20a%20one-week%20wellness%20programme%20for%20our%20charter.%0AVessel%20or%20operator%3A%20%0ADeparture%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ALevels%3A%20%0ARef%3A%20blog-one-week-yacht-wellness-programme)

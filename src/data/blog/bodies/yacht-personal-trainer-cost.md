@@ -119,6 +119,6 @@ Operator or vessel, departure and arrival ports, dates, number of guests trainin
 
 ## Next step
 
-Send your charter details through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility with the operator and send one written proposal.
+Send your charter details through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility with the operator and send one written proposal.
 
 [Request a yacht trainer proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20send%20a%20written%20yacht%20trainer%20proposal.%0AOperator%20or%20vessel%3A%20%0ADeparture%20port%3A%20%0AArrival%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0AShared%20or%20separate%20sessions%3A%20%0ARef%3A%20blog-yacht-personal-trainer-cost)

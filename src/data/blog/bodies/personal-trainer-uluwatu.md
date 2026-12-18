@@ -30,7 +30,7 @@ If two of you want yoga on the same deck, that is a different session and a pair
 
 ## Other sessions on the Bukit
 
-You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), [boxing fitness](/bali/boxing-fitness) or [guided meditation](/bali/guided-meditation). Meditation needs a room that can be quiet despite wind. Boxing needs a floor that will not slide. Mobility is not physiotherapy.
+You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), boxing fitness or guided meditation. Meditation needs a room that can be quiet despite wind. Boxing needs a floor that will not slide. Mobility is not physiotherapy.
 
 Mix them on a programme only after the first paid visit fitted the indoor floor.
 

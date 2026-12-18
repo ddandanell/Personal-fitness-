@@ -145,6 +145,6 @@ Island and area, property type, dates, people training and the spaces available.
 
 ## Next step
 
-Send your details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility and send one written proposal, or explain why it will not work.
+Send your details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility and send one written proposal, or explain why it will not work.
 
 [Send Lombok or Gili stay details on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20feasibility%20for%20a%20trainer%20on%20our%20island%20stay.%0AIsland%20and%20area%3A%20%0AProperty%3A%20%0ADates%3A%20%0APeople%20training%3A%20%0AShared%20or%20separate%20sessions%3A%20%0ARef%3A%20blog-lombok-gili-private-training-stay)

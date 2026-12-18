@@ -121,6 +121,6 @@ On longer stays it often helps to agree two spaces: a main space for strength se
 
 ## Next step
 
-Share the setting through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check the spaces with the property or vessel and write the plan into the proposal before anything is confirmed.
+Share the setting through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check the spaces with the property or vessel and write the plan into the proposal before anything is confirmed.
 
 [Send photos of your training space on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20here%20is%20the%20space%20where%20we%27re%20staying.%20I%27ll%20attach%20photos.%0ASetting%3A%20%0ASpaces%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-hotel-villa-yacht-training-space)

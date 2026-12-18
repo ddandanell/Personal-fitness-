@@ -1,7 +1,7 @@
 import { areas, services, type City } from './catalog'
 import { blogPosts } from './blog'
 import { resources } from './content'
-import { CITY_SERVICE_RELEASED, CORE_SERVICE_SLUGS, HELD_SERVICE_SLUGS } from './publicOffer'
+import { CITY_SERVICE_RELEASED, CORE_SERVICE_SLUGS, HELD_SERVICE_SLUGS, INDEXABLE_CITY_SERVICES, isIndexableServiceSlug, isNoindexPath } from './publicOffer'
 import editorial from './location-editorial.json'
 import { seoOverride } from './seoOverrides'
 import keywordMap from './seo/keyword-map.json' with { type: 'json' }
@@ -51,8 +51,8 @@ const hubs: SeoRecord[] = [
       { to: '/private-yoga', label: 'Private yoga at your villa' },
       { to: '/mat-pilates', label: 'Mat Pilates at home' },
       { to: '/mobility-coaching', label: 'Mobility coaching at home' },
-      { to: '/boxing-fitness', label: 'Boxing fitness at home' },
-      { to: '/guided-meditation', label: 'Guided meditation at home' },
+      { to: '/services', label: 'All private fitness services' },
+      { to: '/programmes', label: '3, 5 and 10 session packs' },
       { to: '/bali', label: 'Private fitness in Bali' },
       { to: '/jakarta', label: 'Home private strength training in Jakarta' },
       { to: '/resources', label: 'Private fitness guides' },
@@ -86,8 +86,10 @@ const hubs: SeoRecord[] = [
       { to: '/private-yoga', label: 'Private yoga' },
       { to: '/mat-pilates', label: 'Mat Pilates' },
       { to: '/mobility-coaching', label: 'Mobility coaching' },
-      { to: '/boxing-fitness', label: 'Boxing fitness' },
-      { to: '/guided-meditation', label: 'Guided meditation' },
+      { to: '/zumba-dance-fitness', label: 'Zumba & dance fitness' },
+      { to: '/bali', label: 'Private fitness in Bali' },
+      { to: '/jakarta', label: 'Home training in Jakarta' },
+      { to: '/programmes', label: '3, 5 and 10 session packs' },
       { to: '/pricing', label: 'Packages and quotes' },
     ],
     crumbs: [HOME, SERVICES],
@@ -102,11 +104,11 @@ const hubs: SeoRecord[] = [
       { to: '/bali/personal-training', label: 'Private Strength Training in Bali' },
       { to: '/bali/private-yoga', label: 'Private yoga in Bali' },
       { to: '/bali/mat-pilates', label: 'Mat Pilates in Bali' },
-      { to: '/bali/boxing-fitness', label: 'Boxing fitness in Bali' },
-      { to: '/bali/guided-meditation', label: 'Guided meditation in Bali' },
+      { to: '/bali/canggu', label: 'Personal trainer in Canggu' },
+      { to: '/bali/seminyak', label: 'Private yoga & training in Seminyak' },
+      { to: '/bali/ubud', label: 'Personal trainer in Ubud' },
+      { to: '/bali/sanur', label: 'Personal trainer in Sanur' },
       { to: '/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes', label: 'What a Bali villa session includes' },
-      { to: '/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates', label: 'Personal trainer in Canggu' },
-      { to: '/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates', label: 'Personal trainer in Seminyak' },
     ],
     crumbs: [HOME, AREAS, { to: '/bali', label: 'Bali' }],
   },
@@ -120,10 +122,10 @@ const hubs: SeoRecord[] = [
       { to: '/jakarta/personal-training', label: 'Private Strength Training in Jakarta' },
       { to: '/jakarta/private-yoga', label: 'Private yoga in Jakarta' },
       { to: '/jakarta/mat-pilates', label: 'Mat Pilates in Jakarta' },
-      { to: '/jakarta/boxing-fitness', label: 'Boxing fitness in Jakarta' },
-      { to: '/jakarta/guided-meditation', label: 'Guided meditation in Jakarta' },
+      { to: '/jakarta/scbd', label: 'Personal trainer in SCBD' },
+      { to: '/jakarta/senopati', label: 'Personal trainer in Senopati' },
+      { to: '/jakarta/thamrin', label: 'Personal trainer in Thamrin' },
       { to: '/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session', label: 'Set up a Jakarta home session' },
-      { to: '/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing', label: 'Private yoga in a Jakarta apartment' },
       { to: '/bali', label: 'Private fitness in Bali' },
     ],
     crumbs: [HOME, AREAS, { to: '/jakarta', label: 'Jakarta' }],
@@ -153,8 +155,8 @@ const hubs: SeoRecord[] = [
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/personal-training', label: 'Private Strength Training' },
-      { to: '/boxing-fitness', label: 'Boxing fitness' },
-      { to: '/guided-meditation', label: 'Guided meditation' },
+      { to: '/bali', label: 'Private fitness in Bali' },
+      { to: '/jakarta', label: 'Home training in Jakarta' },
       { to: '/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like', label: 'Compare Bali trainer quotes' },
       { to: '/resources/extra-people-and-pair-pricing-yoga-training-and-boxing', label: 'Extra people and pair pricing' },
       { to: '/programmes', label: '3, 5 and 10 session programmes' },
@@ -169,8 +171,9 @@ const hubs: SeoRecord[] = [
     group: 'page', lastmod: TODAY,
     related: [
       { to: '/pricing', label: 'Request a quote' },
-      { to: '/boxing-fitness', label: 'Add boxing fitness' },
-      { to: '/guided-meditation', label: 'Add guided meditation' },
+      { to: '/services', label: 'All private services' },
+      { to: '/bali', label: 'Private fitness in Bali' },
+      { to: '/jakarta', label: 'Home training in Jakarta' },
       { to: '/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay', label: 'Choose a 2, 3 or 4 week block' },
       { to: '/contact', label: 'Check availability' },
     ],
@@ -289,7 +292,7 @@ const hubs: SeoRecord[] = [
     title: 'Travel Personal Trainer | Island Stays & Yacht Charters',
     description: 'A travel personal trainer for one-week, two-week and custom island, residence or yacht stays. Scope, logistics and total agreed in one written proposal.',
     group: 'page', lastmod: '2026-12-09',
-    related: [{ to: '/yacht-personal-trainer', label: 'Yacht personal trainer' }, { to: '/personal-training', label: 'Private Strength Training' }, { to: '/programmes', label: 'Programmes' }, { to: '/pricing', label: 'Packages and quotes' }, { to: '/contact?service=travel-assignment', label: 'Travel enquiry' }],
+    related: [{ to: '/yacht-personal-trainer', label: 'Yacht personal trainer' }, { to: '/personal-training', label: 'Private Strength Training' }, { to: '/programmes', label: 'Programmes' }, { to: '/pricing', label: 'Packages and quotes' }, { to: '/contact#service=travel-assignment', label: 'Travel enquiry' }],
     crumbs: [HOME, SERVICES, { to: '/travel-personal-trainer', label: 'Travel personal trainer' }],
   },
   {
@@ -298,7 +301,7 @@ const hubs: SeoRecord[] = [
     title: 'Yacht Personal Trainer for Private Charters',
     description: 'A yacht personal trainer for private charters: vessel, itinerary, professional, scope and full price reviewed and agreed in writing before you commit.',
     group: 'page', lastmod: '2026-12-09',
-    related: [{ to: '/travel-personal-trainer', label: 'Travel personal trainer' }, { to: '/pricing', label: 'Packages and quotes' }, { to: '/safety', label: 'Safety' }, { to: '/contact?service=travel-assignment', label: 'Charter enquiry' }],
+    related: [{ to: '/travel-personal-trainer', label: 'Travel personal trainer' }, { to: '/pricing', label: 'Packages and quotes' }, { to: '/safety', label: 'Safety' }, { to: '/contact#service=travel-assignment', label: 'Charter enquiry' }],
     crumbs: [HOME, SERVICES, { to: '/travel-personal-trainer', label: 'Travel personal trainer' }, { to: '/yacht-personal-trainer', label: 'Yacht' }],
   },
   {
@@ -343,7 +346,7 @@ const hubs: SeoRecord[] = [
     title: "Solusi Kebugaran & Wellness Indonesia | PersonalFitness.id",
     description: "Solusi kebugaran dan wellness Indonesia untuk perusahaan: sesi tim, retreat, sesi tamu pengelola properti, paket agen perjalanan dan lokasi terpencil.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/id/solusi/agen-perjalanan', label: 'Agen perjalanan' }, { to: '/id/solusi/remote-indonesia', label: 'Indonesia terpencil' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/solutions', label: 'English page' }],
+    related: [{ to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/id/solusi/agen-perjalanan', label: 'Agen perjalanan' }, { to: '/id/solusi/remote-indonesia', label: 'Indonesia terpencil' }, { to: '/solutions', label: 'English page' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }],
   },
   {
@@ -530,7 +533,6 @@ const hubs: SeoRecord[] = [
       { to: '/solutions', label: 'All solutions' },
       { to: '/group-sessions', label: 'Group sessions' },
       { to: '/programmes', label: 'Personal training packs' },
-      { to: '/partner-terms', label: 'Partner terms' },
       { to: '/partner-terms', label: 'Partner terms' },
       { to: '/contact', label: 'Request the rate card' },
     ],
@@ -762,12 +764,13 @@ function uniqueLinks(links: SeoLink[]) {
 function serviceRecords(): SeoRecord[] {
   return services.filter((service) => (CORE_SERVICE_SLUGS as readonly string[]).includes(service.slug)).map((service) => {
     const locked = serviceKeyword[service.slug]
-    const siblings = services.filter((item) => (CORE_SERVICE_SLUGS as readonly string[]).includes(item.slug) && item.slug !== service.slug)
-    const posts = blogPosts.filter((post) => post.landingPage.includes(service.slug) || post.service.toLowerCase() === service.title.toLowerCase()).slice(0, 3)
+    const siblings = services.filter((item) => (CORE_SERVICE_SLUGS as readonly string[]).includes(item.slug) && isIndexableServiceSlug(item.slug) && item.slug !== service.slug)
+    const posts = blogPosts.filter((post) => !isNoindexPath('/resources/' + post.slug) && (post.landingPage.includes(service.slug) || post.service.toLowerCase() === service.title.toLowerCase())).slice(0, 3)
     const related: SeoLink[] = [
       ...siblings.map((item) => ({ to: '/' + item.slug, label: item.title })),
       ...service.cities.map((city) => ({ to: '/' + city.toLowerCase(), label: city + ' training packs & group sessions' })),
       ...posts.map((post) => ({ to: '/resources/' + post.slug, label: post.primaryQuery })),
+      { to: '/services', label: 'All private fitness services' },
       { to: '/pricing', label: 'Packages and quotes' },
       { to: '/programmes', label: 'Plan my sessions' },
     ]
@@ -798,9 +801,13 @@ function cityServiceRecords(): SeoRecord[] {
         'guided-meditation': 'Private Guided Meditation in ' + label,
       }
       const posts = blogPosts.filter((post) =>
+        !isNoindexPath('/resources/' + post.slug) &&
         (post.landingPage === '/' + slug || post.service.toLowerCase() === (service?.title || '').toLowerCase()) &&
         (post.city === label || post.city.includes(label) || post.city.includes('Bali & Jakarta'))
       ).slice(0, 2)
+      const cityHubBackfill: SeoLink[] = city === 'bali'
+        ? [{ to: '/bali/canggu', label: 'Personal trainer in Canggu' }, { to: '/bali/seminyak', label: 'Private training in Seminyak' }, { to: '/bali/ubud', label: 'Personal trainer in Ubud' }, { to: '/bali/sanur', label: 'Personal trainer in Sanur' }]
+        : [{ to: '/jakarta/scbd', label: 'Personal trainer in SCBD' }, { to: '/jakarta/senopati', label: 'Personal trainer in Senopati' }, { to: '/jakarta/thamrin', label: 'Personal trainer in Thamrin' }]
       return {
         path: '/' + city + '/' + slug,
         primaryKeyword: (locked?.keyword || slug.replace(/-/g, ' ')) + ' ' + label,
@@ -809,14 +816,17 @@ function cityServiceRecords(): SeoRecord[] {
         group: 'page' as const,
         lastmod: TODAY,
         related: uniqueLinks([
-          { to: '/' + slug, label: service?.title || slug },
+          ...(isIndexableServiceSlug(slug) ? [{ to: '/' + slug, label: service?.title || slug }] : []),
           { to: '/' + city, label: 'Private fitness in ' + label },
           ...(FEATURED_GUIDES['/' + city + '/' + slug] || []),
           ...posts.map((post) => ({ to: '/resources/' + post.slug, label: post.primaryQuery })),
-          ...CITY_SERVICE_RELEASED.filter((item) => item !== slug).slice(0, 3).map((item) => {
+          ...INDEXABLE_CITY_SERVICES.filter((item) => item !== slug).slice(0, 3).map((item) => {
             const sibling = services.find((row) => row.slug === item)
             return { to: '/' + city + '/' + item, label: (sibling?.title || item) + ' in ' + label }
           }),
+          ...cityHubBackfill.slice(0, 2),
+          { to: '/services', label: 'All services' },
+          { to: '/programmes', label: 'Session packs' },
           { to: '/pricing', label: 'Packages and quotes' },
           { to: '/contact', label: 'Check availability' },
         ]).slice(0, 8),
@@ -844,11 +854,13 @@ function areaRecords(): SeoRecord[] {
       : [...areas.filter((item) => item.parent === area.slug).slice(0, 3), ...areas.filter((item) => item.city === area.city && !item.parent && item.slug !== area.slug).slice(0, 2)]
     const related: SeoLink[] = [
       { to: cityPath, label: 'Private fitness in ' + area.city },
-      ...CITY_SERVICE_RELEASED.filter((slug) => area.services.includes(slug)).slice(0, 5).map((slug) => {
+      ...INDEXABLE_CITY_SERVICES.filter((slug) => area.services.includes(slug)).slice(0, 5).map((slug) => {
         const service = services.find((item) => item.slug === slug)
         return { to: cityPath + '/' + slug, label: area.city + ' ' + (service?.title.toLowerCase() || slug) + ' details' }
       }),
       ...siblings.map((item) => ({ to: cityPath + '/' + item.slug, label: item.name })),
+      { to: '/services', label: 'All services' },
+      { to: '/programmes', label: '3, 5 and 10 session packs' },
       { to: '/service-areas', label: 'All service areas' },
     ]
     return {
@@ -896,11 +908,11 @@ function postRecords(): SeoRecord[] {
     const landing = canonicalPath(post.landingPage)
     const cityPath = post.city.includes('Bali') && !post.city.includes('Jakarta') ? '/bali' : post.city.includes('Jakarta') && !post.city.includes('Bali') ? '/jakarta' : undefined
     const related: SeoLink[] = [
-      { to: landing, label: post.service },
+      ...(!isNoindexPath(landing) ? [{ to: landing, label: post.service }] : [{ to: '/services', label: 'All private fitness services' }]),
       ...(cityPath ? [{ to: cityPath, label: post.city + ' sessions' }] : []),
       { to: '/', label: 'Private fitness homepage' },
       { to: '/pricing', label: 'Packages and quotes' },
-      ...blogPosts.filter((item) => item.slug !== post.slug && (item.service === post.service || item.city === post.city || item.service === 'Booking')).slice(0, 3).map((item) => ({ to: '/resources/' + item.slug, label: item.primaryQuery })),
+      ...blogPosts.filter((item) => item.slug !== post.slug && !isNoindexPath('/resources/' + item.slug) && (item.service === post.service || item.city === post.city || item.service === 'Booking')).slice(0, 3).map((item) => ({ to: '/resources/' + item.slug, label: item.primaryQuery })),
     ]
     return {
       path: '/resources/' + post.slug,
@@ -964,6 +976,7 @@ for (const [path, entry] of Object.entries((keywordMap as { pages: Record<string
 /** Published guides that support this money page, newest first, as related-guide links. */
 export function supportGuidesFor(pathname: string): SeoLink[] {
   return (SUPPORT_BY_TARGET.get(canonicalPath(pathname)) || [])
+    .filter((path) => !isNoindexPath(path))
     .map((path) => getSeo(path))
     .filter((record): record is SeoRecord => Boolean(record))
     .sort((a, b) => b.lastmod.localeCompare(a.lastmod))
@@ -973,7 +986,10 @@ export function supportGuidesFor(pathname: string): SeoLink[] {
 export function relatedFor(pathname: string) {
   const record = getSeo(pathname)
   if (!record) return []
-  return uniqueLinks([...supportGuidesFor(pathname).slice(0, 3), ...record.related]).filter((link) => canonicalPath(link.to) !== canonicalPath(pathname))
+  return uniqueLinks([...supportGuidesFor(pathname).slice(0, 3), ...record.related]).filter((link) => {
+    const base = canonicalPath(link.to.split(/[?#]/)[0])
+    return base !== canonicalPath(pathname) && !isNoindexPath(base)
+  })
 }
 
 export function crumbsFor(pathname: string) {
@@ -986,6 +1002,7 @@ export function indexableSeoRecords() {
   const cityReleased = new Set<string>(CITY_SERVICE_RELEASED)
   return allRecords.filter((item, index, list) => {
     if (list.findIndex((entry) => entry.path === item.path) !== index) return false
+    if (isNoindexPath(item.path)) return false
     const parts = item.path.split('/').filter(Boolean)
     if (item.path === '/reviews' || item.path === '/professionals' || item.path === '/wellness-plan') return false
     if (parts[0] === 'professionals') return false

@@ -25,8 +25,6 @@ const guestCards = [
   { to: '/zumba-dance-fitness', title: 'Zumba & Dance Fitness', note: 'fun cardio' },
   { to: '/mat-pilates', title: 'Mat Pilates', note: 'no reformer' },
   { to: '/mobility-coaching', title: 'Mobility & stretching', note: 'guided movement' },
-  { to: '/boxing-fitness', title: 'Boxing fitness', note: 'pads only · 1 guest' },
-  { to: '/guided-meditation', title: 'Guided meditation', note: 'up to 2' },
 ]
 
 const partnerCardId: Record<string, string> = {

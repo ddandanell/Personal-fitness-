@@ -1,4 +1,4 @@
-Private boxing fitness at a villa or home is pad work, not a fight. There is no sparring, no ring, no kickboxing, and no second person hidden in the session. The commercial pages are [boxing fitness](/boxing-fitness), [boxing in Bali](/bali/boxing-fitness) and [boxing in Jakarta](/jakarta/boxing-fitness). This article is the investigation layer: what the hour is, what it is not, and how the quote is built.
+Private boxing fitness at a villa or home is pad work, not a fight. There is no sparring, no ring, no kickboxing, and no second person hidden in the session. Pad-only boxing fitness is offered across Bali and Jakarta after a space check. This article is the investigation layer: what the hour is, what it is not, and how the quote is built.
 
 If you searched for boxing at home because a gym class felt public, start with the floor, not the gloves. A usable indoor rectangle, a ceiling that will not eat an uppercut, and neighbours who can live with a pad rhythm matter more than a branded kit wall. We bring pads when the session is approved. You do not need a heavy bag. You do need permission to use the space.
 
@@ -42,11 +42,11 @@ Pay securely using the payment details in your written quote. Never send card nu
 
 ## How to send the first message
 
-Open [boxing fitness](/boxing-fitness) if you still need the offer. Then message WhatsApp with five lines: boxing fitness, Bali or Jakarta, the area and venue type, a two-hour window, and beginner or already boxing. Add ceiling height if the room is tight. Add neighbour or building noise rules if they exist.
+Review the boxing fitness scope if you still need the offer. Then message WhatsApp with five lines: boxing fitness, Bali or Jakarta, the area and venue type, a two-hour window, and beginner or already boxing. Add ceiling height if the room is tight. Add neighbour or building noise rules if they exist.
 
 We reply with a written quote or a request for one missing fact. The written quote is the document you accept. The confirmation names who is coming and the access note.
 
-If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If the building is in Kebayoran, start at [South Jakarta](/jakarta/south-jakarta). If you wanted yoga or a quiet sit instead, those hours are published separately as [private yoga](/private-yoga) and [guided meditation](/guided-meditation).
+If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If the building is in Kebayoran, start at [South Jakarta](/jakarta/south-jakarta). If you wanted yoga or a quiet sit instead, those hours are published separately as [private yoga](/private-yoga) and guided meditation.
 
 ## A checklist you can actually use
 
@@ -60,4 +60,4 @@ If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If the buil
 8. Open [how it works](/how-it-works) if you want the sequence in order.
 9. Send the message. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-Private boxing fitness is useful when the pads, the floor and the quote all match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or the [boxing page](/boxing-fitness) and send the area.
+Private boxing fitness is useful when the pads, the floor and the quote all match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [services directory](/services) and send the area.

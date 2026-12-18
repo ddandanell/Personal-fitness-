@@ -133,6 +133,6 @@ Operator or vessel, departure and arrival ports, dates, number of guests trainin
 
 ## Next step
 
-Send your charter details through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility with the operator and send one written proposal, or explain why it will not work.
+Send your charter details through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility with the operator and send one written proposal, or explain why it will not work.
 
 [Send Komodo charter details on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20feasibility%20for%20training%20on%20our%20Komodo%20charter.%0AOperator%20or%20vessel%3A%20%0ADeparture%20port%3A%20%0AArrival%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ARef%3A%20blog-komodo-yacht-fitness-planning)

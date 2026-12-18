@@ -134,6 +134,6 @@ Operators who expect regular requests can share their standard rules for visitin
 
 ## Next step
 
-Captains, crew and brokers can send a guest request through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We confirm feasibility with the operator before anything goes to the guest.
+Captains, crew and brokers can send a guest request through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We confirm feasibility with the operator before anything goes to the guest.
 
 [Send an onboard request on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20onboard%20training%20request%20from%20a%20captain%20or%20broker.%0AVessel%3A%20%0AOperator%3A%20%0ADeparture%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ABerth%20available%3A%20%0ARef%3A%20blog-captains-brokers-onboard-wellness-brief)

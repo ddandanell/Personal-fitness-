@@ -973,11 +973,12 @@
     "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "personal trainer free trial",
       "secondary": [],
-      "target": "/pricing"
+      "target": "/pricing",
+      "redirectTo": "/how-it-works"
     },
     "/resources/guided-meditation-at-home-what-the-hour-is-and-is-not": {
       "type": "support",
@@ -1023,11 +1024,12 @@
     "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "mat pilates at home equipment",
       "secondary": [],
-      "target": "/mat-pilates"
+      "target": "/mat-pilates",
+      "redirectTo": "/mat-pilates"
     },
     "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ": {
       "type": "support",
@@ -1166,11 +1168,12 @@
     "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "solo couple or group yoga at a bali villa",
       "secondary": [],
-      "target": "/bali/private-yoga"
+      "target": "/bali/private-yoga",
+      "redirectTo": "/bali/private-yoga"
     },
     "/resources/private-yoga-or-mat-pilates-choosing-a-home-session": {
       "type": "support",
@@ -1198,11 +1201,12 @@
     "/resources/programmes-versus-drop-in": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "3, 5 or 10 session pack",
       "secondary": [],
-      "target": "/programmes"
+      "target": "/programmes",
+      "redirectTo": "/programmes"
     },
     "/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted": {
       "type": "support",
@@ -1489,7 +1493,7 @@
     "/resources/pilates-without-a-reformer-bali-villa": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "pilates without a reformer at a bali villa",
       "secondary": [
@@ -1497,7 +1501,8 @@
         "pilates no reformer bali",
         "private mat pilates villa"
       ],
-      "target": "/bali/mat-pilates"
+      "target": "/bali/mat-pilates",
+      "redirectTo": "/bali/mat-pilates"
     },
     "/travel-personal-trainer": {
       "type": "service",
@@ -1567,7 +1572,7 @@
     "/resources/komodo-yacht-fitness-planning": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "komodo charter personal training",
       "secondary": [
@@ -1575,12 +1580,13 @@
         "labuan bajo charter trainer",
         "komodo liveaboard workout"
       ],
-      "target": "/yacht-personal-trainer"
+      "target": "/yacht-personal-trainer",
+      "redirectTo": "/solutions/remote-indonesia"
     },
     "/resources/lombok-gili-private-training-stay": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "personal trainer lombok gili island stay",
       "secondary": [
@@ -1588,12 +1594,13 @@
         "lombok villa personal training",
         "gili fitness holiday"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/solutions/remote-indonesia"
     },
     "/resources/one-week-vs-two-week-private-training": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "one week or two week private training",
       "secondary": [
@@ -1601,12 +1608,13 @@
         "two week private training holiday",
         "one week personal training trip"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay"
     },
     "/resources/one-week-yacht-wellness-programme": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "one week yacht wellness programme",
       "secondary": [
@@ -1614,12 +1622,13 @@
         "seven day charter wellness",
         "onboard training schedule"
       ],
-      "target": "/yacht-personal-trainer"
+      "target": "/yacht-personal-trainer",
+      "redirectTo": "/yacht-personal-trainer"
     },
     "/resources/personal-trainer-for-family-holiday": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "personal trainer for family holiday",
       "secondary": [
@@ -1627,12 +1636,13 @@
         "trainer for family villa stay",
         "kids and parents training holiday"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/resources/personal-trainer-for-hotel-guests-bali"
     },
     "/resources/private-island-personal-trainer": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "private island personal trainer",
       "secondary": [
@@ -1640,7 +1650,8 @@
         "island residence personal training",
         "remote island fitness coach"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/solutions/remote-indonesia"
     },
     "/resources/private-wellness-villa-estate-buyout": {
       "type": "support",
@@ -1658,7 +1669,7 @@
     "/resources/raja-ampat-remote-wellness-logistics": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "raja ampat charter fitness logistics",
       "secondary": [
@@ -1666,12 +1677,13 @@
         "remote charter wellness",
         "sorong charter fitness"
       ],
-      "target": "/yacht-personal-trainer"
+      "target": "/yacht-personal-trainer",
+      "redirectTo": "/solutions/remote-indonesia"
     },
     "/resources/travel-personal-trainer-cost": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "travel personal trainer cost",
       "secondary": [
@@ -1679,7 +1691,8 @@
         "cost of a personal trainer on holiday",
         "travel training quote"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/travel-personal-trainer"
     },
     "/resources/travel-trainer-accommodation-working-hours": {
       "type": "support",
@@ -1697,7 +1710,7 @@
     "/resources/travel-trainer-vs-local-or-online": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "travel trainer vs local or online coaching",
       "secondary": [
@@ -1705,7 +1718,8 @@
         "local personal trainer on holiday",
         "travel coaching options"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/travel-personal-trainer"
     },
     "/resources/travel-training-couples-and-groups": {
       "type": "support",
@@ -1762,7 +1776,7 @@
     "/resources/what-a-travel-personal-trainer-does": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "what a travel personal trainer does",
       "secondary": [
@@ -1770,7 +1784,8 @@
         "trainer for a one week stay",
         "personal trainer during holiday"
       ],
-      "target": "/travel-personal-trainer"
+      "target": "/travel-personal-trainer",
+      "redirectTo": "/travel-personal-trainer"
     },
     "/resources/yacht-crew-fitness-wellness": {
       "type": "support",
@@ -1801,7 +1816,7 @@
     "/resources/yacht-personal-trainer-cost": {
       "type": "support",
       "money": false,
-      "status": "live",
+      "status": "redirected",
       "priority": "P3",
       "primary": "yacht personal trainer cost",
       "secondary": [
@@ -1809,7 +1824,8 @@
         "charter personal trainer price factors",
         "onboard trainer cost"
       ],
-      "target": "/yacht-personal-trainer"
+      "target": "/yacht-personal-trainer",
+      "redirectTo": "/yacht-personal-trainer"
     },
     "/resources/yacht-personal-trainer-what-to-expect": {
       "type": "support",

@@ -4,7 +4,7 @@ If you searched for a personal trainer in Ubud because the villa has a valley vi
 
 ## What travel included means in Ubud
 
-Travel is included in Ubud and Sanur, just as it is in Canggu and Seminyak. The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
+Travel is included in [Ubud](/bali/ubud) and [Sanur](/bali/sanur), just as it is in [Canggu](/bali/canggu) and [Seminyak](/bali/seminyak). The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
 
 Eligible [packs](/programmes) reduce the session price as published; travel to Ubud stays included.
 
@@ -30,7 +30,7 @@ There is no free intro hour. There is no jungle premium. There is no sunrise tax
 
 ## Other sessions at the same Ubud address
 
-You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), [boxing fitness](/bali/boxing-fitness) or [guided meditation](/bali/guided-meditation). Each hour is a separate scope. Boxing still needs ceiling clearance. Meditation still needs a quiet room. Mobility is not physiotherapy.
+You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), boxing fitness or guided meditation. Each hour is a separate scope. Boxing still needs ceiling clearance. Meditation still needs a quiet room. Mobility is not physiotherapy.
 
 If two of you want yoga, the pair rule is in [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing). Training still bills extra people.
 

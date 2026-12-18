@@ -30,7 +30,7 @@ export function ProfessionalDetail() {
   if (!person) return <NotFound />
   const sessionList = person.services.map((item) => getService(item)).filter(Boolean)
   const article = (articleData as Record<string, { title: string; body: string }[]>)[person.slug] || []
-  const request = '/contact?style=' + person.slug + '&service=' + person.services[0]
+  const request = '/contact#service=' + person.services[0]
   return <>
     <PageIntro eyebrow={person.role} title={person.name} description={person.focus}><Link to={request} className="button button-primary">Request this professional<ArrowUpRight size={16} /></Link></PageIntro>
     <section className="section-compact"><div className="shell profile-feature"><ParallaxImage src={person.image} alt={person.imageAlt} eager /><div className="profile-feature-copy"><Eyebrow>What matters to you</Eyebrow><h2>A thoughtful private session, with the details agreed.</h2><p>{person.bio}</p><ul className="check-list">{person.style.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul><p className="profile-city-interest">{person.cities.join(' / ')}. Coverage and language are confirmed for your session.</p></div></div></section>

@@ -115,6 +115,6 @@ Agreeing these in advance keeps the week calm.
 
 ## Next step
 
-Share your plans through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility and send one written proposal with the people, schedule and total.
+Share your plans through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility and send one written proposal with the people, schedule and total.
 
 [Request a family holiday proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20propose%20a%20family%20holiday%20training%20plan.%0ADestination%3A%20%0ADates%3A%20%0AAdults%20training%3A%20%0ATeenagers%20joining%20with%20a%20parent%3A%20%0ASetting%3A%20%0APreferred%20times%3A%20%0ARef%3A%20blog-personal-trainer-for-family-holiday)

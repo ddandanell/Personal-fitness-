@@ -1,6 +1,6 @@
 Yacht crew fitness and wellness is a different problem from guest training. Crew work long, irregular hours, share small spaces, carry physical loads and sleep in shifts. A good crew wellness plan does not add pressure. It offers short, optional sessions that fit around watches and service, and it never eats into rest.
 
-This guide is a practical planning outline for captains and operators. If you would like a professional to deliver sessions, requests go through our [yacht personal trainer](/yacht-personal-trainer) service, where scope, schedule, the professional and the full price are agreed in writing with the operator. We have not published any past crew assignments, and this guide describes how planning works rather than results.
+This guide is a practical planning outline for captains and operators. If you would like a professional to deliver sessions, requests go through our [yacht personal trainer](/yacht-personal-trainer) service (or our land-based [travel personal trainer](/travel-personal-trainer) desk for shore-side refit periods), where scope, schedule, the professional and the full price are agreed in writing with the operator. We have not published any past crew assignments, and this guide describes how planning works rather than results.
 
 [Ask about a crew wellness arrangement on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20to%20discuss%20crew%20fitness%20and%20wellness%20sessions.%0AVessel%3A%20%0AOperator%3A%20%0ACrew%20size%3A%20%0AIn%20port%20or%20at%20sea%3A%20%0ADates%3A%20%0ARef%3A%20blog-yacht-crew-fitness-wellness)
 
@@ -154,6 +154,6 @@ A plan only helps if people use it. Ask crew which times and sessions they would
 
 ## Next step
 
-Operators and captains can send crew details through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment).
+Operators and captains can send crew details through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment).
 
 [Discuss crew wellness on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20a%20written%20proposal%20for%20crew%20fitness%20and%20wellness%20sessions.%0AVessel%3A%20%0AOperator%3A%20%0ACrew%20size%3A%20%0ALocation%3A%20%0ADates%3A%20%0ARef%3A%20blog-yacht-crew-fitness-wellness)

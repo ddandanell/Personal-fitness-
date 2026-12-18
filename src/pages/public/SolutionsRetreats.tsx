@@ -132,6 +132,43 @@ export function SolutionsRetreats() {
               </article>
             ))}
           </div>
+
+          <div style={{ marginTop: '3rem' }}>
+            <p className="sol-eyebrow">Roster &amp; Equipment Sizing</p>
+            <h2 style={{ marginBottom: '1rem' }}>Recommended instructor ratios, floor space, and portable kit</h2>
+            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+              <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+                <thead>
+                  <tr>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Guest Count</th>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Coaching Roster</th>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Portable Equipment Supply</th>
+                    <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Venue Footprint &amp; Lead Time</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>6–12 Guests</strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>1 lead instructor + optional discipline specialist (yoga/Pilates/strength).</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>12 mats, resistance band sets, Pilates rings/balls, light free weights, foam rollers.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>40–60 m² shaded shala or lawn · book 2+ weeks ahead.</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>13–24 Guests</strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>2 co-teaching instructors (lead + form/mobility spotter) with named backup.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Full matched mat run, circuit station gear, kettlebells/dumbbells, hydration/towel plan.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>80–120 m² covered pavilion + indoor rain backup · book 3–4 weeks ahead.</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>25–40+ Guests</strong></td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>3+ multi-discipline team + dedicated on-site operations coordinator.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Dedicated van load-in/breakdown, multi-station strength &amp; recovery manifest.</td>
+                    <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Resort lawn/shala with vehicle unloading access · book 4–6 weeks ahead.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </section>
 

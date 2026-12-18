@@ -97,6 +97,18 @@ A common plan is two or three strength sessions a week with the same professiona
 
 You can see how multi-session plans are priced on our page of [personal training packages](/programmes). If you would rather keep things flexible, start with the 3-session pack, quoted in writing, and you can still ask for your regular [personal trainer in Bali](/bali/personal-training) whenever your dates firm up.
 
+## Family holidays, multi-generational stays and teenagers
+
+Many hotel and villa stays in Bali bring together parents, adult children, grandparents and teenagers under one roof. Running a family holiday training plan works best when the written quote defines who trains together and who takes a separate slot instead of putting four different fitness levels into one crowded hour.
+
+| Family Format | How We Structure It | Venue & Supervision Rule |
+| --- | --- | --- |
+| **Parents / Couples (2 adults)** | Shared 60-minute strength, yoga or Pilates session with individual load and range adjustments. | Standard villa terrace, lawn or hotel-approved space; private yoga includes up to two adults. |
+| **Family Group (3–10 guests)** | One [group session](/group-sessions) with flat group pricing, paced around shared mobility, bodyweight circuits or yoga. | Needs clear shaded floor space and written hotel or villa permission for the headcount. |
+| **Mixed Ages / Teenagers** | Separate 60-minute back-to-back blocks (e.g., parents at 07:30, supervised teen conditioning or family mobility at 08:45). | Minors only participate with a parent or legal guardian present throughout the session; see [session safety](/safety). |
+
+For longer multi-stop family holidays or private island stays outside Bali's core areas, a dedicated [travel personal trainer](/travel-personal-trainer) can stay on one written schedule across the whole trip.
+
 ## Questions people ask
 
 ### Can a personal trainer come to my hotel room in Bali?

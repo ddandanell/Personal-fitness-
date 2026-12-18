@@ -5,8 +5,8 @@ import { Eyebrow, PageIntro, ParallaxImage, TextLink } from '@/components/Primit
 import { CtaBand } from '@/components/SiteBlocks'
 import { getService } from '@/data/catalog'
 import { getSeo } from '@/data/seo'
-import { blogPosts } from '@/data/blog'
-import { CITY_SERVICE_RELEASED, publicServices, sessionPhoto } from '@/data/publicOffer'
+import { indexableBlogPosts } from '@/data/blog'
+import { INDEXABLE_CITY_SERVICES, indexableServices, sessionPhoto } from '@/data/publicOffer'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd, serviceJsonLd } from '@/lib/schema'
 import { faqs } from '@/data/content'
@@ -25,11 +25,11 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
   const params = useParams()
   const service = getService(slugProp || params.slug || '')
   if (!service) return <NotFound />
-  const request = '/contact?service=' + service.slug
+  const request = '/contact#service=' + service.slug
   const seo = getSeo('/' + service.slug)
-  const cityReleased = CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number])
-  const articles = blogPosts.filter((post) => post.landingPage === '/' + service.slug || post.service.toLowerCase() === service.title.toLowerCase()).slice(0, 4)
-  const siblings = publicServices.filter((item) => item.slug !== service.slug).slice(0, 5)
+  const cityReleased = INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number])
+  const articles = indexableBlogPosts.filter((post) => post.landingPage === '/' + service.slug || post.service.toLowerCase() === service.title.toLowerCase()).slice(0, 4)
+  const siblings = indexableServices.filter((item) => item.slug !== service.slug).slice(0, 5)
   const pageFaqs = faqs.filter((pair) => {
     const hay = (pair[0] + ' ' + pair[1]).toLowerCase()
     return hay.includes(service.title.toLowerCase()) || hay.includes(service.slug.replace(/-/g, ' '))
@@ -54,6 +54,11 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
             <h2>{bookingHeadline(service)}</h2>
             <p className="large-copy">{service.short}</p>
             <ul className="check-list">{service.includes.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
+            {service.slug === 'personal-training' && (
+              <p className="small muted" style={{ marginTop: 14 }}>
+                New to private coaching? Read our <Link to="/resources/beginners-private-training">beginners guide to private training at home</Link>, or compare quotes in <Link to="/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like">Bali</Link> and <Link to="/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs">Jakarta</Link>.
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -86,6 +91,41 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
         </div>
       </section>
       <DetailedServiceGuide service={service} />
+      {service.slug === 'mat-pilates' && (
+        <section className="section-compact">
+          <div className="shell split-feature">
+            <div>
+              <Eyebrow>Home setup checklist</Eyebrow>
+              <h2>Mat Pilates at home: what you need, and what you do not.</h2>
+              <p className="large-copy">Classic mat Pilates delivers deep core, posture, and spinal control without bringing bulky studio apparatus into your living room or villa.</p>
+            </div>
+            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+              <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+                <thead>
+                  <tr>
+                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>What Helps</th>
+                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>What You Do Not Need</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>A level, dry indoor floor rectangle (roughly 2m × 2m per mat) with furniture shifted clear.</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>A reformer machine, Cadillac frame, or wall-mounted studio rig.</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Breathable movement wear, water, and a quiet room free of household foot traffic.</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Mirror walls, heavy dumbbells, or prior Pilates studio experience.</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Portable mats and small props (resistance bands, Pilates ring/ball) agreed on your written quote.</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Purchasing your own home equipment before your first confirmed pack.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
       {cityReleased && (
         <section className="section-compact section-light">
           <div className="shell split-feature">

@@ -24,7 +24,7 @@ A common mix: two or three shared sessions a week plus one separate session each
 
 ## Families
 
-Families add mixed ages and very different interests. Our guide to a [personal trainer for a family holiday](/resources/personal-trainer-for-family-holiday) covers children, guardians and realistic timetables in detail. The key points:
+Families add mixed ages and very different interests. Our [hotel and family stay guide](/resources/personal-trainer-for-hotel-guests-bali) covers children, guardians and realistic timetables in detail. The key points:
 
 - A parent or guardian stays responsible for children and present when a teenager joins.
 - Younger children are not trained.
@@ -86,7 +86,7 @@ Without publishing amounts, here is how participants change a proposal:
 - A group of four sharing sessions adds equipment and space planning, not four times the cost.
 - A second professional adds their time, travel, accommodation and meals.
 
-Every line is shown in writing before you accept. Read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for the full list.
+Every line is shown in writing before you accept. See the proposal breakdown on our [travel personal trainer](/travel-personal-trainer) page for the full list.
 
 ## Keeping a group arrangement smooth
 
@@ -121,6 +121,6 @@ Destination, dates, number of people, shared or separate sessions, rough levels,
 
 ## Next step
 
-Send the group details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility and send one written proposal that names who trains when, the space, the professional or professionals and the total.
+Send the group details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility and send one written proposal that names who trains when, the space, the professional or professionals and the total.
 
 [Request a couple or group proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20propose%20travel%20training%20for%20our%20group.%0ADestination%3A%20%0ADates%3A%20%0APeople%3A%20%0AShared%20or%20separate%3A%20%0ALevels%3A%20%0ASetting%3A%20%0ARef%3A%20blog-travel-training-couples-and-groups)

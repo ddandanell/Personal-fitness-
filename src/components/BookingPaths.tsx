@@ -126,7 +126,7 @@ export function WaysToBook({ serviceTitle, serviceSlug }: { serviceTitle: string
             <h3>3, 5 or 10 sessions</h3>
             <p>Private {name.replace(/^private /, '')} with your own instructor. Minimum {MIN_PERSONAL_SESSIONS} sessions.</p>
             <PackPriceTable serviceSlug={serviceSlug} />
-            <Link to={'/contact?service=' + serviceSlug + '&programme=pack-3'} className="sol-card-link">Quote a personal pack<ArrowUpRight size={15} /></Link>
+            <Link to={'/contact#service=' + serviceSlug + '&programme=pack-3'} className="sol-card-link">Quote a personal pack<ArrowUpRight size={15} /></Link>
             <p className="booking-wa-line"><a href={waPack({ service: serviceTitle })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a {name} pack on WhatsApp</a></p>
           </article>
           <article className="sol-card">

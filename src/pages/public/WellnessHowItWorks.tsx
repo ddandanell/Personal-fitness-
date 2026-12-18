@@ -132,6 +132,26 @@ export default function WellnessHowItWorks() {
         </div>
       </section>
 
+      <section className="sol-section">
+        <div className="shell sol-split">
+          <div>
+            <Eyebrow>First session clarity</Eyebrow>
+            <h2>Why we run a confirmed first session instead of free intro trials.</h2>
+            <p className="sol-lead">
+              A private coach travelling to your villa or residence reserves real transit time, preparation, and portable gear. Rather than offering an unpaid sales intro or inflating later pack prices to cover freebies, we confirm every visit transparently from day one.
+            </p>
+          </div>
+          <div className="sol-card">
+            <p className="sol-card-tag">What your first visit delivers</p>
+            <ul className="sol-checklist">
+              <li><Check size={17} aria-hidden="true" /><span>A full 60-minute coached workout, yoga, Pilates, or mobility session—never a 15-minute pitch.</span></li>
+              <li><Check size={17} aria-hidden="true" /><span>Live assessment of your room, floor surface, equipment, and movement baseline built into the opening minutes.</span></li>
+              <li><Check size={17} aria-hidden="true" /><span>Start with a 3-session personal pack (or a flat-rate <Link to="/group-sessions">group session</Link> for 3–10 guests) with zero hidden surcharges.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section className="sol-section sol-section--dark">
         <div className="shell sol-split">
           <div>

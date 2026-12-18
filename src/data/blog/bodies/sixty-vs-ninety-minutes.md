@@ -10,9 +10,9 @@ Asking for “a long session” in WhatsApp is not a duration. Write 60 or 90.
 
 ## When 60 minutes is the right buy
 
-A three-night stay, a first visit, a tight apartment, a midday heat window, or a beginner who has not trained in years: start at 60. The first hour is a working hour, not a tour of the villa. Read [free introduction vs paid first session](/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers). There is no free extra 30 minutes to “see if we like it”.
+A three-night stay, a first visit, a tight apartment, a midday heat window, or a beginner who has not trained in years: start at 60. The first hour is a working hour, not a tour of the villa. Read [how confirmation and your first paid session work](/how-it-works). There is no free extra 30 minutes to “see if we like it”.
 
-[Guided meditation](/guided-meditation) is a 60-minute sit. Stretching it because the villa is quiet is a different quote, not a gift. [Boxing fitness](/boxing-fitness) needs a space check before anyone talks about 90 minutes of pad work. Neighbours and ceilings decide.
+Guided meditation is a 60-minute sit. Stretching it because the villa is quiet is a different quote, not a gift. Boxing fitness needs a space check before anyone talks about 90 minutes of pad work. Neighbours and ceilings decide.
 
 Jakarta buildings often lose minutes in the lobby. A 60-minute session means 60 minutes of work, not 20 minutes of finding the unit. Put access on the quote. Read [home private strength training in Jakarta](/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session).
 

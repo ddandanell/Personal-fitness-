@@ -3,7 +3,8 @@ import { Link, useParams } from 'react-router'
 import { Eyebrow, IntroText, PageIntro } from '@/components/Primitives'
 import { CtaBand } from '@/components/SiteBlocks'
 import StructuredData from '@/components/StructuredData'
-import { blogPosts, getBlogPost, relatedPosts } from '@/data/blog'
+import { getBlogPost, indexableBlogPosts, relatedPosts } from '@/data/blog'
+import { isNoindexPath } from '@/data/publicOffer'
 import { getResource, resources } from '@/data/content'
 import { ArticleBody } from '@/lib/articleMarkup'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF, SITE_ORIGIN } from '@/data/company'
@@ -24,7 +25,7 @@ export function BlogIndex() {
         'Personal trainer Bali and Jakarta guides',
         '/resources',
         'Guides to in-villa private strength training, Jakarta home sessions, private yoga, boxing fitness, guided meditation, prices and programmes.',
-        [...blogPosts.map((post) => ({ name: post.title, url: '/resources/' + post.slug })), ...resources.map((item) => ({ name: item.title, url: '/resources/' + item.slug }))],
+        [...indexableBlogPosts.map((post) => ({ name: post.title, url: '/resources/' + post.slug })), ...resources.map((item) => ({ name: item.title, url: '/resources/' + item.slug }))],
       )} />
       <PageIntro
         eyebrow="Blog"
@@ -40,7 +41,7 @@ export function BlogIndex() {
             </div>
           </div>
           <div className="resource-grid">
-            {blogPosts.map((post) => (
+            {indexableBlogPosts.map((post) => (
               <Link to={`/resources/${post.slug}`} className="resource-card" key={post.slug}>
                 <img className="blog-card-image" src={post.image} srcSet={responsiveSource(post.image)} sizes="(max-width: 700px) 90vw, 30vw" alt={post.imageAlt || post.title} loading="lazy" width="1200" height="800" />
                 <p className="eyebrow">{post.city} · {post.service}</p>
@@ -111,6 +112,36 @@ export function BlogArticle() {
         <section className="section">
           <div className="content-shell privacy-prose">
             {note.body.map((p) => <p key={p}><IntroText text={p} /></p>)}
+            {note.slug === 'beginners-private-training' && (
+              <div className="table-scroll" style={{ overflowX: 'auto', margin: '1.5rem 0' }}>
+                <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+                  <thead>
+                    <tr>
+                      <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>First-Visit Checklist Item</th>
+                      <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>What Beginners Actually Need</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Floor Space</strong></td>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>A dry, clear indoor or shaded rectangle (approx. 2m × 2.5m) with coffee tables shifted aside.</td>
+                    </tr>
+                    <tr>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Equipment</strong></td>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>None required to buy. Coach brings portable mats and bands; any existing villa or building gear is optional.</td>
+                    </tr>
+                    <tr>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>60-Minute Flow</strong></td>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>10-min mobility warm-up &amp; pacing check, 40-min controlled technique work, 10-min cool-down and next-session notes.</td>
+                    </tr>
+                    <tr>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Best Starting Pack</strong></td>
+                      <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>3-session personal pack via <Link to="/personal-training">private strength training</Link> or <Link to="/programmes">personal packs</Link> to build confidence without overcommitting.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            )}
             <p>Open <Link to="/bali">Bali private fitness</Link>, <Link to="/jakarta">home training in Jakarta</Link> or <Link to="/pricing">published prices</Link> if you already know the city. The <Link to="/">homepage</Link> holds the full offer.</p>
             <Link to="/contact" className="button button-primary">Use this in an enquiry<ArrowUpRight size={16} /></Link>
           </div>
@@ -134,6 +165,8 @@ export function BlogArticle() {
   if (!post) return <NotFound />
   const related = relatedPosts(post.slug)
   const words = wordCount(post.body)
+  const safeLanding = isNoindexPath(post.landingPage) ? '/services' : post.landingPage
+  const safeLandingLabel = isNoindexPath(post.landingPage) ? 'services directory' : post.service.toLowerCase() + ' page'
 
   return (
     <>
@@ -147,9 +180,9 @@ export function BlogArticle() {
           <article>
             <ArticleBody markdown={post.body} />
             <div className="article-cta">
-              <p>If the next step is a session, open the <Link to={post.landingPage}>relevant session page</Link>, then send a WhatsApp to {WHATSAPP_DISPLAY} or email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>.</p>
+              <p>If the next step is a session, open the <Link to={safeLanding}>relevant session page</Link>, then send a WhatsApp to {WHATSAPP_DISPLAY} or email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>.</p>
               <div className="cluster">
-                <Link to={post.landingPage} className="button button-dark">Explore this service<ArrowUpRight size={16} /></Link>
+                <Link to={safeLanding} className="button button-dark">Explore this service<ArrowUpRight size={16} /></Link>
                 <Link to="/contact" className="button button-outline">Check availability</Link>
                 <a className="button button-primary" href={whatsappDraftUrl(`Hi PersonalFitness.id, I read “${post.title}”. I'd like a quote for a 3+ session package or a group/corporate program.`)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('article')}>WhatsApp us</a>
               </div>
@@ -160,7 +193,7 @@ export function BlogArticle() {
             <h2>What to do after you read it.</h2>
             <ol>
               <li>Choose your location on the <Link to="/service-areas">service-area directory</Link>.</li>
-              <li>Open the <Link to={post.landingPage}>{post.service.toLowerCase()} page</Link>.</li>
+              <li>Open the <Link to={safeLanding}>{safeLandingLabel}</Link>.</li>
               <li>Price it on <Link to="/pricing">pricing</Link>.</li>
               <li>Message {WHATSAPP_DISPLAY} with city, area and window.</li>
             </ol>

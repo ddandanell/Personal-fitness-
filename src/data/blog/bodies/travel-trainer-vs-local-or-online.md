@@ -150,6 +150,6 @@ Privacy needs differ. A travel trainer works at your property, so nothing happen
 
 ## Next step
 
-If a travel trainer looks right, send your details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). If not, we will point you towards a simpler option.
+If a travel trainer looks right, send your details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). If not, we will point you towards a simpler option.
 
 [Ask for an honest recommendation on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20recommend%20the%20right%20training%20option%20for%20my%20trip.%0ADestination%3A%20%0ADates%3A%20%0APeople%3A%20%0ASetting%3A%20%0AGoal%3A%20%0ARef%3A%20blog-travel-trainer-vs-local-or-online)

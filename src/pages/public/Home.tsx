@@ -7,7 +7,7 @@ import TrainerProfiles from '@/components/TrainerProfiles'
 import { BookingPaths } from '@/components/BookingPaths'
 import QuoteRequest from '@/components/QuoteRequest'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
-import { publicServices, sessionPhoto } from '@/data/publicOffer'
+import { indexableServices, sessionPhoto } from '@/data/publicOffer'
 import { faqs } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
@@ -68,7 +68,7 @@ const homeFaqs = [
   faqs.find((pair) => pair[0].includes('Canggu in-zone')),
 ].filter((pair): pair is (typeof faqs)[number] => Boolean(pair))
 
-function ServiceCard({ service, index }: { service: (typeof publicServices)[number]; index: number }) {
+function ServiceCard({ service, index }: { service: (typeof indexableServices)[number]; index: number }) {
   return (
     <Link to={`/${service.slug}`} className="service-card">
       <div className="service-card-image">
@@ -151,7 +151,7 @@ export default function Home() {
             action={<TextLink to="/services">All services & scope</TextLink>}
           />
           <div className="service-card-grid">
-            {publicServices.map((service, index) => (
+            {indexableServices.map((service, index) => (
               <ServiceCard service={service} index={index} key={service.slug} />
             ))}
           </div>
@@ -243,8 +243,18 @@ export default function Home() {
               <li>
                 <Check size={17} />
                 <span>
-                  Explore <Link to="/service-areas">all service areas</Link>, <Link to="/bali/seminyak">Seminyak</Link>,{' '}
-                  <Link to="/jakarta/kemang">Kemang</Link> or <Link to="/jakarta/menteng">Menteng</Link>
+                  Bali hubs: <Link to="/bali/canggu">Canggu</Link>, <Link to="/bali/seminyak">Seminyak</Link>,{' '}
+                  <Link to="/bali/ubud">Ubud</Link>, <Link to="/bali/sanur">Sanur</Link> &amp;{' '}
+                  <Link to="/bali/uluwatu">Uluwatu</Link>
+                </span>
+              </li>
+              <li>
+                <Check size={17} />
+                <span>
+                  Jakarta hubs: <Link to="/jakarta/scbd">SCBD</Link>, <Link to="/jakarta/senopati">Senopati</Link>,{' '}
+                  <Link to="/jakarta/kemang">Kemang</Link>, <Link to="/jakarta/cilandak">Cilandak</Link>,{' '}
+                  <Link to="/jakarta/thamrin">Thamrin</Link>, <Link to="/jakarta/menteng">Menteng</Link>,{' '}
+                  <Link to="/jakarta/pik">PIK</Link> &amp; <Link to="/service-areas">all service areas</Link>
                 </span>
               </li>
               <li>

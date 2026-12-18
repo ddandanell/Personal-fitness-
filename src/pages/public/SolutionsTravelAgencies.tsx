@@ -104,6 +104,50 @@ export function SolutionsTravelAgencies() {
         </div>
       </section>
 
+      <section className="sol-section">
+        <div className="shell">
+          <div className="sol-section-head">
+            <p className="sol-eyebrow">Trade Operations &amp; Commercial Terms</p>
+            <h2>Clear booking steps, trade billing models, and desk SLAs</h2>
+            <p className="sol-lead">
+              Trip designers need concrete turnaround windows, transparent billing options, and verified venue rules before quoting a guest itinerary.
+            </p>
+          </div>
+          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Operational Area</th>
+                  <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>How Our Trade Desk Delivers</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>4-Step Booking Flow</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>1) Send dates, stop list, guest count, and disciplines. 2) Desk checks instructor supply and villa/resort access. 3) Receive one written itinerary proposal naming the assigned coach. 4) Deposit confirms the schedule.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Billing Options</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Choose <strong>net trade rates</strong> on consolidated agency invoicing (agency wraps wellness into the master trip invoice) or <strong>direct guest billing</strong> with written partner attribution.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Desk SLA &amp; Lead Times</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Coordination desk operates daily 08:00–20:00 Bali time (WITA). Bali &amp; Jakarta itineraries quoted same business day; multi-island charters or remote stops need 7–14 days lead time.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Instructor Screening &amp; Backup</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Our own screened, English-speaking instructors (never an unverified marketplace). Each coach is named on the itinerary sheet with coordinator-managed backup cover where available.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Equipment &amp; Space Minimums</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Portable mats, resistance bands, and compact props supplied by coach. Venues need a dry shaded floor (approx. 2m × 2m per mat) and written property permission for visiting coaches.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       <section className="sol-section sol-section--dark">
         <div className="shell sol-split">
           <div>

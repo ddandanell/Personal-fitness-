@@ -108,6 +108,53 @@ export function SolutionsRemoteIndonesia() {
       <section className="sol-section sol-section--stone">
         <div className="shell">
           <div className="sol-section-head">
+            <p className="sol-eyebrow">Regional Logistics Matrix</p>
+            <h2>How we plan remote deployments across Indonesia's islands and waters</h2>
+            <p className="sol-lead">
+              Remote destinations require buffer days, compact weather-resistant equipment, and verified staff quarters before a quote is confirmed. Here is how our desk plans the four most requested regions.
+            </p>
+          </div>
+
+          <div className="table-scroll" style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Region / Corridor</th>
+                  <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Gateway &amp; Positioning</th>
+                  <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Training Space &amp; Kit</th>
+                  <th style={{ textAlign: 'left', padding: '0.7rem 0.8rem', borderBottom: '2px solid currentColor' }}>Operational Planning Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Raja Ampat (West Papua)</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Flights via Sorong (SOQ) with 1 buffer day prior to embarkation.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Waterproof dry-bag kit: high-grip mats, resistance bands, suspension straps, mobility rollers.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Limited cell signal; full weekly programme, medical boundaries, and captain sign-off finalized before sailing.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Komodo &amp; Flores</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Direct Bali–Labuan Bajo (LBJ) flight; morning positioning or night-before arrival.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Shaded phinisi foredeck/aft-deck setup timed before 09:00 heat; optional beach sessions if captain approves.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Session load calibrated around diving, trekking on Padar/Rinca, and midday sun exposure.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Lombok &amp; Gili Islands</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Bali–Praya (LOP) flight or fast boat + cidomo/electric cart on car-free Gili islands.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Villa terraces, resort pavilions, or shaded lawns; compact travel kit carried as checked luggage.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Host confirms instructor room (on-site or nearby) and morning shade window before booking lock.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Private Islands &amp; Estates (Sumba, Sumbawa, Mentawai)</strong></td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Regional flights + private boat or overland transfer coordinated with estate manager.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Tailored to existing estate gym or outdoor bale; heavy equipment quoted separately if freighted.</td>
+                  <td style={{ padding: '0.65rem 0.8rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Written working hours, rest days, privacy NDA expectations, and backup protocol agreed upfront.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="sol-section-head">
             <p className="sol-eyebrow">Assignment Durations</p>
             <h2>Short charters, seasonal cover, or year-round placements</h2>
           </div>
@@ -170,6 +217,10 @@ export function SolutionsRemoteIndonesia() {
               </article>
             ))}
           </div>
+          <p className="small muted" style={{ marginTop: '1.75rem' }}>
+            Standard operating boundaries: agreed daily session cap and protected rest hours written upfront, private instructor quarters (vessel cabin or ashore room) confirmed before dispatch, and daily Bali coordination desk support (08:00–20:00 WITA). Read our detailed guide on{' '}
+            <Link to="/resources/travel-trainer-accommodation-working-hours">instructor accommodation and working hours</Link>.
+          </p>
         </div>
       </section>
 

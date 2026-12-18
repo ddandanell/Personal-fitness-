@@ -2,7 +2,7 @@ Home private strength training in Jakarta is a 60-minute private session in your
 
 If you searched for private strength training in Jakarta because you will not cross the city for a class, the first job is to make the home usable. The commercial page is [Jakarta private strength training](/jakarta/personal-training).
 
-The [homepage](/) is the right tab if you still need the whole offer across Bali and Jakarta. This page is for the first home session in the South or Central clusters.
+The [homepage](/) is the right tab if you still need the whole offer across Bali and Jakarta. This page is for the first home session in [South Jakarta](/jakarta/south-jakarta) (including [SCBD](/jakarta/scbd), [Senopati](/jakarta/senopati) and [Cilandak](/jakarta/cilandak)) or [Central Jakarta](/jakarta/central-jakarta) (including [Thamrin](/jakarta/thamrin)), with [North Jakarta](/jakarta/north-jakarta), [PIK](/jakarta/pik), [Pulomas](/jakarta/pulomas) and [Rawamangun](/jakarta/rawamangun) available by request on the [Jakarta hub](/jakarta).
 
 ## Why the lobby decides the hour
 
@@ -47,7 +47,7 @@ Send WhatsApp with: private strength training, Jakarta, neighbourhood, building 
 
 We check supply against that window. If the diary cannot hold 06:30, we offer 07:30 or an evening, not a fake yes. You get a quote with the total, extras, exclusions and the 24-hour reschedule line. Payment details are shared in your written quote. You get a confirmation with the person and the access note.
 
-If you want a month of Tuesdays, read [programmes](/programmes). The 3-session pack is the right tool for a test. A four-week block is the right tool if you already know the building will let us in three mornings a week. Pad-only [boxing fitness in Jakarta](/jakarta/boxing-fitness) and [guided meditation in Jakarta](/jakarta/guided-meditation) are separate published hours if that is the better first visit.
+If you want a month of Tuesdays, read [programmes](/programmes). The 3-session pack is the right tool for a test. A four-week block is the right tool if you already know the building will let us in three mornings a week. Pad-only boxing fitness in Jakarta and guided meditation in Jakarta are separate published hours if that is the better first visit.
 
 ## Limits you should want us to keep
 

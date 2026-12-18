@@ -6,7 +6,7 @@ If you searched whether two people can share a personal trainer at home, start w
 
 A third person is not “just another mat”. Extra people are quoted if space allows.
 
-[Mat Pilates](/mat-pilates) and [mobility coaching](/mobility-coaching) follow that extra-person line. [Boxing fitness](/boxing-fitness) does not: boxing is one person after a space check. Two boxers is two hours or a different session.
+[Mat Pilates](/mat-pilates) and [mobility coaching](/mobility-coaching) follow that extra-person line. Boxing fitness does not: boxing is one person after a space check. Two boxers is two hours or a different session.
 
 A villa of four guests is not automatically a group class. Larger groups need space approval and a written quote.
 
@@ -16,7 +16,7 @@ Yoga for two is still one teaching load when the brief is shared: one pace, two 
 
 If one person wants a sweaty interval session and the other wants to stretch, do not book training and hope. Book [private strength training](/personal-training) for the first and [mobility coaching](/mobility-coaching) or [private yoga](/private-yoga) for the second. Those are separate published hours.
 
-Jakarta pair yoga is covered in [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing). Bali pair yoga is covered in [private yoga in Bali](/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained).
+Jakarta pair yoga is covered in [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing). Bali pair yoga is covered on our [private yoga in Bali](/bali/private-yoga) page.
 
 ## Space still decides, even when the session includes two
 
@@ -32,7 +32,7 @@ Read [programmes](/programmes) before you prepay a block for two people who migh
 
 There is no free extra person “because it is a couple”. There is no sunrise pair premium. There is no child-on-the-mat exception unless the quote says so, and a parent or guardian must stay for any minor.
 
-Worked examples help. Ubud travel is included. Boxing is for one guest only; read [what pad-only means](/resources/private-boxing-fitness-at-home-what-pad-only-means) before you ask.
+Worked examples help. Ubud travel is included. Boxing is for one guest only, pad work without sparring, after a space check.
 
 If you are comparing a studio couple-class to a villa pair hour, they are not like for like. The studio is a shared room. The villa hour is private, at your place, with access and cancellation written on the quote. Use [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like) when the comparison is training, not yoga.
 

@@ -83,15 +83,6 @@ export const resources = [
     body: resourceBodies['couples-private-yoga'],
     faqs: resourceFaqs['couples-private-yoga'],
   },
-  {
-    slug: 'programmes-versus-drop-in',
-    title: 'When a four-week block is the better buy',
-    eyebrow: 'Programmes',
-    minutes: 7,
-    summary: 'When a 3, 5 or 10 session block suits a Bali stay or Jakarta week, and how to match the count to your dates.',
-    body: resourceBodies['programmes-versus-drop-in'],
-    faqs: resourceFaqs['programmes-versus-drop-in'],
-  },
 ]
 
 export function getResource(slug: string) {

@@ -1,4 +1,4 @@
-**Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa already includes two people, and travel is included in all four areas we serve: Canggu, Seminyak, Sanur and Ubud.
+**Yes, a yoga teacher can come to your villa in Bali.** You stay where you are, roll out a mat on the terrace, and a private teacher leads the whole hour around your body, your pace and your morning. If you have been wondering whether a yoga teacher can come to my villa in Bali or whether you need to find a studio, the short answer is that the studio can come to you. With PersonalFitness.id, a 60-minute session of [private yoga in Bali](/bali/private-yoga) at your villa already includes two people, and travel is included in all four areas we serve: [Canggu](/bali/canggu), [Seminyak](/bali/seminyak), [Sanur](/bali/sanur) and [Ubud](/bali/ubud).
 
 [Ask for a yoga teacher at your villa on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20yoga%20teacher%20come%20to%20my%20villa%20in%20Bali%3F%20Area%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)
 
@@ -55,7 +55,7 @@ Then the practice is shaped around you. Depending on what you ask for, it might 
 
 Couples can share the class when the teacher can adapt the practice to both of you, even if one person is new and the other is experienced. Mention whether you are happy with hands-on assistance or prefer verbal guidance only, and your teacher will follow that. Sessions can be taught in English or Bahasa Indonesia on request.
 
-Many guests like to end with a few quiet minutes of breathing. If you would like a whole hour of stillness, you can also book [guided meditation in Bali](/bali/guided-meditation) as a separate session; it also covers two people as its own format.
+Many guests like to end with a few quiet minutes of breathing. If you would like a whole hour of stillness, you can also book guided meditation in Bali as a separate session; it also covers two people as its own format.
 
 **Ready for a slower morning?** Tell us your villa area and the time you would like to start, and we will check which teacher is free. [Send your dates on WhatsApp](https://wa.me/628113803488?text=Hi%2C%20I%27d%20like%20private%20yoga%20at%20my%20villa%20in%20Bali.%20Area%3A%20%0ADates%3A%20%0ATime%3A%20%0ARef%3A%20blog-can-a-yoga-teacher-come-to-my-villa-bali)
 

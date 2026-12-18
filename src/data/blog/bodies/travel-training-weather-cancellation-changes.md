@@ -117,6 +117,6 @@ Sessions like this need little space and no heavy equipment, which is why the ba
 
 ## Next step
 
-Send your destination and dates through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). The written proposal includes back-up spaces and the change and cancellation terms, so there are no surprises.
+Send your destination and dates through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). The written proposal includes back-up spaces and the change and cancellation terms, so there are no surprises.
 
 [Request a proposal with change terms on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20send%20a%20travel%20training%20proposal%20including%20change%20and%20cancellation%20terms.%0ADestination%3A%20%0ADates%3A%20%0ASetting%3A%20%0APeople%3A%20%0ARef%3A%20blog-travel-training-weather-cancellation-changes)

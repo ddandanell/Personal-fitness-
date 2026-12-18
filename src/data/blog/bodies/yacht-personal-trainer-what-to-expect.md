@@ -1,6 +1,6 @@
 Hiring a yacht personal trainer raises a simple question: what to expect once you are actually on board? Training at sea is not the same as training in a villa. The vessel moves, space is shared, the captain is in charge and the day follows the sea. Done well, it is one of the most enjoyable ways to train. Done badly, it is awkward for guests, crew and the professional.
 
-This guide explains how it works. Our [yacht personal trainer](/yacht-personal-trainer) service plans every onboard arrangement with the charter operator and captain, and the written proposal confirms the vessel, the professional, the schedule and the full price.
+This guide explains how it works. Our [yacht personal trainer](/yacht-personal-trainer) service plans every onboard arrangement with the charter operator and captain (and pairs smoothly with a land-based [travel personal trainer](/travel-personal-trainer) for pre- or post-charter villa stays), with the vessel, professional, schedule and full price confirmed in one written proposal.
 
 [Ask about training on your charter on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20a%20personal%20trainer%20on%20a%20private%20charter.%0AVessel%20or%20operator%3A%20%0ARoute%20or%20region%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ARef%3A%20blog-yacht-personal-trainer-what-to-expect)
 
@@ -36,7 +36,7 @@ A typical day might look like this, depending on the itinerary:
 - Afternoon: rest, or a short mobility session in the shade.
 - Late afternoon at anchor: a second session if agreed.
 
-Sessions are fitted around the itinerary, not the other way round. See our [one-week yacht wellness programme](/resources/one-week-yacht-wellness-programme) for a sample rhythm.
+Sessions are fitted around the itinerary, not the other way round. See our [yacht personal trainer](/yacht-personal-trainer) page for a sample one-week onboard rhythm.
 
 ## Sea conditions
 
@@ -102,7 +102,7 @@ If you have a health condition, check with your doctor before the charter. We ar
 
 ## What changes the proposal
 
-Charter length, number of guests training, sessions per day, the departure and arrival ports, accommodation on board and the professional's travel all affect the written quote. Read [what changes the cost of a yacht personal trainer](/resources/yacht-personal-trainer-cost) for the lines to compare.
+Charter length, number of guests training, sessions per day, the departure and arrival ports, accommodation on board and the professional's travel all affect the written quote. Review the charter proposal lines on our [yacht personal trainer](/yacht-personal-trainer) page.
 
 ## A short pre-charter checklist for guests
 
@@ -130,6 +130,6 @@ Skip or shorten the session. The professional will not push training when you fe
 
 ## Next step
 
-Send the vessel or operator, route, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We confirm feasibility with the operator and send one written proposal.
+Send the vessel or operator, route, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We confirm feasibility with the operator and send one written proposal.
 
 [Request an onboard training proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20propose%20onboard%20training%20for%20our%20charter.%0AVessel%20or%20operator%3A%20%0ADeparture%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0AGoal%3A%20%0ARef%3A%20blog-yacht-personal-trainer-what-to-expect)

@@ -65,7 +65,7 @@ for (const [p, e] of Object.entries(map.pages)) for (const s of e.secondary || [
 
 // 3. Support pages must point at a live money page.
 for (const [p, e] of Object.entries(map.pages)) {
-  if (e.type !== 'support') continue
+  if (e.type !== 'support' || e.status === 'redirected') continue
   const t = map.pages[e.target]
   if (!e.target || !t) fail(p, 'support page has no mapped target money page')
   else if (!t.money) fail(p, `target ${e.target} is not a money page`)
@@ -126,7 +126,7 @@ for (const p of ['/', '/id']) {
 // 6. Blog posts and guides lift their money page with a contextual body link.
 const linkPositions = (md, target) => [...md.matchAll(/\]\((\/[^)\s#?]*)[^)]*\)/g)].filter((m) => m[1] === target).map((m) => wordsBefore(md, m.index))
 for (const [p, e] of Object.entries(map.pages)) {
-  if (e.type !== 'support' || !e.target) continue
+  if (e.type !== 'support' || !e.target || e.status === 'noindex' || e.status === 'redirected') continue
   const slug = p.slice('/resources/'.length)
   const post = posts.find((x) => x.slug === slug)
   const q = queue.find((x) => x.slug === slug)

@@ -5,70 +5,135 @@
   "routes": [
     {
       "src": "^/partners/villa-wellness-menu\\.pdf$",
-      "headers": { "X-Robots-Tag": "noindex" },
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
       "continue": true
     },
     {
       "src": "^/(?:villademo/)?(?:partner|ops|how-it-works|walkthrough|setup|portal)(?:/.*)?$",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/$",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo)\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/$",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/v/villa-sora$",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/v/villa-sora/(.+)$",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo/$1",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/q/[^/]+$",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/booking(?:/[^/]+)?$",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo/booking",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/(partner|ops|how-it-works|walkthrough|card|setup|portal)(/.*)?$",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo/$1$2",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {
       "src": "^/(?!assets(?:/|$)|images(?:/|$)|icons(?:/|$)|brand(?:/|$)|api(?:/|$)|villademo(?:/|$)|[^/]+\\.[^/]+$)(.+)$",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo)\\.personalfitness\\.id$"
+        }
+      ],
       "dest": "/villademo/$1",
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     }
   ],
@@ -79,47 +144,98 @@
     },
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo)\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo"
     },
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo"
     },
     {
       "source": "/booking/:token*",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo/booking"
     },
     {
       "source": "/q/:code",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo"
     },
     {
       "source": "/v/villa-sora",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo"
     },
     {
       "source": "/v/villa-sora/:path*",
-      "has": [{ "type": "host", "value": "^(www\\.)?villas\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?villas\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo/:path*"
     },
     {
       "source": "/:path((?!assets|images|icons|brand|api|villademo|favicon.ico|robots.txt|sitemap|build-info|llms.txt).*)",
-      "has": [{ "type": "host", "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?(villademo|demo|villas)\\.personalfitness\\.id$"
+        }
+      ],
       "destination": "/villademo/:path"
     }
   ],
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/villa-hotel-partners", "destination": "/solutions/property-managers", "statusCode": 301 },
-    { "source": "/villa-hotel-partners/", "destination": "/solutions/property-managers", "statusCode": 301 },
-    { "source": "/id/mitra-villa", "destination": "/id/solusi/property-manager", "statusCode": 301 },
-    { "source": "/id/mitra-villa/", "destination": "/id/solusi/property-manager", "statusCode": 301 },
+    {
+      "source": "/villa-hotel-partners",
+      "destination": "/solutions/property-managers",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-hotel-partners/",
+      "destination": "/solutions/property-managers",
+      "statusCode": 301
+    },
+    {
+      "source": "/id/mitra-villa",
+      "destination": "/id/solusi/property-manager",
+      "statusCode": 301
+    },
+    {
+      "source": "/id/mitra-villa/",
+      "destination": "/id/solusi/property-manager",
+      "statusCode": 301
+    },
     {
       "source": "/locations",
       "destination": "/service-areas",
@@ -214,32 +330,32 @@
     },
     {
       "source": "/bodywork-recovery",
-      "destination": "/services",
+      "destination": "/mobility-coaching",
       "statusCode": 301
     },
     {
       "source": "/bodywork-recovery/",
-      "destination": "/services",
+      "destination": "/mobility-coaching",
       "statusCode": 301
     },
     {
       "source": "/services/bodywork-recovery",
-      "destination": "/services",
+      "destination": "/mobility-coaching",
       "statusCode": 301
     },
     {
       "source": "/bali/bodywork-recovery",
-      "destination": "/services",
+      "destination": "/mobility-coaching",
       "statusCode": 301
     },
     {
       "source": "/jakarta/bodywork-recovery",
-      "destination": "/services",
+      "destination": "/mobility-coaching",
       "statusCode": 301
     },
     {
       "source": "/id/bodywork-recovery",
-      "destination": "/services",
+      "destination": "/mobility-coaching",
       "statusCode": 301
     },
     {
@@ -1261,27 +1377,203 @@
       "source": "/professionals/eka-pranata",
       "destination": "/410",
       "statusCode": 410
+    },
+    {
+      "source": "/resources/what-a-travel-personal-trainer-does",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/what-a-travel-personal-trainer-does/",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/travel-trainer-vs-local-or-online",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/travel-trainer-vs-local-or-online/",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/travel-personal-trainer-cost",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/travel-personal-trainer-cost/",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/yacht-personal-trainer-cost",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/yacht-personal-trainer-cost/",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/one-week-yacht-wellness-programme",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/one-week-yacht-wellness-programme/",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/raja-ampat-remote-wellness-logistics",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/raja-ampat-remote-wellness-logistics/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/komodo-yacht-fitness-planning",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/komodo-yacht-fitness-planning/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/private-island-personal-trainer",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/private-island-personal-trainer/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/lombok-gili-private-training-stay",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/lombok-gili-private-training-stay/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/personal-trainer-for-family-holiday",
+      "destination": "/resources/personal-trainer-for-hotel-guests-bali",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/personal-trainer-for-family-holiday/",
+      "destination": "/resources/personal-trainer-for-hotel-guests-bali",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not",
+      "destination": "/mat-pilates",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not/",
+      "destination": "/mat-pilates",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pilates-without-a-reformer-bali-villa",
+      "destination": "/bali/mat-pilates",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pilates-without-a-reformer-bali-villa/",
+      "destination": "/bali/mat-pilates",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/one-week-vs-two-week-private-training",
+      "destination": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/one-week-vs-two-week-private-training/",
+      "destination": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/programmes-versus-drop-in",
+      "destination": "/programmes",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/programmes-versus-drop-in/",
+      "destination": "/programmes",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained",
+      "destination": "/bali/private-yoga",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained/",
+      "destination": "/bali/private-yoga",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
+      "destination": "/how-it-works",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers/",
+      "destination": "/how-it-works",
+      "statusCode": 301
     }
   ],
   "headers": [
     {
       "source": "/villademo",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     },
     {
       "source": "/villademo/(.*)",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     },
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/images/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=2592000" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
       ]
     },
     {

@@ -1,6 +1,6 @@
 A managed in-villa personal trainer in Bali is not a gym drop-in and it is not a public list of coaches. It is a 60-minute private session at a villa or home you already have permission to use, with the professional, travel, price and cancellation terms confirmed before you pay. PersonalFitness.id coordinates that sequence from the [homepage](/) through a written quote.
 
-If you searched for a personal trainer in Bali because you are staying in Canggu, Seminyak or another published cluster, start with the practical facts: duration, headcount, floor, heat, access and the window you can actually keep. The session page at [Bali private strength training](/bali/personal-training) is the commercial destination. This article is the investigation layer: what is included, what is not, and how to avoid paying for a photograph of a workout that never had a confirmation.
+If you searched for a personal trainer in Bali because you are staying in [Canggu](/bali/canggu), [Seminyak](/bali/seminyak), [Ubud](/bali/ubud), [Sanur](/bali/sanur) or another published cluster on our [Bali hub](/bali), start with the practical facts: duration, headcount, floor, heat, access and the window you can actually keep. The session page at [Bali private strength training](/bali/personal-training) is the commercial destination. This article is the investigation layer: what is included, what is not, and how to avoid paying for a photograph of a workout that never had a confirmation.
 
 ## What “managed” means on the day
 
@@ -46,7 +46,7 @@ Open the [homepage](/) if you still need the whole offer. Then message WhatsApp 
 
 We reply with a written quote or a request for one missing fact. The written quote is the document you accept. The confirmation is the document that names who is coming.
 
-If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If you already know you want a programme, read [two, three and four-week blocks](/programmes) before you prepay a count you cannot use. Pad-only [boxing fitness](/bali/boxing-fitness) and a quiet [guided meditation](/bali/guided-meditation) sit are separate published hours, not add-ons hidden inside private strength training.
+If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If you already know you want a programme, read [two, three and four-week blocks](/programmes) before you prepay a count you cannot use. Pad-only boxing fitness and a quiet guided meditation sit are separate published hours, not add-ons hidden inside private strength training.
 
 ## A checklist you can actually use
 

@@ -4,6 +4,12 @@ Compare those three on paper before you call anything expensive. How quotes work
 
 ## Studio, home, managed
 
+| Option in Jakarta | Travel &amp; Commute | Privacy &amp; Access | Coach Accountability | Pricing Structure |
+| --- | --- | --- | --- | --- |
+| **Boutique Studio Package** | You commute through Jakarta traffic and pay parking each visit. | Shared studio floor; fixed class or slot blocks. | Studio assigns available floor coach; schedules reset if you travel. | Prepaid studio blocks plus membership or locker fees. |
+| **Apartment Building Gym** | Downstairs lift ride only. | Shared resident gym; many towers restrict outside coaches. | Freelance coach with no backup cover or written coordination desk. | Ad-hoc cash or chat transfers; rules vary per tower. |
+| **Managed Home Visit ([Jakarta Personal Training](/jakarta/personal-training))** | Coach travels to you; travel included across South &amp; Central Jakarta. | Private apartment or house session with visitor pass cleared upfront. | Instructor named on your written quote with coordinator backup. | Transparent 3, 5, or 10-session packs on [pricing](/pricing); flat-rate [group sessions](/group-sessions) for 3–10 guests. |
+
 A studio sells you travel, parking, a shared floor and a package of visits that expire. The coach’s time is split. The rate per hour of attention is often higher than it looks.
 
 A building gym sells you access you already pay for in maintenance fees, plus a house trainer if the tower has one. Rules vary. Some buildings forbid outside coaches. Some only allow them in the unit, not in the gym. Read that before you request either.

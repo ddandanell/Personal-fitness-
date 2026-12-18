@@ -10,7 +10,7 @@ import { whatsappDraftUrl } from '@/lib/whatsapp'
 const TRAVEL_DRAFT = "Hi PersonalFitness.id, I'd like a travel training proposal.\nSetting (island stay, residence, resort, yacht or multi-stop): \nDestination or port: \nDates: \nParticipants: \nPreferred service and rhythm: \nProperty, vessel or trip contact: "
 const YACHT_DRAFT = "Hi PersonalFitness.id, I'd like to discuss a charter training request.\nEmbarkation port: \nCharter dates: \nItinerary: \nGuests training: \nPreferred rhythm: \nFacilities on board (gym, deck, shore): \nCaptain, broker or charter contact: "
 
-export const TRAVEL_CONTACT = '/contact?service=travel-assignment'
+export const TRAVEL_CONTACT = '/contact#service=travel-assignment'
 
 const shapes = [
   ['One week', 'A focused private-training arrangement for a villa, resort, residence or charter. Sessions are planned around arrival days, excursions, work commitments and time to enjoy the trip.'],
@@ -117,7 +117,7 @@ export function TravelTrainerPage() {
           </div>
           <div className="cluster" style={{ marginTop: 28 }}>
             <Link to={TRAVEL_CONTACT} className="text-link">Tell us your dates and destination<ArrowUpRight size={15} /></Link>
-            <Link to="/resources/one-week-vs-two-week-private-training" className="text-link">One week or two weeks?<ArrowUpRight size={15} /></Link>
+            <Link to="/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay" className="text-link">Choosing a stay programme length<ArrowUpRight size={15} /></Link>
           </div>
         </div>
       </section>
@@ -128,7 +128,45 @@ export function TravelTrainerPage() {
           <div className="quote-build">
             {included.map(([title, copy], index) => <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{copy}</p></article>)}
           </div>
-          <p style={{ marginTop: 28 }}>Read <Link to="/resources/what-a-travel-personal-trainer-does">what a travel personal trainer does during your stay</Link>, the <Link to="/resources/travel-training-enquiry-template">travel training enquiry template</Link> and <Link to="/resources/travel-trainer-accommodation-working-hours">accommodation and working hours for the trainer</Link>.</p>
+          <p style={{ marginTop: 28 }}>Read our <Link to="/resources/travel-training-enquiry-template">travel training enquiry template</Link>, <Link to="/resources/travel-trainer-accommodation-working-hours">accommodation and working hours for the trainer</Link>, and <Link to="/resources/keep-training-routine-while-travelling">how to keep a training routine while travelling</Link>.</p>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="shell">
+          <SectionTitle eyebrow="Choose the right format" title="Travel personal trainer vs. local sessions vs. online coaching" copy="A dedicated travel assignment gives you one professional and one plan across moving stops. When a simpler format fits your trip better, we will tell you." />
+          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.75rem', borderBottom: '2px solid currentColor' }}>Factor</th>
+                  <th style={{ textAlign: 'left', padding: '0.75rem', borderBottom: '2px solid currentColor' }}>Dedicated Travel Trainer</th>
+                  <th style={{ textAlign: 'left', padding: '0.75rem', borderBottom: '2px solid currentColor' }}>Local In-Villa Sessions (Bali / Jakarta)</th>
+                  <th style={{ textAlign: 'left', padding: '0.75rem', borderBottom: '2px solid currentColor' }}>Online Coaching</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Best suited for</strong></td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Yachts, private islands, remote resorts, multi-stop itineraries, and families wanting one continuous plan.</td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Stays inside Bali or Jakarta where local packs of 3, 5 or 10 sessions run without travel accommodation.</td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Self-directed travellers with reliable Wi-Fi and hotel gym access who only need programming.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Continuity &amp; form feedback</strong></td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Same coach daily, hands-on technique adjustment, adapted live to excursions, heat, and sleep.</td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Same assigned coach across your stay in Bali or Jakarta, subject to confirmed windows.</td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Remote video or written plan; limited ability to adapt for tight rooms or unstable connections.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Logistics &amp; equipment</strong></td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Coordinator handles transfers, portable kit packing, property liaison, and weather backups.</td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Coach brings portable mats and bands directly to your villa or residence; travel included in core areas.</td>
+                  <td style={{ padding: '0.7rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>You source your own space, hotel gym access, and equipment at every stop.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -172,10 +210,39 @@ export function TravelTrainerPage() {
           <div>
             <Eyebrow>Your quote</Eyebrow>
             <h2>What changes the total?</h2>
+            <p>We do not hide multi-day travel costs inside an arbitrary session rate. Every cost component appears on its own line in your written proposal before you accept. Review <Link to="/pricing">how packages and quotes work</Link> for Bali and Jakarta stays.</p>
           </div>
-          <div>
-            <p className="large-copy">The proposal reflects the length of the assignment, the professional's time, travel days, transfers, accommodation and meals for the professional, participants, equipment, any documentation and the back-up plan.</p>
-            <p>We do not use a standard session price to hide the cost of a multi-day assignment. Every line is shown in writing before you accept. See <Link to="/resources/travel-personal-trainer-cost">what changes a travel personal trainer quote</Link> and <Link to="/pricing">how packages and quotes work</Link>.</p>
+          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Proposal Line Item</th>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>What Determines It</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Coaching &amp; standby days</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Total days on assignment, agreed daily session cap, and scheduled rest blocks.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Transit &amp; positioning</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Domestic flights, fast boats, harbour transfers, and travel-day buffers before arrival.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Accommodation &amp; meals</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Whether the host provides private staff quarters/meals or we book separate nearby lodging.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Participants &amp; kit</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Headcount, separate vs. shared slots, any second coach, and portable equipment baggage.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Changes &amp; backup</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Weather rerouting rules, itinerary shifts, and coordinator backup cover where reachable.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
@@ -185,7 +252,7 @@ export function TravelTrainerPage() {
           <div>
             <Eyebrow>Who this is for</Eyebrow>
             <h2>For guests, and the people organising for them.</h2>
-            <p>Planning a family trip? Read <Link to="/resources/personal-trainer-for-family-holiday">a personal trainer for a family holiday</Link> or <Link to="/resources/private-island-personal-trainer">planning a private island stay</Link>.</p>
+            <p>Planning a family stay in a Bali hotel or villa? Read our <Link to="/resources/personal-trainer-for-hotel-guests-bali">hotel and family stay guide</Link>. Heading to Komodo, Raja Ampat, Lombok, or a private island? Explore <Link to="/solutions/remote-indonesia">Remote Indonesia deployments</Link>.</p>
           </div>
           <ul className="check-list large-list">
             {['Private individuals and couples', 'Families and private groups', 'Personal assistants and household teams', 'Villa, estate and resort managers', 'Travel designers and concierge teams', 'Captains, brokers and charter managers, through the yacht page'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
@@ -253,14 +320,56 @@ export function YachtTrainerPage() {
       </section>
 
       <section className="section">
-        <div className="shell split-feature">
-          <div>
-            <Eyebrow>Pricing and changes</Eyebrow>
-            <h2>Every line in writing, before you accept.</h2>
+        <div className="shell">
+          <SectionTitle eyebrow="Sample onboard rhythm" title="How a one-week yacht wellness programme typically runs" copy="Every charter schedule adapts to anchorages, dive or shore excursions, sea state, and the captain's daily briefing. Below is a realistic seven-day structure for 2–6 active guests." />
+          <div className="table-scroll" style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
+            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Charter Day</th>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Primary Session Focus</th>
+                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Deck / Shore Adaptation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Day 1 · Embarkation</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>30–45 min travel-recovery mobility &amp; vessel space walkthrough with captain/chief stew.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Confirm shaded deck zones, non-slip mats, and kit stowage before departure.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Days 2 &amp; 3 · Early Anchorages</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Morning full-body strength (bands, suspension/bodyweight) before peak sun; optional late-afternoon decompression stretch.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Low-stance, stable footwork while at anchor; timed around morning dives or tender runs.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Day 4 · Mid-Charter Recovery</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Guided mobility, spine/hip release, or calm yoga flow; lighter load during longer sea crossings.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Moved indoors to saloon or sheltered aft deck if swell or wind rises.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Days 5 &amp; 6 · Progressive Training</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Split upper/lower conditioning or mixed-ability partner circuits for guests with different fitness levels.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Beach or quiet shore sessions added only where captain approves tender landing and shade.</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Day 7 · Disembarkation</strong></td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>30–45 min pre-flight mobility &amp; practical take-home continuity plan.</td>
+                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Kit cleaned, packed, and cleared from guest areas ahead of port arrival.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-          <div>
-            <p className="large-copy">The written proposal separates the professional's time, travel days, accommodation and meals, transport and tenders, equipment, documentation, extra participants and back-up arrangements. Weather and itinerary changes follow terms written for that vessel.</p>
-            <p>See <Link to="/resources/yacht-personal-trainer-cost">yacht personal trainer cost: the quote lines to compare</Link>, a <Link to="/resources/one-week-yacht-wellness-programme">sample one-week onboard rhythm</Link> or the <Link to="/travel-personal-trainer">travel personal trainer</Link> page for land-based stays.</p>
+
+          <div className="split-feature">
+            <div>
+              <Eyebrow>Pricing and changes</Eyebrow>
+              <h2>Every charter quote line in writing, before you accept.</h2>
+            </div>
+            <div>
+              <p className="large-copy">The written charter proposal separates the professional's daily rate, embarkation and disembarkation transit days, onboard cabin or ashore lodging, meals, tenders, marine-safe portable kit, vessel documentation, extra guest slots or separate crew blocks, and weather/itinerary change terms.</p>
+              <p>Read <Link to="/resources/yacht-personal-trainer-what-to-expect">what to expect from a yacht personal trainer</Link>, <Link to="/resources/yacht-crew-fitness-wellness">crew wellness sessions</Link>, <Link to="/solutions/remote-indonesia">Komodo and Raja Ampat deployment logistics</Link>, or our <Link to="/travel-personal-trainer">travel personal trainer</Link> page for land-based stays.</p>
+            </div>
           </div>
         </div>
       </section>

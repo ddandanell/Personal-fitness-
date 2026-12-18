@@ -1,6 +1,6 @@
 A yacht training space checklist is the simplest way to make onboard sessions comfortable and sensible. Decks are shared, they move and they get wet. A few minutes checking the space before each session avoids most problems. This list is for charter guests; it is general guidance, not a maritime safety standard, and the captain's instructions always come first.
 
-If you would like a professional to plan and run sessions on board, our [yacht personal trainer](/yacht-personal-trainer) service agrees the space with the operator and captain before the charter. You can also read our general [safety](/safety) page for how we approach sessions.
+If you would like a professional to plan and run sessions on board, our [yacht personal trainer](/yacht-personal-trainer) service agrees the space with the operator and captain before the charter — and for combined villa-plus-charter itineraries, our [travel personal trainer](/travel-personal-trainer) desk coordinates both stops under one proposal. You can also read our general [safety](/safety) page for how we approach sessions.
 
 [Ask about planning onboard sessions on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%27d%20like%20help%20planning%20a%20safe%20training%20space%20on%20our%20charter.%0AVessel%20or%20operator%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ARef%3A%20blog-yacht-training-space-safety-checklist)
 
@@ -141,6 +141,6 @@ A professional on board runs this checklist as routine: checking the surface, cl
 
 ## Next step
 
-To plan onboard sessions with a professional, send the vessel or operator, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment).
+To plan onboard sessions with a professional, send the vessel or operator, dates and guests through the [yacht personal trainer](/yacht-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment).
 
 [Ask about an onboard professional on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20we%27d%20like%20a%20professional%20to%20run%20onboard%20sessions.%0AVessel%20or%20operator%3A%20%0ADeparture%20port%3A%20%0ADates%3A%20%0AGuests%20training%3A%20%0ARef%3A%20blog-yacht-training-space-safety-checklist)

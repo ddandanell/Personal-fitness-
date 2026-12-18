@@ -35,7 +35,6 @@ const formats = [
   ['/personal-training', 'Strength circuits', 'Bodyweight, bands and portable weights in stations.'],
   ['/zumba-dance-fitness', 'Zumba & dance fitness', 'Music-led cardio that suits celebrations.'],
   ['/mobility-coaching', 'Mobility', 'Easy movement and stretching after travel or surfing.'],
-  ['/guided-meditation', 'Guided meditation', 'A calm close to the day for the group.'],
 ] as const
 
 const steps = [

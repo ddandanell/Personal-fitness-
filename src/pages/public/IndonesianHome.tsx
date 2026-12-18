@@ -7,7 +7,7 @@ import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
-import { publicServices } from '@/data/publicOffer'
+import { indexableServices } from '@/data/publicOffer'
 import { seoOverride } from '@/data/seoOverrides'
 import { BookingPaths } from '@/components/BookingPaths'
 
@@ -71,7 +71,7 @@ export default function IndonesianHome() {
         <div className="shell">
           <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Yoga dan meditasi termasuk dua orang jika lantai muat. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
           <div className="service-card-grid">
-            {publicServices.map((service) => (
+            {indexableServices.map((service) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
                 <h3>{serviceNameId(service.slug, service.title)}</h3>
                 <p>Bali · Jakarta · {service.durationMin} menit</p>

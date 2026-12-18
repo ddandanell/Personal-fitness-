@@ -121,6 +121,6 @@ In those cases the coordinator may suggest fewer days with a clear plan, a base 
 
 ## Next step
 
-Send your island plans through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check transfers, accommodation, communications and back-up first, then send one written proposal before anything is confirmed.
+Send your island plans through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check transfers, accommodation, communications and back-up first, then send one written proposal before anything is confirmed.
 
 [Request an island stay proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20review%20an%20island%20stay%20training%20request.%0AIsland%20and%20property%3A%20%0ADates%3A%20%0APeople%3A%20%0ASpaces%20available%3A%20%0ACan%20the%20property%20host%20the%20trainer%3A%20%0AProperty%20contact%20role%3A%20%0ARef%3A%20blog-private-island-personal-trainer)

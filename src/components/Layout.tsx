@@ -1,6 +1,6 @@
 import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
-import { publicServices } from '@/data/publicOffer'
+import { indexableServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
 import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
@@ -15,6 +15,20 @@ import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
 import { isIndonesianPath, languageSwitchTargets } from '@/data/languagePairs'
+
+const locationsLinks = [
+  { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
+  { to: '/jakarta', label: 'Jakarta', desc: 'South & Central Jakarta, SCBD, Senopati, Thamrin & PIK' },
+  { to: '/service-areas', label: 'All Service Areas', desc: 'Full Bali and Jakarta coverage directory' },
+  { to: '/team', label: 'Our Team', desc: 'Instructors named on your written quote' },
+]
+
+const locationsLinksId = [
+  { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
+  { to: '/jakarta', label: 'Jakarta', desc: 'Jakarta Selatan & Pusat, SCBD, Senopati, Thamrin & PIK' },
+  { to: '/service-areas', label: 'Semua Lokasi', desc: 'Daftar lengkap wilayah Bali dan Jakarta' },
+  { to: '/team', label: 'Tim Kami', desc: 'Instruktur yang disebut pada kutipan tertulis' },
+]
 
 const solutionsLinks = [
   { to: '/solutions', label: 'All Solutions', desc: 'For companies & partners across Indonesia' },
@@ -57,8 +71,6 @@ const mobileGroupsId = [
       ['/mat-pilates', 'Mat Pilates'],
       ['/mobility-coaching', 'Mobilitas'],
       ['/zumba-dance-fitness', 'Zumba & dance fitness'],
-      ['/boxing-fitness', 'Tinju kebugaran'],
-      ['/guided-meditation', 'Meditasi terpandu'],
     ],
   },
   {
@@ -112,8 +124,6 @@ const mobileGroups = [
       ['/mat-pilates', 'Mat Pilates'],
       ['/mobility-coaching', 'Mobility Coaching'],
       ['/zumba-dance-fitness', 'Zumba & Dance Fitness'],
-      ['/boxing-fitness', 'Boxing Fitness'],
-      ['/guided-meditation', 'Guided Meditation'],
     ],
   },
   {
@@ -144,18 +154,24 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const isId = isIndonesianPath(pathname)
   const switchTo = languageSwitchTargets(pathname)
   const isSolutionsActive = isId ? pathname === '/id/solusi' || pathname.startsWith('/id/solusi/') : pathname === '/solutions' || pathname.startsWith('/solutions/')
+  const isLocationsActive = pathname === '/bali' || pathname.startsWith('/bali/') || pathname === '/jakarta' || pathname.startsWith('/jakarta/') || pathname === '/service-areas' || pathname === '/team'
   const routeKey = pathname + search
   const [openFor, setOpenFor] = useState<string | null>(null)
   const [solutionsOpenFor, setSolutionsOpenFor] = useState<string | null>(null)
+  const [locationsOpenFor, setLocationsOpenFor] = useState<string | null>(null)
   const solutionsRef = useRef<HTMLDivElement>(null)
+  const locationsRef = useRef<HTMLDivElement>(null)
 
   const menuOpen = openFor === routeKey
   const solutionsOpen = solutionsOpenFor === routeKey
+  const locationsOpen = locationsOpenFor === routeKey
 
   const closeMenu = () => setOpenFor(null)
   const toggleMenu = () => setOpenFor((current) => current === routeKey ? null : routeKey)
   const closeSolutions = () => setSolutionsOpenFor(null)
   const toggleSolutions = () => setSolutionsOpenFor((current) => current === routeKey ? null : routeKey)
+  const closeLocations = () => setLocationsOpenFor(null)
+  const toggleLocations = () => setLocationsOpenFor((current) => current === routeKey ? null : routeKey)
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
@@ -203,11 +219,15 @@ export default function Layout({ children }: { children?: ReactNode }) {
       if (event.key === 'Escape') {
         setOpenFor(null)
         setSolutionsOpenFor(null)
+        setLocationsOpenFor(null)
       }
     }
     const onPointerDown = (event: MouseEvent) => {
       if (solutionsRef.current && !solutionsRef.current.contains(event.target as Node)) {
         setSolutionsOpenFor(null)
+      }
+      if (locationsRef.current && !locationsRef.current.contains(event.target as Node)) {
+        setLocationsOpenFor(null)
       }
     }
     window.addEventListener('keydown', onKeyDown)
@@ -229,7 +249,19 @@ export default function Layout({ children }: { children?: ReactNode }) {
 
   return (
     <div className={'app-shell' + (menuOpen ? ' is-menu-open' : '')}>
-      <a href="#main-content" className="skip-link">Skip to content</a>
+      <a
+        href={pathname === '/contact' ? '/contact#main-content' : '#main-content'}
+        className="skip-link"
+        onClick={(event) => {
+          const target = document.getElementById('main-content')
+          if (target) {
+            event.preventDefault()
+            target.scrollIntoView({ behavior: 'smooth' })
+          }
+        }}
+      >
+        Skip to content
+      </a>
       <StructuredData data={siteGraph()} />
       <header className="site-header">
         <div className="shell header-main">
@@ -241,6 +273,43 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Layanan' : 'Services'}
             </NavLink>
+            <div
+              className={'nav-dropdown' + (locationsOpen ? ' is-open' : '')}
+              ref={locationsRef}
+              onMouseEnter={() => setLocationsOpenFor(routeKey)}
+              onMouseLeave={closeLocations}
+            >
+              <button
+                type="button"
+                className={'nav-link nav-dropdown-trigger' + (isLocationsActive ? ' nav-active' : '')}
+                aria-expanded={locationsOpen}
+                aria-haspopup="true"
+                aria-controls="locations-dropdown-menu"
+                onClick={toggleLocations}
+              >
+                <span>{isId ? 'Lokasi' : 'Locations'}</span>
+                <ChevronDown size={14} className="nav-dropdown-chevron" aria-hidden="true" />
+              </button>
+              <div
+                id="locations-dropdown-menu"
+                className="nav-dropdown-menu"
+                role="menu"
+                aria-label="Locations menu"
+              >
+                {(isId ? locationsLinksId : locationsLinks).map((item, idx) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    role="menuitem"
+                    className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
+                    onClick={closeLocations}
+                  >
+                    <strong>{item.label}</strong>
+                    <span>{item.desc}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
             <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Sesi grup' : 'Group sessions'}
             </NavLink>
@@ -362,7 +431,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           </div>
           <div>
             <p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>
-            {publicServices.map(service => <Link to={'/' + service.slug} key={service.slug}>{isId ? serviceNameId(service.slug, service.title) : service.title}</Link>)}
+            {indexableServices.map(service => <Link to={'/' + service.slug} key={service.slug}>{isId ? serviceNameId(service.slug, service.title) : service.title}</Link>)}
             <Link to="/travel-personal-trainer">{isId ? 'Trainer perjalanan & yacht' : 'Travel & onboard training'}</Link>
             <Link to="/services">{isId ? 'Semua sesi' : 'All sessions'}</Link>
             <Link to={isId ? '/id/sesi-grup' : '/group-sessions'}>{isId ? 'Sesi grup' : 'Group sessions'}</Link>

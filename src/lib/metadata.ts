@@ -102,8 +102,11 @@ export function pageMetadata(pathname: string) {
 }
 
 export function hreflangFor(pathname: string) {
+  const meta = pageMetadata(pathname)
+  if (meta.noindex) return []
   const pair = languagePairFor(pathname)
   if (pair) {
+    if (isNoindexPath(pair[0]) || isNoindexPath(pair[1])) return []
     return [
       { hreflang: 'en-ID', href: SITE_ORIGIN + pair[0] },
       { hreflang: 'id-ID', href: SITE_ORIGIN + pair[1] },
@@ -111,7 +114,7 @@ export function hreflangFor(pathname: string) {
     ]
   }
   const canonical = SITE_ORIGIN + (seoCanonical(pathname) === '/' ? '/' : seoCanonical(pathname))
-  const lang = pageMetadata(pathname).htmlLang === 'id' ? 'id-ID' : 'en-ID'
+  const lang = meta.htmlLang === 'id' ? 'id-ID' : 'en-ID'
   return [
     { hreflang: lang, href: canonical },
     { hreflang: 'x-default', href: canonical },

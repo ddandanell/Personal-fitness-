@@ -6,9 +6,9 @@ import { CtaBand } from '@/components/SiteBlocks'
 import QuoteRequest from '@/components/QuoteRequest'
 import { areaPockets, cities, getArea, getService, quoteAreas, type City } from '@/data/catalog'
 import { LocationClusters } from '@/components/SiteBlocks'
-import { blogPosts } from '@/data/blog'
+import { indexableBlogPosts } from '@/data/blog'
 import { faqs } from '@/data/content'
-import { CITY_SERVICE_RELEASED, offerState, publicServices, sessionPhoto } from '@/data/publicOffer'
+import { CITY_SERVICE_RELEASED, INDEXABLE_CITY_SERVICES, indexableServices, offerState, sessionPhoto } from '@/data/publicOffer'
 import StructuredData from '@/components/StructuredData'
 import { cityHubJsonLd, cityServiceJsonLd, faqJsonLd } from '@/lib/schema'
 import { getSeo } from '@/data/seo'
@@ -57,7 +57,7 @@ export function CityPage({ city }: { city: City }) {
   const cityPath = city.toLowerCase()
   const seo = getSeo('/' + cityPath)
   const pageFaqs = cityFaqs(city)
-  const guides = blogPosts.filter((post) => post.city === city || post.city.includes(city)).slice(-3).reverse()
+  const guides = indexableBlogPosts.filter((post) => post.city === city || post.city.includes(city)).slice(-3).reverse()
 
   return (
     <>
@@ -65,7 +65,7 @@ export function CityPage({ city }: { city: City }) {
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
       <PageIntro eyebrow={city} title={data.headline} description={data.lede}>
         <div className="cluster">
-          <Link to={`/contact?city=${city}`} className="button button-primary">Check {city} availability<ArrowUpRight size={16} /></Link>
+          <Link to={`/contact#city=${city}`} className="button button-primary">Check {city} availability<ArrowUpRight size={16} /></Link>
           <Link to={`/${cityPath}/personal-training`} className="button button-outline">{city} private strength training</Link>
           <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
         </div>
@@ -91,8 +91,8 @@ export function CityPage({ city }: { city: City }) {
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>{city} sessions, quoted for your request.</h2></div></div>
           <div className="service-card-grid">
-            {publicServices.filter((item) => item.cities.includes(city)).map((service, index) => (
-              <Link to={CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="service-card" key={service.slug}>
+            {indexableServices.filter((item) => item.cities.includes(city)).map((service, index) => (
+              <Link to={INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="service-card" key={service.slug}>
                 <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
                 <span className="service-index">0{index + 1}</span>
                 <h3>{service.title}</h3>
@@ -165,7 +165,7 @@ export function CityPage({ city }: { city: City }) {
         </section>
       )}
       <CityPlanningGuide city={city} />
-      <CtaBand dark title={`Tell us where in ${city}.`} copy="Area, venue type and a two-hour window are enough to start the availability check." to={`/contact?city=${city}`} label="Check availability" />
+      <CtaBand dark title={`Tell us where in ${city}.`} copy="Area, venue type and a two-hour window are enough to start the availability check." to={`/contact#city=${city}`} label="Check availability" />
     </>
   )
 }
@@ -192,7 +192,7 @@ export function AreaPage() {
     <>
       <StructuredData data={{'@context':'https://schema.org','@type':'WebPage','@id':SITE_ORIGIN + '/' + cityPath + '/' + area.slug + '#webpage',url:SITE_ORIGIN + '/' + cityPath + '/' + area.slug,name:getSeo('/' + cityPath + '/' + area.slug)?.title,description:getSeo('/' + cityPath + '/' + area.slug)?.description,about:{'@type':'Service',name:'Private fitness sessions in ' + area.name,provider:{'@id':SITE_ORIGIN + '/#business'},areaServed:{'@type':'Place',name:area.name + ', ' + area.city}},primaryImageOfPage:{'@type':'ImageObject',url:SITE_ORIGIN + pageImage('/' + cityPath + '/' + area.slug)!.src},inLanguage:'en-ID'}} />
       <PageIntro eyebrow={`${area.city} · ${area.cluster}`} title={getSeo('/' + cityPath + '/' + area.slug)?.title || ('Private fitness in ' + area.name)} description={getSeo('/' + cityPath + '/' + area.slug)?.description || area.copy}>
-        <Link to={`/contact?city=${area.city}&area=${area.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
+        <Link to={`/contact#city=${area.city}&area=${area.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
       </PageIntro>
       <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + area.slug} eager /></div></section>
       <section className="section-compact">
@@ -205,8 +205,8 @@ export function AreaPage() {
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>Private fitness sessions in {area.name}.</h2><p>Each session is quoted in writing for this cluster. See the {area.city} session page for each service.</p></div></div>
           <div className="area-grid">
-            {publicServices.map((service) => (
-              <Link to={CITY_SERVICE_RELEASED.includes(service.slug as typeof CITY_SERVICE_RELEASED[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="area-card" key={service.slug}>
+            {indexableServices.map((service) => (
+              <Link to={INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="area-card" key={service.slug}>
                 <p className="eyebrow">{area.name}</p>
                 <h3>{service.title}</h3>
                 <p>Written quote</p>
@@ -232,7 +232,7 @@ export function AreaPage() {
           </div>
         </section>
       )}
-      <CtaBand dark title={`Request ${area.name}.`} copy="We confirm availability after a timing and access check." to={`/contact?city=${area.city}&area=${area.slug}`} label="Check availability" />
+      <CtaBand dark title={`Request ${area.name}.`} copy="We confirm availability after a timing and access check." to={`/contact#city=${area.city}&area=${area.slug}`} label="Check availability" />
     </>
   )
 }
@@ -247,8 +247,8 @@ export function CityServicePage() {
   const access = city === 'Bali'
     ? 'Villa gates, staff briefings and a dry indoor floor matter more than a pin on a map. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other Bali areas are by request.'
     : 'Lifts, visitor passes, parking and a usable indoor rectangle go on the quote. Kemang, Senopati, SCBD, Menteng and Thamrin are in-zone. Kelapa Gading, PIK and other North, West and East neighbourhoods are available by request after an availability check. We do not claim Greater Jakarta coverage.'
-  const siblings = publicServices.filter((item) => item.slug !== service.slug && CITY_SERVICE_RELEASED.includes(item.slug as typeof CITY_SERVICE_RELEASED[number]))
-  const articles = blogPosts.filter((post) =>
+  const siblings = indexableServices.filter((item) => item.slug !== service.slug && INDEXABLE_CITY_SERVICES.includes(item.slug as typeof INDEXABLE_CITY_SERVICES[number]))
+  const articles = indexableBlogPosts.filter((post) =>
     post.landingPage === '/' + service.slug ||
     (post.service.toLowerCase() === service.title.toLowerCase() && (post.city === city || post.city.includes(city)))
   ).slice(0, 3)
@@ -262,10 +262,66 @@ export function CityServicePage() {
       <StructuredData data={cityServiceJsonLd(service, city, seo?.title, seo?.description)} />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
       <PageIntro eyebrow={`${city} · ${service.title}`} title={seo?.title || `${service.title} in ${city}`} description={seo?.description || `${service.short}`}>
-        <Link to={`/contact?city=${city}&service=${service.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
+        <Link to={`/contact#city=${city}&service=${service.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
       </PageIntro>
       <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + service.slug} eager /><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
       <DetailedServiceGuide service={service} city={city} />
+      {city === 'Bali' && service.slug === 'mat-pilates' && (
+        <section className="section-compact">
+          <div className="shell split-feature">
+            <div>
+              <Eyebrow>No reformer required</Eyebrow>
+              <h2>Mat Pilates in a Bali villa without a reformer.</h2>
+              <p className="large-copy">In-villa Pilates in Bali is classic mat work coached on your indoor timber or tile floor—never dependent on hauling studio machines through narrow villa lanes.</p>
+            </div>
+            <ul className="check-list large-list">
+              <li><Check size={19} />Shaded indoor living rooms or dry covered joglos beat slippery poolside stone decks.</li>
+              <li><Check size={19} />Portable bands, mini-balls, and rings provide graded resistance without needing a reformer carriage.</li>
+              <li><Check size={19} />Travel is included in Canggu, Seminyak, Sanur, and Ubud; other Bali areas are quoted on request.</li>
+              <li><Check size={19} />Available as 3, 5, or 10-session personal packs or as a flat-rate group session for up to 10 villa guests.</li>
+            </ul>
+          </div>
+        </section>
+      )}
+      {city === 'Bali' && service.slug === 'private-yoga' && (
+        <section className="section-compact">
+          <div className="shell split-feature">
+            <div>
+              <Eyebrow>Solo, couples &amp; villa groups</Eyebrow>
+              <h2>How private yoga formats work at a Bali villa.</h2>
+              <p className="large-copy">Whether you are practising solo, sharing the mat with a partner, or hosting a full villa group, participant rules are stated clearly on your written quote before you pay.</p>
+            </div>
+            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+              <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+                <thead>
+                  <tr>
+                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Format</th>
+                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Participants</th>
+                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Best Space &amp; Booking Path</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>1-to-1 Private Yoga</strong></td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>1 adult</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Quiet indoor room or shaded terrace; 3, 5 or 10-session personal pack.</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Couples / Pair Yoga</strong></td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Up to 2 adults included</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Two mats spaced 1m apart in shade; both participants included in the personal pack.</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Villa Group Yoga</strong></td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>3–10 guests</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Flat-rate <Link to="/group-sessions">group session</Link> on a villa lawn or open pavilion before 09:00 heat.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
       <section className="section-compact">
         <div className="shell split-feature">
           <div>
@@ -294,7 +350,11 @@ export function CityServicePage() {
             <h2>Other disciplines for your pack or group session in {city}.</h2>
             <p>Personal training comes in packs of 3, 5 or 10 sessions, and groups book group sessions. Mix disciplines across your pack once your instructor is confirmed.</p>
             <div className="cluster" style={{ marginTop: 18 }}>
-              <TextLink to={'/' + service.slug}>All {service.title.toLowerCase()} details</TextLink>
+              {INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? (
+                <TextLink to={'/' + service.slug}>All {service.title.toLowerCase()} details</TextLink>
+              ) : (
+                <TextLink to="/services">All private fitness services</TextLink>
+              )}
               <TextLink to="/pricing">Packages and quotes</TextLink>
               <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
             </div>
@@ -322,7 +382,7 @@ export function CityServicePage() {
           </div>
         </section>
       )}
-      <CtaBand dark title="Send the area and the window." copy={cities[city].clusters.join(' · ')} to={`/contact?city=${city}&service=${service.slug}`} label="Check availability" />
+      <CtaBand dark title="Send the area and the window." copy={cities[city].clusters.join(' · ')} to={`/contact#city=${city}&service=${service.slug}`} label="Check availability" />
     </>
   )
 }

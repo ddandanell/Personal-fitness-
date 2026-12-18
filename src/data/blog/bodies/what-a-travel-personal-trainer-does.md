@@ -109,6 +109,6 @@ A travel arrangement makes sense when continuity matters: you want the same pers
 
 ## Next step
 
-If you have dates and a destination in mind, send them through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We check feasibility first, then send one written proposal naming the professional, the schedule and the full price.
+If you have dates and a destination in mind, send them through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We check feasibility first, then send one written proposal naming the professional, the schedule and the full price.
 
 [Request a travel training proposal on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20please%20check%20a%20travel%20training%20arrangement%20for%20us.%0ADestination%3A%20%0ADates%3A%20%0APeople%3A%20%0ASetting%3A%20%0APreferred%20rhythm%3A%20%0ARef%3A%20blog-what-a-travel-personal-trainer-does)

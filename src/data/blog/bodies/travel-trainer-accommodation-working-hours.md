@@ -101,7 +101,7 @@ Before the assignment, hosts confirm:
 
 ## How accommodation and hours affect the proposal
 
-Accommodation, meals, transport and the working pattern are all lines in the proposal. If the host provides a room and meals, the total reflects that. Read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for the full list, and [what a travel personal trainer does](/resources/what-a-travel-personal-trainer-does) for a typical day.
+Accommodation, meals, transport and the working pattern are all lines in the proposal. If the host provides a room and meals, the total reflects that. Review our [travel personal trainer overview](/travel-personal-trainer) for the full proposal breakdown and how typical days are structured.
 
 ## A sample working day
 
@@ -136,6 +136,6 @@ It helps for check-ins with the coordinator and for programme notes, but it is n
 
 ## Next step
 
-Hosts and guests can send the property details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). We agree accommodation, meals, hours and rest before anything is confirmed.
+Hosts and guests can send the property details through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). We agree accommodation, meals, hours and rest before anything is confirmed.
 
 [Send your hosting details on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20here%20are%20our%20hosting%20details%20for%20a%20trainer.%0AProperty%20or%20vessel%3A%20%0ADates%3A%20%0APrivate%20room%20available%3A%20%0AMeals%20provided%3A%20%0ATraining%20spaces%3A%20%0ARef%3A%20blog-travel-trainer-accommodation-working-hours)

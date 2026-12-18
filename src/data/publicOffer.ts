@@ -84,6 +84,14 @@ export function isNoindexPath(pathname: string) {
   return NOINDEX_PATHS.has(clean)
 }
 
+export function isIndexableServiceSlug(slug: string) {
+  return !NOINDEX_PATHS.has('/' + slug)
+}
+
+export const isIndexableService = isIndexableServiceSlug
+export const indexableServices = publicServices.filter((item) => isIndexableServiceSlug(item.slug))
+export const INDEXABLE_CITY_SERVICES = CITY_SERVICE_RELEASED.filter((slug) => isIndexableServiceSlug(slug))
+
 export const indexableStaticPaths = [
   '/',
   '/id',

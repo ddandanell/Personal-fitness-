@@ -1,4 +1,4 @@
-A personal trainer in Canggu is an in-villa hour in a published in-zone cluster, not a beach-club class and not island-wide coverage. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: access, heat, permission and how the quote is built.
+A [personal trainer in Canggu](/bali/canggu) is an in-villa hour in a published in-zone cluster, not a beach-club class and not island-wide coverage. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: access, heat, permission and how the quote is built.
 
 If you searched for a personal trainer in Canggu because you are staying near Batu Bolong, start with the lane, the gate and a dry indoor floor. A pin on a map is not a briefing. The [Canggu cluster page](/bali/canggu) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
 
@@ -30,7 +30,7 @@ There is no free intro hour. The first visit is quoted in writing like any other
 
 ## Other sessions in the same villa
 
-You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), [boxing fitness](/bali/boxing-fitness) or [guided meditation](/bali/guided-meditation) at the same address. Each hour is a separate scope. Mix them on a [programme](/programmes) only after the first paid visit fitted the room.
+You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), boxing fitness or guided meditation at the same address. Each hour is a separate scope. Mix them on a [programme](/programmes) only after the first paid visit fitted the room.
 
 Boxing needs ceiling clearance and neighbour-aware noise. Meditation needs a room that can be quiet for 60 minutes. Mobility is stretching, not physiotherapy. If you wanted treatment, stop. We will not relabel it.
 

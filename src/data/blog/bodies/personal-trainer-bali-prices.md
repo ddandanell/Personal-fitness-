@@ -25,6 +25,17 @@ Taxes, payout charges and pool entry are excluded unless stated. We will not bur
 
 ## How to line two quotes up
 
+Use this six-point checklist table to compare any two Bali quotes side by side before paying a deposit:
+
+| Comparison Line | What to Check on Any Quote | PersonalFitness.id Standard ([Bali Personal Training](/bali/personal-training)) |
+| --- | --- | --- |
+| **Actual Coaching Time** | Is it 45, 60, or 90 minutes on the mat? | Full 60-minute private coached session (longer options quoted explicitly). |
+| **Travel &amp; Area Zone** | Is instructor transit included or added at the gate? | Travel included across [Canggu](/bali/canggu), [Seminyak](/bali/seminyak), [Sanur](/bali/sanur), and [Ubud](/bali/ubud); other areas quoted upfront. |
+| **Participant Count** | Solo, pair, or group rate? | Clear solo/pair rules on [pricing](/pricing); private yoga covers 2 adults; 3–10 guests use flat-rate [group sessions](/group-sessions). |
+| **Named Instructor &amp; Backup** | Do you know who is arriving and what happens if they are ill? | Coach named in advance on your written quote with coordinator-managed backup cover. |
+| **Rescheduling Window** | What happens if flights or villa plans shift? | Free rescheduling up to 24 hours before the session, as supply allows. |
+| **Payment Safety** | Are card details requested in chat? | Written quote with formal payment details; never send card or ID photos in WhatsApp. |
+
 Put them in a table, even a note on your phone.
 
 1. Convert both to 60 minutes. A 45-minute session that looks cheaper may be the same value per minute.

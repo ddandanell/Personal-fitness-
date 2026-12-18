@@ -1,4 +1,4 @@
-A personal trainer in Seminyak is an in-villa hour in the same in-zone Bali cluster as Canggu, not a beach-club class and not a walk-in studio. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: compact villas, one-way streets and how the quote is built.
+A [personal trainer in Seminyak](/bali/seminyak) is an in-villa hour in the same in-zone Bali cluster as [Canggu](/bali/canggu), not a beach-club class and not a walk-in studio. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: compact villas, one-way streets and how the quote is built.
 
 If you searched for a personal trainer in Seminyak because you are staying near Petitenget, start with the usable indoor space, not the listing size. Many villas here look large from the pool and still have a small living-room rectangle. The [Seminyak cluster page](/bali/seminyak) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
 
@@ -36,7 +36,7 @@ Couples often want yoga at 07:00 and training at 08:00 for one person. Those are
 
 ## Other sessions in the same villa
 
-You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), [boxing fitness](/bali/boxing-fitness) or [guided meditation](/bali/guided-meditation) at the same address. Each hour is a separate scope. Mix them on a [programme](/programmes) only after the first paid visit fitted the room.
+You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), boxing fitness or guided meditation at the same address. Each hour is a separate scope. Mix them on a [programme](/programmes) only after the first paid visit fitted the room.
 
 Boxing needs ceiling clearance. Meditation needs a room that can be quiet. Mobility is stretching, not physiotherapy.
 

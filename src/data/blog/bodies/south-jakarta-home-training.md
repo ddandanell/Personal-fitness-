@@ -1,12 +1,12 @@
 Home private strength training in South Jakarta is an in-zone apartment or house hour, not a studio pack and not Greater Jakarta coverage. The commercial destination is [Jakarta private strength training](/jakarta/personal-training). This article is the investigation layer: lobby access, a living-room rectangle, and how the quote is built.
 
-If you searched for a personal trainer in Kemang or Senopati, start with the building name. The session is often won or lost downstairs. The [South Jakarta cluster page](/jakarta/south-jakarta) explains visitor access. Indexable booking still runs through [Jakarta](/jakarta) and the session pages.
+If you searched for a personal trainer in [Kemang](/jakarta/kemang), [Senopati](/jakarta/senopati), [SCBD](/jakarta/scbd) or [Cilandak](/jakarta/cilandak), start with the building name. The session is often won or lost downstairs. The [South Jakarta cluster page](/jakarta/south-jakarta) explains visitor access. Indexable booking still runs through [Jakarta](/jakarta) and the session pages.
 
 ## What in-zone means in South Jakarta
 
 In-zone means a private strength training session already includes travel for this cluster when we can time the session. It does not mean every tower is easy. A visitor pass, parking and a security desk that has never seen an outside coach will eat the hour if they are not on the quote.
 
-BSD, North, West and East Jakarta are not this cluster. They are available by request after a timing check, or we decline.
+BSD, [North Jakarta](/jakarta/north-jakarta) (including [PIK](/jakarta/pik)), West Jakarta and East Jakarta (such as [Pulomas](/jakarta/pulomas) and [Rawamangun](/jakarta/rawamangun)) are not this cluster. They are available by request after a timing check, or we decline.
 
 A building gym with other residents walking through is not a private hour unless you have written permission and a door that can close.
 
@@ -30,7 +30,7 @@ If the first hour should be yoga for two, use [private yoga in a Jakarta apartme
 
 ## Other sessions in the same apartment
 
-You can quote [private yoga](/jakarta/private-yoga), [mat Pilates](/jakarta/mat-pilates), [mobility coaching](/mobility-coaching), [boxing fitness](/jakarta/boxing-fitness) or [guided meditation](/jakarta/guided-meditation). Each hour is a separate scope. Mobility is not physiotherapy. Meditation is not therapy.
+You can quote [private yoga](/jakarta/private-yoga), [mat Pilates](/jakarta/mat-pilates), [mobility coaching](/mobility-coaching), boxing fitness or guided meditation. Each hour is a separate scope. Mobility is not physiotherapy. Meditation is not therapy.
 
 Central Jakarta is also in-zone but is a different lobby culture. Menteng and Thamrin still need the desk named. Do not write “Jakarta” and expect South Jakarta timing.
 

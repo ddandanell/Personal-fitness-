@@ -1,4 +1,4 @@
-Private guided meditation at a villa or home is a quiet 60-minute sit, not a therapy session. It is not counselling, not clinical treatment, and not a breathwork show. The commercial pages are [guided meditation](/guided-meditation), [meditation in Bali](/bali/guided-meditation) and [meditation in Jakarta](/jakarta/guided-meditation). This article explains what you are buying, what you are not, and how the quote is built.
+Private guided meditation at a villa or home is a quiet 60-minute sit, not a therapy session. It is not counselling, not clinical treatment, and not a breathwork show. Guided meditation is offered at your villa or home in Bali and Jakarta for one or two people. This article explains what you are buying, what you are not, and how the quote is built.
 
 If you searched for meditation at home because a group class felt public, start with the room. A chair or a mat, a door that can close, and a household that can stay quiet for an hour matter more than incense. We do not need a shrine. We do need permission to use the space and a window you can actually keep.
 
@@ -42,11 +42,11 @@ Pay securely using the payment details in your written quote. Never send card nu
 
 ## How to send the first message
 
-Open [guided meditation](/guided-meditation) if you still need the offer. Then message WhatsApp with five lines: guided meditation, Bali or Jakarta, the area and venue type, a two-hour window, and one or two people. Add beginner if that is true. Add whether the household can be quiet.
+Review the guided meditation scope if you still need the offer. Then message WhatsApp with five lines: guided meditation, Bali or Jakarta, the area and venue type, a two-hour window, and one or two people. Add beginner if that is true. Add whether the household can be quiet.
 
 We reply with a written quote or a request for one missing fact. The written quote is the document you accept. The confirmation names who is coming.
 
-If the villa is in Seminyak, start at [Seminyak sessions](/bali/seminyak). If the building is in Menteng, start at [Central Jakarta](/jakarta/central-jakarta). If you wanted pad work instead, that hour is [boxing fitness](/boxing-fitness).
+If the villa is in Seminyak, start at [Seminyak sessions](/bali/seminyak). If the building is in Menteng, start at [Central Jakarta](/jakarta/central-jakarta). If you wanted pad work instead, that hour is boxing fitness.
 
 ## A checklist you can actually use
 
@@ -60,7 +60,7 @@ If the villa is in Seminyak, start at [Seminyak sessions](/bali/seminyak). If th
 8. Open [how it works](/how-it-works) if you want the sequence in order.
 9. Send the message. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-Guided meditation is useful when the room, the sit and the quote all match. PersonalFitness.id exists to hold that line without selling therapy. If that is what you wanted when you typed the query, start on the [homepage](/) or the [meditation page](/guided-meditation) and send the area.
+Guided meditation is useful when the room, the sit and the quote all match. PersonalFitness.id exists to hold that line without selling therapy. If that is what you wanted when you typed the query, start on the [homepage](/) or [services directory](/services) and send the area.
 
 ## Setting up the room
 

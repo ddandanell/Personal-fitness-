@@ -1,6 +1,6 @@
 A good travel training enquiry template saves days of back-and-forth. Send the right practical details in the first message and the coordinator can start the feasibility check straight away. Leave out the details that do not belong in chat, such as medical files, passport copies and payment information.
 
-This guide gives copyable briefs for guests, personal assistants, villa managers, brokers and captains. Each one feeds into the same managed process behind our [travel personal trainer](/travel-personal-trainer) service, where the professional, schedule and full price are agreed in one written proposal.
+This guide gives copyable briefs for guests, personal assistants, villa managers, brokers and captains. Each one feeds into the same managed process behind our [travel personal trainer](/travel-personal-trainer) and [yacht personal trainer](/yacht-personal-trainer) services, where the professional, schedule and full price are agreed in one written proposal.
 
 [Open WhatsApp with the basic template](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20travel%20training%20enquiry.%0AI%20am%3A%20(guest%20%2F%20assistant%20%2F%20villa%20manager%20%2F%20broker%20%2F%20captain)%0ASetting%3A%20%0ADestination%20or%20port%3A%20%0ADates%20and%20flexibility%3A%20%0APeople%20training%3A%20%0APreferred%20service%20and%20rhythm%3A%20%0AFacilities%20available%3A%20%0AAccommodation%20for%20the%20trainer%20(provided%20%2F%20needed%20%2F%20unknown)%3A%20%0APreferred%20reply%20(WhatsApp%20%2F%20email)%3A%20%0ARef%3A%20blog-travel-training-enquiry-template)
 
@@ -133,6 +133,6 @@ Give the start and end dates, then say which parts are fixed. "Arrive on the 12t
 
 ## Next step
 
-Fill in the template that fits you and send it on WhatsApp, or use the [enquiry form](/contact?service=travel-assignment) on the contact page. You can also start from the [travel personal trainer](/travel-personal-trainer) page, where the service, inclusions and boundaries are set out.
+Fill in the template that fits you and send it on WhatsApp, or use the [enquiry form](/contact#service=travel-assignment) on the contact page. You can also start from the [travel personal trainer](/travel-personal-trainer) page, where the service, inclusions and boundaries are set out.
 
 [Send your travel training brief on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20here%20is%20my%20travel%20training%20brief.%0ASetting%3A%20%0ADestination%20or%20port%3A%20%0ADates%3A%20%0APeople%3A%20%0ARhythm%3A%20%0AFacilities%3A%20%0AAccommodation%20for%20the%20trainer%3A%20%0ARef%3A%20blog-travel-training-enquiry-template)

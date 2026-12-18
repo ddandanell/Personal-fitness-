@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import StructuredData from './StructuredData'
-import { crumbsFor, relatedFor } from '@/data/seo'
+import { canonicalPath, crumbsFor, relatedFor } from '@/data/seo'
+import { isNoindexPath } from '@/data/publicOffer'
 import { SITE_ORIGIN } from '@/data/company'
 
 export function Breadcrumbs({ path }: { path: string }) {
@@ -32,7 +33,10 @@ export function Breadcrumbs({ path }: { path: string }) {
 }
 
 export function RelatedLinks({ path, title = 'Keep exploring' }: { path: string; title?: string }) {
-  const links = relatedFor(path).filter((link) => !link.to.startsWith('/professionals') && link.to !== '/reviews' && link.to !== '/wellness-plan' && !link.to.includes('massage'))
+  const links = relatedFor(path).filter((link) => {
+    const base = canonicalPath(link.to.split(/[?#]/)[0])
+    return !base.startsWith('/professionals') && base !== '/reviews' && base !== '/wellness-plan' && !base.includes('massage') && !isNoindexPath(base)
+  })
   if (!links.length) return null
   return (
     <section className="seo-related" aria-label="Related pages">

@@ -14,7 +14,7 @@ A video of someone folding in half is not a session plan. A WhatsApp “can you 
 
 It is not physiotherapy. It is not sports massage. It is not a promise that a disc, a post-surgical protocol or radiating pain will resolve on a villa mat. If something is new, sharp, swollen or recently operated, stop and speak to an appropriate licensed professional. Come back when you want a non-clinical hour.
 
-It is not [guided meditation](/guided-meditation) with a stretch sticker. It is not [boxing fitness](/boxing-fitness) as a warm-up. Those are separate sessions. Mixing them in one hour does not save time. It is two scopes fighting for sixty minutes.
+It is not guided meditation with a stretch sticker. It is not boxing fitness as a warm-up. Those are separate sessions. Mixing them in one hour does not save time. It is two scopes fighting for sixty minutes.
 
 We will not invent a rehab plan on the mat. We will not ask you to send clinic files in WhatsApp. We will not sell nutrition as a mobility add-on. Held services stay held.
 

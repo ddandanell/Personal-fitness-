@@ -101,7 +101,7 @@ On a yacht, the captain decides what equipment can be used and where. See [yacht
 
 ## How equipment affects the proposal
 
-Equipment usually has a small effect on the total unless something heavy needs shipping or several people need their own sets. Freight, extra kit and any third-party rental are separate, visible lines. Read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for the full list.
+Equipment usually has a small effect on the total unless something heavy needs shipping or several people need their own sets. Freight, extra kit and any third-party rental are separate, visible lines. See the full proposal breakdown on our [travel personal trainer](/travel-personal-trainer) page.
 
 ## Training around the heat and humidity
 
@@ -124,6 +124,6 @@ Shared equipment is wiped down after each session, bands are stored dry and out 
 
 ## Next step
 
-Tell us the setting and what facilities you know about, through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact?service=travel-assignment). The proposal will list exactly what the professional brings and what the setting provides.
+Tell us the setting and what facilities you know about, through the [travel personal trainer](/travel-personal-trainer) page or the [enquiry form](/contact#service=travel-assignment). The proposal will list exactly what the professional brings and what the setting provides.
 
 [Send your setting and facilities on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20here%20are%20the%20facilities%20for%20our%20trip.%0ASetting%3A%20%0AGym%20(yes%2Fno%2Funknown)%3A%20%0ASpaces%3A%20%0ADates%3A%20%0APeople%3A%20%0ARef%3A%20blog-travel-training-equipment-packing-list)
