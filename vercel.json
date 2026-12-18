@@ -1601,5 +1601,15 @@
         }
       ]
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/seo-drip",
+      "schedule": "0 2 * * 1,4"
+    },
+    {
+      "path": "/api/cron/seo-health",
+      "schedule": "0 3 * * *"
+    }
   ]
 }

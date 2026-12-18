@@ -53,7 +53,7 @@ A Bali villa often has more space than you need. What matters is the floor, not 
 - **Shade and air.** Morning shade and a fan or a breeze make the hour far more pleasant in Bali heat.
 - **Host permission.** Ask your villa host whether an outside professional can come in, and share any gate or parking notes.
 
-If you are unsure, send a photo of the room or terrace with your request. It helps with planning, though the instructor still makes the final call on safety when they arrive. Our guide to [mat Pilates at home: what you need, and what you do not](/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not) covers the kit in more detail.
+If you are unsure, send a photo of the room or terrace with your request. It helps with planning, though the instructor still makes the final call on safety when they arrive. Our guide to [mat Pilates at home: what you need, and what you do not](/mat-pilates) covers the kit in more detail.
 
 [Send your space and dates for a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20can%20a%20Pilates%20instructor%20come%20to%20my%20villa%3F%20Here%20is%20my%20space.%0AArea%3A%20%0ADates%3A%20%0ARoom%20or%20terrace%3A%20%0ARef%3A%20blog-pilates-without-a-reformer-bali-villa)
 

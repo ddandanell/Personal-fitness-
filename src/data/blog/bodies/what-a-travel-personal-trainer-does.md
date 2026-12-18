@@ -88,7 +88,7 @@ People often assume a travel arrangement is simply the hourly rate multiplied by
 - Setting up in a new space and checking equipment.
 - Notes and adjustments between sessions.
 
-That is why the proposal covers the whole assignment, with every line shown before you accept. If you want to understand what changes the total, read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost).
+That is why the proposal covers the whole assignment, with every line shown before you accept. If you want to understand what changes the total, read [what changes the cost of a travel personal trainer](/travel-personal-trainer).
 
 ## What you should send first
 
@@ -105,7 +105,7 @@ Do not send medical records, passport copies or payment card details in WhatsApp
 
 ## Is a travel personal trainer right for you?
 
-A travel arrangement makes sense when continuity matters: you want the same person, one plan and sessions that fit your days without searching for a gym in each new place. It is less suitable if you only want one or two workouts on a long trip, or if the destination makes travel and accommodation for a professional impractical. In those cases local sessions or online coaching can be the better answer, and our comparison of [travel trainer, local sessions and online coaching](/resources/travel-trainer-vs-local-or-online) explains the trade-offs.
+A travel arrangement makes sense when continuity matters: you want the same person, one plan and sessions that fit your days without searching for a gym in each new place. It is less suitable if you only want one or two workouts on a long trip, or if the destination makes travel and accommodation for a professional impractical. In those cases local sessions or online coaching can be the better answer, and our comparison of [travel trainer, local sessions and online coaching](/travel-personal-trainer) explains the trade-offs.
 
 ## Next step
 

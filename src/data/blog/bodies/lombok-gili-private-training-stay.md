@@ -81,7 +81,7 @@ If a professional joins your stay, their logistics are part of the plan:
 - Meals.
 - Working hours and rest days.
 
-These are arrangements agreed in writing in the proposal. Read [travel trainer accommodation and working hours](/resources/travel-trainer-accommodation-working-hours) and [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost).
+These are arrangements agreed in writing in the proposal. Read [travel trainer accommodation and working hours](/resources/travel-trainer-accommodation-working-hours) and [what changes the cost of a travel personal trainer](/travel-personal-trainer).
 
 ## Weather and boats
 

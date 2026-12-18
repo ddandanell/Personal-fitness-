@@ -1,4 +1,5 @@
 import { services } from './catalog'
+import { isIndexablePath, isNoindexParkedPath, noindexParkedPathsSet } from './seo/governance'
 
 export const CORE_SERVICE_SLUGS = ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness'] as const
 export const HELD_SERVICE_SLUGS = ['swimming', 'nutrition-consultation', 'physiotherapy'] as const
@@ -81,11 +82,11 @@ export const NOINDEX_PATHS: ReadonlySet<string> = new Set([
 
 export function isNoindexPath(pathname: string) {
   const clean = pathname.length > 1 ? pathname.replace(/\/$/, '') : pathname
-  return NOINDEX_PATHS.has(clean)
+  return NOINDEX_PATHS.has(clean) || isNoindexParkedPath(clean) || noindexParkedPathsSet.has(clean)
 }
 
 export function isIndexableServiceSlug(slug: string) {
-  return !NOINDEX_PATHS.has('/' + slug)
+  return isIndexablePath('/' + slug) && !NOINDEX_PATHS.has('/' + slug)
 }
 
 export const isIndexableService = isIndexableServiceSlug

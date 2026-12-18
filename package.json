@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-partner-assets.mjs && tsc -b && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/lint-seo-templates.mjs && node scripts/generate-partner-assets.mjs && tsc -b && vite build && node scripts/prerender.mjs && node scripts/sync-seo-redirects.mjs && node scripts/seo-firewall.mjs",
     "check:urls": "node scripts/check-urls.mjs",
-    "lint": "eslint .",
+    "lint": "node scripts/lint-seo-templates.mjs && eslint .",
     "preview": "node scripts/serve-static.mjs",
     "verify": "node scripts/verify-content.mjs",
     "publish:next": "node scripts/publish-next-guide.mjs",
@@ -18,7 +18,11 @@
     "check:prices": "node scripts/check-no-prices.mjs",
     "check:policy": "node scripts/check-operating-policy.mjs",
     "check:keywords": "node scripts/seo/check-keyword-map.mjs",
-    "seo:report": "node scripts/seo/gsc-report.mjs"
+    "seo:report": "node scripts/seo/gsc-report.mjs",
+    "seo:firewall": "node scripts/seo-firewall.mjs",
+    "seo:lint": "node scripts/lint-seo-templates.mjs",
+    "seo:redirects": "node scripts/sync-seo-redirects.mjs",
+    "seo:sanitize": "node scripts/sanitize-seo-content.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.562.0",

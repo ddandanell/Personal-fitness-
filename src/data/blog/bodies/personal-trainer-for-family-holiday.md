@@ -83,7 +83,7 @@ The most common mistake is planning too much. A family trip is about time togeth
 
 ## How the proposal handles families
 
-The written proposal lists who takes part in each session, the space and equipment needed, the working hours, any second professional and the payable total. If plans change, for example a grandparent joins or the teenager loses interest, the change goes back to the coordinator. Read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for the quote lines behind a family arrangement.
+The written proposal lists who takes part in each session, the space and equipment needed, the working hours, any second professional and the payable total. If plans change, for example a grandparent joins or the teenager loses interest, the change goes back to the coordinator. Read [what changes the cost of a travel personal trainer](/travel-personal-trainer) for the quote lines behind a family arrangement.
 
 ## What to send
 

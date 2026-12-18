@@ -82,11 +82,11 @@ If most answers point to flexibility and continuity, two weeks is likely the bet
 
 ## What about longer or custom stays?
 
-Some trips do not fit either box: three weeks in one place, a multi-stop itinerary or a residence booked for a month. Those are reviewed as custom assignments. The coordinator looks at the whole itinerary, including transfers and accommodation for the professional, before naming anyone or confirming dates. Our guide to [planning a private island stay](/resources/private-island-personal-trainer) covers the extra logistics of remote locations.
+Some trips do not fit either box: three weeks in one place, a multi-stop itinerary or a residence booked for a month. Those are reviewed as custom assignments. The coordinator looks at the whole itinerary, including transfers and accommodation for the professional, before naming anyone or confirming dates. Our guide to [planning a private island stay](/solutions/remote-indonesia) covers the extra logistics of remote locations.
 
 ## How the price follows the plan
 
-Without publishing numbers, the principle is simple: the total reflects the whole assignment. Length, the professional's time including travel days, accommodation and meals for the professional, equipment and participants all affect it. Read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for the full list of quote lines. Nothing is assumed; every line is in the written proposal before you accept.
+Without publishing numbers, the principle is simple: the total reflects the whole assignment. Length, the professional's time including travel days, accommodation and meals for the professional, equipment and participants all affect it. Read [what changes the cost of a travel personal trainer](/travel-personal-trainer) for the full list of quote lines. Nothing is assumed; every line is in the written proposal before you accept.
 
 ## What you leave with
 

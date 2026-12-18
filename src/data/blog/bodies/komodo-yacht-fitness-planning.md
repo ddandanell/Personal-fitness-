@@ -67,7 +67,7 @@ If a professional joins, their logistics are part of the plan:
 - Meals, usually with the crew if the operator agrees.
 - A night before departure near the port, if flight times require it.
 
-All of this is set out in writing in the proposal. See [what changes the cost of a yacht personal trainer](/resources/yacht-personal-trainer-cost) for how those lines appear.
+All of this is set out in writing in the proposal. See [what changes the cost of a yacht personal trainer](/yacht-personal-trainer) for how those lines appear.
 
 ## Connectivity
 
@@ -92,7 +92,7 @@ An example to adapt, not an itinerary we have run:
 - Day 4: morning strength; island walk; rest.
 - Day 5: morning mobility; disembark.
 
-Our [one-week yacht wellness programme](/resources/one-week-yacht-wellness-programme) gives more session detail.
+Our [one-week yacht wellness programme](/yacht-personal-trainer) gives more session detail.
 
 ## When we might say no
 

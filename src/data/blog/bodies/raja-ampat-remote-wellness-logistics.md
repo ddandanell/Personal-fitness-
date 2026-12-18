@@ -39,7 +39,7 @@ There are few places to buy forgotten equipment. Pack carefully, and confirm wha
 - Meals, usually with the crew.
 - A plan for returning home from the arrival port.
 
-All of this appears in writing in the proposal. See [what changes the cost of a yacht personal trainer](/resources/yacht-personal-trainer-cost).
+All of this appears in writing in the proposal. See [what changes the cost of a yacht personal trainer](/yacht-personal-trainer).
 
 ## Training in a remote setting
 

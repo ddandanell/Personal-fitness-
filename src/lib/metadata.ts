@@ -3,6 +3,7 @@ import { getBlogPost } from '@/data/blog'
 import { getResource, pageMeta } from '@/data/content'
 import { canonicalPath as seoCanonical, getSeo } from '@/data/seo'
 import { isHeldPath, isNoindexPath, offerState, sessionPhoto } from '@/data/publicOffer'
+import { isIndexablePath, isNoindexParkedPath } from '@/data/seo/governance'
 import { SITE_ORIGIN } from '@/data/company'
 import { pageImage } from '@/components/EditorialPhoto'
 import { villaDemoPage } from '@/villa-demo/data'
@@ -74,7 +75,7 @@ export function pageMetadata(pathname: string) {
   let canonicalPath = seoCanonical(pathname)
   if (isHeldPath(pathname) || state === 'held') canonicalPath = '/services'
   const known = Boolean(locked || service || post || resource || area || gone || pageMeta[pathname])
-  const noindex = !known || gone || isHeldPath(pathname) || state === 'held' || state === 'unpublished' || pathname === '/professionals' || pathname === '/partners/menu' || isNoindexPath(pathname)
+  const noindex = !known || gone || isHeldPath(pathname) || state === 'held' || state === 'unpublished' || pathname === '/professionals' || pathname === '/partners/menu' || isNoindexPath(pathname) || isNoindexParkedPath(pathname) || !isIndexablePath(pathname)
   const assignedImage = pageImage(pathname)
   const og = OG_BY_PATH[pathname]
   const image = assignedImage?.src || (service ? sessionPhoto(service.slug, service.image) : post?.image || og?.src || '/images/wellness/villa-yoga-partners.webp')
@@ -106,7 +107,7 @@ export function hreflangFor(pathname: string) {
   if (meta.noindex) return []
   const pair = languagePairFor(pathname)
   if (pair) {
-    if (isNoindexPath(pair[0]) || isNoindexPath(pair[1])) return []
+    if (isNoindexPath(pair[0]) || isNoindexPath(pair[1]) || !isIndexablePath(pair[0]) || !isIndexablePath(pair[1])) return []
     return [
       { hreflang: 'en-ID', href: SITE_ORIGIN + pair[0] },
       { hreflang: 'id-ID', href: SITE_ORIGIN + pair[1] },

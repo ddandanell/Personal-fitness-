@@ -74,15 +74,15 @@ At a private island residence, you usually have more freedom over space and sche
 
 ## How long should an island stay be?
 
-Because travel to and from an island takes time for the professional too, very short assignments are often poor value. A week or more lets the arrangement settle. Our guide to [one week or two weeks of private training](/resources/one-week-vs-two-week-private-training) explains how length changes the plan.
+Because travel to and from an island takes time for the professional too, very short assignments are often poor value. A week or more lets the arrangement settle. Our guide to [one week or two weeks of private training](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay) explains how length changes the plan.
 
 ## Islands in and around Indonesia
 
-Many enquiries involve islands near Bali, such as Lombok, the Gili Islands or the Nusa islands, and remote charter regions further east. Each is reviewed on its own merits. For planning detail, see our guides to a [Lombok or Gili island stay](/resources/lombok-gili-private-training-stay) and [Raja Ampat charter fitness logistics](/resources/raja-ampat-remote-wellness-logistics). We do not claim to cover every island, and we will tell you if a destination does not work for a responsible arrangement.
+Many enquiries involve islands near Bali, such as Lombok, the Gili Islands or the Nusa islands, and remote charter regions further east. Each is reviewed on its own merits. For planning detail, see our guides to a [Lombok or Gili island stay](/solutions/remote-indonesia) and [Raja Ampat charter fitness logistics](/solutions/remote-indonesia). We do not claim to cover every island, and we will tell you if a destination does not work for a responsible arrangement.
 
 ## What the price reflects
 
-On an island, transfers, accommodation and the professional's travel days make up a larger part of the total than on the mainland. The written proposal shows every line. Read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for how to compare quotes like for like.
+On an island, transfers, accommodation and the professional's travel days make up a larger part of the total than on the mainland. The written proposal shows every line. Read [what changes the cost of a travel personal trainer](/travel-personal-trainer) for how to compare quotes like for like.
 
 ## What to send first
 

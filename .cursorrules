@@ -1,0 +1,8 @@
+# Cursor Rules — personalfitness.id (Mirror of SEO_GUARDRAILS.md & AGENTS.md)
+
+1. Always use <ContactCTA /> (src/components/ContactCTA.tsx) or buildContactHref() (src/lib/contactHref.ts) for /contact links (/contact#... in order: city, area, service, programme, participants). Never emit /contact? query strings.
+2. Always filter menus, grids, related clusters, sitemaps, and hreflang through whereIndexable() / isIndexablePath() from src/data/seo/governance.ts (backed by src/data/seo/seo-governance.json). Never link to noindex_parked, redirected, or retired_410 paths.
+3. Never delete or rename a published slug without recording a flattened 301 in src/data/seo/seo-redirects.json + vercel.json and running node scripts/sync-seo-redirects.mjs --write.
+4. Insert bulk new pages as seo_status: 'queued' so /api/cron/seo-drip promotes <=4 per run. Never introduce >12 new indexable URLs in a single deploy unless ALLOW_BULK_SEO_LAUNCH=true.
+5. Do NOT rewrite copy on the 11 Bahasa Indonesia pages (/id, /resources/harga-personal-trainer-ke-rumah-jakarta, /id/paket-personal, /id/harga, /id/sesi-grup, /id/solusi, /id/solusi/agen-perjalanan, /id/solusi/perusahaan, /id/solusi/property-manager, /id/solusi/remote-indonesia, /id/solusi/retreat) and do NOT pad word counts on the 5 concise policy pages (/refunds-rescheduling, /professional-standards, /partner-terms, /safety, /editorial-policy).
+6. Run npm run lint and npm run check:release before pushing. See SEO_GUARDRAILS.md and AGENTS.md for full details.

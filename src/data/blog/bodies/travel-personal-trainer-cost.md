@@ -74,7 +74,7 @@ If a quote cannot answer these questions, it is not comparable yet.
 
 ## How the cost compares with the alternatives
 
-A travel assignment is a premium option because it gives you continuity: the same professional and one plan throughout the trip. For some trips, local sessions at each stop or online coaching are better value. Our comparison of [travel trainer, local sessions and online coaching](/resources/travel-trainer-vs-local-or-online) sets out when each makes sense. If you are deciding how long to book, read [one week or two weeks of private training](/resources/one-week-vs-two-week-private-training).
+A travel assignment is a premium option because it gives you continuity: the same professional and one plan throughout the trip. For some trips, local sessions at each stop or online coaching are better value. Our comparison of [travel trainer, local sessions and online coaching](/travel-personal-trainer) sets out when each makes sense. If you are deciding how long to book, read [one week or two weeks of private training](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay).
 
 ## What to send for an accurate proposal
 

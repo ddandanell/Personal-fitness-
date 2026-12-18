@@ -1,0 +1,2256 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "routes": [
+    {
+      "path": "/",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/about",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/canggu",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/mat-pilates",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/personal-training",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/private-yoga",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/sanur",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/seminyak",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/ubud",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/uluwatu",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/contact",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/editorial-policy",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/faq",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/group-sessions",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/how-it-works",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/harga",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/paket-personal",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/sesi-grup",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/solusi",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/solusi/agen-perjalanan",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/solusi/perusahaan",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/solusi/property-manager",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/solusi/remote-indonesia",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/solusi/retreat",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/central-jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/cilandak",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/east-jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/gondangdia",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/kebayoran",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/kebon-jeruk",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/kelapa-gading",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/kemang",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/kuningan",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/mat-pilates",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/menteng",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/north-jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/personal-training",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/pik",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/pluit",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/pondok-indah",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/private-yoga",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/pulomas",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/puri-indah",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/rawamangun",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/scbd",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/senopati",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/south-jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/sunter",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/thamrin",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/west-jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/mat-pilates",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/mobility-coaching",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/partner-terms",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/personal-training",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/pricing",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/privacy",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/private-yoga",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professional-standards",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/programmes",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/refunds-rescheduling",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/beginners-private-training",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/can-a-yoga-teacher-come-to-my-villa-bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/captains-brokers-onboard-wellness-brief",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/couples-private-yoga",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/hotel-villa-yacht-training-space",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/how-villa-managers-add-wellness-revenue",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/how-villa-managers-book-guest-fitness-sessions",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/jakarta-apartment-session",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/keep-training-routine-while-travelling",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/mobility-coaching-at-home-what-it-is-and-is-not",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-for-hotel-guests-bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/private-wellness-villa-estate-buyout",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/rainy-season-workout-bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/train-in-a-bali-villa",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-trainer-accommodation-working-hours",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-training-couples-and-groups",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-training-enquiry-template",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-training-equipment-packing-list",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-training-weather-cancellation-changes",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/what-your-quote-contains",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/yacht-crew-fitness-wellness",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/yacht-fitness-without-a-gym",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/yacht-personal-trainer-what-to-expect",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/yacht-training-space-safety-checklist",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/safety",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/service-areas",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/solutions",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/solutions/corporate",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/solutions/property-managers",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/solutions/remote-indonesia",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/solutions/retreats",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/solutions/travel-agencies",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/team",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/terms",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/travel-personal-trainer",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/yacht-personal-trainer",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/zumba-dance-fitness",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/boxing-fitness",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/guided-meditation",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/bali/boxing-fitness",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/bali/guided-meditation",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/jakarta/boxing-fitness",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/jakarta/guided-meditation",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/resources/private-boxing-fitness-at-home-what-pad-only-means",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/resources/guided-meditation-at-home-what-the-hour-is-and-is-not",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Owner decision 2026-12-09: pruned from Google index"
+    },
+    {
+      "path": "/nutrition-consultation",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Held service: noindex, follow"
+    },
+    {
+      "path": "/physiotherapy",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Held service: noindex, follow"
+    },
+    {
+      "path": "/swimming",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Held service: noindex, follow"
+    },
+    {
+      "path": "/partners/menu",
+      "seo_status": "noindex_parked",
+      "redirect_to": null,
+      "publish_priority": 100,
+      "reason": "Internal printable partner menu: noindex, follow"
+    },
+    {
+      "path": "/bali/bodywork-recovery",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/mobility",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/mobility-coaching",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/blog",
+      "seo_status": "redirected",
+      "redirect_to": "/resources",
+      "publish_priority": 100
+    },
+    {
+      "path": "/bodywork",
+      "seo_status": "redirected",
+      "redirect_to": "/services",
+      "publish_priority": 100
+    },
+    {
+      "path": "/bodywork-recovery",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/boxing-and-kickboxing",
+      "seo_status": "redirected",
+      "redirect_to": "/boxing-fitness",
+      "publish_priority": 100
+    },
+    {
+      "path": "/fitness-programmes",
+      "seo_status": "redirected",
+      "redirect_to": "/programmes",
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/bodywork-recovery",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/id/mitra-villa",
+      "seo_status": "redirected",
+      "redirect_to": "/id/solusi/property-manager",
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/bodywork-recovery",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/mobility",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/mobility-coaching",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/locations",
+      "seo_status": "redirected",
+      "redirect_to": "/service-areas",
+      "publish_priority": 100
+    },
+    {
+      "path": "/meditation-and-relaxation",
+      "seo_status": "redirected",
+      "redirect_to": "/guided-meditation",
+      "publish_priority": 100
+    },
+    {
+      "path": "/mobility-and-stretching",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/nutrition-consultations",
+      "seo_status": "redirected",
+      "redirect_to": "/nutrition-consultation",
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals",
+      "seo_status": "redirected",
+      "redirect_to": "/professional-standards",
+      "publish_priority": 100
+    },
+    {
+      "path": "/recovery",
+      "seo_status": "redirected",
+      "redirect_to": "/services",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
+      "seo_status": "redirected",
+      "redirect_to": "/how-it-works",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/komodo-yacht-fitness-planning",
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/remote-indonesia",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/lombok-gili-private-training-stay",
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/remote-indonesia",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not",
+      "seo_status": "redirected",
+      "redirect_to": "/mat-pilates",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/one-week-vs-two-week-private-training",
+      "seo_status": "redirected",
+      "redirect_to": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/one-week-yacht-wellness-programme",
+      "seo_status": "redirected",
+      "redirect_to": "/yacht-personal-trainer",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/personal-trainer-for-family-holiday",
+      "seo_status": "redirected",
+      "redirect_to": "/resources/personal-trainer-for-hotel-guests-bali",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/pilates-without-a-reformer-bali-villa",
+      "seo_status": "redirected",
+      "redirect_to": "/bali/mat-pilates",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/private-island-personal-trainer",
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/remote-indonesia",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained",
+      "seo_status": "redirected",
+      "redirect_to": "/bali/private-yoga",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/programmes-versus-drop-in",
+      "seo_status": "redirected",
+      "redirect_to": "/programmes",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/raja-ampat-remote-wellness-logistics",
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/remote-indonesia",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-personal-trainer-cost",
+      "seo_status": "redirected",
+      "redirect_to": "/travel-personal-trainer",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/travel-trainer-vs-local-or-online",
+      "seo_status": "redirected",
+      "redirect_to": "/travel-personal-trainer",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/what-a-travel-personal-trainer-does",
+      "seo_status": "redirected",
+      "redirect_to": "/travel-personal-trainer",
+      "publish_priority": 100
+    },
+    {
+      "path": "/resources/yacht-personal-trainer-cost",
+      "seo_status": "redirected",
+      "redirect_to": "/yacht-personal-trainer",
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/bodywork-recovery",
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
+      "publish_priority": 100
+    },
+    {
+      "path": "/swimming-lessons",
+      "seo_status": "redirected",
+      "redirect_to": "/swimming",
+      "publish_priority": 100
+    },
+    {
+      "path": "/villa-hotel-partners",
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/property-managers",
+      "publish_priority": 100
+    },
+    {
+      "path": "/wellness-plan",
+      "seo_status": "redirected",
+      "redirect_to": "/programmes",
+      "publish_priority": 100
+    },
+    {
+      "path": "/acupuncture",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/aqua-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/balance-and-mobility",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/acupuncture",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/aqua-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/balance-and-mobility",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/barre",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/birth-and-postpartum-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/body-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/breathwork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/cold-plunge-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/corporate-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/dance-and-movement",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/facial-and-skincare",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/family-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/food-and-kitchen-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/hair-styling",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/healthy-cooking-classes",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/lactation-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/massage-and-bodywork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/nail-care",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/occupational-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/posture-and-ergonomics",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/private-chef",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/psychology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/recovery-sessions",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/reflexology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/reformer-pilates",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/reiki-relaxation",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/retreat-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/running-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/scalp-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/self-defence-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/senior-and-adaptive-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/sleep-routine-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/small-group-training",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/sound-baths",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/speech-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/sports-conditioning",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/sports-massage",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/villa-wellness-days",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/wellbeing-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/wellness-concierge",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/wellness-equipment-rental",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/womens-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/yoga-and-sound",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/barre",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/birth-and-postpartum-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/body-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/breathwork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/cold-plunge-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/corporate-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/dance-and-movement",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/facial-and-skincare",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/family-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/food-and-kitchen-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/hair-styling",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/healthy-cooking-classes",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/acupuncture",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/aqua-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/balance-and-mobility",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/barre",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/birth-and-postpartum-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/body-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/breathwork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/cold-plunge-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/corporate-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/dance-and-movement",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/facial-and-skincare",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/family-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/food-and-kitchen-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/hair-styling",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/healthy-cooking-classes",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/lactation-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/massage-and-bodywork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/nail-care",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/occupational-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/posture-and-ergonomics",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/private-chef",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/psychology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/recovery-sessions",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/reflexology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/reformer-pilates",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/reiki-relaxation",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/retreat-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/running-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/scalp-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/self-defence-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/senior-and-adaptive-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/sleep-routine-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/small-group-training",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/sound-baths",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/speech-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/sports-conditioning",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/sports-massage",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/villa-wellness-days",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/wellbeing-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/wellness-concierge",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/wellness-equipment-rental",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/womens-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/jakarta/yoga-and-sound",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/lactation-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/massage-and-bodywork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/nail-care",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/occupational-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/posture-and-ergonomics",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/private-chef",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/private-chef-and-meal-prep",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/private-chef-bali",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/amira-fahlevi",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/anisa-rahma",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/arjun-dewantara",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/ayu-kartika",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/bagus-wirawan",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/budi-santoso",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/clara-tan",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/daniel-hartono",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/dewi-lestari",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/eka-pranata",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/fitri-handayani",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/intan-maharani",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/kenji-nakamura",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/lila-prameswari",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/made-surya",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/maya-suryani",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/nabila-safitri",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/nadia-putri",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/putu-adi",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/raka-pratama",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/ratih-permata",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/rizky-aditya",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/sari-melati",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/sofia-wijaya",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/tomas-reyes",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/professionals/wayan-artha",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/psychology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/recovery-sessions",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/reflexology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/reformer-pilates",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/reiki-relaxation",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/retreat-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/reviews",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/running-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/scalp-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/self-defence-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/senior-and-adaptive-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/acupuncture",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/aqua-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/balance-and-mobility",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/barre",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/birth-and-postpartum-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/body-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/breathwork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/cold-plunge-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/corporate-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/dance-and-movement",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/facial-and-skincare",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/family-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/food-and-kitchen-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/hair-styling",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/healthy-cooking-classes",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/lactation-support",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/massage-and-bodywork",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/nail-care",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/occupational-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/posture-and-ergonomics",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/private-chef",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/psychology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/recovery-sessions",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/reflexology",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/reformer-pilates",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/reiki-relaxation",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/retreat-wellness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/running-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/scalp-spa",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/self-defence-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/senior-and-adaptive-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/sleep-routine-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/small-group-training",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/sound-baths",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/speech-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/sports-conditioning",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/sports-massage",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/villa-wellness-days",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/wellbeing-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/wellness-concierge",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/wellness-equipment-rental",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/womens-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/services/yoga-and-sound",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/sleep-routine-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/small-group-training",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/sound-baths",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/speech-therapy",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/sports-conditioning",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/sports-massage",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/villa-wellness-days",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/wellbeing-coaching",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/wellness-concierge",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/wellness-equipment-rental",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/womens-fitness",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/yoga-and-sound",
+      "seo_status": "retired_410",
+      "redirect_to": null,
+      "publish_priority": 100
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "redirects": [
+    {
+      "source": "/bali/bodywork-recovery",
+      "destination": "/mobility-coaching",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/bali/mobility",
+      "destination": "/mobility-coaching",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/bali/mobility-coaching",
+      "destination": "/mobility-coaching",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/resources",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/bodywork",
+      "destination": "/services",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/bodywork-recovery",
+      "destination": "/mobility-coaching",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/boxing-and-kickboxing",
+      "destination": "/boxing-fitness",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/fitness-programmes",
+      "destination": "/programmes",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/id/bodywork-recovery",
+      "destination": "/mobility-coaching",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/id/mitra-villa",
+      "destination": "/id/solusi/property-manager",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/jakarta/bodywork-recovery",
+      "destination": "/mobility-coaching",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/jakarta/mobility",
+      "destination": "/mobility-coaching",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/jakarta/mobility-coaching",
+      "destination": "/mobility-coaching",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/locations",
+      "destination": "/service-areas",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/meditation-and-relaxation",
+      "destination": "/guided-meditation",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/mobility-and-stretching",
+      "destination": "/mobility-coaching",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/nutrition-consultations",
+      "destination": "/nutrition-consultation",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/professionals",
+      "destination": "/professional-standards",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/recovery",
+      "destination": "/services",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
+      "destination": "/how-it-works",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/komodo-yacht-fitness-planning",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/lombok-gili-private-training-stay",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not",
+      "destination": "/mat-pilates",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/one-week-vs-two-week-private-training",
+      "destination": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/one-week-yacht-wellness-programme",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/personal-trainer-for-family-holiday",
+      "destination": "/resources/personal-trainer-for-hotel-guests-bali",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/pilates-without-a-reformer-bali-villa",
+      "destination": "/bali/mat-pilates",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/private-island-personal-trainer",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained",
+      "destination": "/bali/private-yoga",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/programmes-versus-drop-in",
+      "destination": "/programmes",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/raja-ampat-remote-wellness-logistics",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/travel-personal-trainer-cost",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/travel-trainer-vs-local-or-online",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/what-a-travel-personal-trainer-does",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/resources/yacht-personal-trainer-cost",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/services/bodywork-recovery",
+      "destination": "/mobility-coaching",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/swimming-lessons",
+      "destination": "/swimming",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/villa-hotel-partners",
+      "destination": "/solutions/property-managers",
+      "statusCode": 301,
+      "includeTrailingSlash": true
+    },
+    {
+      "source": "/wellness-plan",
+      "destination": "/programmes",
+      "statusCode": 308,
+      "includeTrailingSlash": true
+    }
+  ]
+}

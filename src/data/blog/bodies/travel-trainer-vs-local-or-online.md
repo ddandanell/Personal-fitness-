@@ -99,7 +99,7 @@ If the answers point to short, well-connected and self-motivated, a travel train
 
 ## What changes the cost
 
-A travel trainer has the most cost lines: time, travel, accommodation, meals and planning. Local sessions are paid per provider. Online coaching is usually the lightest. We do not publish amounts; read [what changes the cost of a travel personal trainer](/resources/travel-personal-trainer-cost) for how a written quote is built.
+A travel trainer has the most cost lines: time, travel, accommodation, meals and planning. Local sessions are paid per provider. Online coaching is usually the lightest. We do not publish amounts; read [what changes the cost of a travel personal trainer](/travel-personal-trainer) for how a written quote is built.
 
 ## Our honest position
 

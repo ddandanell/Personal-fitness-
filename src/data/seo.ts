@@ -5,6 +5,7 @@ import { CITY_SERVICE_RELEASED, CORE_SERVICE_SLUGS, HELD_SERVICE_SLUGS, INDEXABL
 import editorial from './location-editorial.json'
 import { seoOverride } from './seoOverrides'
 import keywordMap from './seo/keyword-map.json' with { type: 'json' }
+import { isIndexablePath, whereIndexable } from './seo/governance'
 
 export type SeoLink = { to: string; label: string }
 export type SeoRecord = {
@@ -1000,9 +1001,9 @@ export function indexableSeoRecords() {
   const held = new Set<string>(HELD_SERVICE_SLUGS)
   const core = new Set<string>(CORE_SERVICE_SLUGS)
   const cityReleased = new Set<string>(CITY_SERVICE_RELEASED)
-  return allRecords.filter((item, index, list) => {
+  return whereIndexable(allRecords, (item) => item.path).filter((item, index, list) => {
     if (list.findIndex((entry) => entry.path === item.path) !== index) return false
-    if (isNoindexPath(item.path)) return false
+    if (isNoindexPath(item.path) || !isIndexablePath(item.path)) return false
     const parts = item.path.split('/').filter(Boolean)
     if (item.path === '/reviews' || item.path === '/professionals' || item.path === '/wellness-plan') return false
     if (parts[0] === 'professionals') return false
