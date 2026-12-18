@@ -47,8 +47,8 @@ function isAuthorized(req: CronRequest): boolean {
 }
 
 export default async function handler(req: CronRequest, res: CronResponse) {
-  if (req.method && req.method !== 'GET' && req.method !== 'POST') {
-    res.setHeader('Allow', 'GET, POST')
+  if (req.method && req.method !== 'GET' && req.method !== 'POST' && req.method !== 'HEAD') {
+    res.setHeader('Allow', 'GET, POST, HEAD')
     res.status(405).json({ ok: false, error: 'Method not allowed' })
     return
   }
