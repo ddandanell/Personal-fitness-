@@ -2,6 +2,7 @@ import { waCorporate, waGroup, waPack } from '@/data/whatsapp'
 import { ArrowUpRight, Users, User } from 'lucide-react'
 import { Link } from 'react-router'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
+import { allowsGroup } from '@/data/publicOffer'
 import { PackPriceTable } from './PriceTables'
 
 type Lang = 'en' | 'id'
@@ -80,7 +81,7 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             </ul>
             <Link to={lang === 'id' ? '/id/sesi-grup' : '/group-sessions'} className="sol-card-link">{t.group.cta}<ArrowUpRight size={15} /></Link>
             <p className="booking-wa-line"><a href={waGroup({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya sesi grup di WhatsApp' : 'Ask about a group session on WhatsApp'}</a></p>
-          {lang === 'id' && <p className="booking-path-note"><Link to={'/id/solusi/perusahaan'}>{t.group.note}</Link> · <a href={waCorporate(undefined, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{t.group.note}</a></p>}
+          {lang === 'id' && <p className="booking-path-note"><Link to="/id/solusi/perusahaan">{t.group.note}</Link></p>}
           </article>
           <article className="sol-card booking-path">
             <p className="sol-card-tag"><User size={15} aria-hidden="true" /> {t.packs.tag}</p>
@@ -92,7 +93,7 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
                 <li key={size}><span>{t.packs.pack(size)}</span><strong>{(lang === 'id' ? 'mulai ' : 'from ') + formatPrice(PRICING.tiers[1].perSession[size])}{lang === 'id' ? ' / sesi' : ' / session'}</strong></li>
               ))}
             </ul>
-            <p className="small muted">{lang === 'id' ? 'Harga per orang, tergantung disiplin. Lihat ' : 'Per person, depending on the discipline. See '}<Link to={lang === 'id' ? '/id/harga' : '/pricing'} className="inline-link">{lang === 'id' ? 'semua harga' : 'all prices'}</Link>.</p>
+            <p className="small muted">{lang === 'id' ? 'Tarif untuk satu orang. Peserta kedua dikenakan biaya tambahan per sesi jika tersedia. Lihat ' : 'Rates are for one guest. A second guest costs extra on eligible packs. See '}<Link to={lang === 'id' ? '/id/harga' : '/pricing'} className="inline-link">{lang === 'id' ? 'semua harga' : 'all prices'}</Link>.</p>
             <Link to={lang === 'id' ? '/id/paket-personal' : '/programmes'} className="sol-card-link">{t.packs.cta}<ArrowUpRight size={15} /></Link>
             <p className="booking-wa-line"><a href={waPack({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya paket sesi di WhatsApp' : 'Ask about a session pack on WhatsApp'}</a></p>
           </article>
@@ -105,19 +106,19 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
 /** Closing block for every service page: the three ways to book this discipline. */
 export function WaysToBook({ serviceTitle, serviceSlug }: { serviceTitle: string; serviceSlug: string }) {
   const name = serviceTitle.toLowerCase()
-  const groupOk = serviceSlug !== 'boxing-fitness'
+  const groupOk = allowsGroup(serviceSlug)
   return (
     <section className="sol-section sol-section--stone ways-to-book">
       <div className="shell">
         <div className="sol-section-head">
           <p className="sol-eyebrow">Ways to book</p>
-          <h2>Book {name} as a group session, a personal pack or for your company.</h2>
+          <h2>{groupOk ? `Book ${name} as a group session, a personal pack or for your company.` : `Book ${name} privately.`}</h2>
         </div>
         <div className="sol-grid-3">
           <article className="sol-card">
             <p className="sol-card-tag">Group session</p>
-            <h3>{groupOk ? 'Your group, one flat price' : 'Boxing stays one guest only'}</h3>
-            <p>{groupOk ? 'One session at a time for up to ' + PRICING.groupSession.maxGuests + ' people at your villa or home.' : 'Pad-only boxing is coached one to one. For a group, pick yoga, Pilates, strength or dance fitness.'}</p>
+            <h3>{groupOk ? 'Your group, one flat price' : 'Alternatives for groups'}</h3>
+            <p>{groupOk ? 'One session at a time for up to ' + PRICING.groupSession.maxGuests + ' people at your villa or home.' : 'For three or more guests, choose yoga, strength, mobility, Pilates or dance fitness.'}</p>
             <Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link>
             {groupOk && <p className="booking-wa-line"><a href={waGroup()} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a group session on WhatsApp</a></p>}
           </article>

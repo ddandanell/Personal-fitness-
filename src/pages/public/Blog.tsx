@@ -97,6 +97,7 @@ export function BlogArticle() {
               headline: note.title,
               description: note.summary,
               datePublished: '2026-11-14',
+              ...(['train-in-a-bali-villa', 'jakarta-apartment-session', 'what-your-quote-contains', 'programmes-versus-drop-in'].includes(note.slug) ? { dateModified: '2026-12-19' } : {}),
               wordCount: words,
               inLanguage: 'en',
               mainEntityOfPage: SITE_ORIGIN + '/resources/' + note.slug,

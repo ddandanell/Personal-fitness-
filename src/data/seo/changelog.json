@@ -5500,6 +5500,62 @@
    "kind": "on-page",
    "reason": "Updated booking links or pack eligibility on the page.",
    "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/id/solusi",
+   "date": "2026-12-19",
+   "primary": "solusi kebugaran wellness indonesia",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/resources/jakarta-apartment-session",
+   "date": "2026-12-19",
+   "primary": "jakarta apartment training lobby",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/resources/personal-trainer-for-hotel-guests-bali",
+   "date": "2026-12-19",
+   "primary": "personal trainer for hotel guests bali",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/resources/train-in-a-bali-villa",
+   "date": "2026-12-19",
+   "primary": "how to set up a villa for a workout",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/travel-personal-trainer",
+   "date": "2026-12-19",
+   "primary": "travel personal trainer",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/id/solusi/agen-perjalanan",
+   "date": "2026-12-19",
+   "primary": "mitra wellness agen perjalanan bali",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/resources/what-your-quote-contains",
+   "date": "2026-12-19",
+   "primary": "personal training quote",
+   "kind": "on-page",
+   "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
+   "evaluateOn": "2027-01-16"
   }
  ]
 }

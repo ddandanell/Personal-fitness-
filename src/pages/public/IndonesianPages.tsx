@@ -195,13 +195,12 @@ export function IndonesianGroupSessions() {
         ['Pesta lajang & perayaan', 'Sesi dance fitness atau yoga untuk membuka atau menutup akhir pekan perayaan.'],
       ]} />
 
-      <Cards eyebrow="Jenis sesi" title="Pilih aktivitas yang diinginkan grup Anda" lead="Boxing hanya dengan pad tetap satu lawan satu, sehingga tidak ditawarkan sebagai sesi grup." items={[
+      <Cards eyebrow="Jenis sesi" title="Pilih aktivitas yang diinginkan grup Anda" lead="Pilih salah satu dari lima aktivitas berikut. Meditasi terpandu hanya tersedia untuk satu atau dua orang. Latihan tinju dengan pad hanya untuk satu orang." items={[
         ['Yoga', 'Kelas mengalir atau lembut untuk seluruh grup.'],
         ['Mat Pilates', 'Latihan core dan postur di atas matras, tanpa reformer.'],
         ['Sirkuit kekuatan', 'Berat badan, resistance band dan beban portabel dalam beberapa pos.'],
         ['Zumba & dance fitness', 'Kardio dengan musik yang cocok untuk perayaan.'],
         ['Mobilitas', 'Gerakan ringan dan peregangan setelah perjalanan atau berselancar.'],
-        ['Meditasi terpandu', 'Penutup hari yang tenang untuk grup.'],
       ]} />
 
       <Steps eyebrow="Cara kerja" title="Dari pesan Anda ke sesi di villa" dark steps={[
@@ -217,7 +216,7 @@ export function IndonesianGroupSessions() {
           <div className="sol-section-head">
             <p className="sol-eyebrow">Minta penawaran</p>
             <h2>Minta penawaran sesi grup</h2>
-            <p className="sol-lead">Pilih jenis sesi dan area. Kami membalas dengan satu penawaran tertulis untuk seluruh grup.</p>
+            <p className="sol-lead">Konfirmasikan izin pengelola dan jumlah peserta. Contoh pesan untuk kami, “Kami berenam ingin yoga di Sanur hari Sabtu pukul 08.00 WITA. Pengelola mengizinkan instruktur masuk dan ada teras tertutup. Apakah tersedia enam matras?” Untuk lebih dari {MAX} orang, minta penawaran khusus.</p>
           </div>
           <Link to="/id/harga" className="text-link">Bandingkan harga paket dan sesi grup</Link>
           <QuoteRequest initialProgramme="group-session" groupOnly />
@@ -302,7 +301,7 @@ export function IndonesianPersonalPacks() {
               'Jumlah sesi yang jelas, bukan keanggotaan terbuka',
               'Nama instruktur tercantum di penawaran tertulis',
               'Masa berlaku untuk sesi yang belum terpakai, tertulis di penawaran',
-              'Perubahan jadwal gratis hingga 24 jam sebelum sesi, jika memungkinkan. Kurang dari 24 jam, sesi tetap dikenakan biaya. Deposit mengonfirmasi setiap pemesanan, sesuai penawaran tertulis Anda.',
+              'Perubahan jadwal gratis hingga 24 jam sebelum sesi, jika memungkinkan. Kurang dari 24 jam, sesi tetap dikenakan biaya. Ikuti petunjuk pembayaran pada penawaran tertulis Anda.',
             ].map((item) => <li key={item}><Check size={18} aria-hidden="true" /><span>{item}</span></li>)}
           </ul>
         </div>
@@ -313,7 +312,7 @@ export function IndonesianPersonalPacks() {
           <div className="sol-section-head">
             <p className="sol-eyebrow">Minta penawaran</p>
             <h2>Minta penawaran paket personal</h2>
-            <p className="sol-lead">Pilih disiplin, ukuran paket dan area. Kami membalas dengan penawaran tertulis sebelum Anda membayar.</p>
+            <p className="sol-lead">Untuk paket 3, 5 atau 10 sesi, kirim tanggal dan jam yang Anda inginkan untuk setiap latihan, termasuk satu jadwal cadangan. Sebelum membayar, periksa ketersediaan instruktur, tanggal terakhir penggunaan paket dan ketentuan perubahan jadwal pada penawaran tertulis.</p>
           </div>
           <Link to="/id/harga" className="text-link">Bandingkan harga paket dan sesi grup</Link>
           <QuoteRequest packRef={packRef} initialProgramme="pack-3" />
@@ -492,6 +491,7 @@ export function IndonesianSolutionsHub() {
 /* --------------------------- /id/solusi/perusahaan --------------------------- */
 
 const CORPORATE_FAQS_ID: Item[] = [
+  ['Apa yang perlu disiapkan tim HR untuk kelas rutin?', 'Kirim alamat kantor, kapasitas ruangan, jumlah peserta setiap kelas, hari dan jam pilihan serta tanggal mulai. Sertakan aturan akses dan kontak penanggung jawab di lokasi. Minta jadwal dan rincian penagihan per periode dalam proposal.'],
   ['Apakah sesi bisa diadakan di kantor kami di Jakarta?', 'Ya. Kami datang ke kantor, ruang rapat, rooftop atau area terbuka di Jakarta Selatan dan Jakarta Pusat, serta di area kantor lain atas permintaan.'],
   ['Berapa kali sesi per minggu?', 'Umumnya 1x atau 2x seminggu. Ritme lain bisa disepakati sesuai jadwal tim Anda.'],
   ['Bagaimana cara memulai?', 'Mulai dengan satu sesi percobaan untuk tim Anda. Jika cocok, lanjut ke langganan bulanan.'],
@@ -569,6 +569,7 @@ export function IndonesianCorporate() {
 export function IndonesianRetreats() {
   const photo = SOLUTION_PHOTOS.retreats
   const faqs: Item[] = [
+    ['Bagaimana menyusun dua kelas berturut-turut?', 'Catat jam mulai dan selesai, jumlah peserta, kapasitas tempat serta kebutuhan matras untuk setiap kelas. Sisipkan waktu untuk membersihkan alat dan pergantian peserta. Siapkan ruang cadangan jika hujan dan sepakati kapan kelas dipindahkan.'],
     ['Apakah Anda membawa peralatan?', 'Ya. Kami membawa matras dan peralatan portabel yang sesuai dengan jumlah peserta dan jenis sesi.'],
     ['Disiplin apa saja yang tersedia?', 'Yoga, kekuatan, mat Pilates, mobilitas, dance fitness dan meditasi terpandu.'],
     ['Bagaimana harga retreat dihitung?', 'Setiap retreat mendapat proposal tertulis khusus sesuai tanggal, jumlah peserta dan jadwal.'],
@@ -640,7 +641,7 @@ export function IndonesianPropertyManagers() {
         ['Tanpa pekerjaan bagi tim Anda', 'Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
       ]} />
       <Steps eyebrow="Cara kerja" title="Tamu memesan, kami menjalankan, Anda dibayar setiap bulan" dark steps={[
-        ['01', 'Anda merekomendasikan kami', 'Bagikan tautan, kartu QR atau WhatsApp kami ke tamu sebelum atau selama masa tinggal.'],
+        ['01', 'Anda merekomendasikan kami', 'Bagikan tautan atau kode QR khusus properti Anda. Jika tamu beralih ke WhatsApp, minta mereka menyertakan kode mitra pada pesan pertama. Cocokkan rujukan dengan laporan bulanan dan beri tahu kami jika ada yang terlewat.'],
         ['02', 'Tamu memesan', 'Tamu Anda memesan sesi grup atau paket personal ke kami dan menerima penawaran tertulis.'],
         ['03', 'Kami menjalankan sesi', 'Instruktur kami datang ke villa atau properti membawa peralatan dan menjalankan sesi.'],
         ['04', 'Komisi dibayar bulanan', 'Setiap bulan Anda menerima laporan pemesanan tamu dan komisi Anda.'],
@@ -683,6 +684,7 @@ export function IndonesianPropertyManagers() {
 export function IndonesianTravelAgencies() {
   const photo = SOLUTION_PHOTOS['travel-agencies']
   const faqs: Item[] = [
+    ['Bagaimana mengonfirmasi sesi di beberapa lokasi?', 'Kirim satu baris untuk setiap pemberhentian berisi tanggal, waktu setempat, nama penginapan, jumlah peserta dan izin penggunaan ruang. Tandai hari perpindahan dan jam alternatif. Periksa konfirmasi tertulis untuk setiap lokasi sebelum membagikan jadwal kepada tamu.'],
     ['Bagaimana agen menerima harga paket?', 'Kirim jumlah tamu, lokasi, tanggal dan jenis sesi. Kami mengirim proposal tertulis khusus dengan harga paket, yang termasuk dan jadwal.'],
     ['Bisakah Anda menangani itinerary di beberapa lokasi?', 'Ya. Kami mengatur sesi di Canggu, Seminyak, Ubud, Sanur dan Uluwatu, dan dapat mengirim instruktur untuk Lombok, Sumba, Komodo dan tujuan lain di Indonesia.'],
     ['Berapa lama waktu yang dibutuhkan?', 'Semakin awal semakin baik, terutama untuk grup besar. Kirim detail lewat WhatsApp dan kami konfirmasi ketersediaan.'],
@@ -732,6 +734,7 @@ export function IndonesianTravelAgencies() {
 export function IndonesianRemoteIndonesia() {
   const photo = SOLUTION_PHOTOS['remote-indonesia']
   const faqs: Item[] = [
+    ['Siapa yang mengatur transportasi dan penginapan instruktur?', 'Sepakati pembagian tugas dalam proposal sebelum memesan tiket. Cantumkan titik penjemputan, jadwal kapal atau pesawat, tempat menginap, pihak yang memesan dan menanggung biaya serta rencana jika perjalanan tertunda. Kami memeriksa kelayakan setiap lokasi terlebih dahulu.'],
     ['Ke mana instruktur bisa datang?', 'Ke pulau pribadi, yacht, resor terpencil dan estate di seluruh Indonesia, misalnya Komodo, Raja Ampat, Sumba dan Mentawai. Kelayakan dicek untuk setiap tujuan.'],
     ['Berapa lama penugasannya?', 'Charter singkat 3–14 hari, residensi musiman 1–3 bulan, atau penempatan jangka panjang.'],
     ['Bagaimana harga dihitung?', 'Setiap penugasan mendapat proposal tertulis khusus yang mencakup perjalanan, akomodasi dan jadwal.'],

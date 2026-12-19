@@ -15,3 +15,9 @@ The production release b024ec1 was verified on the public domain. All 121 sitema
 The updated verify:live command checks the full inventory against its expected index settings, both sitemaps, 208 images and 69 permanent redirects in both forms. It checks the revision at the start and end of the run. Run npm run verify:live -- followed by the full published SHA. The test never submits an enquiry.
 
 The final contextual link pass adds navigation between the active booking walkthrough and packs, the enquiry form and terms, the city guides and their locations, and related policy and service pages. Verify all 590 package source and destination pairs in main content, excluding sitewide navigation and the generated related block.
+
+## Six-month framework
+
+All 180 substantive inputs in the uploaded framework match the launch kit. The site covers the 15 active guide questions through existing owner pages and related guides. Sanur and Central Jakarta use visitor checklists pending evidence for named venue examples. Keep the three excluded topics on hold. The 18 existing warnings count dedicated guides and are separate from these in-page answers.
+
+Group eligibility is consistent across the English and Indonesian offers and forms. The services page starts with the visitor’s goal and the homepage ends with quote choices after FAQs and the business route. Each release checks the main-content links in scripts/seo/contextual-links.json. When changing a destination, review its intent, update the link plan, maintain any applicable redirect and run the release suite.

@@ -83,10 +83,12 @@ export default function GroupSessions() {
             <p className="sol-eyebrow">Group price</p>
             <h2>One flat price per group session.</h2>
             <p className="sol-lead">Book one group session at a time. The price covers the whole group, the instructor and the equipment, and travel in Canggu, Seminyak, Sanur and Ubud.</p>
+            <h3>What if a sixth guest joins?</h3>
+            <p>Five guests pay {formatPrice(PRICING.groupSession.tiers[0].price)} in total. With a sixth guest, the whole group pays {formatPrice(PRICING.groupSession.tiers[1].price)}. Before confirming, check that six people can stretch without touching and that the villa allows an outside coach. Ask us to update the quote and equipment list.</p>
           </div>
           <article className="sol-card sol-card--featured">
             <p className="sol-card-tag">Group session · {PRICING.groupSession.durationMin} min</p>
-            <h3>Up to {MAX} people</h3>
+            <h3>3 to {MAX} people</h3>
             <ul className="booking-pack-list">
               {PRICING.groupSession.tiers.map((tier) => <li key={tier.label}><span>{tier.label}</span><strong>{formatPrice(tier.price)}</strong></li>)}
               <li><span>More than 10 people</span><strong>On request</strong></li>

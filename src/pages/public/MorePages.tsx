@@ -487,6 +487,8 @@ export function ServicesHub() {
 
       <section className="sol-section">
         <div className="shell">
+          <h2>Choose an activity for your goal</h2>
+          <p className="sol-lead">For a stronger lifting routine, start with strength training. For control on the mat, try Pilates. Choose yoga for a flowing practice, mobility for a focused range of motion, or dance fitness for a workout set to music.</p>
           <div className="service-card-grid">
             {indexableServices.map((service, index) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>

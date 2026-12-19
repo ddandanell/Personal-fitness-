@@ -14,8 +14,9 @@ import { BookingPaths } from '@/components/BookingPaths'
 const ID_SEO = seoOverride('/id')
 
 const faqs = [
+  ['Bagaimana cara memastikan siapa yang akan datang?', 'Sebelum membayar, cocokkan nama instruktur, tanggal, jam, lokasi, jumlah peserta, peralatan dan total biaya pada penawaran tertulis. Jika nama berubah, minta konfirmasi tertulis yang baru sebelum memberikan izin masuk kepada pengelola.'],
   ['Apa itu personal trainer datang ke rumah?', 'PersonalFitness.id mengirim pelatih ke villa atau rumah Anda di klaster Bali dan Jakarta yang kami terbitkan. Sesi berlangsung di ruang Anda, bukan di studio walk-in Denpasar.'],
-  ['Berapa harganya?', 'Latihan privat tersedia dalam paket 3, 5 atau 10 sesi, jadi minimal 3 sesi. Harga sesi grup ditentukan untuk 3–5 atau 6–10 orang. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Ada biaya tambahan untuk peserta kedua saat yoga dan meditasi. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
+  ['Berapa harganya?', 'Latihan privat tersedia dalam paket 3, 5 atau 10 sesi, jadi minimal 3 sesi. Harga sesi grup ditentukan untuk 3–5 atau 6–10 orang. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Peserta kedua dikenakan biaya tambahan per sesi untuk paket yang dapat diikuti berdua. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
   ['Mengapa lebih mahal dari pelatih lepas?', 'Kami sendiri yang memberikan sesi dengan instruktur kami, mengecek lokasi dan jam, lalu menamai instruktur di kutipan. Cadangan disebut jika tersedia. Tarif WhatsApp lepas tanpa kutipan adalah produk lain.'],
   ['Berapa minimal pemesanan latihan privat?', 'Minimal 3 sesi. Latihan privat dijual dalam paket 3, 5 atau 10 sesi. Untuk 3 orang atau lebih sekaligus, pesan sesi grup dengan satu harga tetap.'],
   ['Apakah ada sesi perkenalan gratis?', 'Tidak. Kunjungan pertama juga dikutip secara tertulis. Kami tidak menjual intro gratis yang kemudian ditarik di chat.'],
@@ -111,7 +112,7 @@ export default function IndonesianHome() {
 
       <section className="section" lang="id">
         <div className="content-shell faq-list">
-          <div className="section-title"><div><Eyebrow>Pertanyaan</Eyebrow><h2>Kutipan, zona, dan konfirmasi.</h2></div></div>
+          <div className="section-title"><div><Eyebrow>Pertanyaan</Eyebrow><h2>Penawaran, area layanan, dan konfirmasi.</h2></div></div>
           {faqs.map(([question, answer]) => (
             <details className="faq-item" key={question}>
               <summary><span>{question}</span></summary>

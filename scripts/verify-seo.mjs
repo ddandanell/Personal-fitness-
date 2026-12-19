@@ -3,6 +3,10 @@ import assert from 'node:assert/strict'
 import crypto from 'node:crypto'
 import { createServer } from 'vite'
 const manifest = JSON.parse(await fs.readFile('dist/route-manifest.json', 'utf8'))
+const linkPlan = JSON.parse(await fs.readFile('scripts/seo/contextual-links.json', 'utf8'))
+const activePaths = new Set(manifest.filter(r => !r.noindex).map(r => r.path))
+for (const path of Object.keys(linkPlan)) assert.ok(activePaths.has(path), path + ': review links for excluded source')
+let contextualLinks = 0
 const images = JSON.parse(await fs.readFile('src/data/page-images.json', 'utf8'))
 const lock = JSON.parse(await fs.readFile('seo-keyword-lock.json', 'utf8'))
 const sitemap = await fs.readFile('dist/sitemap-pages.xml','utf8') + await fs.readFile('dist/sitemap-posts.xml','utf8')
@@ -46,6 +50,17 @@ try {
   const description=html.match(/<meta name="description" content="([^"]+)"/)?.[1]
   assert.equal(canonical,route.canonical,route.path+': canonical mismatch')
   if(!route.noindex) {
+   // A footer or generated related list cannot replace a contextual booking link.
+   const body = main.replace(/<section\b[^>]*class="seo-related"[^>]*>[\s\S]*?<\/section>/g, '')
+   const links = new Set()
+   for (const [, href] of body.matchAll(/<a\b[^>]*\shref="([^"]+)"/g)) {
+    const url = new URL(href, canonical)
+    if (url.origin === 'https://www.personalfitness.id') links.add(url.pathname)
+   }
+   for (const target of linkPlan[route.path] || []) {
+    assert.ok(activePaths.has(target) && links.has(target), route.path + ': missing or excluded contextual link to ' + target)
+    contextualLinks++
+   }
    assert.equal(canonical,'https://www.personalfitness.id'+route.path,route.path+': expected self canonical')
    assert.ok(sitemap.includes('<loc>'+canonical+'</loc>'),route.path+': absent from sitemap')
    assert.ok(!titles.has(title),route.path+': duplicate title');titles.add(title)
@@ -76,5 +91,5 @@ try {
  }
  const local=report.filter(x=>x.localMinimum)
  await fs.writeFile('docs/seo/page-audit.json',JSON.stringify({generatedAt:new Date().toISOString(),pages:report,locationPages:local.length,minimumLocationWords:Math.min(...local.map(x=>x.mainWords)),uniquePrimaryImages:hashes.size},null,2)+'\n')
- console.log(JSON.stringify({passed:true,pages:report.length,locationPages:local.length,minimumLocationWords:Math.min(...local.map(x=>x.mainWords)),uniquePrimaryImages:hashes.size,lockedKeywords:keywordOwners.size}))
+ console.log(JSON.stringify({passed:true,contextualLinks,pages:report.length,locationPages:local.length,minimumLocationWords:Math.min(...local.map(x=>x.mainWords)),uniquePrimaryImages:hashes.size,lockedKeywords:keywordOwners.size}))
 }finally{await server.close()}

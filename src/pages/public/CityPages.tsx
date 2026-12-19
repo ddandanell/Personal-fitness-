@@ -11,6 +11,7 @@ import QuoteRequest from '@/components/QuoteRequest'
 import { areaPockets, cities, getArea, getService, quoteAreas, type City } from '@/data/catalog'
 import { LocationClusters } from '@/components/SiteBlocks'
 import { indexableBlogPosts } from '@/data/blog'
+import { formatPrice, PRICING } from '@/data/pricing'
 import { faqs } from '@/data/content'
 import { CITY_SERVICE_RELEASED, INDEXABLE_CITY_SERVICES, indexableServices, offerState, sessionPhoto } from '@/data/publicOffer'
 import StructuredData from '@/components/StructuredData'
@@ -101,6 +102,11 @@ export function CityPage({ city }: { city: City }) {
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Find your Jakarta neighbourhood'}</h2><p>{city === 'Bali' ? 'Check villa access, travel coverage and training space in your area.' : 'Choose the address where you will train. Each guide covers local access, session ideas and what to include in your booking.'}</p></div></div>
           <LocationClusters city={city} />
+          {city === 'Bali' ? (
+            <p>Moving villas mid-pack? See <Link to="/resources/train-in-a-bali-villa">how to split visits between two Bali addresses</Link>.</p>
+          ) : (
+            <p>Deciding where to train? Compare <Link to="/resources/jakarta-apartment-session">your living room and a shared apartment gym</Link>.</p>
+          )}
         </div>
       </section>
       {guide && <JakartaPlan guide={guide} />}
@@ -239,6 +245,22 @@ export function AreaPage() {
         </div>
       </section>
       {guide && <JakartaQuestions guide={guide} area={area} />}
+      {area.slug === 'sanur' && (
+        <section className="section-compact">
+          <div className="content-shell">
+            <h2>Will the hotel gym be open before breakfast?</h2>
+            <p>Ask reception whether an outside coach can enter at your proposed time, even if your room key already opens the gym. For a 7 am session, check when the visitor desk opens and whether a second guest needs a separate pass. Ask about a dry indoor alternative if the terrace is wet.</p>
+          </div>
+        </section>
+      )}
+      {area.slug === 'central-jakarta' && (
+        <section className="section-compact">
+          <div className="content-shell">
+            <h2>Arranging office access for a visiting coach</h2>
+            <p>Before booking a lunch break, ask the building manager who can register an outside instructor. Confirm the visitor entrance, pass collection time, lift access and permission to bring equipment. Once the quote names the coach, have your office host register that name through the building’s own system.</p>
+          </div>
+        </section>
+      )}
       <LocationGuide area={area} />
       {relatedAreas.length > 0 && (
         <section className="section-compact section-light">
@@ -294,6 +316,15 @@ export function CityServicePage() {
       {guide && <JakartaPlan guide={guide} yoga />}
       {guide && <JakartaQuestions guide={guide} yoga />}
       <DetailedServiceGuide service={service} city={city} />
+      {city === 'Jakarta' && service.slug === 'mat-pilates' && (
+        <section className="section-compact">
+          <div className="content-shell">
+            <h2>Can two mats fit in your apartment?</h2>
+            <p>Lay out two towels the size of mats. Check that both people can sweep their arms out and bend a knee to the side without touching furniture or each other. Leave a path for the instructor and keep the doorway clear.</p>
+            <p>Ask security about lift access for a coach carrying mats. A second participant adds {formatPrice(PRICING.secondPersonPerSession)} per visit. <Link to="/pricing">Check the pack total</Link> and ask for both names on the quote.</p>
+          </div>
+        </section>
+      )}
       {city === 'Bali' && service.slug === 'mat-pilates' && (
         <section className="section-compact">
           <div className="shell split-feature">

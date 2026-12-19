@@ -29,6 +29,7 @@ const steps = [
 ]
 
 const homeFaqs = [
+  ['How can I check who will come to my villa?', 'Ask for the coach’s name on the written quote. Check the date, time, address, equipment and total before paying. If a substitute is proposed, get the new name in writing before updating the villa guest list.'] as (typeof faqs)[number],
   faqs.find((pair) => pair[0].includes('book a personal trainer')),
   faqs.find((pair) => pair[0] === 'How much does a session cost?'),
   faqs.find((pair) => pair[0].includes('different from other Bali')),
@@ -134,6 +135,7 @@ export default function Home() {
             <div>
               <Eyebrow light>How a managed session works</Eyebrow>
               <h2>From first brief to a prepared coach at your door.</h2>
+              <p>Before paying, check <Link to="/resources/what-your-quote-contains"><u>what your written quote should include</u></Link>.</p>
               <p>Learn <Link to="/about"><u>about PersonalFitness.id</u></Link> or browse our <Link to="/resources"><u>fitness guides</u></Link>.</p>
             </div>
             <Link to="/how-it-works" className="button button-light">
@@ -224,24 +226,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sol-section sol-section--stone" id="quote-request">
-        <div className="shell">
-          <div className="sol-section-head">
-            <div>
-              <Eyebrow>Request a written quote</Eyebrow>
-              <h2>Tell us what you need, and receive a clear written quote.</h2>
-              <p className="sol-lead">
-                Complete the brief below to email {COMPANY_EMAIL} or continue directly on WhatsApp. Nothing is confirmed until you approve your written quote.
-              </p>
-            </div>
-          </div>
-          <QuoteRequest />
-          <div style={{ marginTop: '1.25rem' }}>
-            <PolicySummary />
-          </div>
-        </div>
-      </section>
-
       <section className="sol-section">
         <StructuredData data={faqJsonLd(homeFaqs)} />
         <div className="content-shell sol-faq-list">
@@ -269,6 +253,24 @@ export default function Home() {
           <TextLink to="/solutions">Fitness for companies, travel agencies and villa partners</TextLink>
         </div>
       </section>
+      <section className="sol-section sol-section--stone" id="quote-request">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow>Request a written quote</Eyebrow>
+              <h2>Tell us what you need, and receive a clear written quote.</h2>
+              <p className="sol-lead">
+                Complete the brief below to email {COMPANY_EMAIL} or continue directly on WhatsApp. Nothing is confirmed until you approve your written quote.
+              </p>
+            </div>
+          </div>
+          <QuoteRequest />
+          <div style={{ marginTop: '1.25rem' }}>
+            <PolicySummary />
+          </div>
+        </div>
+      </section>
+
       <section className="section final-cta">
         <div className="shell final-cta-inner">
           <Eyebrow light>Begin with a brief</Eyebrow>
