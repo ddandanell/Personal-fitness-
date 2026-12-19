@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T14:22:16.584Z",
+  "generatedAt": "2026-12-19T20:10:45.954Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 1463,
+      "mainWords": 1493,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/id",
-      "mainWords": 1033,
+      "mainWords": 1064,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id",
       "localMinimum": false,
@@ -243,7 +243,7 @@
     },
     {
       "path": "/id/solusi/retreat",
-      "mainWords": 359,
+      "mainWords": 392,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/solusi/retreat",
       "localMinimum": false,
@@ -651,7 +651,7 @@
     },
     {
       "path": "/resources/harga-personal-trainer-ke-rumah-jakarta",
-      "mainWords": 1513,
+      "mainWords": 1511,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/harga-personal-trainer-ke-rumah-jakarta",
       "localMinimum": false,
@@ -1011,7 +1011,7 @@
     },
     {
       "path": "/solutions/retreats",
-      "mainWords": 891,
+      "mainWords": 924,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/retreats",
       "localMinimum": false,

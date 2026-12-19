@@ -271,9 +271,9 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <StructuredData data={siteGraph()} />
       <header className="site-header">
         <div className="shell header-main">
-          <Link to={isId ? '/id' : '/'} className="brand" aria-label="PersonalFitness.id home">
+          <Link to={isId ? '/id' : '/'} className="brand" aria-label={isId ? 'Beranda PersonalFitness.id' : 'PersonalFitness.id home'}>
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
-            <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
+            <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
           </Link>
           <nav className="desktop-nav" aria-label={isId ? 'Navigasi utama' : 'Main navigation'}>
             <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
@@ -306,7 +306,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 id="locations-dropdown-menu"
                 className="nav-dropdown-menu"
                 role="menu"
-                aria-label="Locations menu"
+                aria-label={isId ? 'Menu lokasi' : 'Locations menu'}
               >
                 {(isId ? locationsLinksId : locationsLinks).map((item, idx) => (
                   <Link
@@ -343,7 +343,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 id="solutions-dropdown-menu"
                 className="nav-dropdown-menu"
                 role="menu"
-                aria-label="Solutions menu"
+                aria-label={isId ? 'Menu solusi' : 'Solutions menu'}
               >
                 {(isId ? solutionsLinksId : solutionsLinks).map((item, idx) => (
                   <Link
@@ -382,7 +382,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               onClick={toggleMenu}
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
-              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+              aria-label={menuOpen ? (isId ? 'Tutup menu' : 'Close menu') : (isId ? 'Buka menu' : 'Open menu')}
             >
               {menuOpen ? <X size={22} /> : <Menu size={22} />}
             </button>
@@ -427,7 +427,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           <div className="footer-brand">
             <Link to={isId ? '/id' : '/'} className="brand brand-light">
               <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
-              <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
+              <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
             </Link>
             <p>{isId ? 'Sesi privat di villa, rumah, atau hotel Anda di Bali dan Jakarta, serta penugasan tim di seluruh Indonesia. Instruktur disebutkan pada kutipan tertulis.' : 'Private training at your villa, home, or hotel in Bali and Jakarta, plus team and partner programmes across Indonesia. Your instructor is named on the written quote.'}</p>
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>

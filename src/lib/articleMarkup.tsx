@@ -1,6 +1,7 @@
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import type { ReactNode } from 'react'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
+import { PHOTO_CAPTION, PHOTO_CAPTION_ID } from '@/data/offerCopy'
+import { isIndonesianPath } from '@/data/languagePairs'
 
 function emphasis(text: string, key: string | number): ReactNode {
   if (!text.includes('**')) return <span key={key}>{text}</span>
@@ -21,6 +22,8 @@ function inline(text: string): ReactNode[] {
 }
 
 export function ArticleBody({ markdown }: { markdown: string }) {
+  const { pathname } = useLocation()
+  const photoCaption = isIndonesianPath(pathname) || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta' ? PHOTO_CAPTION_ID : PHOTO_CAPTION
   const blocks = markdown.trim().split(/\n{2,}/)
   return (
     <div className="article-prose">
@@ -32,7 +35,7 @@ export function ArticleBody({ markdown }: { markdown: string }) {
           return (
             <figure key={index} className="article-figure">
               <img src={src} srcSet={`${src.replace('.webp', '-640.webp')} 640w, ${src} 1440w`} sizes="(max-width: 760px) 92vw, 720px" alt={alt} width="1440" height="960" loading="lazy" decoding="async" />
-              <figcaption className="small muted">{PHOTO_CAPTION}</figcaption>
+              <figcaption className="small muted">{photoCaption}</figcaption>
             </figure>
           )
         }

@@ -237,7 +237,7 @@ const PACK_COPY = [
 
 export function IndonesianPersonalPacks() {
   const packRef = useRef<PackSelector>(null)
-  const photo = SOLUTION_PHOTOS.general
+  const photo = { ...SOLUTION_PHOTOS.general, alt: 'Paviliun latihan terbuka di Bali yang disiapkan dengan matras dan peralatan kekuatan portabel untuk sesi grup privat' }
   const data = solutionServiceJsonLd({
     name: 'Paket latihan personal Bali & Jakarta: 3, 5 atau 10 sesi',
     description: 'Latihan personal privat di villa, rumah atau hotel di Bali dan Jakarta dalam paket 3, 5 atau 10 sesi, minimal 3 sesi, dengan penawaran tertulis.',
@@ -431,7 +431,7 @@ const PILLARS_ID: ReadonlyArray<{ slug: SolutionSlug; to: string; tag: string; t
 ]
 
 export function IndonesianSolutionsHub() {
-  const photo = SOLUTION_PHOTOS.general
+  const photo = { ...SOLUTION_PHOTOS.general, alt: 'Paviliun latihan terbuka di Bali yang disiapkan dengan matras dan peralatan kekuatan portabel untuk sesi grup privat' }
   return (
     <div lang="id">
       <StructuredData data={solutionServiceJsonLd({
@@ -499,7 +499,7 @@ const CORPORATE_FAQS_ID: Item[] = [
 ]
 
 export function IndonesianCorporate() {
-  const photo = SOLUTION_PHOTOS.corporate
+  const photo = { ...SOLUTION_PHOTOS.corporate, alt: 'Ruang latihan kekuatan dan kebugaran yang disiapkan untuk sesi latihan rutin tim perusahaan' }
   return (
     <div lang="id">
       <StructuredData data={[
@@ -567,7 +567,7 @@ export function IndonesianCorporate() {
 /* ----------------------------- /id/solusi/retreat ----------------------------- */
 
 export function IndonesianRetreats() {
-  const photo = SOLUTION_PHOTOS.retreats
+  const photo = { ...SOLUTION_PHOTOS.retreats, alt: 'Teras estate villa pribadi di Bali yang ditata untuk program fitness dan gerak retreat beberapa hari' }
   const faqs: Item[] = [
     ['Bagaimana menyusun dua kelas berturut-turut?', 'Catat jam mulai dan selesai, jumlah peserta, kapasitas tempat serta kebutuhan matras untuk setiap kelas. Sisipkan waktu untuk membersihkan alat dan pergantian peserta. Siapkan ruang cadangan jika hujan dan sepakati kapan kelas dipindahkan.'],
     ['Apakah Anda membawa peralatan?', 'Ya. Kami membawa matras dan peralatan portabel yang sesuai dengan jumlah peserta dan jenis sesi.'],
@@ -612,7 +612,7 @@ export function IndonesianRetreats() {
         <div className="shell">
           <div className="sol-section-head">
             <h2>Mitra kami</h2>
-            <p className="sol-lead">Sedang merencanakan retreat lengkap? Pelatih kami memimpin sesi yoga, Pilates, dan latihan kekuatan untuk <a href="https://www.retreatpartners.id/" target="_blank" rel="noopener">Retreat Partners</a>, yang merencanakan dan menjalankan retreat villa pribadi maupun perusahaan di Bali dari awal sampai selesai.</p>
+            <p className="sol-lead">Sedang merencanakan retreat lengkap? Pelatih kami memimpin sesi yoga, Pilates, dan latihan kekuatan untuk <a className="inline-link" href="https://www.retreatpartners.id/" target="_blank" rel="noopener">Retreat Partners</a>, yang merencanakan dan menjalankan retreat villa pribadi maupun perusahaan di Bali dari awal sampai selesai.</p>
           </div>
         </div>
       </section>
@@ -624,7 +624,7 @@ export function IndonesianRetreats() {
 /* ------------------------- /id/solusi/property-manager ------------------------- */
 
 export function IndonesianPropertyManagers() {
-  const photo = SOLUTION_PHOTOS['property-managers']
+  const photo = { ...SOLUTION_PHOTOS['property-managers'], alt: 'Instruktur yoga Indonesia membimbing tamu melakukan peregangan duduk di paviliun villa terbuka di atas sawah Ubud' }
   return (
     <div lang="id">
       <StructuredData data={solutionServiceJsonLd({
@@ -690,7 +690,7 @@ export function IndonesianPropertyManagers() {
 /* -------------------------- /id/solusi/agen-perjalanan -------------------------- */
 
 export function IndonesianTravelAgencies() {
-  const photo = SOLUTION_PHOTOS['travel-agencies']
+  const photo = { ...SOLUTION_PHOTOS['travel-agencies'], alt: 'Instruktur privat membimbing kelompok kecil keluarga dan tamu di teras teduh selama menginap di villa Bali' }
   const faqs: Item[] = [
     ['Bagaimana mengonfirmasi sesi di beberapa lokasi?', 'Kirim satu baris untuk setiap pemberhentian berisi tanggal, waktu setempat, nama penginapan, jumlah peserta dan izin penggunaan ruang. Tandai hari perpindahan dan jam alternatif. Periksa konfirmasi tertulis untuk setiap lokasi sebelum membagikan jadwal kepada tamu.'],
     ['Bagaimana agen menerima harga paket?', 'Kirim jumlah tamu, lokasi, tanggal dan jenis sesi. Kami mengirim proposal tertulis khusus dengan harga paket, yang termasuk dan jadwal.'],
@@ -740,7 +740,7 @@ export function IndonesianTravelAgencies() {
 /* ------------------------- /id/solusi/remote-indonesia ------------------------- */
 
 export function IndonesianRemoteIndonesia() {
-  const photo = SOLUTION_PHOTOS['remote-indonesia']
+  const photo = { ...SOLUTION_PHOTOS['remote-indonesia'], alt: 'Perlengkapan latihan portabel dan perlengkapan pelatih yang disiapkan untuk penugasan di pulau terpencil dan yacht di Indonesia' }
   const faqs: Item[] = [
     ['Siapa yang mengatur transportasi dan penginapan instruktur?', 'Sepakati pembagian tugas dalam proposal sebelum memesan tiket. Cantumkan titik penjemputan, jadwal kapal atau pesawat, tempat menginap, pihak yang memesan dan menanggung biaya serta rencana jika perjalanan tertunda. Kami memeriksa kelayakan setiap lokasi terlebih dahulu.'],
     ['Ke mana instruktur bisa datang?', 'Ke pulau pribadi, yacht, resor terpencil dan estate di seluruh Indonesia, misalnya Komodo, Raja Ampat, Sumba dan Mentawai. Kelayakan dicek untuk setiap tujuan.'],

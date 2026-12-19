@@ -164,8 +164,8 @@ export function CityPage({ city }: { city: City }) {
               {guides.map((post) => (
                 <Link to={'/resources/' + post.slug} className="resource-card" key={post.slug}>
                   <p className="eyebrow">{post.service}</p>
-                  <h3>{post.title}</h3>
-                  <p>{post.description}</p>
+                  <h3 lang={post.lang}>{post.title}</h3>
+                  <p lang={post.lang}>{post.description}</p>
                   <span className="text-link">Read the guide</span>
                 </Link>
               ))}

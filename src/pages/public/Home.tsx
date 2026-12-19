@@ -232,7 +232,7 @@ export default function Home() {
             <h2>Our partners</h2>
           </div>
           <div>
-            <p>Training and good food go together. For meals in your villa, we work with <a href="https://mychef.id/" target="_blank" rel="noopener">myCHEF private chefs in Bali</a>, who also handle catering for villa events and retreats.</p>
+            <p>Training and good food go together. For meals in your villa, we work with <a className="inline-link" href="https://mychef.id/" target="_blank" rel="noopener">myCHEF private chefs in Bali</a>, who also handle catering for villa events and retreats.</p>
           </div>
         </div>
       </section>

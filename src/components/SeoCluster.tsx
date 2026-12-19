@@ -19,7 +19,7 @@ export function Breadcrumbs({ path }: { path: string }) {
           item: SITE_ORIGIN + (item.to === '/' ? '/' : item.to),
         })),
       }} />
-      <nav className="breadcrumbs" aria-label="Breadcrumb">
+      <nav className="breadcrumbs" aria-label={path === '/id' || path.startsWith('/id/') ? 'Remah roti' : 'Breadcrumb'}>
         <ol>
           {crumbs.map((item, index) => (
             <li key={item.to + index}>
@@ -40,7 +40,7 @@ export function RelatedLinks({ path, title = 'Keep exploring' }: { path: string;
   })
   if (!links.length) return null
   return (
-    <section className="seo-related" aria-label="Related pages">
+    <section className="seo-related" aria-label={path === '/id' || path.startsWith('/id/') ? 'Halaman terkait' : 'Related pages'}>
       <div className="shell">
         <p className="eyebrow">{path === '/id' || path.startsWith('/id/') ? 'Jelajahi juga' : title}</p>
         <ul>

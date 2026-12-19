@@ -25,7 +25,7 @@ export default function WhatsAppFloat() {
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => trackWhatsApp('float')}
-        aria-label={`Chat on WhatsApp at ${WHATSAPP_DISPLAY}`}
+        aria-label={isId ? `Chat WhatsApp di ${WHATSAPP_DISPLAY}` : `Chat on WhatsApp at ${WHATSAPP_DISPLAY}`}
       >
         <span className="wa-float-icon" aria-hidden="true">
           <WhatsAppMark />

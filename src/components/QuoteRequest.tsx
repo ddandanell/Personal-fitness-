@@ -213,7 +213,7 @@ function QuoteRequestForm({ packRef, compact = false, isId, params, initialServi
               <option value="">{t.later}</option>
               {cityHubs.map((hub) => {
                 const pockets = areaPockets(hub.slug)
-                const label = (item: typeof hub) => item.name + (item.travelQuote ? ' (by request)' : '')
+                const label = (item: typeof hub) => item.name + (item.travelQuote ? (isId ? ' (atas permintaan)' : ' (by request)') : '')
                 if (!pockets.length) return <option value={hub.slug} key={hub.slug}>{label(hub)}</option>
                 return (
                   <optgroup label={hub.name} key={hub.slug}>

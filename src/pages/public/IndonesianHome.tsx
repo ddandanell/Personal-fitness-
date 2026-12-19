@@ -116,7 +116,7 @@ export default function IndonesianHome() {
             <h2>Mitra kami</h2>
           </div>
           <div>
-            <p>Latihan dan makanan enak saling melengkapi. Untuk makan di villa, kami bekerja sama dengan <a href="https://mychef.id/" target="_blank" rel="noopener">koki pribadi myCHEF di Bali</a>, yang juga menangani katering untuk acara dan retreat di villa.</p>
+            <p>Latihan dan makanan enak saling melengkapi. Untuk makan di villa, kami bekerja sama dengan <a className="inline-link" href="https://mychef.id/" target="_blank" rel="noopener">koki pribadi myCHEF di Bali</a>, yang juga menangani katering untuk acara dan retreat di villa.</p>
           </div>
         </div>
       </section>
