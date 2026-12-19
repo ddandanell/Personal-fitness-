@@ -19,7 +19,7 @@ export function Breadcrumbs({ path }: { path: string }) {
           item: SITE_ORIGIN + (item.to === '/' ? '/' : item.to),
         })),
       }} />
-      <nav className="breadcrumbs" aria-label={path === '/id' || path.startsWith('/id/') ? 'Remah roti' : 'Breadcrumb'}>
+      <nav className="breadcrumbs" aria-label={path === '/id' || path.startsWith('/id/') || path === '/resources/harga-personal-trainer-ke-rumah-jakarta' ? 'Remah roti' : 'Breadcrumb'}>
         <ol>
           {crumbs.map((item, index) => (
             <li key={item.to + index}>
