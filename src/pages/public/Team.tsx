@@ -43,6 +43,7 @@ export default function Team() {
               <Eyebrow>How our team operates</Eyebrow>
               <h2>Managed coordination, named professionals.</h2>
               <p className="sol-lead">Every pack, group session, retreat roster and corporate schedule runs through one coordination desk.</p>
+              <p>Learn <Link to="/about">about PersonalFitness.id</Link> and compare our <Link to="/services">fitness services</Link>.</p>
             </div>
           </div>
 

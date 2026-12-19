@@ -482,7 +482,7 @@ export function IndonesianSolutionsHub() {
         ['Cadangan & keselamatan', 'Instruktur cadangan disiapkan jika tersedia, dan sesi menyesuaikan kondisi cuaca dan tempat.'],
       ]} />
 
-      <LinkBand eyebrow="Mitra villa & perjalanan privat" title="Mencari menu tamu di villa atau latihan di charter privat?" lead="Selain lima jalur di atas, kami bekerja sama dengan pengelola villa dan menawarkan latihan perjalanan di yacht atau pulau privat." links={[['/id/solusi/property-manager', 'Pengelola villa & properti'], ['/travel-personal-trainer', 'Latihan perjalanan privat']]} />
+      <LinkBand eyebrow="Mitra villa & perjalanan privat" title="Mencari menu tamu di villa atau latihan di charter privat?" lead="Selain lima jalur di atas, kami bekerja sama dengan pengelola villa dan menawarkan latihan perjalanan di yacht atau pulau privat." links={[['/id/solusi/property-manager', 'Pengelola villa & properti'], ['/travel-personal-trainer', 'Latihan perjalanan privat'], ['/id/sesi-grup', 'Sesi grup untuk 3 orang atau lebih']]} />
 
       <SolutionsInquiry solutionType="general" heading="Minta proposal B2B yang sesuai kebutuhan" subheading="Sebutkan organisasi, lokasi, tanggal dan jumlah orang. Kami cek kelayakan dan membalas dengan proposal tertulis yang jelas sebelum ada komitmen." />
     </div>

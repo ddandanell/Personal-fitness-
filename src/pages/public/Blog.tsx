@@ -145,6 +145,8 @@ export function BlogArticle() {
               </div>
             )}
             <p>Compare <Link to="/programmes">3, 5 and 10-session packs</Link> or see <Link to="/group-sessions">group sessions for three or more</Link>. Check <Link to="/pricing">the total for your group or pack</Link> before you enquire.</p>
+            {note.slug === 'jakarta-apartment-session' && <p>Check <Link to="/jakarta">Jakarta service areas</Link> before arranging apartment access.</p>}
+            {note.slug === 'train-in-a-bali-villa' && <p>Check <Link to="/bali">Bali travel coverage</Link> for your villa.</p>}
             {note.slug === 'couples-private-yoga' && <p>For other locations, see <Link to="/private-yoga">private yoga at home</Link>.</p>}
             <Link to="/contact" className="button button-primary">Use this in an enquiry<ArrowUpRight size={16} /></Link>
           </div>
@@ -209,6 +211,9 @@ export function BlogArticle() {
         <div className="article-layout">
           <article>
             <ArticleBody markdown={post.body} />
+            {['personal-trainer-for-hotel-guests-bali', 'rainy-season-workout-bali'].includes(post.slug) && <p>Check <Link to="/bali">Bali training locations and travel rules</Link> for your accommodation.</p>}
+            {post.slug === 'private-wellness-villa-estate-buyout' && <p>For a multi-day stay, explore <Link to="/solutions/retreats">retreat staffing</Link>. For an island estate, review <Link to="/solutions/remote-indonesia">remote travel arrangements</Link>.</p>}
+            {post.slug === 'travel-training-couples-and-groups' && <p>Staying in Bali or Jakarta? Compare <Link to="/group-sessions">a single local group session</Link> for three or more guests.</p>}
             <div className="article-cta">
               <p>See <Link to={safeLanding}>{safeLandingLabel}</Link> for details. Contact us on WhatsApp at {WHATSAPP_DISPLAY} or email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>.</p>
               <div className="cluster">

@@ -21,7 +21,7 @@ const steps = [
   {
     id: '03',
     name: 'Instructor & equipment',
-    text: 'We assign one of our own qualified instructors for your discipline and area—plus a backup where available—and confirms any mats or portable gear to bring.',
+    text: 'We assign one of our own qualified instructors for your discipline and area—plus a backup where available—and confirm any mats or portable gear to bring.',
   },
   {
     id: '04',
@@ -146,7 +146,7 @@ export default function WellnessHowItWorks() {
             <ul className="sol-checklist">
               <li><Check size={17} aria-hidden="true" /><span>A full 60-minute coached workout, yoga, Pilates, or mobility session—never a 15-minute pitch.</span></li>
               <li><Check size={17} aria-hidden="true" /><span>Live assessment of your room, floor surface, equipment, and movement baseline built into the opening minutes.</span></li>
-              <li><Check size={17} aria-hidden="true" /><span>Start with a 3-session personal pack (or a flat-rate <Link to="/group-sessions">group session</Link> for 3–10 guests) with zero hidden surcharges.</span></li>
+              <li><Check size={17} aria-hidden="true" /><span>Start with a <Link to="/programmes">3-session personal pack</Link> or choose a <Link to="/group-sessions">group session</Link> for three or more guests.</span></li>
             </ul>
           </div>
         </div>

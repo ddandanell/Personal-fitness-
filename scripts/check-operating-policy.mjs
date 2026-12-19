@@ -4,6 +4,7 @@ import { createServer } from 'vite'
 
 const manifest = JSON.parse(await fs.readFile('dist/route-manifest.json', 'utf8'))
 const textOf = html => html.replace(/<script\b[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+const includedBaliAreas = ['Canggu', 'Seminyak', 'Sanur', 'Ubud']
 let checked = 0
 const COMMISSION_PAGES = new Set(['/solutions/property-managers', '/id/solusi/property-manager'])
 for (const page of manifest) {
@@ -31,6 +32,11 @@ const teamMain = team.match(/<main\b[\s\S]*?<\/main>/)?.[0] || ''
 assert.ok(!/<img[^>]+(?:professionals|founder|coach)/.test(teamMain), 'Public coach photos remain held')
 const server = await createServer({server:{middlewareMode:true},appType:'custom',logLevel:'error'})
 try {
+  const { TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } = await server.ssrLoadModule('/src/data/offerCopy.ts')
+  for (const text of [TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID]) {
+    for (const area of includedBaliAreas) assert.ok(text.includes(area), area + ': missing from travel terms')
+    assert.doesNotMatch(text, /Uluwatu/i, 'Uluwatu remains on request')
+  }
   const {partner} = await server.ssrLoadModule('/src/config/partner.ts')
   const {getService,sessionQuote} = await server.ssrLoadModule('/src/villa-demo/data.ts')
   assert.equal('COMMISSION_PCT' in partner, false)
@@ -50,4 +56,4 @@ try {
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.pdf')).size>100000,true)
   assert.equal((await fs.stat('public/partners/villa-wellness-menu.png')).size>100000,true)
 } finally {await server.close()}
-console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:5,boxingGuests:1,partnerCommission:'no percentage public; wording only on /solutions/property-managers and /id/solusi/property-manager',designedPartnerAssets:2}))
+console.log(JSON.stringify({passed:true,policyPages:checked,includedBaliAreas:includedBaliAreas.length,boxingGuests:1,partnerCommission:'no percentage public; wording only on /solutions/property-managers and /id/solusi/property-manager',designedPartnerAssets:2}))

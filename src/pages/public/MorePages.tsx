@@ -279,6 +279,7 @@ export function Standards() {
             ['04', 'Safety and conduct', 'Safeguarding, data conduct and a way to suspend someone quickly.'],
             ['05', 'Backup', 'A backup instructor is named where available. We will not confirm a session we cannot staff.'],
           ].map(([n, t, c]) => <article key={n}><span className="process-number">{n}</span><div><h2>{t}</h2><p>{c}</p></div></article>)}
+          <p>See how <Link to="/team">our team</Link> matches coaches to <Link to="/services">individual services</Link> and read our <Link to="/safety">session safety guidance</Link>.</p>
         </div>
       </section>
       <CtaBand dark title="Ask who would be sent." copy="You can name a preference. Confirmation still waits on the diary and a written quote." to="/contact" label="Check availability" />
@@ -962,6 +963,7 @@ export function ContactPage() {
           </div>
 
           <QuoteRequest />
+          <p className="small muted">Before sending your enquiry, review our <Link to="/privacy">privacy notice</Link> and <Link to="/terms">booking terms</Link>.</p>
           <div style={{ marginTop: '1.25rem' }}>
             <PolicySummary />
           </div>
@@ -1206,6 +1208,10 @@ export function LegalPage({ kind }: { kind: 'privacy' | 'terms' | 'refunds' | 's
               {block.slice(1).map((p) => <p key={p}>{p}</p>)}
             </div>
           ))}
+          {kind === 'terms' && <p>Changing your plans? Check the <Link to="/refunds-rescheduling">refund and rescheduling policy</Link>.</p>}
+          {kind === 'refunds' && <p>For payment and confirmation rules, see the <Link to="/terms">booking terms</Link>.</p>}
+          {kind === 'safety' && <p>Review our <Link to="/professional-standards">coaching standards</Link> and <Link to="/how-it-works">how we prepare for your session</Link>.</p>}
+          {kind === 'editorial' && <p>Browse our <Link to="/resources">published fitness guides</Link>.</p>}
           <Link to="/contact" className="button button-primary">{copy.cta}<ArrowUpRight size={16} /></Link>
         </Prose>
       </section>

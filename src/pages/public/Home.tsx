@@ -134,6 +134,7 @@ export default function Home() {
             <div>
               <Eyebrow light>How a managed session works</Eyebrow>
               <h2>From first brief to a prepared coach at your door.</h2>
+              <p>Learn <Link to="/about"><u>about PersonalFitness.id</u></Link> or browse our <Link to="/resources"><u>fitness guides</u></Link>.</p>
             </div>
             <Link to="/how-it-works" className="button button-light">
               Read the full process

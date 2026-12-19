@@ -82,6 +82,7 @@ function FaqBlock({ items, title }: { items: Array<[string, string]>; title: str
       <StructuredData data={faqJsonLd(items)} />
       <div className="content-shell faq-list">
         <SectionTitle eyebrow="Questions" title={title} />
+        <p>Organising a programme for clients or staff? Explore <Link to="/solutions">wellness services for businesses and travel partners</Link>.</p>
         {items.map(([q, a]) => (
           <details className="faq-item" key={q}>
             <summary><span>{q}</span></summary>

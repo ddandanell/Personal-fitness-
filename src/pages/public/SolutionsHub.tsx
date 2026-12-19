@@ -195,6 +195,7 @@ export function SolutionsHub() {
           <div>
             <p className="sol-eyebrow">Villa & Private Travel Partners</p>
             <h2>Looking for in-villa guest menus or private charter training?</h2>
+            <p>For a single local event, see <Link to="/group-sessions">group sessions for three or more guests</Link>.</p>
             <p className="sol-lead">
               Alongside our five tracks, we run a villa partner programme and private yacht or island travel training.
             </p>
