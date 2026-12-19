@@ -7,3 +7,9 @@ History review covered 117 commits, earlier sitemap files, page audits, redirect
 The release checks cover snippet ranges, unique owners, guide CTAs, reciprocal language pairs, booking links, configured prices and 11 offers in each language. Group availability uses the same rules in the service table and quote forms. Submitted website enquiries emit generate_lead after acceptance. A click or quote is insufficient evidence for a purchase event.
 
 The editorial queue holds overlapping quote advice and drafts with excluded commercial targets. Review 15 active pages without a dedicated guide separately from three excluded warnings. In Search Console inspect /programmes, /group-sessions, /pricing, their Indonesian counterparts, /bali/canggu and the two city strength pages first. Compare paid bookings and owner impressions at 28 and 56 days against the prior periods. Latest local GSC archive ends on 1 December. No ranking or booking increase has been measured.
+
+## Verification
+
+The production release b024ec1 was verified on the public domain. All 121 sitemap paths, 43 assigned guide links, 10 language pairs and all 138 canonical and slash redirect tests passed. Twelve excluded pages retained noindex. The remaining 173 intentionally removed paths returned HTTP 410. The first probe of /balance-and-mobility caught the previous response during rollout. Repeated uncached probes and the complete rescan confirmed a direct 301 to /mobility-coaching for both variants.
+
+The updated verify:live command checks the full inventory against its expected index settings, both sitemaps, 208 images and 69 permanent redirects in both forms. It checks the revision at the start and end of the run. Run npm run verify:live -- followed by the full published SHA. The test never submits an enquiry.
