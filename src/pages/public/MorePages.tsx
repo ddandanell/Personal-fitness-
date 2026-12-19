@@ -2,7 +2,8 @@ import { waGeneral, waGroup, waPack } from '@/data/whatsapp'
 import { PolicySummary } from '@/components/PolicyLines'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import { ArrowUpRight, Check, Plus, ShieldCheck } from 'lucide-react'
-import { Link, useParams } from 'react-router'
+import { useEffect, useRef } from 'react'
+import { Link, useLocation, useParams } from 'react-router'
 import { Eyebrow, IntroText, PageIntro, ParallaxImage, SectionTitle } from '@/components/Primitives'
 import { CtaBand, LocationClusters, ProgrammeGrid, Prose } from '@/components/SiteBlocks'
 import { TravelTeaser } from './TravelTraining'
@@ -840,6 +841,19 @@ export function PricingPage() {
 }
 
 export function ContactPage() {
+  const { hash } = useLocation()
+  const brief = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (new URLSearchParams(hash.slice(1)).get('city') !== 'Jakarta') return
+    // The shared layout resets scroll on navigation. Land on the prefilled form afterwards.
+    const frame = requestAnimationFrame(() => {
+      brief.current?.focus({ preventScroll: true })
+      brief.current?.scrollIntoView({ block: 'start', behavior: 'instant' })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [hash])
+
   return (
     <>
       <StructuredData data={contactPageJsonLd()} />
@@ -909,7 +923,7 @@ export function ContactPage() {
             </article>
           </div>
 
-          <div className="sol-section-head">
+          <div className="sol-section-head" ref={brief} tabIndex={-1} style={{ scrollMarginTop: '6rem' }}>
             <div>
               <Eyebrow>Pack or group brief</Eyebrow>
               <h2>Request a written quote for your villa, home or hotel.</h2>

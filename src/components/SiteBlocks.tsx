@@ -1,3 +1,4 @@
+import { whereIndexable } from '@/data/seo/governance'
 import { waPack } from '@/data/whatsapp'
 import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router'
@@ -80,11 +81,12 @@ export function AreaCard({ area }: { area: (typeof areas)[number] }) {
 }
 
 export function LocationClusters({ city }: { city: City }) {
-  const hubs = quoteAreas(city)
+  const pathFor = (area: (typeof areas)[number]) => '/' + city.toLowerCase() + '/' + area.slug
+  const hubs = whereIndexable(quoteAreas(city), pathFor)
   return (
     <div className="location-clusters">
       {hubs.map((hub) => {
-        const pockets = areaPockets(hub.slug)
+        const pockets = whereIndexable(areaPockets(hub.slug), pathFor)
         return (
           <div className="location-cluster" key={hub.slug}>
             {pockets.length > 0 && <p className="eyebrow">{hub.name}</p>}

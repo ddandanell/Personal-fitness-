@@ -1,3 +1,7 @@
+import { JakartaBooking, JakartaPlan, JakartaQuestions } from '@/components/JakartaBooking'
+import { jakartaGuide } from '@/data/jakartaGuides'
+import { whereIndexable } from '@/data/seo/governance'
+import { buildContactHref } from '@/lib/contactHref'
 import { waCorporate } from '@/data/whatsapp'
 import { ArrowUpRight, Check, MapPin } from 'lucide-react'
 import { Link, Navigate, useLocation, useParams } from 'react-router'
@@ -56,7 +60,8 @@ export function CityPage({ city }: { city: City }) {
   const data = cities[city]
   const cityPath = city.toLowerCase()
   const seo = getSeo('/' + cityPath)
-  const pageFaqs = cityFaqs(city)
+  const guide = city === 'Jakarta' ? jakartaGuide('jakarta') : undefined
+  const pageFaqs = guide ? [] : cityFaqs(city)
   const guides = indexableBlogPosts.filter((post) => post.city === city || post.city.includes(city)).slice(-3).reverse()
 
   return (
@@ -64,29 +69,30 @@ export function CityPage({ city }: { city: City }) {
       <StructuredData data={cityHubJsonLd(city, seo?.title || data.headline, seo?.description || data.lede)} />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
       <PageIntro eyebrow={city} title={data.headline} description={data.lede}>
-        <div className="cluster">
-          <Link to={`/contact#city=${city}`} className="button button-primary">Check {city} availability<ArrowUpRight size={16} /></Link>
+        {guide ? <JakartaBooking /> : <div className="cluster">
+          <Link to={buildContactHref({ city })} className="button button-primary">Check {city} availability<ArrowUpRight size={16} /></Link>
           <Link to={`/${cityPath}/personal-training`} className="button button-outline">{city} private strength training</Link>
           <Link to="/pricing" className="button button-outline">Packages and quotes</Link>
-        </div>
+        </div>}
       </PageIntro>
       <section className="section">
         <div className="shell city-feature">
           <EditorialPhoto path={'/' + cityPath} eager />
           <div className="city-copy">
-            <p className="eyebrow"><MapPin size={14} />{city} clusters</p>
-            <h2>Published areas we come to.</h2>
+            <p className="eyebrow"><MapPin size={14} />{city === 'Jakarta' ? 'Jakarta coverage' : 'Bali clusters'}</p>
+            <h2>{guide ? 'Where is travel included?' : 'Published areas we come to.'}</h2>
             <ul className="check-list">{data.clusters.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
             <ul className="check-list" style={{ marginTop: 24 }}>{data.notes.map((item) => <li key={item}><Check size={17} />{item}</li>)}</ul>
           </div>
         </div>
       </section>
-      <section className="section-compact section-light">
+      <section id={guide ? 'jakarta-areas' : undefined} className="section-compact section-light">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Jakarta municipalities and neighbourhood pages.'}</h2><p>{city === 'Bali' ? 'Area pages explain access. They point back to the Bali hub for booking.' : 'South and Central pockets are in-zone. North, West and East neighbourhoods are available by request. Each page stays a location note, not a separate city site.'}</p></div></div>
+          <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Find your Jakarta neighbourhood'}</h2><p>{city === 'Bali' ? 'Area pages explain access. They point back to the Bali hub for booking.' : 'Choose the address where you will train. Each guide covers local access, session ideas and what to include in your booking.'}</p></div></div>
           <LocationClusters city={city} />
         </div>
       </section>
+      {guide && <JakartaPlan guide={guide} />}
       <section className="section-compact">
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>{city} sessions, quoted for your request.</h2></div></div>
@@ -164,8 +170,9 @@ export function CityPage({ city }: { city: City }) {
           </div>
         </section>
       )}
+      {guide && <JakartaQuestions guide={guide} />}
       <CityPlanningGuide city={city} />
-      <CtaBand dark title={`Tell us where in ${city}.`} copy="Area, venue type and a two-hour window are enough to start the availability check." to={`/contact#city=${city}`} label="Check availability" />
+      <CtaBand dark title={`Tell us where in ${city}.`} copy="Area, venue type and a two-hour window are enough to start the availability check." to={buildContactHref({ city })} label={guide ? 'Book now' : 'Check availability'} />
     </>
   )
 }
@@ -184,17 +191,22 @@ export function AreaPage() {
   if (!city || !area || area.city !== city) return <NotFound />
   const cityPath = city === 'Bali' ? 'bali' : 'jakarta'
   const parent = area.parent ? getArea(area.parent) : undefined
-  const relatedAreas = parent
+  const guide = city === 'Jakarta' ? jakartaGuide(area.slug) : undefined
+  const otherHubs = guide ? [] : quoteAreas(city).filter((item) => item.slug !== area.slug).slice(0, 2)
+  const nearby = parent
     ? [parent, ...areaPockets(parent.slug).filter((item) => item.slug !== area.slug)]
-    : [...quoteAreas(city).filter((item) => item.slug !== area.slug).slice(0, 2), ...areaPockets(area.slug)]
+    : [...otherHubs, ...areaPockets(area.slug)]
+  const relatedAreas = whereIndexable(nearby, item => '/' + cityPath + '/' + item.slug)
+  const bookingHref = buildContactHref({ city, area: area.slug })
 
   return (
     <>
       <StructuredData data={{'@context':'https://schema.org','@type':'WebPage','@id':SITE_ORIGIN + '/' + cityPath + '/' + area.slug + '#webpage',url:SITE_ORIGIN + '/' + cityPath + '/' + area.slug,name:getSeo('/' + cityPath + '/' + area.slug)?.title,description:getSeo('/' + cityPath + '/' + area.slug)?.description,about:{'@type':'Service',name:'Private fitness sessions in ' + area.name,provider:{'@id':SITE_ORIGIN + '/#business'},areaServed:{'@type':'Place',name:area.name + ', ' + area.city}},primaryImageOfPage:{'@type':'ImageObject',url:SITE_ORIGIN + pageImage('/' + cityPath + '/' + area.slug)!.src},inLanguage:'en-ID'}} />
       <PageIntro eyebrow={`${area.city} · ${area.cluster}`} title={getSeo('/' + cityPath + '/' + area.slug)?.title || ('Private fitness in ' + area.name)} description={getSeo('/' + cityPath + '/' + area.slug)?.description || area.copy}>
-        <Link to={`/contact#city=${area.city}&area=${area.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
+        {guide ? <JakartaBooking area={area} /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
       <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + area.slug} eager /></div></section>
+      {guide && <JakartaPlan guide={guide} area={area} />}
       <section className="section-compact">
         <div className="shell split-feature">
           <div><Eyebrow>Venues we can use</Eyebrow><h2>{area.driveNote}</h2></div>
@@ -215,6 +227,7 @@ export function AreaPage() {
           </div>
         </div>
       </section>
+      {guide && <JakartaQuestions guide={guide} area={area} />}
       <LocationGuide area={area} />
       {relatedAreas.length > 0 && (
         <section className="section-compact section-light">
@@ -232,7 +245,7 @@ export function AreaPage() {
           </div>
         </section>
       )}
-      <CtaBand dark title={`Request ${area.name}.`} copy="We confirm availability after a timing and access check." to={`/contact#city=${area.city}&area=${area.slug}`} label="Check availability" />
+      <CtaBand dark title={guide ? `Ready to train in ${area.name}?` : `Request ${area.name}.`} copy="We confirm availability after a timing and access check." to={bookingHref} label={guide ? 'Book now' : 'Check availability'} />
     </>
   )
 }
@@ -252,7 +265,9 @@ export function CityServicePage() {
     post.landingPage === '/' + service.slug ||
     (post.service.toLowerCase() === service.title.toLowerCase() && (post.city === city || post.city.includes(city)))
   ).slice(0, 3)
-  const pageFaqs = faqs.filter((pair) => {
+  const guide = city === 'Jakarta' && service.slug === 'private-yoga' ? jakartaGuide(service.slug) : undefined
+  const bookingHref = buildContactHref({ city, service: service.slug })
+  const pageFaqs = guide ? [] : faqs.filter((pair) => {
     const hay = (pair[0] + ' ' + pair[1]).toLowerCase()
     return hay.includes(service.title.toLowerCase()) || hay.includes(service.slug.replace(/-/g, ' '))
   }).slice(0, 4)
@@ -262,9 +277,11 @@ export function CityServicePage() {
       <StructuredData data={cityServiceJsonLd(service, city, seo?.title, seo?.description)} />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
       <PageIntro eyebrow={`${city} · ${service.title}`} title={seo?.title || `${service.title} in ${city}`} description={seo?.description || `${service.short}`}>
-        <Link to={`/contact#city=${city}&service=${service.slug}`} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
+        {guide ? <JakartaBooking yoga /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
       <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + service.slug} eager /><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
+      {guide && <JakartaPlan guide={guide} yoga />}
+      {guide && <JakartaQuestions guide={guide} yoga />}
       <DetailedServiceGuide service={service} city={city} />
       {city === 'Bali' && service.slug === 'mat-pilates' && (
         <section className="section-compact">
@@ -326,7 +343,7 @@ export function CityServicePage() {
         <div className="shell split-feature">
           <div>
             <h2>{service.title} working rules in {city}.</h2>
-            <p className="large-copy">{cities[city].lede}</p>
+            <p className="large-copy">{guide ? 'Choose a slower class with pauses for questions or ask about a flowing sequence. Your teacher can adapt the pace for a shared practice.' : cities[city].lede}</p>
             <p>{access}</p>
             {citySpace[service.slug]?.[city] && <p>{citySpace[service.slug][city]}</p>}
           </div>
@@ -382,7 +399,7 @@ export function CityServicePage() {
           </div>
         </section>
       )}
-      <CtaBand dark title="Send the area and the window." copy={cities[city].clusters.join(' · ')} to={`/contact#city=${city}&service=${service.slug}`} label="Check availability" />
+      <CtaBand dark title="Send the area and the window." copy={cities[city].clusters.join(' · ')} to={bookingHref} label={guide ? 'Book now' : 'Check availability'} />
     </>
   )
 }

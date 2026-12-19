@@ -1,0 +1,10 @@
+.jakarta-booking { display: grid; gap: 18px; }
+.jakarta-booking nav { column-gap: 20px; }
+.jakarta-plan .cluster { margin-top: 22px; }
+.jakarta-plan p + p { margin-top: 1em; }
+.jakarta-help { margin: 24px 0 16px; max-width: 64ch; }
+#jakarta-areas, #jakarta-questions { scroll-margin-top: 6rem; }
+@media (max-width: 420px) {
+  .jakarta-booking .button { flex: 1 1 auto; padding-inline: 12px; }
+  .jakarta-plan .cluster { align-items: flex-start; flex-direction: column; }
+}
