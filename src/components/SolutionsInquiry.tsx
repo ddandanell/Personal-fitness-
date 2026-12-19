@@ -192,7 +192,7 @@ export function SolutionsInquiry({
       message: structuredBrief,
       page: typeof window !== 'undefined' ? window.location.pathname : `/solutions/${solutionType}`,
       website: honeypot.current?.value || '',
-    })
+    }, isId ? 'id' : 'en')
     setSending(false)
     if (result.ok) {
       trackEvent('solutions_proposal_submit', { solution_type: solutionType })

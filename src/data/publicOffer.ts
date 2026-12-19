@@ -10,6 +10,10 @@ const held = new Set<string>(HELD_SERVICE_SLUGS)
 
 export const publicServices = CORE_SERVICE_SLUGS.map((slug) => services.find((item) => item.slug === slug)).filter((item): item is (typeof services)[number] => Boolean(item))
 
+export function allowsGroup(slug: string) {
+  return core.has(slug) && slug !== 'boxing-fitness' && slug !== 'guided-meditation'
+}
+
 export const SESSION_PHOTOS: Record<string, string> = {
   'personal-training': '/images/editorial/core-personal-training.webp',
   'private-yoga': '/images/editorial/core-private-yoga.webp',

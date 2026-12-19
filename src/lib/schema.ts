@@ -2,6 +2,7 @@ import { COMPANY_EMAIL, SITE_ORIGIN } from '@/data/company'
 import { founderReady, partner } from '@/config/partner'
 import { CITY_SERVICE_RELEASED, publicServices, sessionPhoto } from '@/data/publicOffer'
 import { pageImage } from '@/components/EditorialPhoto'
+import { PRICING, TIER_IDS, PACK_SIZES, packTotal } from '@/data/pricing'
 import { type Service } from '@/data/catalog'
 
 const BUSINESS_ID = SITE_ORIGIN + '/#business'
@@ -89,7 +90,7 @@ export function cityHubJsonLd(city: 'Bali' | 'Jakarta', title: string, descripti
     url: SITE_ORIGIN + path,
     image: SITE_ORIGIN + (pageImage(path)?.src || '/images/editorial/home.webp'),
     serviceType: 'Private fitness at home',
-    provider: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: 'PersonalFitness.id', url: SITE_ORIGIN },
+    provider: { '@id': BUSINESS_ID, '@type': 'Organization', name: 'PersonalFitness.id', url: SITE_ORIGIN },
     areaServed: { '@type': 'AdministrativeArea', name: city },
   }
 }
@@ -99,7 +100,7 @@ export function siteGraph() {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'LocalBusiness',
+        '@type': 'Organization',
         '@id': BUSINESS_ID,
         name: 'PersonalFitness.id',
         url: SITE_ORIGIN,
@@ -112,9 +113,6 @@ export function siteGraph() {
         },
         telephone: '+628113803488',
         email: COMPANY_EMAIL,
-        paymentAccepted: 'Payment details in the written quote',
-        availableLanguage: ['English', 'Indonesian'],
-        ...(partner.COORDINATION_HOURS ? { openingHoursSpecification: { '@type': 'OpeningHoursSpecification', opens: partner.COORDINATION_HOURS.split('-')[0], closes: partner.COORDINATION_HOURS.split('-')[1] } } : {}),
         ...(([partner.INSTAGRAM_URL, partner.GBP_URL].filter((value): value is string => Boolean(value))).length
           ? { sameAs: [partner.INSTAGRAM_URL, partner.GBP_URL].filter((value): value is string => Boolean(value)) }
           : {}),
@@ -127,6 +125,11 @@ export function siteGraph() {
             email: COMPANY_EMAIL,
             availableLanguage: ['English', 'Indonesian'],
             areaServed: 'ID',
+            ...(partner.COORDINATION_HOURS ? { hoursAvailable: {
+              '@type': 'OpeningHoursSpecification',
+              opens: partner.COORDINATION_HOURS.split('-')[0] + ':00+08:00',
+              closes: partner.COORDINATION_HOURS.split('-')[1] + ':00+08:00',
+            } } : {}),
           },
         ],
         areaServed: ['Canggu', 'Seminyak', 'Ubud', 'Sanur', 'South Jakarta', 'Central Jakarta'].map((name) => ({
@@ -140,7 +143,7 @@ export function siteGraph() {
         '@id': WEBSITE_ID,
         url: SITE_ORIGIN,
         name: 'PersonalFitness.id',
-        inLanguage: 'en-ID',
+        inLanguage: ['en-ID', 'id-ID'],
         publisher: { '@id': BUSINESS_ID },
       },
     ],
@@ -157,7 +160,7 @@ export function serviceJsonLd(service: Service, title?: string, description?: st
     url: SITE_ORIGIN + '/' + service.slug,
     image,
     serviceType: service.title,
-    provider: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: 'PersonalFitness.id', url: SITE_ORIGIN },
+    provider: { '@id': BUSINESS_ID, '@type': 'Organization', name: 'PersonalFitness.id', url: SITE_ORIGIN },
     areaServed: service.cities.map((city) => ({ '@type': 'AdministrativeArea', name: city })),
   }
 }
@@ -172,7 +175,42 @@ export function cityServiceJsonLd(service: Service, city: 'Bali' | 'Jakarta', ti
     url: SITE_ORIGIN + path,
     image: SITE_ORIGIN + (pageImage(path)?.src || sessionPhoto(service.slug, service.image)),
     serviceType: service.title,
-    provider: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: 'PersonalFitness.id', url: SITE_ORIGIN },
+    provider: { '@id': BUSINESS_ID, '@type': 'Organization', name: 'PersonalFitness.id', url: SITE_ORIGIN },
     areaServed: [{ '@type': 'AdministrativeArea', name: city }],
+  }
+}
+
+export function packServiceJsonLd() {
+  return {
+    '@context': 'https://schema.org', '@type': 'Service',
+    '@id': SITE_ORIGIN + '/programmes#service', url: SITE_ORIGIN + '/programmes',
+    name: 'Personal training packs in Bali and Jakarta',
+    serviceType: 'Private coaching in packs of ' + PACK_SIZES.join(', ') + ' sessions',
+    provider: { '@id': BUSINESS_ID }, areaServed: ['Bali', 'Jakarta'],
+  }
+}
+
+// Both catalogues use the same amounts as the visible tables. Pack prices are full solo totals.
+export function priceCatalogJsonLd(lang: 'en' | 'id') {
+  const id = lang === 'id'
+  const url = SITE_ORIGIN + (id ? '/id/harga' : '/pricing')
+  const offer = (key: string, name: string, price: number, path: string) => ({
+    '@type': 'Offer', '@id': url + '#' + key, name, url, priceCurrency: PRICING.currency, price,
+    itemOffered: { '@type': 'Service', name, provider: { '@id': BUSINESS_ID }, url: SITE_ORIGIN + path },
+  })
+  const packs = TIER_IDS.flatMap(tier => PACK_SIZES.map(size => {
+    const data = PRICING.tiers[tier]
+    const name = id ? data.labelId + ' · ' + size + ' sesi untuk satu orang' : data.label + ' · ' + size + ' sessions for one person'
+    return offer('tier-' + tier + '-' + size, name, packTotal(tier, size), id ? '/id/paket-personal' : '/programmes')
+  }))
+  const groups = PRICING.groupSession.tiers.map((band, index) => {
+    const minutes = PRICING.groupSession.durationMin
+    const name = id ? 'Sesi grup ' + minutes + ' menit untuk ' + band.labelId : minutes + '-minute group session for ' + band.label
+    return offer('group-' + (index + 1), name, band.price, id ? '/id/sesi-grup' : '/group-sessions')
+  })
+  return {
+    '@context': 'https://schema.org', '@type': 'OfferCatalog', '@id': url + '#catalog', url,
+    name: id ? 'Harga paket latihan personal dan sesi grup' : 'Private packs and group rates',
+    itemListElement: [...packs, ...groups],
   }
 }

@@ -12,12 +12,12 @@ import QuoteRequest from '@/components/QuoteRequest'
 import WellnessSchedule from '@/components/WellnessSchedule'
 import { DirectoryPlanningGuide } from '@/components/DirectoryPlanningGuide'
 import { areas, cancellationRules } from '@/data/catalog'
-import { indexableServices, sessionPhoto } from '@/data/publicOffer'
+import { indexableServices, publicServices, allowsGroup, sessionPhoto } from '@/data/publicOffer'
 
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { faqs, getResource, resources } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
-import { collectionJsonLd, contactPageJsonLd, faqJsonLd } from '@/lib/schema'
+import { packServiceJsonLd, priceCatalogJsonLd, collectionJsonLd, contactPageJsonLd, faqJsonLd } from '@/lib/schema'
 import { trackWhatsApp } from '@/lib/analytics'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import NotFound from './NotFound'
@@ -59,6 +59,7 @@ const priceFaqKeys = [
 export function Programmes() {
   return (
     <>
+      <StructuredData data={packServiceJsonLd()} />
       <PageIntro eyebrow="Personal packs · Minimum 3 sessions" title="Personal training packs: 3, 5 or 10 sessions." description="Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Every pack is quoted in writing for your dates.">
         <a href="#schedule-builder" className="button button-primary">Plan my sessions<ArrowUpRight size={16} /></a>
       </PageIntro>
@@ -70,7 +71,7 @@ export function Programmes() {
             <p style={{ marginTop: 18 }}><Link to="/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay" className="text-link">How to choose a 2, 3 or 4 week block<ArrowUpRight size={15} /></Link></p>
           </div>
           <ul className="check-list large-list">
-            {['A named session count, not an open membership', 'The instructor is named on the written quote', 'A validity window for unused sessions, written on the quote', 'Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. A deposit confirms each booking, as set out in your written quote.'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
+            {['A named session count, not an open membership', 'The instructor is named on the written quote', 'A validity window for unused sessions, written on the quote', 'Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. Your written quote confirms the payment terms for your pack.'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
           </ul>
         </div>
       </section>
@@ -397,6 +398,7 @@ export function FaqPage() {
             <div>
               <Eyebrow>Private sessions</Eyebrow>
               <h2>Quotes, areas, equipment and booking rules.</h2>
+              <p>For one or two people, <Link to="/programmes">compare private packs</Link>. For three or more, see <Link to="/group-sessions">group sizes and session prices</Link>. Read <Link to="/how-it-works">how to confirm a booking</Link>.</p>
             </div>
           </div>
           {faqs.map(([q, a]) => (
@@ -513,6 +515,26 @@ export function ServicesHub() {
         </div>
       </section>
 
+      <section className="sol-section">
+        <div className="shell">
+          <h2>Which activities can you book together?</h2>
+          <p className="sol-lead">Choose a <Link to="/programmes">private pack</Link> for three or more visits or book one <Link to="/group-sessions">group session</Link> at a time.</p>
+          <div className="price-scroll">
+            <table className="wellness-price-table">
+              <thead><tr><th scope="col">Activity</th><th scope="col">Private pack</th><th scope="col">Group of 3+</th></tr></thead>
+              <tbody>{publicServices.map(service => (
+                <tr key={service.slug}>
+                  <th scope="row">{service.title}</th>
+                  <td>{service.slug === 'boxing-fitness' ? 'One guest' : 'One or two guests'}</td>
+                  <td>{allowsGroup(service.slug) ? 'Available' : 'Private only'}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+          <p>A second guest costs extra per private visit. <Link to="/pricing">Compare pack totals and group prices</Link>. We confirm the space, equipment and instructor in writing before payment.</p>
+        </div>
+      </section>
+
       <section className="sol-section sol-section--stone">
         <div className="shell sol-split">
           <div>
@@ -594,6 +616,7 @@ export function ServicesHub() {
 export function PricingPage() {
   return (
     <>
+      <StructuredData data={priceCatalogJsonLd('en')} />
       <section className="sales-hero">
         <div className="shell sales-hero-grid">
           <div className="sales-hero-copy">
@@ -778,6 +801,7 @@ export function PricingPage() {
             copy={`Choose your discipline, city, area and headcount. Send by email to ${COMPANY_EMAIL} or open a prefilled WhatsApp draft. Nothing is booked until you accept the written quote.`}
           />
           <QuoteRequest />
+          <p className="small muted">Before sending your enquiry, review <Link to="/privacy">how we handle your data</Link> and our <Link to="/terms">booking terms</Link>.</p>
           <div style={{ marginTop: '1.25rem' }}>
             <PolicySummary />
           </div>
@@ -916,7 +940,7 @@ export function ContactPage() {
               <h3>
                 <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>
               </h3>
-              <p>Ideal for multi-session stays, retreat briefs, corporate proposals, DMC itineraries and remote Indonesia assignments. A deposit confirms each booking, as set out in your written quote.</p>
+              <p>Ideal for multi-session stays, retreat briefs, corporate proposals, DMC itineraries and remote Indonesia assignments. Your written quote confirms the payment terms for your pack.</p>
               <div className="sol-actions" style={{ marginTop: '1.25rem' }}>
                 <a className="btn-secondary" href={COMPANY_EMAIL_HREF}>
                   Email {COMPANY_EMAIL}
@@ -1221,7 +1245,7 @@ const legalCopy = {
   refunds: {
     eyebrow: 'Refunds',
     title: 'Reschedule, charge, replace or stop.',
-    lede: 'The 24-hour line is the working rule. A deposit confirms each booking, as set out in your written quote. Unused pack sessions follow the validity window on the quote.',
+    lede: 'The 24-hour line is the working rule. Your written quote confirms the payment terms for your pack. Unused pack sessions follow the validity window on the quote.',
     cta: 'Ask about a booking',
     blocks: [
       ...cancellationRules.map(([k, v]) => [k, v] as [string, string]),

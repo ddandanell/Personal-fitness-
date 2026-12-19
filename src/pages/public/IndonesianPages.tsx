@@ -13,7 +13,7 @@ import { seoOverride } from '@/data/seoOverrides'
 import { SOLUTION_PHOTOS, solutionServiceJsonLd, type SolutionSlug } from '@/data/solutions'
 import { waCorporate, waGeneral, waGroup, waPack, waPropertyManager, waRetreat } from '@/data/whatsapp'
 import { trackWhatsApp } from '@/lib/analytics'
-import { faqJsonLd } from '@/lib/schema'
+import { faqJsonLd, priceCatalogJsonLd } from '@/lib/schema'
 
 type Photo = { src: string; alt: string; width: number; height: number }
 type Item = readonly [string, string]
@@ -346,6 +346,7 @@ export function IndonesianPricing() {
   return (
     <div lang="id">
       <StructuredData data={data} />
+      <StructuredData data={priceCatalogJsonLd('id')} />
       <Hero
         path="/id/harga"
         eyebrow="Paket & penawaran tertulis · Bali, Jakarta & Indonesia"

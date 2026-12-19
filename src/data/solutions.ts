@@ -99,6 +99,7 @@ export function solutionServiceJsonLd(opts: {
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': SITE_ORIGIN + opts.path + '#service',
     name: opts.name,
     description: opts.description,
     url: SITE_ORIGIN + opts.path,
@@ -106,7 +107,7 @@ export function solutionServiceJsonLd(opts: {
     serviceType: opts.serviceType,
     provider: {
       '@id': SITE_ORIGIN + '/#business',
-      '@type': 'LocalBusiness',
+      '@type': 'Organization',
       name: 'PersonalFitness.id',
       url: SITE_ORIGIN,
     },

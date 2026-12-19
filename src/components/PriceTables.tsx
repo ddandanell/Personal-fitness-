@@ -5,15 +5,15 @@ type Lang = 'en' | 'id'
 const copy = {
   en: {
     tier: 'Tier', pack: (n: number) => n + '-session pack', perSession: 'per session', total: 'pack total',
-    second: 'Prices are per person, for personal training packs of up to 2 people. A second person adds ' + formatPrice(PRICING.secondPersonPerSession) + ' per session. 3 or more people book a group session.',
+    second: 'Pack totals cover one person. Boxing is for one guest only. For other private packs, a second person adds ' + formatPrice(PRICING.secondPersonPerSession) + ' per session. 3 or more people book a group session.',
     groupHead: 'Group size', groupPrice: 'Per group session (60 min, flat for the whole group)',
-    groupNote: 'One flat price per group session for all services. ' + PRICING.groupSession.largerGroups + '.',
+    groupNote: 'The group rate covers the whole group for an eligible activity. ' + PRICING.groupSession.largerGroups + '.',
   },
   id: {
     tier: 'Tingkat', pack: (n: number) => 'Paket ' + n + ' sesi', perSession: 'per sesi', total: 'total paket',
-    second: 'Harga per orang, untuk paket latihan personal hingga 2 orang. Orang kedua menambah ' + formatPrice(PRICING.secondPersonPerSession) + ' per sesi. 3 orang atau lebih memesan sesi grup.',
+    second: 'Total paket untuk satu orang. Boxing hanya untuk satu orang. Untuk paket lain, biaya peserta kedua adalah ' + formatPrice(PRICING.secondPersonPerSession) + ' per sesi. 3 orang atau lebih memesan sesi grup.',
     groupHead: 'Jumlah orang', groupPrice: 'Per sesi grup (60 menit, harga tetap untuk seluruh grup)',
-    groupNote: 'Satu harga tetap per sesi grup untuk semua layanan. ' + PRICING.groupSession.largerGroupsId + '.',
+    groupNote: 'Harga per sesi berlaku untuk seluruh grup pada layanan yang tersedia untuk grup. ' + PRICING.groupSession.largerGroupsId + '.',
   },
 }
 

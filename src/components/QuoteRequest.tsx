@@ -4,7 +4,7 @@ import { useLocation, useSearchParams } from 'react-router'
 import { areaPockets, programmes, quoteAreas, type City } from '@/data/catalog'
 import { COMPANY_EMAIL } from '@/data/company'
 import { AVAILABILITY_NOTE, AVAILABILITY_NOTE_ID, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID, serviceNameId } from '@/data/offerCopy'
-import { publicServices } from '@/data/publicOffer'
+import { publicServices, allowsGroup } from '@/data/publicOffer'
 import { PRICING, formatPrice } from '@/data/pricing'
 import { trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
@@ -25,7 +25,7 @@ const PRIVATE_GUESTS = '1-2'
 const DEFAULT_PACK = 'pack-3'
 
 export type PackSelector = { selectPack: (size: 3 | 5 | 10) => void }
-const privateOnly = (slug: string) => slug === 'boxing-fitness' || slug === 'guided-meditation'
+const privateOnly = (slug: string) => !allowsGroup(slug)
 
 type Props = { packRef?: Ref<PackSelector>; compact?: boolean; initialService?: string; initialCity?: City; initialProgramme?: string; groupOnly?: boolean }
 
@@ -153,7 +153,7 @@ function QuoteRequestForm({ packRef, compact = false, isId, params, initialServi
     setSending(true)
     setNotice('')
     setNoticeTone('')
-    const result = await submitEnquiry({ kind: 'quote', name: senderName, email: senderEmail, message, page: window.location.pathname, website: honeypot.current?.value || '' })
+    const result = await submitEnquiry({ kind: 'quote', name: senderName, email: senderEmail, message, page: window.location.pathname, website: honeypot.current?.value || '' }, isId ? 'id' : 'en')
     setSending(false)
     if (result.ok) {
       trackEvent('enquiry_email', { kind: 'quote', service, city })
