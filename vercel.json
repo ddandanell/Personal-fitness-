@@ -214,7 +214,6 @@
     }
   ],
   "cleanUrls": true,
-  "trailingSlash": false,
   "redirects": [
     {
       "source": "/villa-hotel-partners",
@@ -222,17 +221,7 @@
       "statusCode": 301
     },
     {
-      "source": "/villa-hotel-partners/",
-      "destination": "/solutions/property-managers",
-      "statusCode": 301
-    },
-    {
       "source": "/id/mitra-villa",
-      "destination": "/id/solusi/property-manager",
-      "statusCode": 301
-    },
-    {
-      "source": "/id/mitra-villa/",
       "destination": "/id/solusi/property-manager",
       "statusCode": 301
     },
@@ -307,34 +296,7 @@
       "permanent": true
     },
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "personalfitness.id"
-        }
-      ],
-      "destination": "https://www.personalfitness.id/",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "personalfitness.id"
-        }
-      ],
-      "destination": "https://www.personalfitness.id/:path*",
-      "permanent": true
-    },
-    {
       "source": "/bodywork-recovery",
-      "destination": "/mobility-coaching",
-      "statusCode": 301
-    },
-    {
-      "source": "/bodywork-recovery/",
       "destination": "/mobility-coaching",
       "statusCode": 301
     },
@@ -370,23 +332,23 @@
     },
     {
       "source": "/small-group-training",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/services/small-group-training",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/bali/small-group-training",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/small-group-training",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/barre",
@@ -470,23 +432,23 @@
     },
     {
       "source": "/balance-and-mobility",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/mobility-coaching",
+      "statusCode": 301
     },
     {
       "source": "/services/balance-and-mobility",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/mobility-coaching",
+      "statusCode": 301
     },
     {
       "source": "/bali/balance-and-mobility",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/mobility-coaching",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/balance-and-mobility",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/mobility-coaching",
+      "statusCode": 301
     },
     {
       "source": "/self-defence-coaching",
@@ -510,23 +472,23 @@
     },
     {
       "source": "/dance-and-movement",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
     },
     {
       "source": "/services/dance-and-movement",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
     },
     {
       "source": "/bali/dance-and-movement",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/dance-and-movement",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
     },
     {
       "source": "/aqua-fitness",
@@ -930,23 +892,23 @@
     },
     {
       "source": "/family-fitness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/services/family-fitness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/bali/family-fitness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/family-fitness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/group-sessions",
+      "statusCode": 301
     },
     {
       "source": "/senior-and-adaptive-fitness",
@@ -1150,63 +1112,63 @@
     },
     {
       "source": "/corporate-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/corporate",
+      "statusCode": 301
     },
     {
       "source": "/services/corporate-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/corporate",
+      "statusCode": 301
     },
     {
       "source": "/bali/corporate-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/corporate",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/corporate-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/corporate",
+      "statusCode": 301
     },
     {
       "source": "/villa-wellness-days",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/services/villa-wellness-days",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/bali/villa-wellness-days",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/villa-wellness-days",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/retreat-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/services/retreat-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/bali/retreat-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/jakarta/retreat-wellness",
-      "destination": "/410",
-      "statusCode": 410
+      "destination": "/solutions/retreats",
+      "statusCode": 301
     },
     {
       "source": "/wellness-concierge",
@@ -1230,11 +1192,6 @@
     },
     {
       "source": "/reviews",
-      "destination": "/410",
-      "statusCode": 410
-    },
-    {
-      "source": "/private-chef",
       "destination": "/410",
       "statusCode": 410
     },
@@ -1384,17 +1341,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/what-a-travel-personal-trainer-does/",
-      "destination": "/travel-personal-trainer",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/travel-trainer-vs-local-or-online",
-      "destination": "/travel-personal-trainer",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/travel-trainer-vs-local-or-online/",
       "destination": "/travel-personal-trainer",
       "statusCode": 301
     },
@@ -1404,17 +1351,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/travel-personal-trainer-cost/",
-      "destination": "/travel-personal-trainer",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/yacht-personal-trainer-cost",
-      "destination": "/yacht-personal-trainer",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/yacht-personal-trainer-cost/",
       "destination": "/yacht-personal-trainer",
       "statusCode": 301
     },
@@ -1424,17 +1361,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/one-week-yacht-wellness-programme/",
-      "destination": "/yacht-personal-trainer",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/raja-ampat-remote-wellness-logistics",
-      "destination": "/solutions/remote-indonesia",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/raja-ampat-remote-wellness-logistics/",
       "destination": "/solutions/remote-indonesia",
       "statusCode": 301
     },
@@ -1444,17 +1371,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/komodo-yacht-fitness-planning/",
-      "destination": "/solutions/remote-indonesia",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/private-island-personal-trainer",
-      "destination": "/solutions/remote-indonesia",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/private-island-personal-trainer/",
       "destination": "/solutions/remote-indonesia",
       "statusCode": 301
     },
@@ -1464,17 +1381,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/lombok-gili-private-training-stay/",
-      "destination": "/solutions/remote-indonesia",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/personal-trainer-for-family-holiday",
-      "destination": "/resources/personal-trainer-for-hotel-guests-bali",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/personal-trainer-for-family-holiday/",
       "destination": "/resources/personal-trainer-for-hotel-guests-bali",
       "statusCode": 301
     },
@@ -1484,17 +1391,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not/",
-      "destination": "/mat-pilates",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/pilates-without-a-reformer-bali-villa",
-      "destination": "/bali/mat-pilates",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/pilates-without-a-reformer-bali-villa/",
       "destination": "/bali/mat-pilates",
       "statusCode": 301
     },
@@ -1504,17 +1401,7 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/one-week-vs-two-week-private-training/",
-      "destination": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
-      "statusCode": 301
-    },
-    {
       "source": "/resources/programmes-versus-drop-in",
-      "destination": "/programmes",
-      "statusCode": 301
-    },
-    {
-      "source": "/resources/programmes-versus-drop-in/",
       "destination": "/programmes",
       "statusCode": 301
     },
@@ -1524,19 +1411,391 @@
       "statusCode": 301
     },
     {
-      "source": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained/",
-      "destination": "/bali/private-yoga",
+      "source": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
+      "destination": "/how-it-works",
       "statusCode": 301
     },
     {
-      "source": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
-      "destination": "/how-it-works",
+      "source": "/bali/fitness-programmes",
+      "destination": "/programmes",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/swimming",
+      "destination": "/swimming",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-hotel-partners/",
+      "destination": "/solutions/property-managers",
+      "statusCode": 301
+    },
+    {
+      "source": "/id/mitra-villa/",
+      "destination": "/id/solusi/property-manager",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/resources",
+      "permanent": true
+    },
+    {
+      "source": "/professionals/",
+      "destination": "/professional-standards",
+      "permanent": true
+    },
+    {
+      "source": "/wellness-plan/",
+      "destination": "/programmes",
+      "permanent": true
+    },
+    {
+      "source": "/fitness-programmes/",
+      "destination": "/programmes",
+      "permanent": true
+    },
+    {
+      "source": "/mobility-and-stretching/",
+      "destination": "/mobility-coaching",
+      "permanent": true
+    },
+    {
+      "source": "/boxing-and-kickboxing/",
+      "destination": "/boxing-fitness",
+      "permanent": true
+    },
+    {
+      "source": "/meditation-and-relaxation/",
+      "destination": "/guided-meditation",
+      "permanent": true
+    },
+    {
+      "source": "/swimming-lessons/",
+      "destination": "/swimming",
+      "permanent": true
+    },
+    {
+      "source": "/nutrition-consultations/",
+      "destination": "/nutrition-consultation",
+      "permanent": true
+    },
+    {
+      "source": "/bali/mobility/",
+      "destination": "/mobility-coaching",
+      "permanent": true
+    },
+    {
+      "source": "/bali/mobility-coaching/",
+      "destination": "/mobility-coaching",
+      "permanent": true
+    },
+    {
+      "source": "/jakarta/mobility/",
+      "destination": "/mobility-coaching",
+      "permanent": true
+    },
+    {
+      "source": "/jakarta/mobility-coaching/",
+      "destination": "/mobility-coaching",
+      "permanent": true
+    },
+    {
+      "source": "/bodywork-recovery/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/bodywork-recovery/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/bodywork-recovery/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/bodywork-recovery/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/id/bodywork-recovery/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/bodywork/",
+      "destination": "/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/recovery/",
+      "destination": "/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/small-group-training/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/small-group-training/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/small-group-training/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/small-group-training/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/balance-and-mobility/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/balance-and-mobility/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/balance-and-mobility/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/balance-and-mobility/",
+      "destination": "/mobility-coaching",
+      "statusCode": 301
+    },
+    {
+      "source": "/dance-and-movement/",
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/dance-and-movement/",
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/dance-and-movement/",
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/dance-and-movement/",
+      "destination": "/zumba-dance-fitness",
+      "statusCode": 301
+    },
+    {
+      "source": "/family-fitness/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/family-fitness/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/family-fitness/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/family-fitness/",
+      "destination": "/group-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/corporate-wellness/",
+      "destination": "/solutions/corporate",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/corporate-wellness/",
+      "destination": "/solutions/corporate",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/corporate-wellness/",
+      "destination": "/solutions/corporate",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/corporate-wellness/",
+      "destination": "/solutions/corporate",
+      "statusCode": 301
+    },
+    {
+      "source": "/villa-wellness-days/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/villa-wellness-days/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/villa-wellness-days/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/villa-wellness-days/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/retreat-wellness/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/retreat-wellness/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/retreat-wellness/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/jakarta/retreat-wellness/",
+      "destination": "/solutions/retreats",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/what-a-travel-personal-trainer-does/",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/travel-trainer-vs-local-or-online/",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/travel-personal-trainer-cost/",
+      "destination": "/travel-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/yacht-personal-trainer-cost/",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/one-week-yacht-wellness-programme/",
+      "destination": "/yacht-personal-trainer",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/raja-ampat-remote-wellness-logistics/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/komodo-yacht-fitness-planning/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/private-island-personal-trainer/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/lombok-gili-private-training-stay/",
+      "destination": "/solutions/remote-indonesia",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/personal-trainer-for-family-holiday/",
+      "destination": "/resources/personal-trainer-for-hotel-guests-bali",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not/",
+      "destination": "/mat-pilates",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/pilates-without-a-reformer-bali-villa/",
+      "destination": "/bali/mat-pilates",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/one-week-vs-two-week-private-training/",
+      "destination": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/programmes-versus-drop-in/",
+      "destination": "/programmes",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained/",
+      "destination": "/bali/private-yoga",
       "statusCode": 301
     },
     {
       "source": "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers/",
       "destination": "/how-it-works",
       "statusCode": 301
+    },
+    {
+      "source": "/bali/fitness-programmes/",
+      "destination": "/programmes",
+      "statusCode": 301
+    },
+    {
+      "source": "/bali/swimming/",
+      "destination": "/swimming",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "personalfitness.id"
+        }
+      ],
+      "destination": "https://www.personalfitness.id/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "personalfitness.id"
+        }
+      ],
+      "destination": "https://www.personalfitness.id/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "permanent": true
     }
   ],
   "headers": [

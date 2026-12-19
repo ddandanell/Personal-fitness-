@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "routes": [
     {
       "path": "/",
@@ -1060,8 +1060,8 @@
     },
     {
       "path": "/balance-and-mobility",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
       "publish_priority": 100
     },
     {
@@ -1078,8 +1078,8 @@
     },
     {
       "path": "/bali/balance-and-mobility",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
       "publish_priority": 100
     },
     {
@@ -1114,14 +1114,14 @@
     },
     {
       "path": "/bali/corporate-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/corporate",
       "publish_priority": 100
     },
     {
       "path": "/bali/dance-and-movement",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/zumba-dance-fitness",
       "publish_priority": 100
     },
     {
@@ -1132,8 +1132,8 @@
     },
     {
       "path": "/bali/family-fitness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -1222,8 +1222,8 @@
     },
     {
       "path": "/bali/retreat-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -1258,8 +1258,8 @@
     },
     {
       "path": "/bali/small-group-training",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -1288,8 +1288,8 @@
     },
     {
       "path": "/bali/villa-wellness-days",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -1354,14 +1354,14 @@
     },
     {
       "path": "/corporate-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/corporate",
       "publish_priority": 100
     },
     {
       "path": "/dance-and-movement",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/zumba-dance-fitness",
       "publish_priority": 100
     },
     {
@@ -1372,8 +1372,8 @@
     },
     {
       "path": "/family-fitness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -1408,8 +1408,8 @@
     },
     {
       "path": "/jakarta/balance-and-mobility",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
       "publish_priority": 100
     },
     {
@@ -1444,14 +1444,14 @@
     },
     {
       "path": "/jakarta/corporate-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/corporate",
       "publish_priority": 100
     },
     {
       "path": "/jakarta/dance-and-movement",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/zumba-dance-fitness",
       "publish_priority": 100
     },
     {
@@ -1462,8 +1462,8 @@
     },
     {
       "path": "/jakarta/family-fitness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -1552,8 +1552,8 @@
     },
     {
       "path": "/jakarta/retreat-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -1588,8 +1588,8 @@
     },
     {
       "path": "/jakarta/small-group-training",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -1618,8 +1618,8 @@
     },
     {
       "path": "/jakarta/villa-wellness-days",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -1888,8 +1888,8 @@
     },
     {
       "path": "/retreat-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -1936,8 +1936,8 @@
     },
     {
       "path": "/services/balance-and-mobility",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/mobility-coaching",
       "publish_priority": 100
     },
     {
@@ -1972,14 +1972,14 @@
     },
     {
       "path": "/services/corporate-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/corporate",
       "publish_priority": 100
     },
     {
       "path": "/services/dance-and-movement",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/zumba-dance-fitness",
       "publish_priority": 100
     },
     {
@@ -1990,8 +1990,8 @@
     },
     {
       "path": "/services/family-fitness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -2080,8 +2080,8 @@
     },
     {
       "path": "/services/retreat-wellness",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -2116,8 +2116,8 @@
     },
     {
       "path": "/services/small-group-training",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -2146,8 +2146,8 @@
     },
     {
       "path": "/services/villa-wellness-days",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -2188,8 +2188,8 @@
     },
     {
       "path": "/small-group-training",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/group-sessions",
       "publish_priority": 100
     },
     {
@@ -2218,8 +2218,8 @@
     },
     {
       "path": "/villa-wellness-days",
-      "seo_status": "retired_410",
-      "redirect_to": null,
+      "seo_status": "redirected",
+      "redirect_to": "/solutions/retreats",
       "publish_priority": 100
     },
     {
@@ -2250,6 +2250,18 @@
       "path": "/yoga-and-sound",
       "seo_status": "retired_410",
       "redirect_to": null,
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/fitness-programmes",
+      "seo_status": "redirected",
+      "redirect_to": "/programmes",
+      "publish_priority": 100
+    },
+    {
+      "path": "/bali/swimming",
+      "seo_status": "redirected",
+      "redirect_to": "/swimming",
       "publish_priority": 100
     }
   ]

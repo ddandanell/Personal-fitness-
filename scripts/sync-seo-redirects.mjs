@@ -65,6 +65,7 @@ for (const route of governance.routes) {
 const vercelRedirectsBySrc = new Map()
 for (const r of vercel.redirects || []) {
   if (r.has) continue
+  if (vercelRedirectsBySrc.has(r.source)) errors.push('Duplicate Vercel route ' + r.source)
   vercelRedirectsBySrc.set(r.source, r)
 }
 
@@ -75,6 +76,26 @@ for (const entry of rawMap.values()) {
   } else if (normalize(match.destination) !== entry.destination) {
     errors.push(`vercel.json redirect mismatch for ${entry.source}: vercel=${match.destination}, ledger=${entry.destination}`)
   }
+}
+
+// Vercel's automatic slash redirect precedes custom aliases, creating two hops.
+if (vercel.trailingSlash !== undefined || vercel.redirects.at(-1)?.source !== '/:path+/') {
+  errors.push('Run slash normalisation after the exact aliases.')
+}
+const routesByPath = new Map(governance.routes.map(route => [route.path, route]))
+for (const entry of rawMap.values()) {
+  if (routesByPath.get(entry.source)?.seo_status !== 'redirected') errors.push('Unregistered redirect ' + entry.source)
+  if (!['indexable','noindex_parked'].includes(routesByPath.get(entry.destination)?.seo_status)) errors.push('Invalid target ' + entry.destination)
+  for (const source of [entry.source, entry.source + '/']) {
+    const rule = vercelRedirectsBySrc.get(source)
+    if (rule?.destination !== entry.destination || (rule.permanent ? 308 : rule.statusCode) !== entry.statusCode) {
+      errors.push('Check permanent redirect and status for ' + source)
+    }
+  }
+}
+for (const route of governance.routes) {
+  if (route.seo_status === 'retired_410' && vercelRedirectsBySrc.get(route.path)?.statusCode !== 410) errors.push('Missing 410 for ' + route.path)
+  if (route.seo_status === 'indexable' && vercelRedirectsBySrc.has(route.path)) errors.push('Live URL shadowed by redirect ' + route.path)
 }
 
 if (writeMode) {
