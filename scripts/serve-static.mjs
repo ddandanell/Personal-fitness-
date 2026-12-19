@@ -8,18 +8,8 @@ const port = Number(flag('--port', process.env.PORT || '4173'))
 const host = flag('--host', '127.0.0.1')
 const root = path.resolve('dist')
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' }
-const redirects = {
-  '/locations': '/service-areas',
-  '/blog': '/resources',
-  '/professionals': '/professional-standards',
-  '/wellness-plan': '/programmes',
-  '/fitness-programmes': '/programmes',
-  '/mobility-and-stretching': '/mobility-coaching',
-  '/boxing-and-kickboxing': '/boxing-fitness',
-  '/meditation-and-relaxation': '/guided-meditation',
-  '/swimming-lessons': '/swimming',
-  '/nutrition-consultations': '/nutrition-consultation',
-}
+const ledger = JSON.parse(await fs.readFile('src/data/seo/seo-redirects.json', 'utf8'))
+const redirects = new Map(ledger.redirects.map(entry => [entry.source, entry]))
 const headers = {
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'strict-origin-when-cross-origin',
@@ -53,7 +43,8 @@ http.createServer(async (request, response) => {
     const mapped = demoPath(request, decodeURIComponent(url.pathname))
     const pathname = mapped.pathname
     const responseHeaders = mapped.demo ? { ...headers, 'X-Robots-Tag': 'noindex, nofollow' } : headers
-    if (redirects[pathname]) { response.writeHead(308, { Location: redirects[pathname] + url.search, ...responseHeaders }); response.end(); return }
+    const redirect = redirects.get(pathname.replace(/\/$/, ''))
+    if (redirect) { response.writeHead(redirect.statusCode, { Location: redirect.destination + url.search, ...responseHeaders }); response.end(); return }
     if (pathname.endsWith('/') && pathname !== '/') { response.writeHead(308, { Location: pathname.slice(0, -1) + url.search, ...responseHeaders }); response.end(); return }
     const goneHit = gone.has(pathname) || pathname.startsWith('/professionals/')
     const relative = pathname === '/' ? 'index.html' : pathname.slice(1)

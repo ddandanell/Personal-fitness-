@@ -53,7 +53,7 @@ const mobileGroupsId = [
       ['/id/sesi-grup', 'Sesi grup'],
       ['/id/paket-personal', 'Paket personal'],
       ['/id/harga', 'Harga'],
-      ['/contact', 'Kontak'],
+      ['/id/harga#quote-request', 'Minta penawaran'],
     ],
   },
   {
@@ -148,9 +148,11 @@ const mobileGroups = [
 ]
 
 export default function Layout({ children }: { children?: ReactNode }) {
-  const { pathname, search } = useLocation()
+  const { pathname, search, hash } = useLocation()
   const isId = isIndonesianPath(pathname) || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta'
   const switchTo = languageSwitchTargets(pathname)
+  const quotePath = !isId ? '/contact' : pathname.startsWith('/id/solusi') ? pathname + '#proposal-form'
+    : (['/id', '/id/harga', '/id/paket-personal', '/id/sesi-grup'].includes(pathname) ? pathname : '/id/harga') + '#quote-request'
   const isSolutionsActive = isId ? pathname === '/id/solusi' || pathname.startsWith('/id/solusi/') : pathname === '/solutions' || pathname.startsWith('/solutions/')
   const isLocationsActive = pathname === '/bali' || pathname.startsWith('/bali/') || pathname === '/jakarta' || pathname.startsWith('/jakarta/') || pathname === '/service-areas'
   const routeKey = pathname + search
@@ -213,6 +215,12 @@ export default function Layout({ children }: { children?: ReactNode }) {
   }, [pathname, search])
 
   useEffect(() => {
+    if (!['#quote-request', '#proposal-form', '#private-enquiry', '#schedule-builder'].includes(hash)) return
+    const frame = requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView({ block: 'start' }))
+    return () => cancelAnimationFrame(frame)
+  }, [pathname, hash])
+
+  useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         setOpenFor(null)
@@ -258,16 +266,16 @@ export default function Layout({ children }: { children?: ReactNode }) {
           }
         }}
       >
-        Skip to content
+        {isId ? 'Lewati ke konten' : 'Skip to content'}
       </a>
       <StructuredData data={siteGraph()} />
       <header className="site-header">
         <div className="shell header-main">
-          <Link to="/" className="brand" aria-label="PersonalFitness.id home">
+          <Link to={isId ? '/id' : '/'} className="brand" aria-label="PersonalFitness.id home">
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
             <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
           </Link>
-          <nav className="desktop-nav" aria-label="Main navigation">
+          <nav className="desktop-nav" aria-label={isId ? 'Navigasi utama' : 'Main navigation'}>
             <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Sesi grup' : 'Group sessions'}
             </NavLink>
@@ -275,7 +283,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               {isId ? 'Paket personal' : 'Personal packs'}
             </NavLink>
             <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Layanan' : 'Services'}
+              {isId ? 'Layanan (EN)' : 'Services'}
             </NavLink>
             <div
               className={'nav-dropdown' + (locationsOpen ? ' is-open' : '')}
@@ -308,7 +316,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                     className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
                     onClick={closeLocations}
                   >
-                    <strong>{item.label}</strong>
+                    <strong>{item.label}{isId && !isIndonesianPath(item.to) ? ' (EN)' : ''}</strong>
                     <span>{item.desc}</span>
                   </Link>
                 ))}
@@ -345,7 +353,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                     className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
                     onClick={closeSolutions}
                   >
-                    <strong>{item.label}</strong>
+                    <strong>{item.label}{isId && !isIndonesianPath(item.to) ? ' (EN)' : ''}</strong>
                     <span>{item.desc}</span>
                   </Link>
                 ))}
@@ -355,7 +363,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               {isId ? 'Harga' : 'Pricing'}
             </NavLink>
             <NavLink to="/contact" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Kontak' : 'Contact'}
+              {isId ? 'Kontak (EN)' : 'Contact'}
             </NavLink>
           </nav>
           <div className="header-actions">
@@ -364,7 +372,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               <span aria-hidden="true">|</span>
               <Link to={switchTo.id} hrefLang="id" lang="id" className={isId ? 'is-current' : undefined} aria-current={isId ? 'true' : undefined} onClick={closeMenu}>ID</Link>
             </div>
-            <Link to="/contact" className="button button-primary header-cta">
+            <Link to={quotePath} className="button button-primary header-cta">
               <span className="header-cta-full">{isId ? 'Minta penawaran' : 'Get a Quote'}</span>
               <span className="header-cta-short">{isId ? 'Penawaran' : 'Quote'}</span>
               <ArrowUpRight size={15} />
@@ -383,8 +391,8 @@ export default function Layout({ children }: { children?: ReactNode }) {
       </header>
       {menuOpen && (
         <div className="mobile-sheet" role="dialog" aria-modal="true" aria-labelledby="mobile-navigation-title">
-          <button className="mobile-sheet-backdrop" type="button" aria-label="Close menu" onClick={closeMenu} />
-          <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
+          <button className="mobile-sheet-backdrop" type="button" aria-label={isId ? 'Tutup menu' : 'Close menu'} onClick={closeMenu} />
+          <nav id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
             <div className="mobile-nav-head">
               <p className="eyebrow" id="mobile-navigation-title">Menu</p>
               <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
@@ -397,12 +405,12 @@ export default function Layout({ children }: { children?: ReactNode }) {
               <div className="mobile-nav-group" key={group.heading}>
                 <p className="footer-heading">{group.heading}</p>
                 {group.links.map(([to, label]) => (
-                  <NavLink key={to} to={to} className={({ isActive }) => isActive ? 'nav-active' : undefined} onClick={closeMenu}>{label}</NavLink>
+                  <NavLink key={to} to={to} className={({ isActive }) => isActive ? 'nav-active' : undefined} onClick={closeMenu}>{label}{isId && !isIndonesianPath(to) ? ' (EN)' : ''}</NavLink>
                 ))}
               </div>
             ))}
             <div className="mobile-nav-cta">
-              <Link to="/contact" className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={16} /></Link>
+              <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={16} /></Link>
               <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
@@ -417,7 +425,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <footer className="site-footer">
         <div className="shell footer-grid footer-grid-v2">
           <div className="footer-brand">
-            <Link to="/" className="brand brand-light">
+            <Link to={isId ? '/id' : '/'} className="brand brand-light">
               <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
               <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
             </Link>
@@ -425,7 +433,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>
             {partner.INSTAGRAM_URL && <p className="footer-detail"><a href={partner.INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></p>}
             <p className="footer-detail"><Link to={switchTo.id} hrefLang="id">Bahasa Indonesia</Link> · <Link to={switchTo.en} hrefLang="en">English</Link></p>
-            <Link to="/contact" className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={15} /></Link>
+            <Link to={quotePath} className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={15} /></Link>
           </div>
           <div>
             <p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>
@@ -461,7 +469,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <Link to="/professional-standards">{isId ? 'Standar profesional' : 'Standards'}</Link>
             <Link to="/partner-terms">{isId ? 'Ketentuan mitra' : 'Partner terms'}</Link>
             <Link to="/team">{isId ? 'Tim' : 'Team'}</Link>
-            <Link to="/resources">{isId ? 'Panduan' : 'Guides'}</Link>
+            <Link to="/resources">{isId ? 'Panduan (EN)' : 'Guides'}</Link>
             <Link to="/faq">FAQ</Link>
           </div>
           <div>

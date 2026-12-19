@@ -1,0 +1,9 @@
+# Consumer booking and URL continuity release — 19 December 2026
+
+Base 7c7932b. Keep all 121 canonical paths and primary owners. Lead with private packs, single group sessions and pricing, preserving separate partner proposals. The pack table uses the second-person fee from the 16 December price configuration. The four included Bali areas follow offerCopy.ts. Uluwatu requires confirmation.
+
+History review covered 117 commits, earlier sitemap files, page audits, redirect rules and keyword registries. Restore 28 retired paths to corresponding live services and two missing Bali URLs to programmes and the existing swimming availability notice. Preserve the remaining 173 deliberate removals and 12 noindex routes. All 69 redirects have a direct slash variant. The old swimming, nutrition, boxing and meditation aliases lead to the matching excluded information pages. Avoid promoting those destinations in internal links.
+
+The release checks cover snippet ranges, unique owners, guide CTAs, reciprocal language pairs, booking links, configured prices and 11 offers in each language. Group availability uses the same rules in the service table and quote forms. Submitted website enquiries emit generate_lead after acceptance. A click or quote is insufficient evidence for a purchase event.
+
+The editorial queue holds overlapping quote advice and drafts with excluded commercial targets. Review 15 active pages without a dedicated guide separately from three excluded warnings. In Search Console inspect /programmes, /group-sessions, /pricing, their Indonesian counterparts, /bali/canggu and the two city strength pages first. Compare paid bookings and owner impressions at 28 and 56 days against the prior periods. Latest local GSC archive ends on 1 December. No ranking or booking increase has been measured.

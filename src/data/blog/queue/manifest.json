@@ -24,7 +24,9 @@
         "a": "Reply in the same thread before payment. Name the field that changed."
       }
     ],
-    "imageAlt": "Indonesian female coach discussing a blank paper quote with an adult European couple at a villa dining table, exercise mats nearby"
+    "imageAlt": "Indonesian female coach discussing a blank paper quote with an adult European couple at a villa dining table, exercise mats nearby",
+    "held": true,
+    "holdReason": "Overlap with /resources/what-your-quote-contains. Update the live guide first."
   },
   {
     "slug": "boxing-fitness-in-a-jakarta-apartment-pads-noise-and-one-person",
@@ -51,13 +53,15 @@
         "a": "Only if the building allows impact noise. Put the rule on the first message."
       }
     ],
-    "imageAlt": "Indonesian male boxing coach holding focus mitts for an adult European woman wearing boxing gloves and doing a controlled jab"
+    "imageAlt": "Indonesian male boxing coach holding focus mitts for an adult European woman wearing boxing gloves and doing a controlled jab",
+    "held": true,
+    "holdReason": "Commercial owner excluded from search"
   },
   {
     "slug": "private-yoga-for-beginners-at-home-in-bali-and-jakarta",
     "briefId": "B026",
     "title": "Private yoga for beginners at home in Bali and Jakarta",
-    "description": "Beginner private yoga at home in Bali and Jakarta, with two people included when the floor holds both mats. Ask for a written quote.",
+    "description": "Beginner private yoga at home in Bali and Jakarta, with an extra fee for the second guest when the floor holds both mats. Ask for a written quote.",
     "primaryQuery": "private yoga for beginners at home in bali and jakarta",
     "service": "Private yoga",
     "city": "Bali & Jakarta",
@@ -105,7 +109,9 @@
         "a": "No. Choose the quietest room you can control and reduce avoidable interruptions such as phones, doorbells and household traffic."
       }
     ],
-    "imageAlt": "Indonesian female meditation instructor using an open-hand breathing cue while guiding an adult European man and Australian woman seated on separate cushions in a quiet private home"
+    "imageAlt": "Indonesian female meditation instructor using an open-hand breathing cue while guiding an adult European man and Australian woman seated on separate cushions in a quiet private home",
+    "held": true,
+    "holdReason": "Commercial owner excluded from search"
   },
   {
     "slug": "mobility-coaching-or-personal-training-which-home-session-fits",
@@ -115,7 +121,7 @@
     "primaryQuery": "mobility coaching or personal training at home",
     "service": "Session planning",
     "city": "Bali & Jakarta",
-    "landingPage": "/services",
+    "landingPage": "/mobility-coaching",
     "image": "/images/editorial/mobility-coaching-or-personal-training-which-home-session-fits.webp",
     "bodyFile": "mobility-coaching-or-personal-training-which-home-session-fits.md",
     "faqs": [

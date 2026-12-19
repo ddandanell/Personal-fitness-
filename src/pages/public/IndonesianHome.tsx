@@ -15,7 +15,7 @@ const ID_SEO = seoOverride('/id')
 
 const faqs = [
   ['Apa itu personal trainer datang ke rumah?', 'PersonalFitness.id mengirim pelatih ke villa atau rumah Anda di klaster Bali dan Jakarta yang kami terbitkan. Sesi berlangsung di ruang Anda, bukan di studio walk-in Denpasar.'],
-  ['Berapa harganya?', 'Latihan privat tersedia dalam paket 3, 5 atau 10 sesi, jadi minimal 3 sesi. Sesi grup punya satu harga tetap untuk hingga 10 orang. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Ada biaya tambahan untuk peserta kedua saat yoga dan meditasi. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
+  ['Berapa harganya?', 'Latihan privat tersedia dalam paket 3, 5 atau 10 sesi, jadi minimal 3 sesi. Harga sesi grup ditentukan untuk 3–5 atau 6–10 orang. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Ada biaya tambahan untuk peserta kedua saat yoga dan meditasi. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
   ['Mengapa lebih mahal dari pelatih lepas?', 'Kami sendiri yang memberikan sesi dengan instruktur kami, mengecek lokasi dan jam, lalu menamai instruktur di kutipan. Cadangan disebut jika tersedia. Tarif WhatsApp lepas tanpa kutipan adalah produk lain.'],
   ['Berapa minimal pemesanan latihan privat?', 'Minimal 3 sesi. Latihan privat dijual dalam paket 3, 5 atau 10 sesi. Untuk 3 orang atau lebih sekaligus, pesan sesi grup dengan satu harga tetap.'],
   ['Apakah ada sesi perkenalan gratis?', 'Tidak. Kunjungan pertama juga dikutip secara tertulis. Kami tidak menjual intro gratis yang kemudian ditarik di chat.'],
@@ -33,8 +33,8 @@ export default function IndonesianHome() {
             <h1>{ID_SEO?.h1 || 'Personal trainer datang ke rumah di Bali dan Jakarta'}</h1>
             <p className="hero-lede">{ID_SEO?.intro ? <IntroText text={ID_SEO.intro} /> : 'Private strength training, yoga, Pilates, dan lainnya diantar ke villa, rumah, atau hotel Anda di Bali dan Jakarta. Pesan lewat WhatsApp dan dapatkan kutipan tertulis.'}</p>
             <div className="cluster">
-              <Link to="/contact" className="button button-primary">Cek ketersediaan<ArrowUpRight size={17} /></Link>
-              <Link to="/id/solusi" className="button button-outline-light">Untuk perusahaan &amp; mitra</Link>
+              <Link to="/id/paket-personal" className="button button-primary">Bandingkan paket personal<ArrowUpRight size={17} /></Link>
+              <Link to="/id/sesi-grup" className="button button-outline-light">Rencanakan sesi grup</Link>
             </div>
             <p className="hero-micro">Kutipan tertulis sebelum Anda bayar. WhatsApp {WHATSAPP_DISPLAY}.</p>
           </div>
@@ -69,7 +69,7 @@ export default function IndonesianHome() {
 
       <section className="section section-light" lang="id">
         <div className="shell">
-          <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Peserta kedua dapat ikut yoga dan meditasi dengan biaya tambahan jika ruangnya cukup. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
+          <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Peserta kedua dapat ikut yoga dan meditasi dengan biaya tambahan jika ruangnya cukup. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi (EN)</TextLink>} />
           <div className="service-card-grid">
             {indexableServices.map((service) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
@@ -102,7 +102,7 @@ export default function IndonesianHome() {
         </div>
       </section>
 
-      <section className="section section-light" lang="id">
+      <section className="section section-light" lang="id" id="quote-request">
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Kutipan</Eyebrow><h2>Minta kutipan, lalu lanjut di WhatsApp.</h2></div></div>
           <QuoteRequest />
@@ -142,7 +142,7 @@ export default function IndonesianHome() {
           <h2>Cek ketersediaan<br />untuk paket Anda.</h2>
           <p>Kirim kota, area, jumlah orang dan jendela dua jam. Kami membalas dengan kutipan untuk sesi grup atau paket minimal 3 sesi.</p>
           <div className="cluster">
-            <Link to="/contact" className="button button-primary">Cek ketersediaan<ArrowUpRight size={17} /></Link>
+            <Link to="/id/harga#quote-request" className="button button-primary">Cek ketersediaan<ArrowUpRight size={17} /></Link>
             <a href={COMPANY_EMAIL_HREF} className="button button-outline-light">Email kami</a>
           </div>
         </div>

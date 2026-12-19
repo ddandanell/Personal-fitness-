@@ -16,7 +16,7 @@ function WhatsAppMark() {
 
 export default function WhatsAppFloat() {
   const { pathname } = useLocation()
-  const isId = pathname === '/id' || pathname.startsWith('/id/')
+  const isId = pathname === '/id' || pathname.startsWith('/id/') || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta'
   return (
     <div className="wa-float-stack">
       <a

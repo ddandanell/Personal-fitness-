@@ -11,7 +11,7 @@ const server = await createServer({ server: { middlewareMode: true }, appType: '
 try {
   const { staticRoutes, renderPage, pageMetadata, hreflangFor } = await server.ssrLoadModule('/src/entry-server.tsx')
   const { indexableSeoRecords } = await server.ssrLoadModule('/src/data/seo.ts')
-  const { unpublishedServiceSlugs, goneExactPaths } = await server.ssrLoadModule('/src/data/publicOffer.ts')
+  const { retired410PathsSet } = await server.ssrLoadModule('/src/data/seo/governance.ts')
   const records = staticRoutes()
   const manifest = []
   for (const record of records) {
@@ -70,13 +70,18 @@ try {
   await fs.writeFile(path.join(dist, '404.html'), missingHtml)
   const gonePage = records.find((record) => record.path === '/410')
   if (gonePage) await fs.copyFile(path.join(dist, '410.html'), path.join(dist, '410.html'))
-  const gonePaths = [
-    ...unpublishedServiceSlugs.flatMap((slug) => ['/' + slug, '/services/' + slug, '/bali/' + slug, '/jakarta/' + slug]),
-    ...goneExactPaths,
-  ]
+  const gonePaths = [...retired410PathsSet]
   await fs.writeFile(path.join(dist, 'gone-paths.json'), JSON.stringify([...new Set(gonePaths)], null, 2))
   const canonicalPaths = [...new Set(records.filter((record) => !record.noindex).map((record) => record.canonical))]
   const seoEntries = indexableSeoRecords().filter((item) => canonicalPaths.includes('https://www.personalfitness.id' + (item.path === '/' ? '/' : item.path)))
+  // Use recorded editorial revisions, never the deployment date for an unchanged page.
+  const history = JSON.parse(await fs.readFile(path.join(root, 'src/data/seo/changelog.json'), 'utf8'))
+  const revised = new Map()
+  for (const { page, date } of history.entries) if (date > (revised.get(page) || '')) revised.set(page, date)
+  for (const item of seoEntries) {
+    const updated = revised.get(item.path)
+    if (updated && updated > item.lastmod) item.lastmod = updated
+  }
   const urlset = (entries) => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.map((item) => '  <url><loc>https://www.personalfitness.id' + (item.path === '/' ? '/' : item.path) + '</loc><lastmod>' + item.lastmod + '</lastmod></url>').join('\n') + '\n</urlset>\n'
   const pagesXml = urlset(seoEntries.filter((item) => item.group === 'page'))
   const postsXml = urlset(seoEntries.filter((item) => item.group === 'post'))

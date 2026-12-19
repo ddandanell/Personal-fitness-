@@ -71,6 +71,20 @@ for (const [p, e] of Object.entries(map.pages)) {
   else if (!t.money) fail(p, `target ${e.target} is not a money page`)
 }
 
+const assigned = new Map()
+for (const [path, e] of Object.entries(map.pages)) {
+  if (e.status !== 'live') continue
+  for (const term of [e.primary, ...(e.secondary || [])]) {
+    const key = term.trim().toLowerCase().replace(/\s+/g, ' ')
+    if (assigned.has(key) && assigned.get(key) !== path) fail(path, 'Keyword already assigned to ' + assigned.get(key) + ': ' + term)
+    assigned.set(key, path)
+  }
+}
+for (const post of posts) {
+  const path = '/resources/' + post.slug
+  if (indexable.includes(path) && map.pages[path]?.target !== post.landingPage) fail(path, 'Article CTA must match the assigned owner')
+}
+
 // 4. On-page checks against the built HTML (and the planned copy for queued guides).
 function onPage(p) {
   if (indexable.includes(p)) {
@@ -96,6 +110,8 @@ for (const [p, e] of Object.entries(map.pages)) {
     h1 = o?.h1 || q.title
   } else continue
   checked++
+  if (file && (title.length < 50 || title.length > 60 || description.length < 140 || description.length > 155))
+    fail(p, 'Live snippet needs a 50–60 character title and a 140–155 character description')
   const strict = STRICT_TYPES.has(e.type)
   const report = strict ? fail : warn
   if (title.length > R.titleMax) report(p, `title is ${title.length} chars (max ${R.titleMax}): "${title}"`)

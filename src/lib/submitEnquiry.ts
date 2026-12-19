@@ -1,3 +1,4 @@
+import { trackEvent } from './analytics'
 import { COMPANY_EMAIL } from '@/data/company'
 
 export type EnquiryKind = 'contact' | 'quote' | 'partner' | 'schedule'
@@ -52,7 +53,13 @@ export async function submitEnquiry(input: EnquiryInput, lang: 'en' | 'id' = 'en
       body: JSON.stringify(input),
     })
     const data = await response.json().catch(() => null) as { ok?: boolean; code?: string } | null
-    if (response.ok && data?.ok) return { ok: true }
+    if (response.ok && data?.ok) {
+      if (!input.website) {
+        try { trackEvent('generate_lead', { kind: input.kind, method: 'website' }) }
+        catch { /* Tracking must never turn a delivered enquiry into a failed submission. */ }
+      }
+      return { ok: true }
+    }
     const code = data?.code || 'unavailable'
     return { ok: false, code, message: enquiryMessage(code, lang) }
   } catch {

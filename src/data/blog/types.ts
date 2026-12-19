@@ -9,6 +9,7 @@ export type BlogPost = {
   service: string
   city: string
   landingPage: string
+  landingLabel?: string
   imageAlt?: string
   image: string
   faqs: { q: string; a: string }[]

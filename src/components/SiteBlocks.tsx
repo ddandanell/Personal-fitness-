@@ -1,4 +1,5 @@
 import { whereIndexable } from '@/data/seo/governance'
+import { trackChoice, trackWhatsApp } from '@/lib/analytics'
 import { waPack } from '@/data/whatsapp'
 import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router'
@@ -119,8 +120,8 @@ export function ProgrammeGrid() {
           <h3>{item.title}</h3>
           <p>{item.blurb}</p>
           <ul className="check-mini">{item.includes.map((line) => <li key={line}>{line}</li>)}</ul>
-          <Link to={'/contact#programme=' + item.slug} className="text-link">Quote this pack<ArrowUpRight size={15} /></Link>
-          <a href={waPack({ size: item.sessions as 3 | 5 | 10 })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask on WhatsApp</a>
+          <Link onClick={() => trackChoice('pack', item.sessions)} to={'/contact#programme=' + item.slug} className="text-link">Quote this pack<ArrowUpRight size={15} /></Link>
+          <a onClick={() => trackWhatsApp('programme_grid', { pack_size: String(item.sessions) })} href={waPack({ size: item.sessions as 3 | 5 | 10 })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask on WhatsApp</a>
         </article>
       ))}
     </div>

@@ -5,7 +5,7 @@ import { CITY_SERVICE_RELEASED, CORE_SERVICE_SLUGS, HELD_SERVICE_SLUGS, INDEXABL
 import editorial from './location-editorial.json'
 import { seoOverride } from './seoOverrides'
 import keywordMap from './seo/keyword-map.json' with { type: 'json' }
-import { isIndexablePath, whereIndexable } from './seo/governance'
+import { getRedirectTarget, isIndexablePath, whereIndexable } from './seo/governance'
 
 export type SeoLink = { to: string; label: string }
 export type SeoRecord = {
@@ -68,11 +68,11 @@ const hubs: SeoRecord[] = [
     description: 'Personal trainer datang ke villa atau rumah di Bali dan Jakarta. Kutipan tertulis sebelum bayar.',
     group: 'page', lastmod: '2026-11-16',
     related: [
-      { to: '/', label: 'English homepage' },
-      { to: '/pricing', label: 'Paket dan kutipan' },
-      { to: '/bali', label: 'Personal trainer Bali' },
-      { to: '/jakarta', label: 'Personal trainer Jakarta' },
-      { to: '/contact', label: 'Cek ketersediaan' },
+      { to: '/id/paket-personal', label: 'Paket personal' },
+      { to: '/id/sesi-grup', label: 'Sesi grup' },
+      { to: '/id/harga', label: 'Harga dan penawaran' },
+      { to: '/id/solusi', label: 'Perusahaan dan mitra' },
+      { to: '/resources/harga-personal-trainer-ke-rumah-jakarta', label: 'Biaya latihan di Jakarta' },
     ],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }],
   },
@@ -320,7 +320,7 @@ const hubs: SeoRecord[] = [
     title: "Harga Paket Personal Trainer Bali & Jakarta",
     description: "Harga paket personal trainer Bali & Jakarta: paket 3, 5 atau 10 sesi dan sesi grup dengan satu harga tetap. Penawaran tertulis sebelum Anda membayar.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/sesi-grup', label: 'Sesi grup' }, { to: '/id/paket-personal', label: 'Paket personal' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/pricing', label: 'English page' }],
+    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/sesi-grup', label: 'Sesi grup' }, { to: '/id/paket-personal', label: 'Paket personal' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/pricing', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/harga', label: 'Harga' }],
   },
   {
@@ -329,7 +329,7 @@ const hubs: SeoRecord[] = [
     title: "Sesi Kebugaran Grup di Villa Bali | PersonalFitness.id",
     description: "Sesi kebugaran grup di villa Bali untuk hingga 10 orang: yoga, Pilates, kekuatan atau dance fitness dengan satu harga grup tetap. Instruktur datang ke Anda.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/harga', label: 'Harga' }, { to: '/id/paket-personal', label: 'Paket personal' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/group-sessions', label: 'English page' }],
+    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/harga', label: 'Harga' }, { to: '/id/paket-personal', label: 'Paket personal' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/group-sessions', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/sesi-grup', label: 'Sesi grup' }],
   },
   {
@@ -338,7 +338,7 @@ const hubs: SeoRecord[] = [
     title: "Paket Latihan Personal Bali & Jakarta: 3, 5, 10 Sesi",
     description: "Paket latihan personal Bali & Jakarta: paket 3, 5 atau 10 sesi untuk masa tinggal Anda, dengan penawaran tertulis sebelum membayar. Hubungi kami via WhatsApp.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/harga', label: 'Harga' }, { to: '/id/sesi-grup', label: 'Sesi grup' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/programmes', label: 'English page' }],
+    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/harga', label: 'Harga' }, { to: '/id/sesi-grup', label: 'Sesi grup' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/programmes', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/paket-personal', label: 'Paket personal' }],
   },
   {
@@ -347,7 +347,7 @@ const hubs: SeoRecord[] = [
     title: "Solusi Kebugaran & Wellness Indonesia | PersonalFitness.id",
     description: "Solusi kebugaran dan wellness Indonesia untuk perusahaan: sesi tim, retreat, sesi tamu pengelola properti, paket agen perjalanan dan lokasi terpencil.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/id/solusi/agen-perjalanan', label: 'Agen perjalanan' }, { to: '/id/solusi/remote-indonesia', label: 'Indonesia terpencil' }, { to: '/solutions', label: 'English page' }],
+    related: [{ to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/id/solusi/agen-perjalanan', label: 'Agen perjalanan' }, { to: '/id/solusi/remote-indonesia', label: 'Indonesia terpencil' }, { to: '/solutions', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }],
   },
   {
@@ -356,7 +356,7 @@ const hubs: SeoRecord[] = [
     title: "Program Wellness Perusahaan Jakarta & Bali",
     description: "Program wellness perusahaan Jakarta dan Bali: sesi tim rutin di kantor, mulai dengan sesi percobaan lalu langganan bulanan dengan faktur gabungan.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/solutions/corporate', label: 'English page' }],
+    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/solutions/corporate', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }],
   },
   {
@@ -365,7 +365,7 @@ const hubs: SeoRecord[] = [
     title: "Tim Fitness Retreat Bali | PersonalFitness.id",
     description: "Tim fitness retreat Bali dan Indonesia: instruktur dari beberapa disiplin, peralatan portabel dan pengaturan di lokasi. Proposal tertulis untuk retreat Anda.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/solutions/retreats', label: 'English page' }],
+    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }, { to: '/solutions/retreats', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/id/solusi/retreat', label: 'Retreat' }],
   },
   {
@@ -374,7 +374,7 @@ const hubs: SeoRecord[] = [
     title: "Mitra Wellness Pengelola Villa & Properti Bali",
     description: "Mitra wellness pengelola villa & properti di Bali: kami menjalankan sesi grup dan paket personal untuk tamu villa Anda, dan Anda mendapat komisi bulanan.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/solutions/property-managers', label: 'English page' }],
+    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/solutions/property-managers', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/id/solusi/property-manager', label: 'Pengelola villa & properti' }],
   },
   {
@@ -383,7 +383,7 @@ const hubs: SeoRecord[] = [
     title: "Mitra Wellness Agen Perjalanan Bali | PersonalFitness.id",
     description: "Mitra wellness agen perjalanan Bali dan DMC: paket kebugaran grup dan keluarga selama perjalanan tamu di satu atau beberapa lokasi di Indonesia.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/solutions/travel-agencies', label: 'English page' }],
+    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/solutions/travel-agencies', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/id/solusi/agen-perjalanan', label: 'Agen perjalanan' }],
   },
   {
@@ -392,7 +392,7 @@ const hubs: SeoRecord[] = [
     title: "Personal Trainer Lokasi Terpencil Indonesia",
     description: "Personal trainer lokasi terpencil Indonesia untuk pulau pribadi, yacht, resor dan estate. Instruktur kami datang untuk masa tinggal singkat atau panjang.",
     group: 'page', lastmod: '2026-12-16',
-    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/solutions/remote-indonesia', label: 'English page' }],
+    related: [{ to: '/id/solusi', label: 'Semua solusi' }, { to: '/id/solusi/perusahaan', label: 'Wellness perusahaan' }, { to: '/id/solusi/retreat', label: 'Retreat' }, { to: '/solutions/remote-indonesia', label: 'Versi bahasa Inggris' }],
     crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/solusi', label: 'Solusi' }, { to: '/id/solusi/remote-indonesia', label: 'Indonesia terpencil' }],
   },
   {
@@ -909,7 +909,7 @@ function postRecords(): SeoRecord[] {
     const landing = canonicalPath(post.landingPage)
     const cityPath = post.city.includes('Bali') && !post.city.includes('Jakarta') ? '/bali' : post.city.includes('Jakarta') && !post.city.includes('Bali') ? '/jakarta' : undefined
     const related: SeoLink[] = [
-      ...(!isNoindexPath(landing) ? [{ to: landing, label: post.service }] : [{ to: '/services', label: 'All private fitness services' }]),
+      ...(!isNoindexPath(landing) ? [{ to: landing, label: post.landingLabel || post.service }] : [{ to: '/services', label: 'All private fitness services' }]),
       ...(cityPath ? [{ to: cityPath, label: post.city + ' sessions' }] : []),
       { to: '/', label: 'Private fitness homepage' },
       { to: '/pricing', label: 'Packages and quotes' },
@@ -923,7 +923,9 @@ function postRecords(): SeoRecord[] {
       group: 'post' as const,
       lastmod: post.date,
       related: uniqueLinks(related).slice(0, 8),
-      crumbs: [HOME, BLOG, { to: '/resources/' + post.slug, label: post.primaryQuery }],
+      crumbs: post.lang === 'id'
+        ? [{ to: '/id', label: 'Beranda' }, { to: '/resources', label: 'Panduan (EN)' }, { to: '/resources/' + post.slug, label: post.title }]
+        : [HOME, BLOG, { to: '/resources/' + post.slug, label: post.title }],
     }
   })
   const notes: SeoRecord[] = resources.map((item) => ({
@@ -950,6 +952,8 @@ const byPath = new Map(allRecords.map((item) => [item.path, item]))
 
 export function canonicalPath(pathname: string) {
   const clean = pathname.replace(/\/$/, '') || '/'
+  const redirect = getRedirectTarget(clean)
+  if (redirect) return redirect
   const parts = clean.split('/').filter(Boolean)
   if (parts[0] === 'services' && parts[1]) return '/' + parts[1]
   if ((parts[0] === 'bali' || parts[0] === 'jakarta') && (parts[1] === 'mobility' || parts[1] === 'mobility-coaching')) return '/mobility-coaching'

@@ -6,7 +6,7 @@ import { COMPANY_EMAIL } from '@/data/company'
 import { AVAILABILITY_NOTE, AVAILABILITY_NOTE_ID, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID, serviceNameId } from '@/data/offerCopy'
 import { publicServices, allowsGroup } from '@/data/publicOffer'
 import { PRICING, formatPrice } from '@/data/pricing'
-import { trackEvent, trackWhatsApp } from '@/lib/analytics'
+import { trackChoice, trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { whatsappDraftUrl } from '@/lib/whatsapp'
 import { groupMessage } from '@/data/whatsapp'
@@ -82,6 +82,7 @@ function QuoteRequestForm({ packRef, compact = false, isId, params, initialServi
   useImperativeHandle(packRef, () => ({
     selectPack(size) {
       setProgramme('pack-' + size)
+      trackChoice('pack', size)
       setParticipants(PRIVATE_GUESTS)
       if (travel) setService(publicServices[0].slug)
     },
@@ -96,7 +97,14 @@ function QuoteRequestForm({ packRef, compact = false, isId, params, initialServi
   const groupPrice = groupSize === '3-5' ? PRICING.groupSession.tiers[0].price : groupSize === '6-10' ? PRICING.groupSession.tiers[1].price : null
   const groupPriceLabel = groupPrice == null ? (isId ? 'Atas permintaan' : 'On request') : formatPrice(groupPrice)
   const guestsLabel = service === 'boxing-fitness' ? (isId ? '1 orang' : '1 person') : groupMode ? groupSizeLabel : participants === GROUP_GUESTS ? (isId ? '3+ orang (sesi grup)' : '3+ people (group session)') : (isId ? '1–2 orang (paket privat)' : '1–2 people (private pack)')
-  const choosePack = (value: string) => { setProgramme(value) }
+  const choosePack = (value: string) => {
+    setProgramme(value)
+    if (value !== NOT_SURE) trackChoice('pack', value)
+  }
+  const chooseBand = (value: GroupSize) => {
+    setGroupSize(value)
+    trackChoice('group', value)
+  }
   const chooseGuests = (value: string) => { setParticipants(value); if (value === PRIVATE_GUESTS && programme === GROUP) setProgramme(DEFAULT_PACK) }
   const groupPeople = groupSize === '3-5' ? '3-5' : groupSize === '6-10' ? '6-10' : isId ? 'lebih dari 10' : 'more than 10'
   const groupDraft = [
@@ -231,9 +239,9 @@ function QuoteRequestForm({ packRef, compact = false, isId, params, initialServi
           <fieldset className="guest-toggle-field">
               <legend>{isId ? 'Jumlah orang' : 'Group size'}</legend>
               <div className="guest-toggle" role="radiogroup" aria-label={isId ? 'Jumlah orang' : 'Group size'}>
-                <button type="button" aria-pressed={groupSize === '3-5'} onClick={() => setGroupSize('3-5')}>{isId ? '3–5 orang' : '3–5 people'}</button>
-                <button type="button" aria-pressed={groupSize === '6-10'} onClick={() => setGroupSize('6-10')}>{isId ? '6–10 orang' : '6–10 people'}</button>
-                <button type="button" aria-pressed={groupSize === '10+'} onClick={() => setGroupSize('10+')}>{isId ? 'Lebih dari 10 (atas permintaan)' : 'More than 10 (on request)'}</button>
+                <button type="button" aria-pressed={groupSize === '3-5'} onClick={() => chooseBand('3-5')}>{isId ? '3–5 orang' : '3–5 people'}</button>
+                <button type="button" aria-pressed={groupSize === '6-10'} onClick={() => chooseBand('6-10')}>{isId ? '6–10 orang' : '6–10 people'}</button>
+                <button type="button" aria-pressed={groupSize === '10+'} onClick={() => chooseBand('10+')}>{isId ? 'Lebih dari 10 (atas permintaan)' : 'More than 10 (on request)'}</button>
               </div>
               <p className="small muted">{(isId ? 'Harga sesi grup: ' : 'Group session price: ') + groupPriceLabel + (isId ? '. ' : '. ')}</p>
             </fieldset>

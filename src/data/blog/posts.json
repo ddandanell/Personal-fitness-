@@ -8,7 +8,7 @@
     "primaryQuery": "personal trainer in bali: what a managed in-villa session includes",
     "service": "Private Strength Training",
     "city": "Bali",
-    "landingPage": "/personal-training",
+    "landingPage": "/bali/personal-training",
     "image": "/images/editorial/personal-trainer-in-bali-what-a-managed-in-villa-session-includes.webp",
     "bodyFile": "personal-trainer-in-bali.md",
     "faqs": [
@@ -25,7 +25,8 @@
         "a": "No. Only the confirmation after payment status does."
       }
     ],
-    "imageAlt": "Male Indonesian trainer demonstrating a controlled bodyweight squat to a European female visitor"
+    "imageAlt": "Male Indonesian trainer demonstrating a controlled bodyweight squat to a European female visitor",
+    "landingLabel": "personal trainer in Bali"
   },
   {
     "slug": "home-personal-training-in-jakarta-how-to-set-up-your-first-session",
@@ -36,7 +37,7 @@
     "primaryQuery": "home personal training in jakarta: how to set up your first session",
     "service": "Private Strength Training",
     "city": "Jakarta",
-    "landingPage": "/personal-training",
+    "landingPage": "/jakarta/personal-training",
     "image": "/images/editorial/home-personal-training-in-jakarta-how-to-set-up-your-first-session.webp",
     "bodyFile": "home-personal-training-jakarta.md",
     "faqs": [
@@ -53,7 +54,8 @@
         "a": "Yes for the published cluster. BSD and outer municipalities are available by request or declined."
       }
     ],
-    "imageAlt": "Female Indonesian personal trainer coaching an Australian male resident with light dumbbells"
+    "imageAlt": "Female Indonesian personal trainer coaching an Australian male resident with light dumbbells",
+    "landingLabel": "personal trainer in Jakarta"
   },
   {
     "slug": "two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
@@ -81,7 +83,8 @@
         "a": "They follow the validity window on the quote. They are not cash."
       }
     ],
-    "imageAlt": "Female Indonesian fitness coach discussing a weekly plan on a blank tablet with an Australian couple beside mats"
+    "imageAlt": "Female Indonesian fitness coach discussing a weekly plan on a blank tablet with an Australian couple beside mats",
+    "landingLabel": "personal training packages"
   },
   {
     "slug": "personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
@@ -109,7 +112,8 @@
         "a": "No. Use the payment details in your written quote."
       }
     ],
-    "imageAlt": "Male Indonesian trainer discussing a blank quote sheet with an adult European woman seated at a Bali villa table, training equipment"
+    "imageAlt": "Male Indonesian trainer discussing a blank quote sheet with an adult European woman seated at a Bali villa table, training equipment",
+    "landingLabel": "personal trainer prices in Bali and Jakarta"
   },
   {
     "slug": "personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
@@ -137,7 +141,8 @@
         "a": "The current eligible packs contain 3, 5 or 10 sessions, quoted for each service in writing."
       }
     ],
-    "imageAlt": "Female Indonesian fitness instructor reviewing a blank tablet with an adult European male resident"
+    "imageAlt": "Female Indonesian fitness instructor reviewing a blank tablet with an adult European male resident",
+    "landingLabel": "personal trainer prices in Bali and Jakarta"
   },
   {
     "slug": "private-yoga-prices-in-bali-duration-travel-and-group-size",
@@ -148,7 +153,7 @@
     "primaryQuery": "private yoga prices in bali: duration, travel and group size",
     "service": "Private yoga",
     "city": "Bali",
-    "landingPage": "/pricing",
+    "landingPage": "/bali/private-yoga",
     "image": "/images/editorial/private-yoga-prices-in-bali-duration-travel-and-group-size.webp",
     "bodyFile": "private-yoga-prices-bali.md",
     "faqs": [
@@ -165,7 +170,8 @@
         "a": "Have an indoor fallback. Outdoor-only decks get moved or rescheduled."
       }
     ],
-    "imageAlt": "Male Indonesian yoga teacher preparing two mats with an Australian couple"
+    "imageAlt": "Male Indonesian yoga teacher preparing two mats with an Australian couple",
+    "landingLabel": "private yoga in Bali"
   },
   {
     "slug": "mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
@@ -176,7 +182,7 @@
     "primaryQuery": "mat pilates prices: why mat, reformer, studio and home sessions differ",
     "service": "Mat Pilates",
     "city": "Bali & Jakarta",
-    "landingPage": "/pricing",
+    "landingPage": "/mat-pilates",
     "image": "/images/editorial/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ.webp",
     "bodyFile": "mat-pilates-prices.md",
     "faqs": [
@@ -193,7 +199,8 @@
         "a": "No. Extra people are quoted on mat work."
       }
     ],
-    "imageAlt": "Female Indonesian mat Pilates instructor coaching an adult European man seated on a floor mat"
+    "imageAlt": "Female Indonesian mat Pilates instructor coaching an adult European man seated on a floor mat",
+    "landingLabel": "private mat Pilates at home"
   },
   {
     "slug": "private-boxing-fitness-at-home-what-pad-only-means",
@@ -277,7 +284,8 @@
         "a": "One 60-minute session for one person, in-zone, quoted in writing. Jakarta is quoted the same way."
       }
     ],
-    "imageAlt": "Female Indonesian mobility coach demonstrating a seated shoulder movement to an adult British male client on separate stable chairs"
+    "imageAlt": "Female Indonesian mobility coach demonstrating a seated shoulder movement to an adult British male client on separate stable chairs",
+    "landingLabel": "assisted stretching at home"
   },
   {
     "slug": "personal-trainer-in-canggu-villa-access-and-in-zone-rates",
@@ -288,7 +296,7 @@
     "primaryQuery": "preparing villa access for a trainer in Canggu",
     "service": "Private Strength Training",
     "city": "Bali",
-    "landingPage": "/personal-training",
+    "landingPage": "/bali/canggu",
     "image": "/images/editorial/personal-trainer-in-canggu-villa-access-and-in-zone-rates.webp",
     "bodyFile": "personal-trainer-canggu.md",
     "faqs": [
@@ -305,7 +313,8 @@
         "a": "No. Confirmation waits on supply, access and payment."
       }
     ],
-    "imageAlt": "Male Indonesian fitness instructor demonstrating a light dumbbell curl to an adult European woman"
+    "imageAlt": "Male Indonesian fitness instructor demonstrating a light dumbbell curl to an adult European woman",
+    "landingLabel": "personal trainer in Canggu"
   },
   {
     "slug": "private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
@@ -316,7 +325,7 @@
     "primaryQuery": "private yoga in a jakarta apartment: space, access and pair pricing",
     "service": "Private yoga",
     "city": "Jakarta",
-    "landingPage": "/private-yoga",
+    "landingPage": "/jakarta/private-yoga",
     "image": "/images/editorial/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing.webp",
     "bodyFile": "private-yoga-jakarta-apartment.md",
     "faqs": [
@@ -333,7 +342,8 @@
         "a": "Only with written permission and a private setup. A shared gym is not the default."
       }
     ],
-    "imageAlt": "Female Indonesian yoga teacher demonstrating a seated upright pose to an adult European couple"
+    "imageAlt": "Female Indonesian yoga teacher demonstrating a seated upright pose to an adult European couple",
+    "landingLabel": "private yoga in Jakarta"
   },
   {
     "slug": "what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer",
@@ -344,7 +354,7 @@
     "primaryQuery": "what to put in a whatsapp enquiry for a home trainer",
     "service": "Booking",
     "city": "Bali & Jakarta",
-    "landingPage": "/contact",
+    "landingPage": "/pricing",
     "image": "/images/editorial/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer.webp",
     "bodyFile": "whatsapp-enquiry-home-trainer.md",
     "faqs": [
@@ -361,7 +371,8 @@
         "a": "No. Pay securely using the payment details in your written quote."
       }
     ],
-    "imageAlt": "Male Indonesian personal trainer discussing the planned home session with an adult European female client holding a phone with screen hidden, villa exercise room"
+    "imageAlt": "Male Indonesian personal trainer discussing the planned home session with an adult European female client holding a phone with screen hidden, villa exercise room",
+    "landingLabel": "personal trainer prices in Bali and Jakarta"
   },
   {
     "slug": "personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates",
@@ -372,7 +383,7 @@
     "primaryQuery": "Seminyak villa trainer access and quote planning",
     "service": "Private Strength Training",
     "city": "Bali",
-    "landingPage": "/personal-training",
+    "landingPage": "/bali/seminyak",
     "image": "/images/editorial/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates.webp",
     "bodyFile": "personal-trainer-seminyak.md",
     "faqs": [
@@ -389,7 +400,8 @@
         "a": "No. Canggu and Seminyak share the in-zone Bali rate. Access still differs."
       }
     ],
-    "imageAlt": "Female Indonesian fitness instructor guiding an adult Australian male visitor with a light resistance band"
+    "imageAlt": "Female Indonesian fitness instructor guiding an adult Australian male visitor with a light resistance band",
+    "landingLabel": "personal trainer in Seminyak"
   },
   {
     "slug": "extra-people-and-pair-pricing-yoga-training-and-boxing",
@@ -417,7 +429,8 @@
         "a": "Not on the published boxing rate. Quote two hours or pick a session that bills extra people."
       }
     ],
-    "imageAlt": "Male Indonesian yoga instructor setting out two mats while an adult European couple listen"
+    "imageAlt": "Male Indonesian yoga instructor setting out two mats while an adult European couple listen",
+    "landingLabel": "personal trainer prices in Bali and Jakarta"
   },
   {
     "slug": "private-yoga-or-mat-pilates-choosing-a-home-session",
@@ -428,7 +441,7 @@
     "primaryQuery": "private yoga or mat Pilates for a home session",
     "service": "Session planning",
     "city": "Bali & Jakarta",
-    "landingPage": "/services",
+    "landingPage": "/private-yoga",
     "image": "/images/editorial/private-yoga-or-mat-pilates-choosing-a-home-session.webp",
     "imageAlt": "Indonesian female yoga instructor and an Indonesian male Pilates coach explaining two separate mats to an adult European woman",
     "bodyFile": "private-yoga-or-mat-pilates.md",
@@ -445,7 +458,8 @@
         "q": "Can I start with one visit?",
         "a": "Private bookings start with the 3-session pack. You can then discuss a longer programme if the format and confirmed dates fit your plans."
       }
-    ]
+    ],
+    "landingLabel": "private yoga at home"
   },
   {
     "slug": "personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
@@ -455,7 +469,7 @@
     "primaryQuery": "personal trainer in ubud: travel, access and outer-zone rates",
     "service": "Private Strength Training",
     "city": "Bali",
-    "landingPage": "/personal-training",
+    "landingPage": "/bali/ubud",
     "image": "/images/editorial/personal-trainer-in-ubud-travel-access-and-outer-zone-rates.webp",
     "bodyFile": "personal-trainer-ubud.md",
     "faqs": [
@@ -473,7 +487,8 @@
       }
     ],
     "imageAlt": "Indonesian male trainer coaching an adult European woman through a light dumbbell curl",
-    "date": "2026-11-15"
+    "date": "2026-11-15",
+    "landingLabel": "personal trainer in Ubud"
   },
   {
     "slug": "sixty-or-ninety-minutes-how-home-session-duration-is-quoted",
@@ -501,7 +516,8 @@
       }
     ],
     "imageAlt": "Indonesian female trainer reviewing a blank tablet with an adult Australian male client beside a wall clock with no readable numerals",
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "landingLabel": "personal trainer prices in Bali and Jakarta"
   },
   {
     "slug": "how-villa-managers-book-guest-fitness-sessions",
@@ -529,7 +545,8 @@
       }
     ],
     "imageAlt": "Indonesian male yoga instructor guiding three adult European villa guests through a simple standing stretch",
-    "date": "2026-11-17"
+    "date": "2026-11-17",
+    "landingLabel": "wellness partner for property managers in Bali"
   },
   {
     "slug": "personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
@@ -539,7 +556,7 @@
     "primaryQuery": "personal trainer in south jakarta: kemang, senopati and lobby access",
     "service": "Private Strength Training",
     "city": "Jakarta",
-    "landingPage": "/personal-training",
+    "landingPage": "/jakarta/south-jakarta",
     "image": "/images/editorial/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access.webp",
     "bodyFile": "south-jakarta-home-training.md",
     "faqs": [
@@ -557,7 +574,8 @@
       }
     ],
     "imageAlt": "Indonesian female personal trainer coaching an adult European man",
-    "date": "2026-11-18"
+    "date": "2026-11-18",
+    "landingLabel": "personal trainer in South Jakarta"
   },
   {
     "slug": "can-i-get-a-personal-trainer-to-my-villa-bali",
@@ -601,7 +619,8 @@
         "a": "Yes. You can request English or Bahasa Indonesia. Other language preferences are checked with the actual professional before confirmation."
       }
     ],
-    "imageAlt": "Indonesian male trainer coaching an adult female guest through a kettlebell goblet squat on a Bali villa terrace beside the pool at sunrise"
+    "imageAlt": "Indonesian male trainer coaching an adult female guest through a kettlebell goblet squat on a Bali villa terrace beside the pool at sunrise",
+    "landingLabel": "personal trainer in Bali"
   },
   {
     "slug": "can-a-yoga-teacher-come-to-my-villa-bali",
@@ -637,7 +656,8 @@
         "q": "Is private villa yoga suitable for beginners?",
         "a": "Yes. A private session is one of the most comfortable ways to start yoga because the teacher can explain every pose and adjust the pace for you. Ask for a beginner or gentle Hatha class when you enquire. If you have an injury or are pregnant, check with your doctor first and mention it briefly when you book."
       }
-    ]
+    ],
+    "landingLabel": "private yoga in Bali"
   },
   {
     "slug": "personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
@@ -647,7 +667,7 @@
     "primaryQuery": "personal trainer in uluwatu: bukit travel and indoor floors",
     "service": "Private Strength Training",
     "city": "Bali",
-    "landingPage": "/personal-training",
+    "landingPage": "/bali/uluwatu",
     "image": "/images/editorial/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors.webp",
     "bodyFile": "personal-trainer-uluwatu.md",
     "faqs": [
@@ -665,7 +685,8 @@
       }
     ],
     "imageAlt": "Indonesian male trainer guiding an adult Australian woman through a controlled resistance band movement",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "landingLabel": "personal trainer in Uluwatu"
   },
   {
     "slug": "personal-trainer-for-hotel-guests-bali",
@@ -705,7 +726,8 @@
         "q": "How do I book and pay?",
         "a": "Send your hotel, area, dates, time window and number of people on WhatsApp or by email. You receive a written quote that names the professional. We never ask for card or bank details in WhatsApp; payment instructions are on the quote."
       }
-    ]
+    ],
+    "landingLabel": "personal trainer in Bali"
   },
   {
     "slug": "rainy-season-workout-bali",
@@ -741,7 +763,8 @@
         "q": "How is a rainy season workout with a trainer in Bali priced?",
         "a": "Pricing depends on the service, people, duration and package, so we quote each stay in writing. Your written quote shows the final total before you pay."
       }
-    ]
+    ],
+    "landingLabel": "personal trainer in Bali"
   },
   {
     "slug": "harga-personal-trainer-ke-rumah-jakarta",
@@ -778,7 +801,8 @@
         "q": "Bagaimana cara membayar dan mengubah jadwal?",
         "a": "Instruksi pembayaran ada di penawaran tertulis, dan kami tidak pernah meminta data kartu atau rekening lewat WhatsApp. Perubahan jadwal gratis hingga 24 jam sebelum sesi jika ketersediaan memungkinkan; di bawah 24 jam, sesi tetap dikenakan biaya."
       }
-    ]
+    ],
+    "landingLabel": "harga paket personal trainer Bali & Jakarta"
   },
   {
     "slug": "how-villa-managers-add-wellness-revenue",
@@ -814,7 +838,8 @@
         "q": "Can we try it before signing up all our villas?",
         "a": "Yes. The partner terms begin with a 30-day pilot at one or two villas. Either side can stop with 14 days' notice by email or WhatsApp. Only our short partner terms apply; there is no long contract."
       }
-    ]
+    ],
+    "landingLabel": "wellness partner for property managers in Bali"
   },
   {
     "slug": "captains-brokers-onboard-wellness-brief",
@@ -846,7 +871,8 @@
         "q": "Can brokers include training in a charter proposal?",
         "a": "Brokers can pass guest requests to us. We confirm feasibility with the operator and send a written proposal for the training element."
       }
-    ]
+    ],
+    "landingLabel": "yacht personal trainer"
   },
   {
     "slug": "hotel-villa-yacht-training-space",
@@ -878,7 +904,8 @@
         "q": "Who decides where we train on a yacht?",
         "a": "The captain. Onboard spaces are reviewed separately, and no deck is assumed suitable."
       }
-    ]
+    ],
+    "landingLabel": "travel personal trainer"
   },
   {
     "slug": "keep-training-routine-while-travelling",
@@ -910,7 +937,8 @@
         "q": "Can a trainer come with me?",
         "a": "Yes, through a travel arrangement reviewed for your destination, with the schedule and full price agreed in writing."
       }
-    ]
+    ],
+    "landingLabel": "private strength training at home"
   },
   {
     "slug": "private-wellness-villa-estate-buyout",
@@ -942,7 +970,8 @@
         "q": "Is this available outside Bali?",
         "a": "Requests outside our published areas are assessed individually as travel arrangements, with everything agreed in writing."
       }
-    ]
+    ],
+    "landingLabel": "wellness partner for property managers in Bali"
   },
   {
     "slug": "travel-trainer-accommodation-working-hours",
@@ -974,7 +1003,8 @@
         "q": "Who does the trainer report to during the stay?",
         "a": "The coordinator, who handles schedule changes and any issue between the guests, host and professional."
       }
-    ]
+    ],
+    "landingLabel": "travel personal trainer"
   },
   {
     "slug": "travel-training-couples-and-groups",
@@ -1006,7 +1036,8 @@
         "q": "What if someone drops out mid-trip?",
         "a": "Tell the coordinator. Changes in participants are handled in writing, and the schedule is adjusted."
       }
-    ]
+    ],
+    "landingLabel": "travel personal trainer"
   },
   {
     "slug": "travel-training-enquiry-template",
@@ -1038,7 +1069,8 @@
         "q": "How quickly do you reply?",
         "a": "We reply between 08:00 and 20:00 Bali time. A travel request needs a feasibility check, so the first reply is often a set of questions rather than a confirmation."
       }
-    ]
+    ],
+    "landingLabel": "travel personal trainer"
   },
   {
     "slug": "travel-training-equipment-packing-list",
@@ -1070,7 +1102,8 @@
         "q": "What if the resort has a gym?",
         "a": "Great, if outside professionals may use it. We check access and rules with the property before the proposal is final."
       }
-    ]
+    ],
+    "landingLabel": "travel personal trainer"
   },
   {
     "slug": "travel-training-weather-cancellation-changes",
@@ -1102,7 +1135,8 @@
         "q": "Where are the cancellation terms?",
         "a": "In the written proposal and our refunds and rescheduling page. Read them before accepting."
       }
-    ]
+    ],
+    "landingLabel": "travel personal trainer"
   },
   {
     "slug": "yacht-crew-fitness-wellness",
@@ -1134,7 +1168,8 @@
         "q": "Do you provide medical or mental health services?",
         "a": "No. Sessions are general fitness. Medical and mental health support should come from qualified providers."
       }
-    ]
+    ],
+    "landingLabel": "yacht personal trainer"
   },
   {
     "slug": "yacht-fitness-without-a-gym",
@@ -1166,7 +1201,8 @@
         "q": "Should I train while the yacht is moving?",
         "a": "Usually not. Train at anchor or in calm conditions, and follow the captain's instructions."
       }
-    ]
+    ],
+    "landingLabel": "yacht personal trainer"
   },
   {
     "slug": "yacht-personal-trainer-what-to-expect",
@@ -1198,7 +1234,8 @@
         "q": "Is heavy equipment possible on a yacht?",
         "a": "Usually not. Bands, mats and bodyweight work suit most vessels. Any equipment needs vessel approval and secure storage."
       }
-    ]
+    ],
+    "landingLabel": "yacht personal trainer"
   },
   {
     "slug": "yacht-training-space-safety-checklist",
@@ -1230,6 +1267,7 @@
         "q": "Should equipment stay on deck between sessions?",
         "a": "No. Stow it securely where the crew agrees after every session."
       }
-    ]
+    ],
+    "landingLabel": "yacht personal trainer"
   }
 ]

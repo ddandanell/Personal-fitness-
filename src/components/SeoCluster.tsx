@@ -42,7 +42,7 @@ export function RelatedLinks({ path, title = 'Keep exploring' }: { path: string;
   return (
     <section className="seo-related" aria-label="Related pages">
       <div className="shell">
-        <p className="eyebrow">{title}</p>
+        <p className="eyebrow">{path === '/id' || path.startsWith('/id/') ? 'Jelajahi juga' : title}</p>
         <ul>
           {links.map((item) => (
             <li key={item.to}><Link to={item.to}>{item.label}</Link></li>

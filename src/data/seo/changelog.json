@@ -5396,6 +5396,110 @@
     "new": "Check floor space, arrange access and ask for the second-person fee before booking private yoga in a Jakarta apartment."
    },
    "reason": "Use the approved 16 December pack price rules for a second person."
+  },
+  {
+   "page": "/resources/what-a-written-quote-includes-before-you-pay",
+   "date": "2026-12-19",
+   "primary": "what a written quote includes",
+   "kind": "on-page",
+   "reason": "Prepare queued metadata before editorial approval. No publication.",
+   "baseline": null,
+   "title": {
+    "old": "What a written quote includes before you pay",
+    "new": "What a Written Quote Includes Before You Pay for Training"
+   }
+  },
+  {
+   "page": "/resources/boxing-fitness-in-a-jakarta-apartment-pads-noise-and-one-person",
+   "date": "2026-12-19",
+   "primary": "boxing fitness jakarta apartment",
+   "kind": "on-page",
+   "reason": "Prepare queued metadata before editorial approval. No publication.",
+   "baseline": null,
+   "description": {
+    "old": "Boxing fitness in a Jakarta apartment: pad-only, one person, after a ceiling and neighbour check. No sparring and no second person.",
+    "new": "Boxing fitness in a Jakarta apartment is for one guest. Check ceiling height, neighbour rules and pad space before requesting a written training quote."
+   }
+  },
+  {
+   "page": "/resources/private-yoga-for-beginners-at-home-in-bali-and-jakarta",
+   "date": "2026-12-19",
+   "primary": "private yoga for beginners at home",
+   "kind": "on-page",
+   "reason": "Prepare queued metadata before editorial approval. No publication.",
+   "baseline": null,
+   "description": {
+    "old": "Private yoga for beginners at home in Bali and Jakarta, with two people included when the floor holds both mats. Written quote before you pay.",
+    "new": "Try private yoga for beginners at home in Bali or Jakarta. Check mat space, learn how a second guest affects the price and request a written quote."
+   }
+  },
+  {
+   "page": "/resources/mobility-coaching-or-personal-training-which-home-session-fits",
+   "date": "2026-12-19",
+   "primary": "mobility coaching or strength training",
+   "kind": "on-page",
+   "reason": "Prepare queued metadata before editorial approval. No publication.",
+   "baseline": null,
+   "title": {
+    "old": "Mobility Coaching or Strength Training at Home?",
+    "new": "Mobility Coaching or Strength Training for Home Visits?"
+   },
+   "description": {
+    "old": "Compare mobility coaching and private strength training at home: session focus, room setup, Bali and Jakarta quotes, clinical boundaries and what to request.",
+    "new": "Compare mobility coaching and strength training at home. Choose a focus for your session, check space and equipment, and request a written quote."
+   }
+  },
+  {
+   "page": "/resources/single-session-deposit-or-full-upfront-pack-how-payment-confirmation-works",
+   "date": "2026-12-19",
+   "primary": "deposit or full upfront pack",
+   "kind": "on-page",
+   "reason": "Prepare queued metadata before editorial approval. No publication.",
+   "baseline": null,
+   "title": {
+    "old": "Deposit or Full Upfront Pack: How Payment Works",
+    "new": "Deposit or Full Upfront Pack Payment for Private Training"
+   }
+  },
+  {
+   "page": "/faq",
+   "date": "2026-12-19",
+   "primary": "personal trainer bali jakarta faq",
+   "kind": "on-page",
+   "reason": "Updated booking links or pack eligibility on the page.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/how-it-works",
+   "date": "2026-12-19",
+   "primary": "how to book a personal trainer at home",
+   "kind": "on-page",
+   "reason": "Updated booking links or pack eligibility on the page.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/personal-training",
+   "date": "2026-12-19",
+   "primary": "private strength training at home",
+   "kind": "on-page",
+   "reason": "Updated booking links or pack eligibility on the page.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/private-yoga",
+   "date": "2026-12-19",
+   "primary": "private yoga at home",
+   "kind": "on-page",
+   "reason": "Updated booking links or pack eligibility on the page.",
+   "evaluateOn": "2027-01-16"
+  },
+  {
+   "page": "/bali/mat-pilates",
+   "date": "2026-12-19",
+   "primary": "private pilates bali",
+   "kind": "on-page",
+   "reason": "Updated booking links or pack eligibility on the page.",
+   "evaluateOn": "2027-01-16"
   }
  ]
 }

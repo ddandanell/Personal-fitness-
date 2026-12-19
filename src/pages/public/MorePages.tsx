@@ -18,7 +18,7 @@ import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { faqs, getResource, resources } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
 import { packServiceJsonLd, priceCatalogJsonLd, collectionJsonLd, contactPageJsonLd, faqJsonLd } from '@/lib/schema'
-import { trackWhatsApp } from '@/lib/analytics'
+import { trackChoice, trackWhatsApp } from '@/lib/analytics'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import NotFound from './NotFound'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
@@ -680,7 +680,7 @@ export function PricingPage() {
             <PackPriceTable />
             <p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p>
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
-              {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link to={'/contact#programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
+              {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link onClick={() => trackChoice('pack', size)} to={'/contact#programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a onClick={() => trackWhatsApp('pricing_pack', { pack_size: String(size) })} href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
             </div>
             <h3>Group sessions</h3>
             <GroupPriceTable />
@@ -872,7 +872,8 @@ export function ContactPage() {
   const brief = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (new URLSearchParams(hash.slice(1)).get('city') !== 'Jakarta') return
+    const params = new URLSearchParams(hash.slice(1))
+    if (!['city', 'area', 'service', 'programme', 'participants'].some(key => params.has(key))) return
     // The shared layout resets scroll on navigation. Land on the prefilled form afterwards.
     const frame = requestAnimationFrame(() => {
       brief.current?.focus({ preventScroll: true })

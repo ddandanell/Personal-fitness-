@@ -9,6 +9,7 @@ import { getResource, resources } from '@/data/content'
 import { ArticleBody } from '@/lib/articleMarkup'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF, SITE_ORIGIN } from '@/data/company'
 import { EditorialPhoto, pageImage, responsiveSource } from '@/components/EditorialPhoto'
+import { seoOverride } from '@/data/seoOverrides'
 import { collectionJsonLd } from '@/lib/schema'
 import { trackWhatsApp } from '@/lib/analytics'
 import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
@@ -38,6 +39,7 @@ export function BlogIndex() {
             <div>
               <Eyebrow>Start here</Eyebrow>
               <h2>Start with the essentials.</h2>
+              <p>Compare <Link to="/services">fitness services</Link>, check <Link to="/service-areas">travel areas</Link> or explore <Link to="/solutions">options for companies and hosts</Link>. Read our <Link to="/editorial-policy">editorial policy</Link>.</p>
             </div>
           </div>
           <div className="resource-grid">
@@ -45,8 +47,8 @@ export function BlogIndex() {
               <Link to={`/resources/${post.slug}`} className="resource-card" key={post.slug}>
                 <img className="blog-card-image" src={post.image} srcSet={responsiveSource(post.image)} sizes="(max-width: 700px) 90vw, 30vw" alt={post.imageAlt || post.title} loading="lazy" width="1200" height="800" />
                 <p className="eyebrow">{post.city} · {post.service}</p>
-                <h3>{post.title}</h3>
-                <p>{post.description}</p>
+                <h3 lang={post.lang}>{seoOverride('/resources/' + post.slug)?.h1 || post.title}{post.lang === 'id' ? ' (ID)' : ''}</h3>
+                <p lang={post.lang}>{post.description}</p>
                 <span className="text-link">Read the guide<ArrowUpRight size={15} /></span>
               </Link>
             ))}
@@ -142,7 +144,8 @@ export function BlogArticle() {
                 </table>
               </div>
             )}
-            <p>Open <Link to="/bali">Bali private fitness</Link>, <Link to="/jakarta">home training in Jakarta</Link> or <Link to="/pricing">published prices</Link> if you already know the city. The <Link to="/">homepage</Link> holds the full offer.</p>
+            <p>Compare <Link to="/programmes">3, 5 and 10-session packs</Link> or see <Link to="/group-sessions">group sessions for three or more</Link>. Check <Link to="/pricing">the total for your group or pack</Link> before you enquire.</p>
+            {note.slug === 'couples-private-yoga' && <p>For other locations, see <Link to="/private-yoga">private yoga at home</Link>.</p>}
             <Link to="/contact" className="button button-primary">Use this in an enquiry<ArrowUpRight size={16} /></Link>
           </div>
         </section>
@@ -189,12 +192,16 @@ export function BlogArticle() {
   const related = relatedPosts(post.slug).filter(item => item.lang !== 'id')
   const words = wordCount(post.body)
   const safeLanding = isNoindexPath(post.landingPage) ? '/services' : post.landingPage
-  const safeLandingLabel = isNoindexPath(post.landingPage) ? 'services directory' : post.service.toLowerCase() + ' page'
+  const safeLandingLabel = isNoindexPath(post.landingPage) ? 'services directory' : post.landingLabel || post.service
+  const business = safeLanding.startsWith('/solutions/')
+  const travel = ['/travel-personal-trainer', '/yacht-personal-trainer'].includes(safeLanding)
+  const enquiry = business ? safeLanding + '#proposal-form' : travel ? '/contact#service=travel-assignment' : '/contact'
+  const question = business ? 'Please send me the next steps for a property partnership.' : travel ? 'Can you check my itinerary for a travel assignment?' : 'Can you check my dates and send a written quote?'
 
   return (
     <>
       <ArticleSchema post={post} words={words} />
-      <PageIntro eyebrow={`${post.briefId} · ${post.date}`} title={post.title} description={post.description}>
+      <PageIntro eyebrow={post.date} title={post.title} description={post.description}>
         <p className="article-kicker">{Math.max(1, Math.round(words / 220))} minute read · PersonalFitness.id editorial</p>
       </PageIntro>
       <section className="section">
@@ -203,24 +210,20 @@ export function BlogArticle() {
           <article>
             <ArticleBody markdown={post.body} />
             <div className="article-cta">
-              <p>If the next step is a session, open the <Link to={safeLanding}>relevant session page</Link>, then send a WhatsApp to {WHATSAPP_DISPLAY} or email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>.</p>
+              <p>See <Link to={safeLanding}>{safeLandingLabel}</Link> for details. Contact us on WhatsApp at {WHATSAPP_DISPLAY} or email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>.</p>
               <div className="cluster">
-                <Link to={safeLanding} className="button button-dark">Explore this service<ArrowUpRight size={16} /></Link>
-                <Link to="/contact" className="button button-outline">Check availability</Link>
-                <a className="button button-primary" href={whatsappDraftUrl(`Hi PersonalFitness.id, I read “${post.title}”. I'd like a quote for a 3+ session package or a group/corporate program.`)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('article')}>WhatsApp us</a>
+                <Link to={safeLanding} className="button button-dark">{business ? 'Explore the partnership' : safeLanding === '/pricing' ? 'Compare prices' : 'Explore options'}<ArrowUpRight size={16} /></Link>
+                <Link to={enquiry} className="button button-outline">{business ? 'Request a proposal' : 'Check availability'}</Link>
+                <a className="button button-primary" href={whatsappDraftUrl(`Hi PersonalFitness.id, I read “${post.title}”. ${question}`)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('article')}>WhatsApp us</a>
               </div>
             </div>
           </article>
           <aside className="article-aside">
             <p className="eyebrow">Use this page</p>
             <h2>What to do after you read it.</h2>
-            <ol>
-              <li>Choose your location on the <Link to="/service-areas">service-area directory</Link>.</li>
-              <li>Open the <Link to={safeLanding}>{safeLandingLabel}</Link>.</li>
-              <li>Price it on <Link to="/pricing">pricing</Link>.</li>
-              <li>Message {WHATSAPP_DISPLAY} with city, area and window.</li>
-            </ol>
-            <p className="small muted">Sessions take place at your villa or home. Email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a> to arrange a session.</p>
+            {business ? <p>Read the <Link to="/partner-terms">villa partner terms</Link> and compare <Link to="/solutions">company and partner options</Link>. Send the number of properties, areas and dates for a proposal.</p>
+              : travel ? <p>Compare <Link to="/travel-personal-trainer">travel assignments</Link> with <Link to="/yacht-personal-trainer">onboard personal training</Link>. For multi-location staffing, see <Link to="/solutions/remote-indonesia">remote assignments across Indonesia</Link>.</p>
+              : <p>Check <Link to="/service-areas">your area</Link>, then compare <Link to="/programmes">private packs</Link> and <Link to="/group-sessions">one-off group sessions</Link>. View <Link to="/pricing">prices by headcount</Link> before sharing your dates.</p>}
           </aside>
         </div>
       </section>
@@ -254,7 +257,7 @@ export function BlogArticle() {
           </div>
         </div>
       </section>
-      <CtaBand dark title="The article is not the booking." copy="Send the area, the window and the headcount. We quote, confirm and deliver from there." to="/contact" />
+      <CtaBand dark title={business ? 'Plan guest fitness at your properties' : travel ? 'Check your itinerary' : 'Plan your session'} copy="Share your location, dates and headcount for a written quote." to={enquiry} label={business ? 'Request a proposal' : 'Check availability'} />
     </>
   )
 }
@@ -266,11 +269,11 @@ function ArticleSchema({ post, words }: { post: NonNullable<ReturnType<typeof ge
       '@graph': [
         {
           '@type': 'BlogPosting',
-          headline: post.title,
+          headline: seoOverride('/resources/' + post.slug)?.h1 || post.title,
           description: post.description,
-          image: SITE_ORIGIN + (post.image || post.image),
+          image: SITE_ORIGIN + post.image,
           datePublished: post.date,
-          dateModified: post.date,
+
           wordCount: words,
           inLanguage: post.lang === 'id' ? 'id' : 'en',
           mainEntityOfPage: `${SITE_ORIGIN}/resources/${post.slug}`,
