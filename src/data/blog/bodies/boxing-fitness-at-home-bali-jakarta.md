@@ -1,4 +1,4 @@
-Private boxing fitness at a villa or home is pad work, not a fight. There is no sparring, no ring, no kickboxing, and no second person hidden in the session. Pad-only boxing fitness is offered across Bali and Jakarta after a space check. This article is the investigation layer: what the hour is, what it is not, and how the quote is built.
+Private boxing fitness at a villa or home is pad work, not a fight. There is no sparring, no ring, no kickboxing, and no second person hidden in the session. Pad-only boxing fitness is offered across Bali and Jakarta after a space check. Use this guide to check what the hour is, what it is not, and how the quote is built.
 
 If you searched for boxing at home because a gym class felt public, start with the floor, not the gloves. A usable indoor rectangle, a ceiling that will not eat an uppercut, and neighbours who can live with a pad rhythm matter more than a branded kit wall. We bring pads when the session is approved. You do not need a heavy bag. You do need permission to use the space.
 

@@ -1,6 +1,6 @@
 Mat Pilates prices look chaotic because four products share a word: mat class, reformer class, studio private, and home private. PersonalFitness.id sells the fourth, on a mat, at your location. Sixty minutes. One person in the written quote.
 
-Both move. They are not the same ride. The commercial pages are [mat Pilates](/mat-pilates) and [pricing](/pricing). The [homepage](/) holds the other services.
+Both move. They are not the same ride. For booking details, see [mat Pilates](/mat-pilates) and [pricing](/pricing). The [homepage](/) holds the other services.
 
 ## Four products, four different quotes
 
@@ -22,7 +22,7 @@ If you already train reformer at a Jakarta studio, keep that studio. Add home ma
 
 ## What changes the home mat quote
 
-- People: the second person is not free on mat, unlike yoga.
+- People: the second person costs extra for both mat Pilates and yoga.
 - Area: travel included in Canggu, Seminyak, Sanur and Ubud; other areas on request.
 - Duration.
 - Programme: a 3, 5 or 10 session pack.

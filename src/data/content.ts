@@ -18,7 +18,7 @@ export const faqs = [
   ['Can I book a personal trainer in Menteng?', 'Yes when we can time the session. Menteng is in-zone Central Jakarta. Access still goes on the written quote.'],
   ['Do you cover Kelapa Gading or PIK?', 'Those are North Jakarta by request. We confirm availability after a supply and access check, or we decline. They are not in-zone South Jakarta.'],
   ['Do I need equipment?', 'Tell us what is already there. Mats, bands and light dumbbells can be used if present. Mat sessions use portable equipment; reformer requests require suitable equipment already on site. Boxing pads are brought when that session is approved.'],
-  ['Can two people share a session?', 'Private yoga and guided meditation include up to two people. For Private Strength Training, mat Pilates and mobility, ask us about a second person. Boxing stays one person. The extra-people guide is in Resources.'],
+  ['Can two people share a session?', 'Private yoga and guided meditation can accommodate two people. Check the second-person price on the pack table and confirm the total in writing. Boxing stays one person. The extra-people guide is in Resources.'],
   ['Do you offer boxing at a villa?', 'Boxing fitness is pad-only work for one guest, after a space check. No sparring.'],
   ['How much space do I need for boxing fitness at home?', 'A clear floor roughly three metres by three metres, enough height for arm work, and neighbour-aware noise. We bring pads. No ring and no sparring. If the space fails the check, we say so before you pay.'],
   ['Is guided meditation a therapy session?', 'Guided meditation is a calm, guided session for one or two people in Bali and Jakarta. For clinical support, please see a licensed professional.'],

@@ -64,7 +64,7 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             <p className="sol-eyebrow">{t.eyebrow}</p>
             <h2>{t.title}</h2>
           </div>
-          <Link to={lang === 'id' ? '/id/solusi' : '/solutions'} className="text-link booking-paths-biz">{t.forBiz}<ArrowUpRight size={15} /></Link>
+          {lang === 'id' && <Link to={'/id/solusi'} className="text-link booking-paths-biz">{t.forBiz}<ArrowUpRight size={15} /></Link>}
         </div>
         <div className="sol-grid-2">
           <article className="sol-card sol-card--featured booking-path">
@@ -80,7 +80,7 @@ export function BookingPaths({ lang = 'en' }: { lang?: Lang }) {
             </ul>
             <Link to={lang === 'id' ? '/id/sesi-grup' : '/group-sessions'} className="sol-card-link">{t.group.cta}<ArrowUpRight size={15} /></Link>
             <p className="booking-wa-line"><a href={waGroup({}, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{lang === 'id' ? 'Tanya sesi grup di WhatsApp' : 'Ask about a group session on WhatsApp'}</a></p>
-            <p className="booking-path-note"><Link to={lang === 'id' ? '/id/solusi/perusahaan' : '/solutions/corporate'}>{t.group.note}</Link> · <a href={waCorporate(undefined, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{t.group.note}</a></p>
+          {lang === 'id' && <p className="booking-path-note"><Link to={'/id/solusi/perusahaan'}>{t.group.note}</Link> · <a href={waCorporate(undefined, lang)} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">{t.group.note}</a></p>}
           </article>
           <article className="sol-card booking-path">
             <p className="sol-card-tag"><User size={15} aria-hidden="true" /> {t.packs.tag}</p>

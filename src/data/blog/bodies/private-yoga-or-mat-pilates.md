@@ -12,7 +12,7 @@ The [private yoga page](/private-yoga) and [mat Pilates page](/mat-pilates) expl
 
 ## Count participants before comparing quotes
 
-Private yoga’s published core format includes one or two people, subject to an appropriate room and confirmation. That makes a couple’s request straightforward when both people want the same appointment. A third person changes the brief and needs a separately agreed arrangement. Do not assume additional guests can join simply by placing another mat on the floor.
+Private yoga’s published core format allows a second person for an extra fee, subject to an appropriate room and confirmation. That makes a couple’s request straightforward when both people want the same appointment. A third person changes the brief and needs a separately agreed arrangement. Do not assume additional guests can join simply by placing another mat on the floor.
 
 Mat Pilates has its own participant rules and extra-person calculation. Compare the quote for the exact people who will attend rather than treating the entire household as one booking. A useful message says, for example, that one adult wants Pilates on Tuesday and two adults want yoga on Friday. It does not ask for a family wellness price while leaving the actual attendance undecided.
 

@@ -1,24 +1,24 @@
-Extra people change the price because they change the work. PersonalFitness.id includes a second person only in private yoga and guided meditation. Private Strength Training, mat Pilates, mobility coaching and boxing fitness bill extra people, or refuse a second person entirely. The commercial pages are [pricing](/pricing), [private yoga](/private-yoga) and [private strength training](/personal-training). This article is the investigation layer: who is included, who is billed, and how not to hide a group in one WhatsApp.
+The listed pack price covers one guest. For an eligible shared session, add the second-person fee for each visit. Compare [pack prices](/pricing) for [private yoga](/private-yoga) and [private strength training](/personal-training) before choosing how many visits to book.
 
 If you searched whether two people can share a personal trainer at home, start with the session name. Yoga for two is not training for two. Boxing is one person. Mixing those rules in one message produces a quote nobody wanted.
 
 ## The pair rule
 
-A third person is not “just another mat”. Extra people are quoted if space allows.
+For three or more participants, compare [group sessions](/group-sessions). Share the venue and headcount so the coordinator can confirm the available activities.
 
 [Mat Pilates](/mat-pilates) and [mobility coaching](/mobility-coaching) follow that extra-person line. Boxing fitness does not: boxing is one person after a space check. Two boxers is two hours or a different session.
 
 A villa of four guests is not automatically a group class. Larger groups need space approval and a written quote.
 
-## Why yoga includes two and training does not
+## What changes when two people train together?
 
-Yoga for two is still one teaching load when the brief is shared: one pace, two mats, one professional. Training for two is two bodies, two loads, and usually two different strengths. We can still run it. We bill it. We will not run two private classes in one hour and charge for one.
+In shared yoga you follow one sequence with adjustments for each person. In strength training the coach may set two different loads and alternate exercises. Both formats have a second-person fee. Agree on a common goal so both guests get enough coaching time.
 
 If one person wants a sweaty interval session and the other wants to stretch, do not book training and hope. Book [private strength training](/personal-training) for the first and [mobility coaching](/mobility-coaching) or [private yoga](/private-yoga) for the second. Those are separate published hours.
 
 Jakarta pair yoga is covered in [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing). Bali pair yoga is covered on our [private yoga in Bali](/bali/private-yoga) page.
 
-## Space still decides, even when the session includes two
+## How much room do two people need?
 
 A pair session is not a promise that every living room holds two mats plus a walkway. If the rectangle is a corridor, we will say so before you pay. Indoor tile or wood is the default. A glossy pool deck at midday is a poor second-mat floor.
 
@@ -51,9 +51,9 @@ The sequence sits on [how it works](/how-it-works). The homepage at [PersonalFit
 ## A checklist you can actually use
 
 1. Name the session before you name the people.
-2. Check whether that session includes two or bills extra people.
+2. Confirm the second-person fee for each shared visit.
 3. Boxing: assume one person.
-4. Yoga and meditation: two included if the floor allows.
+4. For yoga or meditation, check the floor space for both people.
 5. Training, Pilates, mobility: extra-person fee.
 6. Measure the rectangle for every mat.
 7. Send the headcount in the first WhatsApp.

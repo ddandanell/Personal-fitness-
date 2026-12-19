@@ -1,4 +1,4 @@
-A WhatsApp enquiry for a home trainer should be five practical lines, not a life story and not a card number. PersonalFitness.id books private sessions at villas and homes in published Bali and Jakarta clusters through WhatsApp +62 811-3803-488 or hello@personalfitness.id. The commercial pages are [contact](/contact), [how it works](/how-it-works) and [pricing](/pricing). This article is the investigation layer: what to send, what to keep out, and why an enquiry is not a reservation.
+A WhatsApp enquiry for a home trainer should be five practical lines, not a life story and not a card number. PersonalFitness.id books private sessions at villas and homes in published Bali and Jakarta clusters through WhatsApp +62 811-3803-488 or hello@personalfitness.id. For booking details, see [contact](/contact), [how it works](/how-it-works) and [pricing](/pricing). Use this guide to check what to send, what to keep out, and why an enquiry is not a reservation.
 
 If you searched how to book a personal trainer at home, start with city, area, session, window and headcount. That is enough to check supply. Everything else can wait for the written quote.
 

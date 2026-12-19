@@ -1,10 +1,10 @@
-import type { ReactNode } from 'react'
+import { useRef, type ReactNode } from 'react'
 import { ArrowRight, ArrowUpRight, Check, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import { PolicySummary } from '@/components/PolicyLines'
 import { GroupPriceTable, PackPriceTable } from '@/components/PriceTables'
-import QuoteRequest from '@/components/QuoteRequest'
+import QuoteRequest, { type PackSelector } from '@/components/QuoteRequest'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
 import { PHOTO_CAPTION_ID } from '@/data/offerCopy'
@@ -219,6 +219,7 @@ export function IndonesianGroupSessions() {
             <h2>Minta penawaran sesi grup</h2>
             <p className="sol-lead">Pilih jenis sesi dan area. Kami membalas dengan satu penawaran tertulis untuk seluruh grup.</p>
           </div>
+          <Link to="/id/harga" className="text-link">Bandingkan harga paket dan sesi grup</Link>
           <QuoteRequest initialProgramme="group-session" groupOnly />
           <div style={{ marginTop: '1.25rem' }}><PolicySummary lang="id" /></div>
         </div>
@@ -236,6 +237,7 @@ const PACK_COPY = [
 ] as const
 
 export function IndonesianPersonalPacks() {
+  const packRef = useRef<PackSelector>(null)
   const photo = SOLUTION_PHOTOS.general
   const data = solutionServiceJsonLd({
     name: 'Paket latihan personal Bali & Jakarta: 3, 5 atau 10 sesi',
@@ -273,7 +275,7 @@ export function IndonesianPersonalPacks() {
                 <h3>{PACK_COPY[index][0]}</h3>
                 <p>{PACK_COPY[index][1]}</p>
                 <p className="booking-wa-line">
-                  <a href="#quote-request" className="text-link">Minta penawaran paket {size} sesi<ArrowUpRight size={15} /></a>
+                  <a href="#quote-request" onClick={() => packRef.current?.selectPack(size)} className="text-link">Minta penawaran paket {size} sesi<ArrowUpRight size={15} /></a>
                   {' · '}
                   <a href={waPack({ size }, 'id')} target="_blank" rel="noopener noreferrer" className="text-link booking-wa" onClick={() => trackWhatsApp('id_personal_packs_' + size)}>WhatsApp</a>
                 </p>
@@ -313,7 +315,8 @@ export function IndonesianPersonalPacks() {
             <h2>Minta penawaran paket personal</h2>
             <p className="sol-lead">Pilih disiplin, ukuran paket dan area. Kami membalas dengan penawaran tertulis sebelum Anda membayar.</p>
           </div>
-          <QuoteRequest initialProgramme="pack-3" />
+          <Link to="/id/harga" className="text-link">Bandingkan harga paket dan sesi grup</Link>
+          <QuoteRequest packRef={packRef} initialProgramme="pack-3" />
           <div style={{ marginTop: '1.25rem' }}><PolicySummary lang="id" /></div>
         </div>
       </section>
@@ -331,6 +334,7 @@ const PRICING_PHOTO: Photo = {
 }
 
 export function IndonesianPricing() {
+  const packRef = useRef<PackSelector>(null)
   const data = solutionServiceJsonLd({
     name: 'Harga paket personal trainer Bali & Jakarta',
     description: 'Harga paket personal trainer di Bali dan Jakarta: paket 3, 5 atau 10 sesi dan sesi grup dengan satu harga tetap, dikonfirmasi dalam penawaran tertulis.',
@@ -366,7 +370,7 @@ export function IndonesianPricing() {
             <PackPriceTable lang="id" />
             <p className="small muted mix-note">Ingin menggabungkan beberapa disiplin dalam satu paket? Bisa, atas permintaan.</p>
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
-              {PACK_SIZES.map((size) => <span className="cluster" key={size}><a href="#quote-request" className="text-link">Penawaran paket {size} sesi<ArrowUpRight size={15} /></a><a href={waPack({ size }, 'id')} target="_blank" rel="noopener noreferrer" className="text-link booking-wa" onClick={() => trackWhatsApp('id_pricing_pack_' + size)}>WhatsApp</a></span>)}
+              {PACK_SIZES.map((size) => <span className="cluster" key={size}><a href="#quote-request" onClick={() => packRef.current?.selectPack(size)} className="text-link">Penawaran paket {size} sesi<ArrowUpRight size={15} /></a><a href={waPack({ size }, 'id')} target="_blank" rel="noopener noreferrer" className="text-link booking-wa" onClick={() => trackWhatsApp('id_pricing_pack_' + size)}>WhatsApp</a></span>)}
             </div>
             <h3>Sesi grup</h3>
             <GroupPriceTable lang="id" />
@@ -407,7 +411,8 @@ export function IndonesianPricing() {
             <p className="sol-eyebrow">Minta penawaran</p>
             <h2>Minta penawaran tertulis</h2>
           </div>
-          <QuoteRequest />
+          <Link to="/id/paket-personal" className="text-link">Bandingkan paket latihan personal</Link>
+          <QuoteRequest packRef={packRef} />
           <div style={{ marginTop: '1.25rem' }}><PolicySummary lang="id" /></div>
         </div>
       </section>

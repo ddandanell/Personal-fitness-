@@ -30,7 +30,7 @@ const citySpace: Record<string, Record<City, string>> = {
     Jakarta: 'A living-room rectangle and a written lobby plan are enough. A building gym is optional and only useful if it is private.',
   },
   'private-yoga': {
-    Bali: 'Indoor tile or wood beats a midday deck. Two people are included when there is sufficient clear space for both mats and the agreed movements.',
+    Bali: 'Indoor tile or wood beats a midday deck. A second person can join for an extra fee when there is sufficient clear space for both mats and the agreed movements.',
     Jakarta: 'A quiet room with a door that can close matters more than a view. Two people can share a session if the floor holds both.',
   },
   'mat-pilates': {
@@ -43,7 +43,7 @@ const citySpace: Record<string, Record<City, string>> = {
   },
   'guided-meditation': {
     Bali: 'Choose a quiet private room for the agreed session. Tell the coordinator about household activity and any practical noise restrictions.',
-    Jakarta: 'Shared walls and renovation noise should be named before the quote. Two people are included if both can sit without splitting the session.',
+    Jakarta: 'Shared walls and renovation noise should be named before the quote. A second person can join for an extra fee if both can sit without splitting the session.',
   },
 }
 
@@ -54,6 +54,17 @@ function cityFaqs(city: City) {
   return keys
     .map((key) => faqs.find((pair) => pair[0].includes(key)))
     .filter((pair): pair is (typeof faqs)[number] => Boolean(pair))
+}
+
+function BookingChoice() {
+  const options = whereIndexable([
+    { to: '/programmes', name: 'Personal packs of 3, 5 or 10 sessions' },
+    { to: '/group-sessions', name: 'Group sessions for 3 or more' },
+    { to: '/pricing', name: 'Compare prices' },
+  ], item => item.to)
+  return <div className="cluster" style={{ marginTop: 18 }}>
+    {options.map(item => <TextLink key={item.to} to={item.to}>{item.name}</TextLink>)}
+  </div>
 }
 
 export function CityPage({ city }: { city: City }) {
@@ -88,14 +99,14 @@ export function CityPage({ city }: { city: City }) {
       </section>
       <section id={guide ? 'jakarta-areas' : undefined} className="section-compact section-light">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Find your Jakarta neighbourhood'}</h2><p>{city === 'Bali' ? 'Area pages explain access. They point back to the Bali hub for booking.' : 'Choose the address where you will train. Each guide covers local access, session ideas and what to include in your booking.'}</p></div></div>
+          <div className="section-title"><div><Eyebrow>Locations</Eyebrow><h2>{city === 'Bali' ? 'Villa clusters for your Bali stay.' : 'Find your Jakarta neighbourhood'}</h2><p>{city === 'Bali' ? 'Check villa access, travel coverage and training space in your area.' : 'Choose the address where you will train. Each guide covers local access, session ideas and what to include in your booking.'}</p></div></div>
           <LocationClusters city={city} />
         </div>
       </section>
       {guide && <JakartaPlan guide={guide} />}
       <section className="section-compact">
         <div className="shell">
-          <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>{city} sessions, quoted for your request.</h2></div></div>
+          <div className="section-title"><div><Eyebrow>Sessions</Eyebrow><h2>Choose how to train in {city}</h2><BookingChoice /></div></div>
           <div className="service-card-grid">
             {indexableServices.filter((item) => item.cities.includes(city)).map((service, index) => (
               <Link to={INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="service-card" key={service.slug}>
@@ -209,7 +220,7 @@ export function AreaPage() {
       {guide && <JakartaPlan guide={guide} area={area} />}
       <section className="section-compact">
         <div className="shell split-feature">
-          <div><Eyebrow>Venues we can use</Eyebrow><h2>{area.driveNote}</h2></div>
+          <div><Eyebrow>Venues we can use</Eyebrow><h2>{area.driveNote}</h2><BookingChoice /></div>
           <ul className="check-list large-list">{area.venues.map((item) => <li key={item}><Check size={19} />{item}</li>)}</ul>
         </div>
       </section>
@@ -325,8 +336,8 @@ export function CityServicePage() {
                   </tr>
                   <tr>
                     <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Couples / Pair Yoga</strong></td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Up to 2 adults included</td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Two mats spaced 1m apart in shade; both participants included in the personal pack.</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Up to 2 adults, second guest extra</td>
+                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Two mats spaced 1m apart in shade; the second guest costs extra per session.</td>
                   </tr>
                   <tr>
                     <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Villa Group Yoga</strong></td>
@@ -365,14 +376,15 @@ export function CityServicePage() {
           <div>
             <Eyebrow>Same city</Eyebrow>
             <h2>Other disciplines for your pack or group session in {city}.</h2>
-            <p>Personal training comes in packs of 3, 5 or 10 sessions, and groups book group sessions. Mix disciplines across your pack once your instructor is confirmed.</p>
+            <p>Tell us how many people will join and which dates work for you. We will confirm the format and equipment in writing.</p>
+            <BookingChoice />
             <div className="cluster" style={{ marginTop: 18 }}>
               {INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? (
                 <TextLink to={'/' + service.slug}>All {service.title.toLowerCase()} details</TextLink>
               ) : (
                 <TextLink to="/services">All private fitness services</TextLink>
               )}
-              <TextLink to="/pricing">Packages and quotes</TextLink>
+
               <TextLink to="/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer">WhatsApp enquiry template</TextLink>
             </div>
           </div>

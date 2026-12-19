@@ -1,3 +1,4 @@
+import { seoOverride } from '@/data/seoOverrides'
 import { waRetreat } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -40,9 +41,9 @@ export function SolutionsRetreats() {
           <div>
             <p className="sol-eyebrow">Retreat Hosts · Boutique Venues · Wellness Producers</p>
             <h1>Turnkey retreat fitness team and equipment in Bali</h1>
-            <p className="sol-lead">
+            <p className="sol-lead">{seoOverride('/solutions/retreats')?.intro || <>
               We supply the coaching roster, commercial-grade portable equipment, venue load-in, and daily on-site coordination for retreats across Bali and Indonesia — one accountable partner from brief to breakdown.
-            </p>
+            </>}</p>
             <div className="sol-actions">
               <a href="#proposal-form" className="btn-primary">
                 Request a retreat proposal

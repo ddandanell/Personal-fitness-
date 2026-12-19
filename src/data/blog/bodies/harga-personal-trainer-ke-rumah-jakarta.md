@@ -1,6 +1,6 @@
-Harga personal trainer ke rumah di Jakarta di PersonalFitness.id tidak dipasang sebagai daftar tarif. Kami bekerja dengan paket dan penawaran tertulis, jadi angka akhirnya disusun sesuai kebutuhan Anda. Di Jakarta Selatan dan Jakarta Pusat, transport profesional sudah termasuk dalam penawaran tertulis.
+Harga personal trainer ke rumah di Jakarta tercantum di halaman harga kami. Kami bekerja dengan paket dan penawaran tertulis, jadi angka akhirnya disusun sesuai kebutuhan Anda. Di Jakarta Selatan dan Jakarta Pusat, transport profesional sudah termasuk dalam penawaran tertulis.
 
-Penawaran Anda bergantung pada jenis sesi, jumlah orang, durasi, area dan apakah Anda memilih paket. Panduan ini menjelaskan faktor-faktor itu dengan bahasa yang sederhana, supaya Anda tahu apa yang perlu disebutkan saat meminta penawaran. Cara kerja paket dan penawaran ada di halaman [personal trainer prices in Bali and Jakarta](/pricing).
+Penawaran Anda bergantung pada jenis sesi, jumlah orang, durasi, area dan apakah Anda memilih paket. Panduan ini menjelaskan faktor-faktor itu dengan bahasa yang sederhana, supaya Anda tahu apa yang perlu disebutkan saat meminta penawaran. Cara kerja paket dan penawaran ada di halaman [harga paket personal trainer Bali dan Jakarta](/id/harga).
 
 [Minta penawaran tertulis untuk sesi di rumah via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20saya%20ingin%20penawaran%20tertulis%20untuk%20personal%20trainer%20ke%20rumah%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20orang%3A%20%0ATanggal%20dan%20jam%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)
 
@@ -9,12 +9,12 @@ Penawaran Anda bergantung pada jenis sesi, jumlah orang, durasi, area dan apakah
 Harga sesi privat di rumah atau apartemen berbeda dari kelas umum, karena Anda membeli satu jam yang disiapkan khusus. Beberapa hal yang paling menentukan penawaran:
 
 - **Jenis sesi:** latihan kekuatan privat, yoga privat, mat Pilates, mobilitas dan peregangan berbantu, boxing fitness, meditasi terpandu, serta Zumba & Dance Fitness punya format dan kebutuhan yang berbeda.
-- **Jumlah orang:** yoga privat dan meditasi terpandu sudah mencakup hingga dua orang. Sesi lain dihitung untuk satu orang, lalu orang tambahan dituliskan di penawaran bila formatnya memungkinkan.
+- **Jumlah orang:** biaya tambahan per sesi berlaku untuk peserta kedua jika jenis latihan memungkinkan.
 - **Durasi:** sesi standar berlangsung 60 menit. Durasi 90 menit dituliskan sebagai perpanjangan di penawaran.
 - **Area dan gedung:** akses lobi, tower dan aturan tamu menentukan seberapa cepat jadwal bisa dikonfirmasi.
 - **Pilihan paket:** rutinitas mingguan biasanya lebih cocok dengan paket 3, 5 atau 10 sesi.
 
-Perhatikan bagian "sudah mencakup". Pasangan atau dua anggota keluarga bisa berlatih bersama dalam yoga privat atau meditasi terpandu tanpa tambahan, sedangkan format lain perlu dijelaskan sejak awal agar penawaran akurat.
+Periksa jumlah peserta di penawaran. Pasangan atau dua anggota keluarga bisa berlatih bersama dalam yoga privat atau meditasi terpandu untuk dua orang. Pastikan biaya peserta kedua tercantum dalam penawaran Anda.
 
 ## Apa saja yang sudah termasuk?
 
@@ -43,11 +43,11 @@ Jika suatu biaya tidak tertulis di penawaran, biaya itu tidak dikenakan. Perlu j
 
 Lokasi Anda menentukan seberapa cepat kami bisa mengonfirmasi jadwal:
 
-- **Jakarta Selatan (transport termasuk):** Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah dan Kuningan. Lihat halaman [personal trainer di Jakarta Selatan](/jakarta/south-jakarta) untuk detail lingkungan dan akses lobi.
+- **Jakarta Selatan (transport termasuk):** Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah dan Kuningan. Lihat halaman [personal trainer di Jakarta Selatan (EN)](/jakarta/south-jakarta) untuk detail lingkungan dan akses lobi.
 - **Jakarta Pusat (transport termasuk):** Menteng, Gondangdia dan Thamrin.
 - **Jakarta Utara, Barat, Timur dan BSD:** tersedia berdasarkan permintaan. Kami mengecek ketersediaan profesional untuk alamat Anda dulu, lalu semuanya ditulis lengkap di penawaran.
 
-Kalau Anda ingin melihat bagaimana sesi latihan kekuatan berjalan di apartemen, dari pemanasan sampai pendinginan, buka halaman [personal trainer di Jakarta](/jakarta/personal-training). Di sana dijelaskan jenis latihan, kebutuhan ruang dan hal-hal yang perlu disiapkan.
+Kalau Anda ingin melihat bagaimana sesi latihan kekuatan berjalan di apartemen, dari pemanasan sampai pendinginan, buka halaman [personal trainer di Jakarta (EN)](/jakarta/personal-training). Di sana dijelaskan jenis latihan, kebutuhan ruang dan hal-hal yang perlu disiapkan.
 
 [Cek ketersediaan di gedung atau rumah Anda via WhatsApp](https://wa.me/628113803488?text=Halo%20PersonalFitness.id%2C%20tolong%20cek%20ketersediaan%20sesi%20di%20rumah%2Fapartemen%20saya%20di%20Jakarta.%0AArea%2Fgedung%3A%20%0AJenis%20sesi%3A%20%0AJumlah%20orang%3A%20%0AJendela%20waktu%202%20jam%3A%20%0ARef%3A%20blog-harga-personal-trainer-ke-rumah-jakarta)
 
@@ -57,14 +57,14 @@ Kalau Anda ingin melihat bagaimana sesi latihan kekuatan berjalan di apartemen, 
 
 Kalau Anda ingin berlatih rutin, paket 3, 5 atau 10 sesi biasanya lebih praktis daripada memesan sesi satu per satu. Setiap paket mencatat jumlah sesi, jadwal dan masa berlaku dengan jelas di penawaran. Paket bukan langganan yang diperpanjang otomatis.
 
-Contoh sederhana: dua kali seminggu selama lima minggu berarti 10 sesi. Pilih jumlah yang benar-benar bisa Anda hadiri, karena sesi yang tidak terpakai mengikuti masa berlaku yang tertulis. Detail cara kerja paket ada di [halaman paket dan penawaran](/pricing).
+Contoh sederhana: dua kali seminggu selama lima minggu berarti 10 sesi. Pilih jumlah yang benar-benar bisa Anda hadiri, karena sesi yang tidak terpakai mengikuti masa berlaku yang tertulis. Detail cara kerja paket ada di [paket latihan personal](/id/paket-personal).
 
 ## Contoh situasi yang umum
 
 Berikut beberapa contoh bagaimana penawaran disusun. Penawaran akhir selalu dikonfirmasi secara tertulis.
 
 1. Satu orang, latihan kekuatan 60 menit di apartemen Kemang.
-2. Pasangan, yoga privat 60 menit di rumah Menteng: orang kedua sudah termasuk.
+2. Pasangan, yoga privat 60 menit di rumah Menteng: ada biaya tambahan untuk orang kedua.
 3. Dua orang, latihan kekuatan 60 menit di apartemen SCBD: orang kedua dituliskan di penawaran.
 4. Satu orang, latihan kekuatan 90 menit: durasi dituliskan sebagai perpanjangan.
 5. Satu orang, paket 10 sesi latihan kekuatan.
@@ -99,7 +99,7 @@ Yang perlu Anda siapkan cukup sederhana: lantai ruang tamu yang lapang, teras ya
 
 ### Berapa harga personal trainer ke rumah di Jakarta?
 
-Harga bergantung pada paket, jenis sesi, jumlah orang, durasi dan area. Harga paket personal dan sesi grup tercantum di [halaman harga](/pricing). Kirim area, jenis sesi dan jadwal Anda lewat WhatsApp, lalu kami kirim penawaran tertulis sebelum Anda membayar apa pun.
+Harga bergantung pada paket, jenis sesi, jumlah orang, durasi dan area. Harga paket personal dan sesi grup tercantum di [halaman harga](/id/harga). Kirim area, jenis sesi dan jadwal Anda lewat WhatsApp, lalu kami kirim penawaran tertulis sebelum Anda membayar apa pun.
 
 ### Apakah transport sudah termasuk?
 
@@ -107,7 +107,7 @@ Ya, untuk Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, SCBD, Ke
 
 ### Bagaimana jika saya berlatih berdua?
 
-Yoga privat dan meditasi terpandu sudah mencakup dua orang. Untuk latihan kekuatan, mat Pilates, mobilitas, boxing fitness dan Zumba, orang tambahan dituliskan di penawaran bila formatnya memungkinkan.
+Peserta kedua dikenai biaya tambahan per sesi jika jenis latihan memungkinkan. Boxing fitness hanya untuk satu orang.
 
 ### Apakah ada sesi percobaan gratis?
 

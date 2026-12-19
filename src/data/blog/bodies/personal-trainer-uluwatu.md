@@ -1,4 +1,4 @@
-A [personal trainer in Uluwatu](/bali/uluwatu) is a private visit to the villa or home where you are staying. The commercial destination is [Bali private strength training](/bali/personal-training). This guide explains traffic windows, indoor floors and how the written quote is built.
+A [personal trainer in Uluwatu](/bali/uluwatu) is a private visit to the villa or home where you are staying. For pack options, see [Bali private strength training](/bali/personal-training). This guide explains traffic windows, indoor floors and how the written quote is built.
 
 If you searched for a personal trainer in Uluwatu because the villa hangs over the water, start with the road and a dry indoor rectangle. A cliff caption is not a venue. We only confirm when the professional can arrive, set up and leave inside a realistic block.
 
@@ -32,7 +32,7 @@ If two of you want yoga on the same deck, that is a different session and a pair
 
 You can quote [private yoga](/bali/private-yoga), [mat Pilates](/bali/mat-pilates), [mobility coaching](/mobility-coaching), boxing fitness or guided meditation. Meditation needs a room that can be quiet despite wind. Boxing needs a floor that will not slide. Mobility is not physiotherapy.
 
-Mix them on a programme only after the first paid visit fitted the indoor floor.
+Check the indoor floor and confirm whether a mixed pack is available.
 
 ## How to send the first Uluwatu message
 

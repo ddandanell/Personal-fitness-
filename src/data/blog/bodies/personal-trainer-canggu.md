@@ -1,4 +1,4 @@
-A [personal trainer in Canggu](/bali/canggu) is an in-villa hour in a published in-zone cluster, not a beach-club class and not island-wide coverage. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: access, heat, permission and how the quote is built.
+A [personal trainer in Canggu](/bali/canggu) is an in-villa hour in a published in-zone cluster, not a beach-club class and not island-wide coverage. Travel for that cluster is already included. For pack options, see [Bali private strength training](/bali/personal-training). Use this guide to check access, heat, permission and how the quote is built.
 
 If you searched for a personal trainer in Canggu because you are staying near Batu Bolong, start with the lane, the gate and a dry indoor floor. A pin on a map is not a briefing. The [Canggu cluster page](/bali/canggu) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
 
@@ -6,7 +6,7 @@ If you searched for a personal trainer in Canggu because you are staying near Ba
 
 In-zone means a private strength training session already includes travel for this cluster. It does not mean every villa is easy. Berawa compounds, Pererenan lanes and Echo Beach addresses can have very different unloading, staff rules and indoor rectangles. Name the area inside Canggu, not only “Bali”.
 
-Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) includes two people. Boxing is one person after a space check. Do not mix those rules in one WhatsApp sentence.
+Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) allows a second guest for a fee. Boxing is one person after a space check. Do not mix those rules in one WhatsApp sentence.
 
 A villa host saying “we have a trainer” is not this service. PersonalFitness.id matches, quotes and confirms. There is no public trainer directory.
 

@@ -22,7 +22,7 @@ It is not physiotherapy, nutrition or swimming. Those stay held. It is not two s
 
 1. Session name matches what you asked for.
 2. Cluster matches Canggu, Seminyak, Ubud, Sanur, Uluwatu, South Jakarta, Central Jakarta, or a by-request area.
-3. Headcount matches. Yoga and meditation include two when that is the product. Training bills extras. Boxing is one. See [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
+3. Headcount matches. Yoga and meditation charge extra for a second person. Training bills extras. Boxing is one. See [extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing).
 4. Duration is 60 or 90.
 5. Travel is present or honestly absent.
 6. Programme percent is 5, 8 or 12 on session charges only, if you asked for a block.

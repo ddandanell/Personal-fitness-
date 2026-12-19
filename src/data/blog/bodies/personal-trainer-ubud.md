@@ -1,4 +1,4 @@
-A [personal trainer in Ubud](/bali/ubud) is a private session at the villa or home where you are staying. The commercial destination is [Bali private strength training](/bali/personal-training). This article explains the practical planning: access from the road, a level indoor floor, and how the written quote is built.
+A [personal trainer in Ubud](/bali/ubud) is a private session at the villa or home where you are staying. For pack options, see [Bali private strength training](/bali/personal-training). This article explains the practical planning: access from the road, a level indoor floor, and how the written quote is built.
 
 If you searched for a personal trainer in Ubud because the villa has a valley view, start with the walk from the vehicle. Steps, paths and a carry of kit matter more than the caption. The hour still runs in your space after a travel and timing check.
 
@@ -22,7 +22,7 @@ You train at the house you already have permission to use.
 
 ## How the quote is built
 
-The [pricing page](/pricing) explains how the written quote is built. Compare like for like with [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like): the same service, duration and participant count have the same Bali coverage across the five included areas.
+The [pricing page](/pricing) explains how the written quote is built. Compare like for like with [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like): the same service, duration and participant count have the same Bali coverage across the four included areas.
 
 A two-week stay can use a 3, 5 or 10-session pack if the actual appointment count and validity window fit. Travel is included on each Ubud visit. Unused sessions follow the validity window on the quote.
 
@@ -40,7 +40,7 @@ Message WhatsApp +62 811-3803-488 or hello@personalfitness.id with five lines: p
 
 Use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer). Keep card numbers and medical files out. The sequence sits on [how it works](/how-it-works). Pay securely using the payment details in your written quote.
 
-A recurring plan is useful when you want the same days reserved while keeping space for excursions. Start with one paid visit if you have never used the floor.
+A recurring plan is useful when you want the same days reserved while keeping space for excursions. Confirm the floor space before booking your first three visits.
 
 ## What we will not sell you in Ubud
 

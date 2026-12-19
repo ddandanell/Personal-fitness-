@@ -1,6 +1,6 @@
 Home private strength training in Jakarta is a 60-minute private session in your apartment or house, planned around building access, parking and a calendar that already contains traffic. It is not a studio membership and it is not a trainer you found in a group chat with no backup. PersonalFitness.id runs the first session the same way it runs the twelfth: qualify, match, quote, confirm, deliver.
 
-If you searched for private strength training in Jakarta because you will not cross the city for a class, the first job is to make the home usable. The commercial page is [Jakarta private strength training](/jakarta/personal-training).
+If you searched for private strength training in Jakarta because you will not cross the city for a class, the first job is to make the home usable. For booking details, see [Jakarta private strength training](/jakarta/personal-training).
 
 The [homepage](/) is the right tab if you still need the whole offer across Bali and Jakarta. This page is for the first home session in [South Jakarta](/jakarta/south-jakarta) (including [SCBD](/jakarta/scbd), [Senopati](/jakarta/senopati) and [Cilandak](/jakarta/cilandak)) or [Central Jakarta](/jakarta/central-jakarta) (including [Thamrin](/jakarta/thamrin)), with [North Jakarta](/jakarta/north-jakarta), [PIK](/jakarta/pik), [Pulomas](/jakarta/pulomas) and [Rawamangun](/jakarta/rawamangun) available by request on the [Jakarta hub](/jakarta).
 

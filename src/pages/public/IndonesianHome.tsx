@@ -15,7 +15,7 @@ const ID_SEO = seoOverride('/id')
 
 const faqs = [
   ['Apa itu personal trainer datang ke rumah?', 'PersonalFitness.id mengirim pelatih ke villa atau rumah Anda di klaster Bali dan Jakarta yang kami terbitkan. Sesi berlangsung di ruang Anda, bukan di studio walk-in Denpasar.'],
-  ['Berapa harganya?', 'Latihan privat tersedia dalam paket 3, 5 atau 10 sesi, jadi minimal 3 sesi. Sesi grup punya satu harga tetap untuk hingga 10 orang. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Yoga dan meditasi termasuk dua orang. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
+  ['Berapa harganya?', 'Latihan privat tersedia dalam paket 3, 5 atau 10 sesi, jadi minimal 3 sesi. Sesi grup punya satu harga tetap untuk hingga 10 orang. Kirim detail Anda lewat WhatsApp dan kami kirim kutipan tertulis. Ada biaya tambahan untuk peserta kedua saat yoga dan meditasi. Boxing satu orang. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Total ada di kutipan tertulis sebelum Anda bayar.'],
   ['Mengapa lebih mahal dari pelatih lepas?', 'Kami sendiri yang memberikan sesi dengan instruktur kami, mengecek lokasi dan jam, lalu menamai instruktur di kutipan. Cadangan disebut jika tersedia. Tarif WhatsApp lepas tanpa kutipan adalah produk lain.'],
   ['Berapa minimal pemesanan latihan privat?', 'Minimal 3 sesi. Latihan privat dijual dalam paket 3, 5 atau 10 sesi. Untuk 3 orang atau lebih sekaligus, pesan sesi grup dengan satu harga tetap.'],
   ['Apakah ada sesi perkenalan gratis?', 'Tidak. Kunjungan pertama juga dikutip secara tertulis. Kami tidak menjual intro gratis yang kemudian ditarik di chat.'],
@@ -69,7 +69,7 @@ export default function IndonesianHome() {
 
       <section className="section section-light" lang="id">
         <div className="shell">
-          <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Yoga dan meditasi termasuk dua orang jika lantai muat. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
+          <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Peserta kedua dapat ikut yoga dan meditasi dengan biaya tambahan jika ruangnya cukup. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi</TextLink>} />
           <div className="service-card-grid">
             {indexableServices.map((service) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>

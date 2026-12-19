@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-19",
+  "updated": "2026-12-19",
   "about": "Single source of truth for which search keyword each indexable URL targets. One primary keyword per URL, never shared. Money pages earn; support pages (blog and guides) exist to lift their target money page. Edit by hand following docs/SEO_SYSTEM.md; every change to a primary keyword, title or meta is logged in src/data/seo/changelog.json. Enforced by scripts/seo/check-keyword-map.mjs in npm run check:release. seo-keyword-lock.json stays as the legacy URL ownership ledger (internal IDs used by the build and queue checks); this file decides what the copy targets.",
   "rules": {
     "titleMax": 60,
@@ -22,7 +22,6 @@
       "secondary": [
         "personalfitness.id",
         "personal trainer home visit Bali Jakarta",
-        "mobile personal trainer Bali",
         "in-villa personal trainer",
         "private yoga and Pilates at home"
       ],
@@ -145,7 +144,6 @@
         "personal trainer bali villa",
         "in-villa personal trainer Bali",
         "mobile personal trainer Bali",
-        "personal trainer bali price",
         "private strength training Bali",
         "personal coach bali",
         "bali personal trainer",
@@ -167,7 +165,6 @@
       "secondary": [
         "private yoga instructor bali",
         "private yoga teacher bali",
-        "yoga teacher come to villa bali",
         "private yoga class bali",
         "private yoga bali price",
         "yoga privat bali",
@@ -403,8 +400,7 @@
       "primary": "personal trainer cilandak",
       "secondary": [
         "home personal trainer cilandak",
-        "private yoga cilandak",
-        "personal trainer south jakarta"
+        "private yoga cilandak"
       ],
       "anchor": "personal trainer in Cilandak"
     },
@@ -429,8 +425,7 @@
       "primary": "personal trainer gondangdia",
       "secondary": [
         "home personal trainer gondangdia",
-        "private yoga gondangdia",
-        "personal trainer central jakarta"
+        "private yoga gondangdia"
       ],
       "anchor": "personal trainer in Gondangdia",
       "gsc": {
@@ -460,8 +455,7 @@
       "primary": "personal trainer kebayoran",
       "secondary": [
         "home personal trainer kebayoran",
-        "private yoga kebayoran",
-        "personal trainer south jakarta"
+        "private yoga kebayoran"
       ],
       "anchor": "personal trainer in Kebayoran",
       "gsc": {
@@ -478,8 +472,7 @@
       "primary": "personal trainer kebon jeruk",
       "secondary": [
         "home personal trainer kebon jeruk",
-        "private yoga kebon jeruk",
-        "personal trainer west jakarta"
+        "private yoga kebon jeruk"
       ],
       "anchor": "personal trainer in Kebon Jeruk"
     },
@@ -491,8 +484,7 @@
       "primary": "personal trainer kelapa gading",
       "secondary": [
         "home personal trainer kelapa gading",
-        "private yoga kelapa gading",
-        "personal trainer north jakarta"
+        "private yoga kelapa gading"
       ],
       "anchor": "personal trainer in Kelapa Gading"
     },
@@ -504,8 +496,7 @@
       "primary": "personal trainer kemang",
       "secondary": [
         "home personal trainer kemang",
-        "private yoga kemang",
-        "personal trainer south jakarta"
+        "private yoga kemang"
       ],
       "anchor": "personal trainer in Kemang",
       "gsc": {
@@ -522,8 +513,7 @@
       "primary": "personal trainer kuningan",
       "secondary": [
         "home personal trainer kuningan",
-        "private yoga kuningan",
-        "personal trainer south jakarta"
+        "private yoga kuningan"
       ],
       "anchor": "personal trainer in Kuningan"
     },
@@ -556,8 +546,7 @@
       "primary": "personal trainer menteng",
       "secondary": [
         "home personal trainer menteng",
-        "private yoga menteng",
-        "personal trainer central jakarta"
+        "private yoga menteng"
       ],
       "anchor": "personal trainer in Menteng",
       "gsc": {
@@ -590,7 +579,6 @@
         "home personal trainer jakarta",
         "personal trainer ke rumah jakarta",
         "personal trainer apartment jakarta",
-        "personal trainer jakarta price",
         "booking personal trainer jakarta"
       ],
       "anchor": "personal trainer in Jakarta"
@@ -604,8 +592,7 @@
       "secondary": [
         "personal trainer pik",
         "home personal trainer pik",
-        "private yoga pik",
-        "personal trainer north jakarta"
+        "private yoga pik"
       ],
       "anchor": "personal trainer in Pantai Indah Kapuk"
     },
@@ -617,8 +604,7 @@
       "primary": "personal trainer pluit",
       "secondary": [
         "home personal trainer pluit",
-        "private yoga pluit",
-        "personal trainer north jakarta"
+        "private yoga pluit"
       ],
       "anchor": "personal trainer in Pluit"
     },
@@ -630,8 +616,7 @@
       "primary": "personal trainer pondok indah",
       "secondary": [
         "home personal trainer pondok indah",
-        "private yoga pondok indah",
-        "personal trainer south jakarta"
+        "private yoga pondok indah"
       ],
       "anchor": "personal trainer in Pondok Indah"
     },
@@ -658,8 +643,7 @@
       "primary": "personal trainer pulomas",
       "secondary": [
         "home personal trainer pulomas",
-        "private yoga pulomas",
-        "personal trainer east jakarta"
+        "private yoga pulomas"
       ],
       "anchor": "personal trainer in Pulomas"
     },
@@ -671,8 +655,7 @@
       "primary": "personal trainer puri indah",
       "secondary": [
         "home personal trainer puri indah",
-        "private yoga puri indah",
-        "personal trainer west jakarta"
+        "private yoga puri indah"
       ],
       "anchor": "personal trainer in Puri Indah"
     },
@@ -684,8 +667,7 @@
       "primary": "personal trainer rawamangun",
       "secondary": [
         "home personal trainer rawamangun",
-        "private yoga rawamangun",
-        "personal trainer east jakarta"
+        "private yoga rawamangun"
       ],
       "anchor": "personal trainer in Rawamangun"
     },
@@ -697,8 +679,7 @@
       "primary": "personal trainer scbd",
       "secondary": [
         "home personal trainer scbd",
-        "private yoga scbd",
-        "personal trainer south jakarta"
+        "private yoga scbd"
       ],
       "anchor": "personal trainer in SCBD"
     },
@@ -710,8 +691,7 @@
       "primary": "personal trainer senopati",
       "secondary": [
         "home personal trainer senopati",
-        "private yoga senopati",
-        "personal trainer south jakarta"
+        "private yoga senopati"
       ],
       "anchor": "personal trainer in Senopati"
     },
@@ -723,7 +703,6 @@
       "primary": "personal trainer jakarta selatan",
       "secondary": [
         "personal trainer south jakarta",
-        "private yoga jakarta selatan",
         "home personal trainer south jakarta"
       ],
       "anchor": "personal trainer in South Jakarta",
@@ -741,8 +720,7 @@
       "primary": "personal trainer sunter",
       "secondary": [
         "home personal trainer sunter",
-        "private yoga sunter",
-        "personal trainer north jakarta"
+        "private yoga sunter"
       ],
       "anchor": "personal trainer in Sunter",
       "gsc": {
@@ -759,8 +737,7 @@
       "primary": "personal trainer thamrin",
       "secondary": [
         "home personal trainer thamrin",
-        "private yoga thamrin",
-        "personal trainer central jakarta"
+        "private yoga thamrin"
       ],
       "anchor": "personal trainer in Thamrin"
     },
@@ -828,7 +805,6 @@
       "secondary": [
         "personal trainer home visit",
         "home personal trainer",
-        "personal trainer home visit cost",
         "home visiting personal trainer"
       ],
       "anchor": "private strength training at home",
@@ -846,12 +822,10 @@
       "primary": "personal trainer bali price",
       "secondary": [
         "personal trainer jakarta price",
-        "harga personal trainer jakarta",
         "personal trainer home visit cost",
         "private yoga price",
         "personal trainer prices bali jakarta",
         "cheap personal trainer",
-        "harga personal trainer",
         "personal trainer price"
       ],
       "anchor": "personal trainer prices in Bali and Jakarta",
@@ -1475,7 +1449,7 @@
         "paket personal trainer jakarta",
         "harga yoga privat di rumah jakarta"
       ],
-      "target": "/pricing"
+      "target": "/id/harga"
     },
     "/resources/how-villa-managers-add-wellness-revenue": {
       "type": "support",
@@ -1834,7 +1808,6 @@
       "priority": "P3",
       "primary": "yacht personal trainer what to expect",
       "secondary": [
-        "personal trainer on a yacht",
         "onboard personal training",
         "charter fitness sessions"
       ],
@@ -1929,7 +1902,6 @@
         "guest wellness sessions for property managers",
         "villa rental guest activities Bali",
         "holiday rental fitness partner Bali",
-        "villa wellness partner programme bali",
         "villa wellness partner Bali",
         "wellness services for villa guests",
         "villa guest activities bali",
@@ -1958,7 +1930,10 @@
       "status": "live",
       "priority": "P2",
       "primary": "harga paket personal trainer bali",
-      "secondary": [],
+      "secondary": [
+        "harga personal trainer",
+        "harga personal trainer jakarta"
+      ],
       "anchor": "harga paket personal trainer Bali & Jakarta",
       "hreflangPair": "/pricing"
     },
@@ -2019,7 +1994,6 @@
       "priority": "P2",
       "primary": "mitra wellness pengelola properti bali",
       "secondary": [
-        "program mitra villa bali",
         "program mitra wellness villa bali",
         "kerja sama villa wellness bali",
         "layanan yoga untuk tamu villa",

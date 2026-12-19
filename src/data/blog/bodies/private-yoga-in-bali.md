@@ -1,6 +1,6 @@
 Private yoga in Bali is a 60-minute session for one person or two people practising together in a villa or house you already control. It is not a beach class, not a retreat package, and not a public studio drop-in. PersonalFitness.id prices the pair inside the written quote because that is the teaching load we actually staff.
 
-The commercial page is [private yoga in Bali](/bali/private-yoga). The [homepage](/) is the whole offer. This article explains one-to-one, couples and villa groups so you do not buy the wrong shape of hour.
+For booking details, see [private yoga in Bali](/bali/private-yoga). The [homepage](/) is the whole offer. This article explains one-to-one, couples and villa groups so you do not buy the wrong shape of hour.
 
 ## One person, two people, or a group
 

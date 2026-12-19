@@ -6,7 +6,7 @@ If you searched for beginner private yoga at home because a group class felt too
 
 Beginner means you have not practised, or you are returning after a long gap, or you have only followed videos. It is still yoga, still fitness, still 60 minutes. It is not trauma therapy. It is not clinical yoga therapy. It is not a medical assessment. If something hurts in a new, sharp or swollen way, stop and speak to a clinician first. Do not paste a clinic letter into WhatsApp.
 
-The published pair rate includes two people. Tell us if one of you is new and the other is not. The session can still run. The cues change. What we will not do is charge for one hour and teach two incompatible classes. Bali villa pairs are covered in [private yoga in Bali](/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained). Jakarta apartments are covered in [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing).
+The listed pack rate covers one person. A second person costs extra. Tell us if one of you is new and the other is not. The session can still run. The cues change. What we will not do is charge for one hour and teach two incompatible classes. Bali villa pairs are covered in [private yoga in Bali](/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained). Jakarta apartments are covered in [private yoga in a Jakarta apartment](/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing).
 
 There is no free intro hour. The first visit is quoted in writing like any other.
 

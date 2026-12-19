@@ -1,3 +1,4 @@
+import { isIndexablePath } from '@/data/seo/governance'
 import { waGeneral, waGroup, waPack } from '@/data/whatsapp'
 import { PolicySummary } from '@/components/PolicyLines'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -111,7 +112,7 @@ export function Programmes() {
         </div>
       </section>
       <TravelTeaser light={false} eyebrow="Travel assignment" title="One week, two weeks or a custom travel assignment." copy="For an island stay, private residence or yacht charter, a travel assignment replaces a session pack: one professional, one plan for the whole stay, with sessions planned around arrival days and excursions. Everything is agreed in writing in one proposal." />
-      <section className="section" id="schedule-builder">
+      <section className="section">
         <div className="shell">
           <div className="section-title"><div><Eyebrow>Planner</Eyebrow><h2>Build a weekly rhythm, then continue in WhatsApp.</h2></div></div>
           <WellnessSchedule />
@@ -194,7 +195,8 @@ export function ServiceAreas() {
             ))}
           </div>
           <div className="cluster" style={{ marginTop: 28 }}>
-            <Link to="/bali/personal-training" className="text-link">Private Strength Training in Bali<ArrowUpRight size={15} /></Link>
+            {isIndexablePath('/group-sessions') && <Link to="/group-sessions" className="text-link">Group sessions at your villa<ArrowUpRight size={15} /></Link>}
+              <Link to="/bali/personal-training" className="text-link">Private Strength Training in Bali<ArrowUpRight size={15} /></Link>
             <Link to="/bali/private-yoga" className="text-link">Private yoga in Bali<ArrowUpRight size={15} /></Link>
             <Link to="/pricing" className="text-link">Packages and quotes<ArrowUpRight size={15} /></Link>
           </div>
@@ -520,11 +522,12 @@ export function ServicesHub() {
               A shaded terrace, garden lawn, living area or residential gym is all you need. Your coach brings the agreed mats, bands or portable gear for the discipline you choose.
             </p>
             <p>
-              Private strength training is coached one-to-one or for a pair. Private yoga and guided meditation include up to two guests. Mat Pilates runs on an even floor without a reformer. Mobility coaching focuses on non-clinical movement. Boxing fitness is pad work for one guest only.
+              Private strength training is coached one-to-one or for a pair. Private yoga and guided meditation allow a second guest for a fee. Mat Pilates runs on an even floor without a reformer. Mobility coaching focuses on non-clinical movement. Boxing fitness is pad work for one guest only.
             </p>
             <div className="cluster" style={{ marginTop: '1.25rem' }}>
               <Link to="/bali" className="text-link">Bali areas<ArrowUpRight size={15} /></Link>
               <Link to="/jakarta" className="text-link">Jakarta areas<ArrowUpRight size={15} /></Link>
+              {isIndexablePath('/group-sessions') && <Link to="/group-sessions" className="text-link">Compare group sessions<ArrowUpRight size={15} /></Link>}
               <Link to="/programmes" className="text-link">3, 5 &amp; 10-session packs<ArrowUpRight size={15} /></Link>
             </div>
           </div>
@@ -535,7 +538,7 @@ export function ServicesHub() {
                 'A qualified instructor for your discipline, named on the written quote',
                 'Portable mats, bands, pads or recovery tools brought as agreed',
                 'Venue suitability and villa or apartment access checked before confirmation',
-                'Yoga and guided meditation include up to two guests; boxing is one guest',
+                'Yoga and guided meditation allow a second guest for a fee. Boxing is for one guest',
                 'Free rescheduling up to 24 hours before your session, as supply allows',
               ].map((item) => (
                 <li key={item}>

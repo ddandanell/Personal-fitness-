@@ -1,4 +1,4 @@
-Private yoga in a Jakarta apartment is a 60-minute session at home for one or two people, not a studio class and not a rooftop photoshoot. Two people are included in that rate when the floor holds both mats. The commercial pages are [private yoga](/private-yoga) and [private yoga in Jakarta](/jakarta/private-yoga). This article is the investigation layer: space, building access, pair pricing and how the quote is built.
+Private yoga in a Jakarta apartment is a 60-minute session at home for one or two people, not a studio class and not a rooftop photoshoot. Two people can share the session if the floor holds both mats. The second person adds a fee per visit. For booking details, see [private yoga](/private-yoga) and [private yoga in Jakarta](/jakarta/private-yoga). Use this guide to check space, building access, pair pricing and how the quote is built.
 
 If you searched for private yoga at home in Jakarta because a studio commute ate the morning, start with the lobby. Lifts, visitor passes and a room that can close matter more than a view. The [Jakarta home training setup](/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session) covers the building. This page covers the yoga hour.
 
@@ -24,7 +24,7 @@ South Jakarta in-zone includes Kebayoran, Senopati, SCBD, Kemang and Cilandak st
 
 Put the building name, tower, parking instruction and security process in the first message. If a visitor pass or ID is required, say that before the quote. If the front desk blocks outside teachers, tell us. We will not pretend a lobby refusal is a completed hour.
 
-Recurring programmes need a standing access note so the professional is not renegotiating the desk every Tuesday. Read [programmes](/programmes) only after one paid visit has proved the building.
+Recurring programmes need a standing access note so the professional is not renegotiating the desk every Tuesday. Check building access before choosing one of the [private packs](/programmes).
 
 Your instructor brings the session to your Jakarta home.
 
@@ -38,7 +38,7 @@ Pay securely using the payment details in your written quote. Never send card nu
 
 ## Pair yoga versus training for two
 
-Yoga includes the second person. [Mat Pilates](/jakarta/mat-pilates) bills extra people. [Mobility coaching](/mobility-coaching) bills extra people. If you wanted two people stretching, yoga is usually the cleaner quote. If you wanted two people lifting, training is the cleaner quote. Say which hour you want.
+Yoga has a per-session fee for the second person. [Mat Pilates](/jakarta/mat-pilates) bills extra people. [Mobility coaching](/mobility-coaching) bills extra people. If you wanted two people stretching, yoga is usually the cleaner quote. If you wanted two people lifting, training is the cleaner quote. Say which hour you want.
 
 Photographs are off by default. Many buildings and many guests do not want a content shoot. Ask early if you do.
 

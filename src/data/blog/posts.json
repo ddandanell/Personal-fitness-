@@ -154,7 +154,7 @@
     "faqs": [
       {
         "q": "Is the second person free?",
-        "a": "Included in the published yoga rate. The third person is not."
+        "a": "No. A second guest costs extra per session. For three or more guests, ask for a group quote."
       },
       {
         "q": "Do you charge a sunrise premium?",
@@ -242,7 +242,7 @@
       },
       {
         "q": "Are two people included?",
-        "a": "Yes, in the published meditation rate, if the room can be quiet for both."
+        "a": "A second person can join for an extra fee if the room works for both."
       },
       {
         "q": "Can you combine it with yoga in one hour?",
@@ -270,7 +270,7 @@
       },
       {
         "q": "Are two people included?",
-        "a": "No. Extra people are quoted, unlike private yoga."
+        "a": "No. A second guest costs extra per session."
       },
       {
         "q": "What is the Bali starting price?",
@@ -311,7 +311,7 @@
     "slug": "private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
     "briefId": "B015",
     "title": "Private yoga in a Jakarta apartment: space, access and pair pricing",
-    "description": "Jakarta private yoga includes two people. How lobby access and a living-room rectangle decide the hour.",
+    "description": "Sharing private yoga in Jakarta costs extra. How lobby access and a living-room rectangle decide the hour.",
     "date": "2026-11-14",
     "primaryQuery": "private yoga in a jakarta apartment: space, access and pair pricing",
     "service": "Private yoga",
@@ -322,7 +322,7 @@
     "faqs": [
       {
         "q": "Are two people included in Jakarta?",
-        "a": "Yes, two people are included in private yoga if the floor holds both mats."
+        "a": "Two people can practise together if the floor holds both mats. The second person costs extra per session."
       },
       {
         "q": "Is South Jakarta in-zone for yoga?",
@@ -395,7 +395,7 @@
     "slug": "extra-people-and-pair-pricing-yoga-training-and-boxing",
     "briefId": "B018",
     "title": "Extra people and pair pricing: yoga, training and boxing",
-    "description": "Yoga and meditation include two people. Training and Pilates bill extras. Boxing stays one person. How the quote is built.",
+    "description": "A second person costs extra for yoga, meditation, training and Pilates. Boxing stays one person. How the quote is built.",
     "date": "2026-11-14",
     "primaryQuery": "extra people and pair pricing: yoga, training and boxing",
     "service": "Booking",
@@ -410,7 +410,7 @@
       },
       {
         "q": "Are two people included in yoga?",
-        "a": "Yes, in the published yoga rate, if the floor holds both mats."
+        "a": "The pack rate is for one person. A second guest costs extra per visit if the space fits both mats."
       },
       {
         "q": "Can two people share boxing?",
@@ -439,11 +439,11 @@
       },
       {
         "q": "Can two people share private yoga?",
-        "a": "The published core yoga format includes one or two people, subject to suitable space and confirmation."
+        "a": "The published core yoga format allows a second person for an extra fee, subject to suitable space and confirmation."
       },
       {
         "q": "Can I start with one visit?",
-        "a": "Yes. Start with the 3-session pack, then discuss a longer programme if the format and confirmed dates fit your plans."
+        "a": "Private bookings start with the 3-session pack. You can then discuss a longer programme if the format and confirmed dates fit your plans."
       }
     ]
   },
@@ -586,7 +586,7 @@
       },
       {
         "q": "Can my partner or friends train with me?",
-        "a": "Yes. Private yoga and guided meditation already include a second person. On a one-person session such as strength training, an extra guest is quoted separately."
+        "a": "Yes. A second guest can join private yoga, guided meditation or strength training for an extra fee per session."
       },
       {
         "q": "What if I need to change my session time?",
@@ -631,7 +631,7 @@
       },
       {
         "q": "Can three or more people join a villa yoga session?",
-        "a": "The published private yoga rate covers one or two people. If a third guest or a larger villa group wants to practise, ask for a written group quote. Your coordinator checks the space, the teacher and the format, and the quote shows the full total before you pay anything."
+        "a": "Private yoga packs cover one person at the listed rate. A second person costs extra per visit. If a third guest or a larger villa group wants to practise, ask for a written group quote. Your coordinator checks the space, the teacher and the format, and the quote shows the full total before you pay anything."
       },
       {
         "q": "Is private villa yoga suitable for beginners?",
@@ -753,14 +753,14 @@
     "primaryQuery": "berapa harga personal trainer ke rumah di jakarta",
     "service": "Private Strength Training",
     "city": "Jakarta",
-    "landingPage": "/pricing",
+    "landingPage": "/id/harga",
     "image": "/images/editorial/harga-personal-trainer-ke-rumah-jakarta.webp",
     "imageAlt": "Harga personal trainer ke rumah di Jakarta: pelatih membimbing squat dumbel klien di apartemen berpemandangan kota",
     "bodyFile": "harga-personal-trainer-ke-rumah-jakarta.md",
     "faqs": [
       {
         "q": "Berapa harga personal trainer ke rumah di Jakarta?",
-        "a": "Harga bergantung pada paket, jenis sesi, jumlah orang, durasi dan area. Harga paket personal dan sesi grup tercantum di [halaman harga](/pricing). Kirim area, jenis sesi dan jadwal Anda lewat WhatsApp, lalu kami kirim penawaran tertulis sebelum Anda membayar apa pun."
+        "a": "Harga bergantung pada paket, jenis sesi, jumlah orang, durasi dan area. Harga paket personal dan sesi grup tercantum di [halaman harga](/id/harga). Kirim area, jenis sesi dan jadwal Anda lewat WhatsApp, lalu kami kirim penawaran tertulis sebelum Anda membayar apa pun."
       },
       {
         "q": "Apakah transport sudah termasuk?",
@@ -768,7 +768,7 @@
       },
       {
         "q": "Bagaimana jika saya berlatih berdua?",
-        "a": "Yoga privat dan meditasi terpandu sudah mencakup dua orang. Untuk latihan kekuatan, mat Pilates, mobilitas, boxing fitness dan Zumba, orang tambahan dituliskan di penawaran bila formatnya memungkinkan."
+        "a": "Peserta kedua dikenai biaya tambahan per sesi jika jenis latihan memungkinkan. Boxing fitness hanya untuk satu orang."
       },
       {
         "q": "Apakah ada sesi percobaan gratis?",

@@ -1,4 +1,4 @@
-Private mobility coaching at a villa or home is a 60-minute fitness hour for stiffness, range and controlled stretching. It is not physiotherapy. The commercial pages are [mobility coaching](/mobility-coaching), [private strength training](/personal-training) and [mat Pilates](/mat-pilates). This article is the investigation layer: what the hour is, what it is not, and how the quote is built.
+Private mobility coaching at a villa or home is a 60-minute fitness hour for stiffness, range and controlled stretching. It is not physiotherapy. For booking details, see [mobility coaching](/mobility-coaching), [private strength training](/personal-training) and [mat Pilates](/mat-pilates). Use this guide to check what the hour is, what it is not, and how the quote is built.
 
 If you searched for mobility at home because your hips feel tight after sitting, start with the floor and the honesty of the request. A dry indoor rectangle is enough. A clinic letter is not. We will not relabel rehab as stretching to take the payment.
 
@@ -6,7 +6,7 @@ If you searched for mobility at home because your hips feel tight after sitting,
 
 Mobility coaching is assisted stretching and movement practice. The professional works with the range you already have, plus a pace you can keep without treating pain. Beginners are welcome if you say so in the first message. People who already train are welcome if they accept that this is still a fitness session, not a diagnosis.
 
-A standard session is 60 minutes. Extra people are quoted. Unlike [private yoga](/private-yoga), a second person is not included.
+A standard session is 60 minutes. Extra people are quoted. As with [private yoga](/private-yoga), a second person costs extra.
 
 A video of someone folding in half is not a session plan. A WhatsApp “can you fix my back” is a reason to stop and send you to a clinician. PersonalFitness.id owns the request, the quote, the confirmation and the session itself.
 
@@ -32,7 +32,7 @@ The [pricing page](/pricing) uses the same blocks operations uses. In-zone is Ca
 
 You train at the villa or home you already have permission to use.
 
-If the villa is in Canggu, the commercial destination is still [Bali private strength training](/bali/personal-training) or [mobility coaching](/mobility-coaching), not an island-wide promise. Read [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) if the access question is the villa, not the session type.
+If the villa is in Canggu, compare [Bali private strength training](/bali/personal-training) or [mobility coaching](/mobility-coaching), not an island-wide promise. Read [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) if the access question is the villa, not the session type.
 
 ## How the Jakarta quote is built
 

@@ -1,6 +1,6 @@
-Two, three or four weeks is a calendar decision rather than a fixed fitness membership. PersonalFitness.id publishes eligible packs of 3, 5 or 10 sessions. The commercial page is [programmes](/programmes), where you can compare those counts against your stay. The [homepage](/) shows the other services.
+Two, three or four weeks is a calendar decision rather than a fixed fitness membership. PersonalFitness.id publishes eligible packs of 3, 5 or 10 sessions. Compare [personal training packs](/programmes) against the dates of your stay. The [homepage](/) shows the other services.
 
-Choose a pack with your calendar, rather than starting with the discount. A three-night stay may need one session. A longer stay may fit a 3, 5 or 10-session pack. Paying upfront does not create a 05:30 professional or access to a building that cannot admit visitors at that time.
+Choose a pack with your calendar, rather than starting with the discount. Private training starts at three sessions. For a short stay, check that three dates fit before you pay. A party of three or more can book one [group session](/group-sessions). Paying upfront does not create a 05:30 professional or access to a building that cannot admit visitors at that time.
 
 ## What you are actually buying
 
@@ -82,4 +82,4 @@ If your honest count is ten, the 10-session pack is the natural fit. If the hone
 
 A Bali block does not teleport to Jakarta. Rates differ. Professionals differ. Travel rules differ. If you split a month across both, you want two quotes, one for each city. The [homepage](/) exists so you can see both without pretending they are one membership.
 
-Two, three or four weeks remains a calendar decision. PersonalFitness.id confirms the actual session count, service and dates on the written quote. Start with one session when the diary is uncertain. If you already know the pattern, choose an eligible 3, 5 or 10-session pack and include the property access note with the schedule.
+Two, three or four weeks remains a calendar decision. PersonalFitness.id confirms the actual session count, service and dates on the written quote. Check at least three dates before committing to private training. If you already know the pattern, choose an eligible 3, 5 or 10-session pack and include the property access note with the schedule.

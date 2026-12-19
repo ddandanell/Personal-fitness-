@@ -1,3 +1,4 @@
+import { seoOverride } from '@/data/seoOverrides'
 import { waCorporate } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -41,9 +42,9 @@ export function SolutionsCorporate() {
           <div>
             <p className="sol-eyebrow">HR · People Operations · Founders · Bali & Jakarta</p>
             <h1>Managed corporate wellness program for teams in Bali and Jakarta</h1>
-            <p className="sol-lead">
+            <p className="sol-lead">{seoOverride('/solutions/corporate')?.intro || <>
               Structured weekly staff training — 1x or 2x per week or custom cadences — built into your company health policy, with coaches, backup cover, portable equipment, and consolidated monthly billing handled end to end.
-            </p>
+            </>}</p>
             <div className="sol-actions">
               <a href="#proposal-form" className="btn-primary">
                 Request a corporate proposal

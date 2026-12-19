@@ -163,7 +163,30 @@ export function BlogArticle() {
   }
 
   if (!post) return <NotFound />
-  const related = relatedPosts(post.slug)
+  if (post.lang === 'id') {
+    const words = wordCount(post.body)
+    return <>
+      <ArticleSchema post={post} words={words} />
+      <PageIntro eyebrow="Panduan kebugaran" title={post.title} description={post.description} />
+      <section className="section" lang="id">
+        <div className="shell article-cover"><EditorialPhoto path={'/resources/' + post.slug} eager /></div>
+        <div className="article-layout">
+          <article><ArticleBody markdown={post.body} /></article>
+          <aside className="article-aside">
+            <h2>Pilih jenis latihan</h2>
+            <p><Link to="/id/paket-personal">Paket latihan personal</Link></p>
+            <p><Link to="/id/sesi-grup">Sesi grup</Link></p>
+            <p><Link to="/id/harga">Bandingkan harga</Link></p>
+          </aside>
+        </div>
+      </section>
+      {post.faqs.length > 0 && <section className="content-shell section-compact" lang="id">
+        <h2>Pertanyaan umum</h2>
+        {post.faqs.map(item => <details className="faq-item" key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}
+      </section>}
+    </>
+  }
+  const related = relatedPosts(post.slug).filter(item => item.lang !== 'id')
   const words = wordCount(post.body)
   const safeLanding = isNoindexPath(post.landingPage) ? '/services' : post.landingPage
   const safeLandingLabel = isNoindexPath(post.landingPage) ? 'services directory' : post.service.toLowerCase() + ' page'

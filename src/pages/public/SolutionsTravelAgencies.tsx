@@ -1,3 +1,4 @@
+import { seoOverride } from '@/data/seoOverrides'
 import { waRetreat } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -41,9 +42,9 @@ export function SolutionsTravelAgencies() {
           <div>
             <p className="sol-eyebrow">Travel Agencies · DMCs · Luxury Concierges · Villa Groups</p>
             <h1>Your dedicated travel agency wellness partner in Bali</h1>
-            <p className="sol-lead">
+            <p className="sol-lead">{seoOverride('/solutions/travel-agencies')?.intro || <>
               One accountable operations desk coordinating private trainers, yoga, Pilates, and recovery services for families and groups — across a single villa stay or a multi-stop itinerary through Bali and neighbouring islands.
-            </p>
+            </>}</p>
             <div className="sol-actions">
               <a href="#proposal-form" className="btn-primary">
                 Request trade packages

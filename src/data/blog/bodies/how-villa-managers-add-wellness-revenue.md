@@ -54,7 +54,7 @@ An offer nobody sees gets no bookings. The villas that get bookings tend to make
 - **Place the printed menu card.** We provide a printed menu card for each villa. Put it where guests read things: the welcome table, the bedside or next to the Wi-Fi details.
 - **Mention it at check-in.** One sentence is enough: "If you'd like yoga or a trainer at the villa, we can arrange it."
 - **Offer a weekly rhythm.** A simple pattern helps guests picture it. The partner page gives an example, as supply allows: private yoga Monday, private strength training Wednesday and mat Pilates Friday at 08:00, each in that guest's villa. Guests request a slot by 18:00 the day before, and a session is confirmed only after the written quote is accepted.
-- **Match the service to the guest.** Couples and friends often choose private yoga or guided meditation, because the published price already includes two people. Guests training for something specific usually prefer private strength training.
+- **Match the service to the guest.** Couples and friends often choose private yoga or guided meditation, which allow a second guest for a fee. Guests training for something specific usually prefer private strength training.
 - **Keep the pre-arrival message short.** If you send a message before arrival, add one line about sessions at the villa and your partner code.
 
 For guests who want a coach for their whole stay, point them to a [personal trainer in Bali](/bali/personal-training) or to [private yoga in Bali](/bali/private-yoga) so they can see the session format before they ask.

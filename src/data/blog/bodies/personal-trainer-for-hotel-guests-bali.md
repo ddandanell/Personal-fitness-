@@ -103,7 +103,7 @@ Many hotel and villa stays in Bali bring together parents, adult children, grand
 
 | Family Format | How We Structure It | Venue & Supervision Rule |
 | --- | --- | --- |
-| **Parents / Couples (2 adults)** | Shared 60-minute strength, yoga or Pilates session with individual load and range adjustments. | Standard villa terrace, lawn or hotel-approved space; private yoga includes up to two adults. |
+| **Parents / Couples (2 adults)** | Shared 60-minute strength, yoga or Pilates session with individual load and range adjustments. | Standard villa terrace, lawn or hotel-approved space; private yoga allows a second adult for an extra fee. |
 | **Family Group (3–10 guests)** | One [group session](/group-sessions) with flat group pricing, paced around shared mobility, bodyweight circuits or yoga. | Needs clear shaded floor space and written hotel or villa permission for the headcount. |
 | **Mixed Ages / Teenagers** | Separate 60-minute back-to-back blocks (e.g., parents at 07:30, supervised teen conditioning or family mobility at 08:45). | Minors only participate with a parent or legal guardian present throughout the session; see [session safety](/safety). |
 

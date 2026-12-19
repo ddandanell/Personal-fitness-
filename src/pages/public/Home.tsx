@@ -22,37 +22,6 @@ const standardsBar = [
   ['Bali, Jakarta & beyond', 'In-villa sessions plus assignments across Indonesia.'],
 ]
 
-const solutionsSpotlight = [
-  {
-    tag: 'Retreats',
-    title: 'Turnkey Retreat Teams & Gear',
-    copy: 'Multi-disciplinary coaches, portable equipment supply and daily run-of-show coordination for retreats across Bali and Indonesia.',
-    to: '/solutions/retreats',
-    cta: 'Explore retreat teams',
-  },
-  {
-    tag: 'Corporate',
-    title: 'Corporate Wellness Programs',
-    copy: 'Structured weekly staff fitness (1x–2x/week or custom) for offices in Bali and Jakarta, with backup cover and consolidated billing.',
-    to: '/solutions/corporate',
-    cta: 'Explore corporate programs',
-  },
-  {
-    tag: 'Travel Trade',
-    title: 'Travel Agencies & DMCs',
-    copy: 'One wellness partner for family stays, group packages and multi-stop itineraries across Bali and the archipelago.',
-    to: '/solutions/travel-agencies',
-    cta: 'Explore travel partnerships',
-  },
-  {
-    tag: 'Archipelago',
-    title: 'Remote Indonesia Assignments',
-    copy: 'Our experienced instructors travel to yachts, private islands, resorts and remote estates—short or long term.',
-    to: '/solutions/remote-indonesia',
-    cta: 'Explore remote assignments',
-  },
-]
-
 const steps = [
   ['01', 'Share your brief', 'Send your city, area, discipline, headcount and preferred two-hour window via our form or WhatsApp.'],
   ['02', 'Confirm space & written quote', 'We check instructor availability and venue suitability, then send one written quote naming your instructor before you pay.'],
@@ -100,7 +69,7 @@ export default function Home() {
       <section className="sales-hero">
         <div className="shell sales-hero-grid">
           <div className="sales-hero-copy">
-            <Eyebrow light>Bali · Jakarta · Nationwide Indonesia</Eyebrow>
+            <Eyebrow light>Bali · Jakarta</Eyebrow>
             <h1>{HOME_SEO?.h1 || 'Personal trainer at your villa or home in Bali and Jakarta'}</h1>
             <p className="hero-lede">
               {HOME_SEO?.intro ? (
@@ -110,12 +79,12 @@ export default function Home() {
               )}
             </p>
             <div className="cluster">
-              <Link to="/contact" className="btn-primary">
-                Request a Written Quote
+              <Link to="/programmes" className="btn-primary">
+                Compare personal packs
                 <ArrowUpRight size={17} />
               </Link>
-              <Link to="/solutions" className="button button-outline-light">
-                For companies &amp; partners
+              <Link to="/group-sessions" className="button button-outline-light">
+                Plan a group session
               </Link>
             </div>
             <p className="hero-micro">
@@ -147,7 +116,7 @@ export default function Home() {
           <SectionTitle
             eyebrow="What we offer"
             title="Seven disciplines at your villa, home or hotel."
-            copy="Each discipline is planned around your goals, setting and schedule. Book it as a group session or a personal pack. Pad-only boxing is coached one to one."
+            copy="Explore five activities below. We also offer pad-only boxing for one guest and guided meditation for one or two. Ask about either in your quote."
             action={<TextLink to="/services">All services & scope</TextLink>}
           />
           <div className="service-card-grid">
@@ -156,34 +125,6 @@ export default function Home() {
             ))}
           </div>
           <p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
-        </div>
-      </section>
-
-      <section className="sol-section">
-        <div className="shell">
-          <div className="sol-section-head">
-            <div>
-              <Eyebrow>Solutions for Organizations & Groups</Eyebrow>
-              <h2>Turnkey fitness and wellness operations, at any scale.</h2>
-              <p className="sol-lead">
-                Beyond villa sessions, our own instructors deliver team programmes, retreat schedules, guest sessions for property managers and remote Indonesia assignments.
-              </p>
-            </div>
-            <TextLink to="/solutions">Explore all solutions</TextLink>
-          </div>
-          <div className="sol-grid-4">
-            {solutionsSpotlight.map((item) => (
-              <article className="sol-card" key={item.to}>
-                <p className="sol-card-tag">{item.tag}</p>
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-                <Link to={item.to} className="sol-card-link">
-                  {item.cta}
-                  <ArrowUpRight size={15} />
-                </Link>
-              </article>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -321,6 +262,12 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section-compact">
+        <div className="shell">
+          <h2>Planning a retreat or a team programme?</h2>
+          <TextLink to="/solutions">Fitness for companies, travel agencies and villa partners</TextLink>
+        </div>
+      </section>
       <section className="section final-cta">
         <div className="shell final-cta-inner">
           <Eyebrow light>Begin with a brief</Eyebrow>
@@ -331,9 +278,7 @@ export default function Home() {
               Request a Written Quote
               <ArrowUpRight size={17} />
             </Link>
-            <Link to="/solutions" className="button button-outline-light">
-              B2B &amp; Group Solutions
-            </Link>
+            <Link to="/pricing" className="button button-outline-light">Check prices</Link>
             <a href={COMPANY_EMAIL_HREF} className="button button-outline-light">
               Email {COMPANY_EMAIL}
             </a>

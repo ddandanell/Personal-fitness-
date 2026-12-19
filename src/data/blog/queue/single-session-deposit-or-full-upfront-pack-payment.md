@@ -40,7 +40,7 @@ A pack does not erase a location change. If you move from one villa to another o
 
 ## Participant rules can change the payment total
 
-The payment rule and the participant rule are separate. Private yoga and guided meditation include one or two people in their published core format. Private strength training, mat Pilates and mobility use the published participant calculation on the quote. Boxing fitness is one person only.
+The payment rule and the participant rule are separate. Private yoga and guided meditation allow a second person for a fee. Private strength training, mat Pilates and mobility use the published participant calculation on the quote. Boxing fitness is one person only.
 
 If somebody plans to join, name that person count before the quote is accepted. A friend arriving after payment is not automatically included. The coordinator may need to confirm the room, revise the total or decline a setup that does not fit the service.
 

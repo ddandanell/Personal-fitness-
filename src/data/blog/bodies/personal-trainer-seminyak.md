@@ -1,4 +1,4 @@
-A [personal trainer in Seminyak](/bali/seminyak) is an in-villa hour in the same in-zone Bali cluster as [Canggu](/bali/canggu), not a beach-club class and not a walk-in studio. Travel for that cluster is already included. The commercial destination is [Bali private strength training](/bali/personal-training). This article is the investigation layer: compact villas, one-way streets and how the quote is built.
+A [personal trainer in Seminyak](/bali/seminyak) is an in-villa hour in the same in-zone Bali cluster as [Canggu](/bali/canggu), not a beach-club class and not a walk-in studio. Travel for that cluster is already included. For pack options, see [Bali private strength training](/bali/personal-training). Use this guide to check compact villas, one-way streets and how the quote is built.
 
 If you searched for a personal trainer in Seminyak because you are staying near Petitenget, start with the usable indoor space, not the listing size. Many villas here look large from the pool and still have a small living-room rectangle. The [Seminyak cluster page](/bali/seminyak) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
 
@@ -6,7 +6,7 @@ If you searched for a personal trainer in Seminyak because you are staying near 
 
 In-zone means a private strength training session already includes travel for this cluster. It does not mean every lane is easy. One-way streets, villa-staff rules and parking restrictions can delay a professional even when the fee is already included. Name Seminyak or Petitenget, not only “Bali”.
 
-Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) includes two people. Do not mix those rules in one WhatsApp sentence.
+Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) allows a second guest for a fee. Do not mix those rules in one WhatsApp sentence.
 
 A villa Instagram that says “we can arrange a trainer” is not this service. PersonalFitness.id matches, quotes and confirms. There is no public trainer directory.
 
@@ -32,7 +32,7 @@ If the stay is actually Canggu, use [personal trainer in Canggu](/resources/pers
 
 Seminyak traffic is not Canggu traffic. A Petitenget pin can still sit behind a one-way loop that adds fifteen minutes. That is why we ask for a two-hour window. It is also why we will not confirm a single minute before supply and access are checked. If the villa manager can send an entrance voice note, send it. A map pin without a gate is a delay.
 
-Couples often want yoga at 07:00 and training at 08:00 for one person. Those are two hours, two quotes, or a programme once the first paid visit fitted. Do not hide both in “a wellness morning”. [Extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing) explains which session includes a second body.
+Couples often want yoga at 07:00 and training at 08:00 for one person. Ask whether both activities can fit a mixed pack and get the schedule in writing. Do not hide both in “a wellness morning”. [Extra people and pair pricing](/resources/extra-people-and-pair-pricing-yoga-training-and-boxing) explains which session allows a second person and how the fee works.
 
 ## Other sessions in the same villa
 

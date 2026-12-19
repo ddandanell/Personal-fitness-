@@ -1,6 +1,6 @@
 Private yoga prices in Bali move on three levers: duration, travel, and how many people are on the floor. Everything else is a line, not a surprise.
 
-The commercial pages are [pricing](/pricing) and [Bali private yoga](/bali/private-yoga). The [homepage](/) is the rest of the company. This article is how those three levers work so a villa group of six does not expect a pair rate.
+For booking details, see [pricing](/pricing) and [Bali private yoga](/bali/private-yoga). The [homepage](/) is the rest of the company. This article is how those three levers work so a villa group of six does not expect a pair rate.
 
 ## Duration
 
@@ -24,7 +24,7 @@ Hotel lawns, beach clubs and temples are not default venues. They need permissio
 
 ## Group size
 
-One or two people: included.
+The published pack rate covers one person. Add the second-person fee for every shared visit.
 
 For three or more guests, ask for a group quote so the instructor can check the floor space and group rate.
 

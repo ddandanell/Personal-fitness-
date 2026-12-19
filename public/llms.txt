@@ -15,7 +15,7 @@ Language: English (en-ID). Indonesian landing page: https://www.personalfitness.
 - Guided meditation: a calm, guided sit for one or two people
 - Zumba & Dance Fitness: 60 minutes
 
-Two ways to book: group sessions (one session at a time, one flat price for up to 10 people) and personal training packs of 3, 5 or 10 sessions (minimum 3 sessions). Rates are on https://www.personalfitness.id/pricing. Availability, access and the payable total are confirmed in a written quote. There is no free introduction session.
+Two ways to book: group sessions (one session at a time, flat rates for 3–5 or 6–10 people, larger groups on request) and personal training packs of 3, 5 or 10 sessions (minimum 3 sessions, second person extra per visit where eligible). Rates are on https://www.personalfitness.id/pricing. Availability, access and the payable total are confirmed in a written quote. There is no free introduction session.
 
 For companies and partners: https://www.personalfitness.id/solutions (corporate team sessions, retreats, property managers, travel agencies, remote Indonesia).
 
@@ -32,128 +32,138 @@ WhatsApp: +62 811-3803-488
 Email: hello@personalfitness.id
 Sitemap: https://www.personalfitness.id/sitemap.xml
 
-## Indexable money pages
+## Booking and service pages
 
 - https://www.personalfitness.id/
+- https://www.personalfitness.id/programmes
 - https://www.personalfitness.id/group-sessions
-- https://www.personalfitness.id/solutions/property-managers
-- https://www.personalfitness.id/personal-training
-- https://www.personalfitness.id/private-yoga
-- https://www.personalfitness.id/mat-pilates
-- https://www.personalfitness.id/mobility-coaching
-- https://www.personalfitness.id/boxing-fitness
-- https://www.personalfitness.id/guided-meditation
 - https://www.personalfitness.id/pricing
+- https://www.personalfitness.id/id
+- https://www.personalfitness.id/services
+- https://www.personalfitness.id/bali
+- https://www.personalfitness.id/jakarta
+- https://www.personalfitness.id/service-areas
+- https://www.personalfitness.id/how-it-works
+- https://www.personalfitness.id/resources
+- https://www.personalfitness.id/contact
+- https://www.personalfitness.id/about
+- https://www.personalfitness.id/faq
+- https://www.personalfitness.id/partner-terms
 - https://www.personalfitness.id/travel-personal-trainer
 - https://www.personalfitness.id/yacht-personal-trainer
-- https://www.personalfitness.id/programmes
-- https://www.personalfitness.id/how-it-works
-- https://www.personalfitness.id/contact
-- https://www.personalfitness.id/faq
-- https://www.personalfitness.id/bali
+- https://www.personalfitness.id/team
+- https://www.personalfitness.id/id/harga
+- https://www.personalfitness.id/id/sesi-grup
+- https://www.personalfitness.id/id/paket-personal
+- https://www.personalfitness.id/id/solusi
+- https://www.personalfitness.id/id/solusi/perusahaan
+- https://www.personalfitness.id/id/solusi/retreat
+- https://www.personalfitness.id/id/solusi/property-manager
+- https://www.personalfitness.id/id/solusi/agen-perjalanan
+- https://www.personalfitness.id/id/solusi/remote-indonesia
+- https://www.personalfitness.id/professional-standards
+- https://www.personalfitness.id/privacy
+- https://www.personalfitness.id/terms
+- https://www.personalfitness.id/refunds-rescheduling
+- https://www.personalfitness.id/safety
+- https://www.personalfitness.id/editorial-policy
+- https://www.personalfitness.id/solutions
+- https://www.personalfitness.id/solutions/retreats
+- https://www.personalfitness.id/solutions/corporate
+- https://www.personalfitness.id/solutions/travel-agencies
+- https://www.personalfitness.id/solutions/remote-indonesia
+- https://www.personalfitness.id/solutions/property-managers
+- https://www.personalfitness.id/personal-training
+- https://www.personalfitness.id/mat-pilates
+- https://www.personalfitness.id/private-yoga
+- https://www.personalfitness.id/mobility-coaching
+- https://www.personalfitness.id/zumba-dance-fitness
 - https://www.personalfitness.id/bali/personal-training
 - https://www.personalfitness.id/bali/private-yoga
 - https://www.personalfitness.id/bali/mat-pilates
-- https://www.personalfitness.id/bali/boxing-fitness
-- https://www.personalfitness.id/bali/guided-meditation
-- https://www.personalfitness.id/jakarta
 - https://www.personalfitness.id/jakarta/personal-training
 - https://www.personalfitness.id/jakarta/private-yoga
 - https://www.personalfitness.id/jakarta/mat-pilates
-- https://www.personalfitness.id/jakarta/boxing-fitness
-- https://www.personalfitness.id/jakarta/guided-meditation
-- https://www.personalfitness.id/service-areas
-- https://www.personalfitness.id/resources
-- https://www.personalfitness.id/partner-terms
-- https://www.personalfitness.id/team
+- https://www.personalfitness.id/bali/canggu
+- https://www.personalfitness.id/bali/seminyak
+- https://www.personalfitness.id/bali/ubud
+- https://www.personalfitness.id/bali/sanur
+- https://www.personalfitness.id/bali/uluwatu
+- https://www.personalfitness.id/jakarta/south-jakarta
+- https://www.personalfitness.id/jakarta/central-jakarta
+- https://www.personalfitness.id/jakarta/north-jakarta
+- https://www.personalfitness.id/jakarta/west-jakarta
+- https://www.personalfitness.id/jakarta/east-jakarta
+- https://www.personalfitness.id/jakarta/kemang
+- https://www.personalfitness.id/jakarta/senopati
+- https://www.personalfitness.id/jakarta/scbd
+- https://www.personalfitness.id/jakarta/kebayoran
+- https://www.personalfitness.id/jakarta/cilandak
+- https://www.personalfitness.id/jakarta/pondok-indah
+- https://www.personalfitness.id/jakarta/kuningan
+- https://www.personalfitness.id/jakarta/menteng
+- https://www.personalfitness.id/jakarta/gondangdia
+- https://www.personalfitness.id/jakarta/thamrin
+- https://www.personalfitness.id/jakarta/kelapa-gading
+- https://www.personalfitness.id/jakarta/sunter
+- https://www.personalfitness.id/jakarta/pluit
+- https://www.personalfitness.id/jakarta/pik
+- https://www.personalfitness.id/jakarta/puri-indah
+- https://www.personalfitness.id/jakarta/kebon-jeruk
+- https://www.personalfitness.id/jakarta/rawamangun
+- https://www.personalfitness.id/jakarta/pulomas
 
-## Villa partners
-
-Built for villa managers and hospitality teams who want a wellness menu in the villas they manage. Guests still book on the public site. An instructor comes to the villa, as supply allows, the guest pays from the written quote. Partner terms are short and in writing.
-
-- Villa & property managers: https://www.personalfitness.id/solutions/property-managers
-- Bahasa: https://www.personalfitness.id/id/solusi/property-manager
-- Partner terms: https://www.personalfitness.id/partner-terms
-- Printable menu: https://www.personalfitness.id/partners/menu
-- PDF: https://www.personalfitness.id/partners/villa-wellness-menu.pdf
-- WhatsApp: +62 811-3803-488
-
-## Resources
+## Guides
 
 - https://www.personalfitness.id/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes
 - https://www.personalfitness.id/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session
-- https://www.personalfitness.id/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained
-- https://www.personalfitness.id/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not
 - https://www.personalfitness.id/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay
 - https://www.personalfitness.id/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like
 - https://www.personalfitness.id/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs
 - https://www.personalfitness.id/resources/private-yoga-prices-in-bali-duration-travel-and-group-size
 - https://www.personalfitness.id/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ
-- https://www.personalfitness.id/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers
-- https://www.personalfitness.id/resources/private-boxing-fitness-at-home-what-pad-only-means
-- https://www.personalfitness.id/resources/guided-meditation-at-home-what-the-hour-is-and-is-not
 - https://www.personalfitness.id/resources/mobility-coaching-at-home-what-it-is-and-is-not
 - https://www.personalfitness.id/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates
 - https://www.personalfitness.id/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing
 - https://www.personalfitness.id/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer
 - https://www.personalfitness.id/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates
 - https://www.personalfitness.id/resources/extra-people-and-pair-pricing-yoga-training-and-boxing
-
 - https://www.personalfitness.id/resources/private-yoga-or-mat-pilates-choosing-a-home-session
-
 - https://www.personalfitness.id/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates
-
 - https://www.personalfitness.id/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted
-
 - https://www.personalfitness.id/resources/how-villa-managers-book-guest-fitness-sessions
-
 - https://www.personalfitness.id/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access
-
 - https://www.personalfitness.id/resources/can-i-get-a-personal-trainer-to-my-villa-bali
-
 - https://www.personalfitness.id/resources/can-a-yoga-teacher-come-to-my-villa-bali
-
 - https://www.personalfitness.id/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors
 - https://www.personalfitness.id/resources/personal-trainer-for-hotel-guests-bali
 - https://www.personalfitness.id/resources/rainy-season-workout-bali
 - https://www.personalfitness.id/resources/harga-personal-trainer-ke-rumah-jakarta
 - https://www.personalfitness.id/resources/how-villa-managers-add-wellness-revenue
-- https://www.personalfitness.id/resources/pilates-without-a-reformer-bali-villa
-
-## Not booked here
-
-Swimming, nutrition consultation and physiotherapy stay held. We do not diagnose, treat injury or sell meal plans on this site.
-The 28 area pages, such as /bali/canggu and /jakarta/kemang, have detailed local planning content, self-referencing canonical URLs and sitemap inclusion. Coverage still follows each page’s stated travel and availability conditions.
-
-## Current booking and partner policies
-
-Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged. A deposit confirms each booking, as set out in your written quote.
-Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. Jakarta travel rules remain South and Central included; North, West and East by request after a timing check.
-Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
-We reply between 08:00 and 20:00 Bali time.
-Villa partner terms are short and in writing, and start with a 30-day pilot.
-All eight listed services are available. Boxing fitness uses pads and is for one guest. Yoga and meditation include up to two people.
 - https://www.personalfitness.id/resources/captains-brokers-onboard-wellness-brief
 - https://www.personalfitness.id/resources/hotel-villa-yacht-training-space
 - https://www.personalfitness.id/resources/keep-training-routine-while-travelling
-- https://www.personalfitness.id/resources/komodo-yacht-fitness-planning
-- https://www.personalfitness.id/resources/lombok-gili-private-training-stay
-- https://www.personalfitness.id/resources/one-week-vs-two-week-private-training
-- https://www.personalfitness.id/resources/one-week-yacht-wellness-programme
-- https://www.personalfitness.id/resources/personal-trainer-for-family-holiday
-- https://www.personalfitness.id/resources/private-island-personal-trainer
 - https://www.personalfitness.id/resources/private-wellness-villa-estate-buyout
-- https://www.personalfitness.id/resources/raja-ampat-remote-wellness-logistics
-- https://www.personalfitness.id/resources/travel-personal-trainer-cost
 - https://www.personalfitness.id/resources/travel-trainer-accommodation-working-hours
-- https://www.personalfitness.id/resources/travel-trainer-vs-local-or-online
 - https://www.personalfitness.id/resources/travel-training-couples-and-groups
 - https://www.personalfitness.id/resources/travel-training-enquiry-template
 - https://www.personalfitness.id/resources/travel-training-equipment-packing-list
 - https://www.personalfitness.id/resources/travel-training-weather-cancellation-changes
-- https://www.personalfitness.id/resources/what-a-travel-personal-trainer-does
 - https://www.personalfitness.id/resources/yacht-crew-fitness-wellness
 - https://www.personalfitness.id/resources/yacht-fitness-without-a-gym
-- https://www.personalfitness.id/resources/yacht-personal-trainer-cost
 - https://www.personalfitness.id/resources/yacht-personal-trainer-what-to-expect
 - https://www.personalfitness.id/resources/yacht-training-space-safety-checklist
+- https://www.personalfitness.id/resources/train-in-a-bali-villa
+- https://www.personalfitness.id/resources/jakarta-apartment-session
+- https://www.personalfitness.id/resources/what-your-quote-contains
+- https://www.personalfitness.id/resources/beginners-private-training
+- https://www.personalfitness.id/resources/couples-private-yoga
+
+## Not booked here
+
+Swimming, nutrition consultation and physiotherapy are unavailable. We do not diagnose, treat injury or sell meal plans.
+
+## Booking policies
+
+Free rescheduling up to 24 hours before your session if supply allows. Inside 24 hours the session is charged. Your written quote confirms the instructor, agreed equipment, final total and payment terms. We never ask for card or bank details in WhatsApp.
+We reply between 08:00 and 20:00 Bali time.

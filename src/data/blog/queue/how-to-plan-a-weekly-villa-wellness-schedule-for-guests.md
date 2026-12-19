@@ -16,7 +16,7 @@ This distinction protects the guest experience. It is better to offer a preferre
 
 The [services directory](/services) keeps the six published formats separate. Choose them according to the space guests can actually use:
 
-- Private yoga can suit a dry, level room with space for separate mats. The published format includes up to two people.
+- Private yoga can suit a dry, level room with space for separate mats. A second person costs extra per session.
 - Private Strength Training suits one adult who wants a coached workout. Extra people change the quote.
 - Mat Pilates is mat-based and does not include a reformer. Extra people are priced separately.
 - Mobility coaching is a non-clinical movement and stretching session for one person in the standard format.
@@ -81,7 +81,7 @@ Photography is also separate. Do not treat a booked session as permission to mak
 
 The [pricing page](/pricing) lists the personal pack and group session prices and explains how written quotes work.
 
-Yoga and guided meditation include up to two people. Boxing remains one person.
+Yoga and guided meditation allow a second person for a fee. Boxing remains one person.
 
 A 90-minute visit does not combine two services. The written quote shows the final service, people, duration, travel and payment total.
 

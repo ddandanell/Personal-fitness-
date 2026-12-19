@@ -1,3 +1,4 @@
+import { seoOverride } from '@/data/seoOverrides'
 import { waRetreat } from '@/data/whatsapp'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
@@ -42,9 +43,9 @@ export function SolutionsRemoteIndonesia() {
           <div>
             <p className="sol-eyebrow">Yachts · Private Islands · Remote Resorts · Estates</p>
             <h1>Remote personal trainer for yachts, islands and estates across Indonesia</h1>
-            <p className="sol-lead">
+            <p className="sol-lead">{seoOverride('/solutions/remote-indonesia')?.intro || <>
               Our experienced, English-speaking instructors travel to you for short charters, seasonal residencies or long stays, with travel, portable equipment and a clear written scope handled from Bali.
-            </p>
+            </>}</p>
             <div className="sol-actions">
               <a href="#proposal-form" className="btn-primary">
                 Ask about a remote assignment

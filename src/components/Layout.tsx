@@ -20,14 +20,12 @@ const locationsLinks = [
   { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
   { to: '/jakarta', label: 'Jakarta', desc: 'South & Central Jakarta, SCBD, Senopati, Thamrin & PIK' },
   { to: '/service-areas', label: 'All Service Areas', desc: 'Full Bali and Jakarta coverage directory' },
-  { to: '/team', label: 'Our Team', desc: 'Instructors named on your written quote' },
 ]
 
 const locationsLinksId = [
   { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
   { to: '/jakarta', label: 'Jakarta', desc: 'Jakarta Selatan & Pusat, SCBD, Senopati, Thamrin & PIK' },
   { to: '/service-areas', label: 'Semua Lokasi', desc: 'Daftar lengkap wilayah Bali dan Jakarta' },
-  { to: '/team', label: 'Tim Kami', desc: 'Instruktur yang disebut pada kutipan tertulis' },
 ]
 
 const solutionsLinks = [
@@ -151,10 +149,10 @@ const mobileGroups = [
 
 export default function Layout({ children }: { children?: ReactNode }) {
   const { pathname, search } = useLocation()
-  const isId = isIndonesianPath(pathname)
+  const isId = isIndonesianPath(pathname) || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta'
   const switchTo = languageSwitchTargets(pathname)
   const isSolutionsActive = isId ? pathname === '/id/solusi' || pathname.startsWith('/id/solusi/') : pathname === '/solutions' || pathname.startsWith('/solutions/')
-  const isLocationsActive = pathname === '/bali' || pathname.startsWith('/bali/') || pathname === '/jakarta' || pathname.startsWith('/jakarta/') || pathname === '/service-areas' || pathname === '/team'
+  const isLocationsActive = pathname === '/bali' || pathname.startsWith('/bali/') || pathname === '/jakarta' || pathname.startsWith('/jakarta/') || pathname === '/service-areas'
   const routeKey = pathname + search
   const [openFor, setOpenFor] = useState<string | null>(null)
   const [solutionsOpenFor, setSolutionsOpenFor] = useState<string | null>(null)
@@ -270,6 +268,12 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <span>PersonalFitness<b>.id</b><small>YOUR WELLNESS. YOUR PLACE.</small></span>
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
+            <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              {isId ? 'Sesi grup' : 'Group sessions'}
+            </NavLink>
+            <NavLink to={isId ? '/id/paket-personal' : '/programmes'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
+              {isId ? 'Paket personal' : 'Personal packs'}
+            </NavLink>
             <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Layanan' : 'Services'}
             </NavLink>
@@ -310,12 +314,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 ))}
               </div>
             </div>
-            <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Sesi grup' : 'Group sessions'}
-            </NavLink>
-            <NavLink to={isId ? '/id/paket-personal' : '/programmes'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Paket personal' : 'Personal packs'}
-            </NavLink>
             <div
               className={'nav-dropdown' + (solutionsOpen ? ' is-open' : '')}
               ref={solutionsRef}
@@ -441,7 +439,11 @@ export default function Layout({ children }: { children?: ReactNode }) {
           <div>
             <p className="footer-heading">{isId ? 'Solusi' : 'Solutions'}</p>
             {(isId ? solutionsLinksId : solutionsLinks).map(({ to, label }) => (
-              <Link key={to} to={to}>{label}</Link>
+              <Link key={to} to={to}>
+                {to === '/solutions/property-managers' ? 'For villa & property managers: partner with us'
+                  : to === '/id/solusi/property-manager' ? 'Untuk pengelola villa & properti: bermitra dengan kami'
+                    : label}
+              </Link>
             ))}
           </div>
           <div>
@@ -450,9 +452,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <Link to="/jakarta">Jakarta</Link>
             <Link to="/jakarta/south-jakarta">{isId ? 'Jakarta Selatan' : 'South Jakarta'}</Link>
             <Link to="/jakarta/central-jakarta">{isId ? 'Jakarta Pusat' : 'Central Jakarta'}</Link>
-            <Link to="/jakarta/kemang">Kemang</Link>
-            <Link to="/jakarta/menteng">Menteng</Link>
-            <Link to="/jakarta/kelapa-gading">Kelapa Gading</Link>
             <Link to="/service-areas">{isId ? 'Semua lokasi' : 'All locations'}</Link>
             <Link to="/how-it-works">{isId ? 'Cara kerja' : 'How it works'}</Link>
           </div>
@@ -460,7 +459,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <p className="footer-heading">{isId ? 'Perusahaan' : 'Company'}</p>
             <Link to="/about">{isId ? 'Tentang kami' : 'About'}</Link>
             <Link to="/professional-standards">{isId ? 'Standar profesional' : 'Standards'}</Link>
-            <Link to={isId ? '/id/solusi/property-manager' : '/solutions/property-managers'}>{isId ? 'Untuk pengelola villa & properti: bermitra dengan kami' : 'For villa & property managers: partner with us'}</Link>
             <Link to="/partner-terms">{isId ? 'Ketentuan mitra' : 'Partner terms'}</Link>
             <Link to="/team">{isId ? 'Tim' : 'Team'}</Link>
             <Link to="/resources">{isId ? 'Panduan' : 'Guides'}</Link>

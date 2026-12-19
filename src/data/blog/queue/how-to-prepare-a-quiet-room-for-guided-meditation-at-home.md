@@ -14,7 +14,7 @@ If you are staying in a villa, tell the host which room you plan to use. If you 
 
 ## Make a place for each adult to sit
 
-The published guided meditation format includes one or two adults. Each person needs a separate, stable place to sit. A floor cushion is optional. A dining chair can be more suitable if sitting on the floor is uncomfortable. The instructor can also sit on a chair. The session does not become less private or less useful because the room does not look like a studio.
+Guided meditation allows a second adult for a fee. Each person needs a separate, stable place to sit. A floor cushion is optional. A dining chair can be more suitable if sitting on the floor is uncomfortable. The instructor can also sit on a chair. The session does not become less private or less useful because the room does not look like a studio.
 
 Place chairs or cushions far enough apart that nobody needs to twist around furniture. Keep a simple line of sight to the instructor. Remove low tables, bags and loose objects from the walkway. You should be able to enter, sit and leave without stepping over another person. If two people are joining, decide that before the quote so the instructor receives the correct brief.
 
@@ -52,7 +52,7 @@ Guided meditation is not a hidden therapy appointment. The instructor guides att
 
 It is also not private yoga. If you want standing movement, postures and a physical sequence, review [private yoga at home](/private-yoga). If you want strength work, review [private strength training at home](/personal-training). Choosing one format before the enquiry gives the coordinator a clear request and protects the hour from becoming an improvised combination of services.
 
-Two adults are included in the published meditation format when the room works for both. Adding more people changes the brief and requires a quote. Do not assume that a quiet room automatically turns a private session into a group class.
+A second adult can join meditation for a fee when the room works for both. Adding more people changes the brief and requires a quote. Do not assume that a quiet room automatically turns a private session into a group class.
 
 ## A practical setup for a Bali villa
 

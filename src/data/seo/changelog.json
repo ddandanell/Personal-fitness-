@@ -3252,6 +3252,2150 @@
     "position": null
    },
    "evaluateOn": "2027-01-16"
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/",
+   "primary": "personal trainer at your villa or home Bali Jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 90,
+    "clicks": 4,
+    "position": 22.044444444444444
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer at your villa or home in Bali and Jakarta. Strength training, yoga, Pilates and more. Written quote first. WhatsApp us.",
+    "new": "Book a personal trainer at your villa or home in Bali and Jakarta. Choose private packs or group sessions and get a named coach and written quote."
+   },
+   "intro": {
+    "old": "Private strength training, yoga, Pilates and more, brought to villas, homes and hotels in Bali and Jakarta. Book on WhatsApp and get a written quote.",
+    "new": "Choose a private pack of 3, 5 or 10 sessions or bring your group together for one workout. Your coach brings the agreed equipment. You get a written quote before payment."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id",
+   "primary": "personal trainer datang ke rumah",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 18,
+    "clicks": 1,
+    "position": 11.444444444444445
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Datang ke Rumah, Bali & Jakarta",
+    "new": "Personal Trainer Datang ke Rumah di Bali dan Jakarta"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/services",
+   "primary": "private fitness services at home",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Private Fitness Services at Your Villa or Home",
+    "new": "Private Fitness Services at Home in Bali and Jakarta"
+   },
+   "description": {
+    "old": "Private fitness services at home or at your villa in Bali and Jakarta: training, yoga, Pilates, mobility, boxing, meditation and dance.",
+    "new": "Compare private fitness services at home in Bali and Jakarta. Explore strength, yoga, mat Pilates, mobility, boxing, dance and guided meditation."
+   },
+   "intro": {
+    "old": "Seven disciplines at your villa, home or hotel in Bali and Jakarta, as personal packs or group sessions. Book on WhatsApp and get a written quote.",
+    "new": "Compare seven activities for your home, hotel or villa. Check the space and equipment each needs, then choose a private pack or a group session where available."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali",
+   "primary": "fitness trainer bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 27,
+    "clicks": 1,
+    "position": 36.51851851851852
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Your fitness trainer in Bali: private training, yoga, mat Pilates and more at your villa, in four areas. Book on WhatsApp.",
+    "new": "Find a fitness trainer in Bali for your villa or hotel. Compare private training, yoga and Pilates, check travel coverage and request a written quote."
+   },
+   "intro": {
+    "old": "A private professional comes to your villa or home in Bali for strength training, yoga, Pilates and more. Book on WhatsApp and get a written quote.",
+    "new": "Choose your villa area, check travel coverage and compare strength training, yoga and mat Pilates. Share your preferred time for a written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta",
+   "primary": "home fitness trainer jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Home fitness trainer in Jakarta: private training, yoga, mat Pilates and more at your home or apartment. South and Central in-zone.",
+    "new": "Choose a home fitness trainer in Jakarta for strength, yoga or Pilates. Check apartment access and travel by district before requesting a written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/service-areas",
+   "primary": "areas we cover bali jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Areas we cover in Bali: Canggu, Seminyak, Sanur and Ubud. Uluwatu and other areas on request. Jakarta: South and Central; North, West and East by request.",
+    "new": "Check the areas we cover in Bali and Jakarta. Travel is included in Canggu, Seminyak, Sanur and Ubud. Send your address to confirm other locations."
+   },
+   "intro": {
+    "old": "We come to villas, homes and hotels in published Bali and Jakarta areas. Check your cluster below, then book on WhatsApp for a written quote.",
+    "new": "Find your villa, home or hotel area below. If your address falls outside the listed areas, send a map pin and two possible times so we can check the trip."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/pricing",
+   "primary": "personal trainer bali price",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 102,
+    "clicks": 1,
+    "position": 19.529411764705884
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Prices Bali & Jakarta: How Quotes Work",
+    "new": "Personal Trainer Prices in Bali and Jakarta | Pack Costs"
+   },
+   "description": {
+    "old": "Personal trainer prices in Bali and Jakarta: one flat price per group session and personal packs of 3, 5 or 10 sessions, confirmed in a written quote.",
+    "new": "Compare personal trainer prices in Bali and Jakarta. See totals for 3, 5 or 10 private sessions and flat group rates, then request a written quote."
+   },
+   "intro": {
+    "old": "Group sessions at one flat price, and personal training in packs of 3, 5 or 10 sessions. Your written quote confirms the total.",
+    "new": "Compare the full cost of a private pack with the flat rate for one group session. Your written quote confirms the total, equipment and instructor before you pay."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/programmes",
+   "primary": "personal training packages bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Training Packages Bali & Jakarta: 3, 5, 10",
+    "new": "Personal Training Packages in Bali and Jakarta | 3, 5 or 10"
+   },
+   "description": {
+    "old": "Personal training packages in Bali and Jakarta: packs of 3, 5 or 10 sessions for your stay, quoted in writing before you pay. WhatsApp us to start.",
+    "new": "Choose personal training packages in Bali and Jakarta for 3, 5 or 10 sessions. Plan your dates and get your coach’s name and total before payment."
+   },
+   "intro": {
+    "old": "Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Your instructor comes to your villa or home in Bali and Jakarta.",
+    "new": "Choose 3, 5 or 10 private sessions at your villa or home. Send your dates and training goals. We confirm your instructor, equipment and pack total in writing before payment."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources",
+   "primary": "bali jakarta fitness guides",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 103,
+    "clicks": 0,
+    "position": 39.95145631067961
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Guides to in-villa private strength training, Canggu access, Jakarta home yoga, mobility coaching, boxing, meditation, quotes and programmes.",
+    "new": "Explore fitness guides for Bali and Jakarta. Compare training options, prepare a villa or apartment for a visit and see how to request a written quote."
+   },
+   "h1": {
+    "old": "Practical guides for a villa or home session.",
+    "new": "Fitness guides for Bali and Jakarta"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/contact",
+   "primary": "contact personalfitness.id whatsapp",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Contact & Book on WhatsApp | PersonalFitness.id",
+    "new": "Contact PersonalFitness.id on WhatsApp for a Quote"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/about",
+   "primary": "about personalfitness.id",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 11,
+    "clicks": 0,
+    "position": 36.45454545454545
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Why PersonalFitness.id exists, how professionals are chosen, where we work in Bali and Jakarta, and how villa managers work with us.",
+    "new": "Learn about PersonalFitness.id, the team arranging private fitness in Bali and Jakarta, how we choose your coach and what your written quote covers."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/partner-terms",
+   "primary": "villa partner terms Bali",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Villa Partner Terms | PersonalFitness.id",
+    "new": "Villa Partner Terms in Bali | Guest Booking Guidelines"
+   },
+   "description": {
+    "old": "Attribution, pilot and guest privacy for villa managers working with PersonalFitness.id.",
+    "new": "Read the villa partner terms for Bali properties. See how guest bookings are attributed, what information is shared and how to end the pilot."
+   },
+   "h1": {
+    "old": "Villa partner terms.",
+    "new": "Villa partner terms for Bali properties"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/yacht-personal-trainer",
+   "primary": "yacht personal trainer",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Yacht Personal Trainer for Private Charters",
+    "new": "Yacht Personal Trainer for Private Charter Holidays"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/team",
+   "primary": "PersonalFitness.id team",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "PersonalFitness.id Team: Our Own Instructors",
+    "new": "PersonalFitness.id Team | Who Comes to Your Session"
+   },
+   "h1": {
+    "old": "The people behind a confirmed session.",
+    "new": "Meet the PersonalFitness.id team"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/harga",
+   "primary": "harga paket personal trainer bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Harga Paket Personal Trainer Bali & Jakarta",
+    "new": "Harga Paket Personal Trainer di Bali dan Jakarta per Sesi"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/sesi-grup",
+   "primary": "sesi kebugaran grup di villa bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Sesi kebugaran grup di villa Bali untuk hingga 10 orang: yoga, Pilates, kekuatan atau dance fitness dengan satu harga grup tetap. Instruktur datang ke Anda.",
+    "new": "Pesan sesi kebugaran grup di villa Bali untuk 3–10 orang. Pilih yoga, Pilates, latihan kekuatan atau tari dan minta penawaran tertulis untuk grup Anda."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/paket-personal",
+   "primary": "paket latihan personal bali jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Paket latihan personal Bali & Jakarta: paket 3, 5 atau 10 sesi untuk masa tinggal Anda, dengan penawaran tertulis sebelum membayar. Hubungi kami via WhatsApp.",
+    "new": "Pilih paket latihan personal di Bali dan Jakarta untuk 3, 5, atau 10 sesi. Kirim jadwal Anda lewat WhatsApp dan terima penawaran sebelum membayar."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/solusi/perusahaan",
+   "primary": "program wellness perusahaan jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Program Wellness Perusahaan Jakarta & Bali",
+    "new": "Program Wellness Perusahaan untuk Tim Jakarta dan Bali"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/solusi/retreat",
+   "primary": "tim fitness retreat bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Tim Fitness Retreat Bali | PersonalFitness.id",
+    "new": "Tim Fitness Retreat Bali untuk Acara dan Program Grup"
+   },
+   "description": {
+    "old": "Tim fitness retreat Bali dan Indonesia: instruktur dari beberapa disiplin, peralatan portabel dan pengaturan di lokasi. Proposal tertulis untuk retreat Anda.",
+    "new": "Tim fitness retreat Bali membantu Anda mengatur instruktur, peralatan dan jadwal latihan di lokasi. Minta proposal tertulis untuk acara Anda."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/solusi/property-manager",
+   "primary": "mitra wellness pengelola properti bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Mitra Wellness Pengelola Villa & Properti Bali",
+    "new": "Mitra Wellness untuk Pengelola Villa dan Properti Bali"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/id/solusi/remote-indonesia",
+   "primary": "personal trainer lokasi terpencil indonesia",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Lokasi Terpencil Indonesia",
+    "new": "Personal Trainer untuk Lokasi Terpencil di Indonesia"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/professional-standards",
+   "primary": "private trainer vetting Bali",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Professional Standards for Private Trainers",
+    "new": "Private Trainer Vetting in Bali | Coaching Standards"
+   },
+   "description": {
+    "old": "How PersonalFitness.id checks, prepares and backs up the professional who arrives at your home or villa.",
+    "new": "Learn how private trainer vetting in Bali works, how we check a coach’s experience for your session and what happens if your instructor is unavailable."
+   },
+   "h1": {
+    "old": "The right professional for the exact service.",
+    "new": "Private trainer vetting for Bali and Jakarta sessions"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/privacy",
+   "primary": "PersonalFitness.id privacy",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Privacy Notice | PersonalFitness.id",
+    "new": "PersonalFitness.id Privacy Notice for Booking Enquiries"
+   },
+   "description": {
+    "old": "What this website stores, what WhatsApp is for, and what never belongs in chat.",
+    "new": "Read the PersonalFitness.id privacy notice to see what we collect for a booking, how WhatsApp is used and which personal details to keep out of chat."
+   },
+   "h1": {
+    "old": "What this website holds, and what it must never hold.",
+    "new": "PersonalFitness.id privacy notice"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/terms",
+   "primary": "PersonalFitness.id service terms",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Service Terms | PersonalFitness.id",
+    "new": "PersonalFitness.id Service Terms for Private Sessions"
+   },
+   "description": {
+    "old": "Scope, quotes, payment, liability and the line between fitness and healthcare.",
+    "new": "Read PersonalFitness.id service terms for written quotes, payment, venue access and cancellations. See where fitness coaching ends and healthcare begins."
+   },
+   "h1": {
+    "old": "The rules that sit under every quote.",
+    "new": "PersonalFitness.id service terms"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/refunds-rescheduling",
+   "primary": "personal training cancellation policy",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Refunds and Rescheduling | PersonalFitness.id",
+    "new": "Personal Training Cancellation Policy and Refund Rules"
+   },
+   "description": {
+    "old": "24-hour rule, professional no-show, unused programme sessions and refunds to the original payment method.",
+    "new": "Check our personal training cancellation policy before booking. Learn how the 24-hour rescheduling rule, missed visits and unused pack refunds work."
+   },
+   "h1": {
+    "old": "Reschedule, charge, replace or stop.",
+    "new": "Personal training cancellation policy and refunds"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/safety",
+   "primary": "private session safety",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Session Safety | PersonalFitness.id",
+    "new": "Private Session Safety at Your Villa, Hotel or Home"
+   },
+   "description": {
+    "old": "Screening limits, emergencies, children and when we stop a private fitness or wellness visit.",
+    "new": "Review private session safety guidance for your home or villa. Learn how to prepare your space, supervise children and know when to pause training."
+   },
+   "h1": {
+    "old": "When we run the session, and when we stop it.",
+    "new": "Private session safety at your home or villa"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/editorial-policy",
+   "primary": "PersonalFitness.id editorial policy",
+   "kind": "on-page",
+   "reason": "Name the policy or help topic directly. Keep the primary owner and concise body.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Editorial Policy | PersonalFitness.id",
+    "new": "PersonalFitness.id Editorial Policy and Fact Checks"
+   },
+   "description": {
+    "old": "How PersonalFitness.id pages are written, reviewed and corrected, including quotes, photographs and the difference between a quote and marketing copy.",
+    "new": "Read the PersonalFitness.id editorial policy to see how we review fitness guides, verify booking information, label illustrative photos and correct errors."
+   },
+   "h1": {
+    "old": "How these pages are written.",
+    "new": "PersonalFitness.id editorial policy"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/solutions",
+   "primary": "fitness and wellness solutions Indonesia",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Fitness & Wellness Solutions in Indonesia",
+    "new": "Fitness and Wellness Solutions for Teams in Indonesia"
+   },
+   "intro": {
+    "old": "Our own instructors deliver team sessions, retreat programmes and guest sessions for property managers, travel agencies and remote stays.",
+    "new": "Plan weekly staff sessions, a retreat or a fitness programme for guests. Compare five ways to work with us and request a proposal for your dates and locations."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/solutions/retreats",
+   "primary": "retreat fitness team Bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "intro": {
+    "old": "Multi-disciplinary coaching teams, commercial-grade portable equipment and on-site coordination for fitness, wellness and leadership retreats across Bali and Indonesia.",
+    "new": "Tell us the venue, dates and group size. We plan the instructors, equipment and daily timetable with your retreat team and send one written proposal."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/solutions/corporate",
+   "primary": "corporate wellness program Bali Jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Corporate Wellness Programs in Bali & Jakarta",
+    "new": "Corporate Wellness Programs for Teams in Bali and Jakarta"
+   },
+   "intro": {
+    "old": "Ongoing weekly staff training and company wellness programs in Bali and Jakarta, with qualified coaches, backup cover, portable equipment and consolidated billing.",
+    "new": "Start with a team session in Bali or Jakarta. If the format fits your workplace, we can plan weekly visits, equipment and monthly billing."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/solutions/travel-agencies",
+   "primary": "travel agency wellness partner Bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Travel Agency & DMC Wellness Partner in Bali",
+    "new": "Travel Agency Wellness Partner in Bali for Group Trips"
+   },
+   "intro": {
+    "old": "One managed wellness partner for travel agencies, DMCs and luxury concierges coordinating group and family fitness packages across single or multi-stop Indonesia itineraries.",
+    "new": "Add private workouts or group classes to a guest itinerary. Send the stops, dates and headcount so we can check each location and prepare a proposal."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/solutions/remote-indonesia",
+   "primary": "remote personal trainer Indonesia",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "intro": {
+    "old": "Our experienced, English-speaking instructors travel to private islands, yachts, remote resorts and estates anywhere in Indonesia, for short or long stays.",
+    "new": "Share your island, estate or yacht itinerary. We check coach travel, safe training space and equipment before quoting a multi-day assignment."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/solutions/property-managers",
+   "primary": "property manager wellness partner Bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Villa & Property Manager Wellness Partner Bali",
+    "new": "Villa and Property Manager Wellness Partner in Bali"
+   },
+   "intro": {
+    "old": "You recommend us to your villa guests. We deliver the sessions at your villas and properties. You earn commission, paid monthly.",
+    "new": "Offer guests a private pack or group session at your villa. We handle quotes, coaching and payment. Your team receives a monthly commission statement."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/group-sessions",
+   "primary": "group fitness session villa Bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Group Fitness Sessions at Your Villa in Bali",
+    "new": "Group Fitness Sessions at Your Bali Villa for 3–10"
+   },
+   "description": {
+    "old": "Group fitness session at your villa in Bali for up to 10 people: yoga, Pilates, strength or dance at one flat group price. Our instructor comes to you.",
+    "new": "Plan a group fitness session at your villa in Bali. Choose yoga, Pilates, strength or dance for 3–10 people and get one written price for the group."
+   },
+   "intro": {
+    "old": "One session for your whole group, at one flat price. Our instructor comes to your villa or home.",
+    "new": "Training with friends or family? Choose a 60-minute session for 3–5 or 6–10 guests. Your quote covers the whole group. Ask us about larger gatherings."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/mat-pilates",
+   "primary": "private mat pilates at home",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 20,
+    "clicks": 1,
+    "position": 8.5
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Private Mat Pilates at Home: No Reformer Needed",
+    "new": "Private Mat Pilates Classes at Home in Bali and Jakarta"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/mobility-coaching",
+   "primary": "assisted stretching at home",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 13,
+    "clicks": 0,
+    "position": 6.384615384615385
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Assisted Stretching & Mobility Coaching at Home",
+    "new": "Assisted Stretching at Home | Private Mobility Coaching"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/zumba-dance-fitness",
+   "primary": "zumba and dance fitness at your villa",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 23,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Private Zumba classes and dance fitness at your villa or home: a fun cardio session with simple steps for one or two guests. WhatsApp us.",
+    "new": "Try private Zumba and dance fitness at your villa or home. Choose a personal pack or a group session and confirm space, music and timing on WhatsApp."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/personal-training",
+   "primary": "personal trainer bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 77,
+    "clicks": 1,
+    "position": 17.506493506493506
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Bali: Packs at Your Villa",
+    "new": "Personal Trainer in Bali for Private Villa Training"
+   },
+   "description": {
+    "old": "Personal trainer at your Bali villa or home. Travel included in Canggu, Seminyak, Sanur and Ubud. Written quote first, then WhatsApp us.",
+    "new": "Book a personal trainer in Bali for strength sessions at your villa. Travel is included in Canggu, Seminyak, Sanur and Ubud. Get a written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/private-yoga",
+   "primary": "private yoga bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 57
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Private yoga at your Bali villa for one or two people. Travel included in four areas. Written quote, then WhatsApp to book.",
+    "new": "Plan private yoga at your Bali villa. Choose a practice for one or two guests or ask about a group class, with mats and timing confirmed in writing."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/personal-training",
+   "primary": "personal trainer jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 48,
+    "clicks": 3,
+    "position": 11.520833333333334
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer at your Jakarta home or apartment. South and Central Jakarta in-zone; other areas quoted in writing. Written quote first. WhatsApp us.",
+    "new": "Book a personal trainer in Jakarta for home strength sessions. Travel is included in South and Central Jakarta. Ask about your building and preferred time."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/private-yoga",
+   "primary": "private yoga jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 35,
+    "clicks": 0,
+    "position": 9.657142857142857
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Private yoga classes at your Jakarta home or apartment for one or two people. South and Central Jakarta in-zone. WhatsApp us.",
+    "new": "Arrange private yoga in your Jakarta apartment. Check the space for one or two mats, confirm building access and ask for a written quote on WhatsApp."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/mat-pilates",
+   "primary": "private pilates jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 7,
+    "clicks": 0,
+    "position": 27.714285714285715
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Private mat Pilates classes at your Jakarta home or apartment, one person. South and Central Jakarta in-zone. WhatsApp us.",
+    "new": "Try private mat Pilates in Jakarta at home or in your apartment gym. Ask about floor space, equipment and a written quote for 3, 5 or 10 sessions."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/canggu",
+   "primary": "personal trainer canggu",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Canggu villa. Travel included. Written quote first, then WhatsApp us to book.",
+    "new": "Book a personal trainer at your Canggu villa. Share your map pin and a shaded workout spot, then get a written quote for a private pack or group session."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/seminyak",
+   "primary": "personal trainer seminyak",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Seminyak villa. Travel included. Written quote first, then WhatsApp us to book.",
+    "new": "Arrange a personal trainer in Seminyak for your villa stay. Send your gate or reception details and preferred time. Travel is included in Seminyak."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/ubud",
+   "primary": "personal trainer ubud",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Ubud villa. Travel included. Written quote first, then WhatsApp us to book.",
+    "new": "Plan a private session with a personal trainer in Ubud. Travel is included. Share your villa access route and a dry indoor space for rainy mornings."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/sanur",
+   "primary": "personal trainer sanur",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Sanur villa. Travel included. Written quote first, then WhatsApp us to book.",
+    "new": "A personal trainer can visit your Sanur villa or home with agreed equipment. Plan a morning session or a private pack and get a written quote first."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/bali/uluwatu",
+   "primary": "personal trainer uluwatu",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 21,
+    "clicks": 0,
+    "position": 18.238095238095237
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, private yoga or mat Pilates at your Uluwatu villa, available on request. Written quote first, then WhatsApp us to book.",
+    "new": "Request a personal trainer in Uluwatu. Send your villa location, preferred time and indoor workout space so we can confirm access and a written price."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/south-jakarta",
+   "primary": "personal trainer jakarta selatan",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 22,
+    "clicks": 0,
+    "position": 17.181818181818183
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Jakarta Selatan: South Jakarta",
+    "new": "Personal Trainer in Jakarta Selatan | Home Sessions"
+   },
+   "description": {
+    "old": "Personal trainer in Jakarta Selatan: private training, yoga or mat Pilates at your South Jakarta home or apartment. WhatsApp us.",
+    "new": "Book a personal trainer in Jakarta Selatan for home sessions in Kemang, Senopati or SCBD. Travel is included. Send your building and preferred time."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/central-jakarta",
+   "primary": "personal trainer jakarta pusat",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 4,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Jakarta Pusat: Central Jakarta",
+    "new": "Personal Trainer in Jakarta Pusat | Apartment Sessions"
+   },
+   "description": {
+    "old": "Personal trainer in Jakarta Pusat: private training, yoga or mat Pilates at your Central Jakarta home or apartment. WhatsApp us.",
+    "new": "Find a personal trainer in Jakarta Pusat for home training in Menteng, Gondangdia or Thamrin. Confirm guest access and a time window before booking."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/north-jakarta",
+   "primary": "personal trainer jakarta utara",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Jakarta Utara: North Jakarta",
+    "new": "Personal Trainer in Jakarta Utara | Home Visits by Request"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/west-jakarta",
+   "primary": "personal trainer jakarta barat",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 11
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Jakarta Barat: West Jakarta",
+    "new": "Personal Trainer in Jakarta Barat | Home Visits by Request"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/east-jakarta",
+   "primary": "personal trainer jakarta timur",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 15,
+    "clicks": 1,
+    "position": 14.066666666666666
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Jakarta Timur: East Jakarta",
+    "new": "Personal Trainer in Jakarta Timur | Home Visits by Request"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/kemang",
+   "primary": "personal trainer kemang",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 20,
+    "clicks": 0,
+    "position": 31.7
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kemang home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Arrange a personal trainer in Kemang for a home or apartment workout. Share your gate or lobby instructions and get a written quote for your chosen pack."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/senopati",
+   "primary": "personal trainer senopati",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Senopati: Home Sessions",
+    "new": "Personal Trainer in Senopati | Home and Apartment Visits"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Senopati home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Book a personal trainer in Senopati for your apartment or home. Check visitor access and gym rules, then confirm your coach and schedule in writing."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/scbd",
+   "primary": "personal trainer scbd",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your SCBD home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "A personal trainer can visit your SCBD apartment. Share the tower name and lobby clearance rules for a private workout with equipment brought to you."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/kebayoran",
+   "primary": "personal trainer kebayoran",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 10,
+    "clicks": 0,
+    "position": 42.5
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Kebayoran: Home Sessions",
+    "new": "Personal Trainer in Kebayoran | Private Home Workouts"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kebayoran home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Choose a personal trainer in Kebayoran for strength sessions at home. Tell us about parking and training space so we can prepare your written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/cilandak",
+   "primary": "personal trainer cilandak",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Cilandak: Home Sessions",
+    "new": "Personal Trainer in Cilandak | Private Home Sessions"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Cilandak home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Book a personal trainer in Cilandak for a private home session. Confirm your preferred time and floor space, then compare 3, 5 and 10-session packs."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/pondok-indah",
+   "primary": "personal trainer pondok indah",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 10.5
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Pondok Indah: Home Sessions",
+    "new": "Personal Trainer in Pondok Indah | Private Home Sessions"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Pondok Indah home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Find a personal trainer in Pondok Indah for strength training at home. Share entry instructions and choose a private pack or a group workout with friends."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/kuningan",
+   "primary": "personal trainer kuningan",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Kuningan: Home Sessions",
+    "new": "Personal Trainer in Kuningan | Home and Apartment Sessions"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kuningan home or apartment. South Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Arrange a personal trainer in Kuningan for your apartment gym or living room. Check building access and get a written quote before your first workout."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/menteng",
+   "primary": "personal trainer menteng",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 8,
+    "clicks": 0,
+    "position": 8.375
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Menteng home or apartment. Central Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Book a personal trainer in Menteng for a private home workout. Share your entrance and time window, then confirm your instructor and equipment in writing."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/gondangdia",
+   "primary": "personal trainer gondangdia",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 9
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Gondangdia: Home Sessions",
+    "new": "Personal Trainer in Gondangdia | At Home or in Your Gym"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Gondangdia home or apartment. Central Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "A personal trainer in Gondangdia can coach at home or in a permitted building gym. Send your tower and visitor rules to check times and pack prices."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/thamrin",
+   "primary": "personal trainer thamrin",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Thamrin home or apartment. Central Jakarta in-zone, travel included. WhatsApp us.",
+    "new": "Find a personal trainer in Thamrin for an apartment workout. Share the lobby entrance and preferred time so we can check access and confirm your quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/kelapa-gading",
+   "primary": "personal trainer kelapa gading",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 8,
+    "clicks": 1,
+    "position": 30.125
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Kelapa Gading: Home Sessions",
+    "new": "Personal Trainer in Kelapa Gading | Home Visits by Request"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kelapa Gading home or apartment. North Jakarta is available by request. WhatsApp us.",
+    "new": "Request a personal trainer in Kelapa Gading. We check North Jakarta timing and access before confirming a home workout, your coach and a written price."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/sunter",
+   "primary": "personal trainer sunter",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 5,
+    "clicks": 0,
+    "position": 31.2
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Sunter home or apartment. North Jakarta is available by request. WhatsApp us.",
+    "new": "Looking for a personal trainer in Sunter? Share your home or tower address and preferred window for a North Jakarta timing check and written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/pluit",
+   "primary": "personal trainer pluit",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Pluit home or apartment. North Jakarta is available by request. WhatsApp us.",
+    "new": "Request a personal trainer in Pluit for your apartment or home. Send the building name and entry rules so we can check North Jakarta availability."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/pik",
+   "primary": "personal trainer pantai indah kapuk",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer PIK (Pantai Indah Kapuk) at Home",
+    "new": "Personal Trainer in Pantai Indah Kapuk | PIK Home Visits"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Pantai Indah Kapuk home or apartment. North Jakarta is available by request. WhatsApp us.",
+    "new": "Request a personal trainer in Pantai Indah Kapuk. Tell us whether you mean PIK or PIK 2 so we can check the address, timing and workout space first."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/puri-indah",
+   "primary": "personal trainer puri indah",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 8
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Puri Indah: Home Sessions",
+    "new": "Personal Trainer in Puri Indah | Home Visits by Request"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Puri Indah home or apartment. West Jakarta is available by request. WhatsApp us.",
+    "new": "Plan a visit from a personal trainer in Puri Indah. Send your West Jakarta address and preferred time for an availability check before your written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/kebon-jeruk",
+   "primary": "personal trainer kebon jeruk",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Kebon Jeruk: Home Sessions",
+    "new": "Personal Trainer in Kebon Jeruk | Private Home Workouts"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Kebon Jeruk home or apartment. West Jakarta is available by request. WhatsApp us.",
+    "new": "Ask for a personal trainer in Kebon Jeruk. Share your building, preferred time and equipment needs so we can check availability for a home workout."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/rawamangun",
+   "primary": "personal trainer rawamangun",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Personal Trainer Rawamangun: Home Sessions",
+    "new": "Personal Trainer in Rawamangun | Home Visits by Request"
+   },
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Rawamangun home or apartment. East Jakarta is available by request. WhatsApp us.",
+    "new": "Request a personal trainer in Rawamangun for home strength training. Send your East Jakarta address and schedule so we can check the route before quoting."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/jakarta/pulomas",
+   "primary": "personal trainer pulomas",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer, yoga or mat Pilates at your Pulomas home or apartment. East Jakarta is available by request. WhatsApp us.",
+    "new": "Need a personal trainer in Pulomas? Share your address and preferred training window. We check East Jakarta availability before quoting your home sessions."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
+   "primary": "first home training session jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 8,
+    "clicks": 0,
+    "position": 35.625
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "What happens before and during your first home training session in Jakarta: address, lobby, floor space, the quote and the hour.",
+    "new": "Prepare for your first home training session in Jakarta. Check lobby access, floor space and equipment, then see how the instructor plans your first hour."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+   "primary": "how many sessions 2 3 4 week stay",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 3,
+    "clicks": 0,
+    "position": 32
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "How Many Sessions for a 2, 3 or 4 Week Stay?",
+    "new": "How Many Training Sessions Fit a 2, 3 or 4 Week Stay?"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
+   "primary": "how to compare personal trainer quotes bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "How to Compare Personal Trainer Quotes in Bali",
+    "new": "How to Compare Personal Trainer Quotes for a Bali Villa"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
+   "primary": "home personal trainer cost jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Gym vs Home Personal Trainer Cost in Jakarta",
+    "new": "Gym vs Home Personal Trainer Cost in Jakarta Explained"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+   "primary": "what changes the price of private yoga",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "What changes the price of private yoga in Bali: 60 or 90 minutes, area and headcount, with a written quote first and no list price.",
+    "new": "Learn what changes the price of private yoga in Bali. Compare class length, location and group size, then check what is included in a written quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
+   "primary": "mat vs reformer pilates price",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 8
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Mat vs Reformer Pilates Prices: Studio or Home?",
+    "new": "Mat vs Reformer Pilates Prices at Home and in Studios"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/mobility-coaching-at-home-what-it-is-and-is-not",
+   "primary": "what is assisted stretching",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Assisted stretching and mobility coaching explained: what happens in a non-clinical session at home, and what it does not replace.",
+    "new": "What is assisted stretching? Learn what happens in a home mobility session, how to set a comfortable pace and when to speak to a health professional."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer",
+   "primary": "whatsapp template book home trainer",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "WhatsApp Template to Book a Home Trainer",
+    "new": "WhatsApp Template to Book a Home Trainer in Indonesia"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
+   "primary": "extra-person pair pricing",
+   "kind": "on-page",
+   "reason": "Use the approved 16 December pack price rules for a second person.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 4
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Training for Two: Extra-Person and Pair Pricing",
+    "new": "Pair Pricing and Extra-Person Costs for Private Training"
+   },
+   "description": {
+    "old": "Extra-person and pair pricing: when a second guest is included, when to ask us about one, and how pairs book private yoga, training and boxing at home.",
+    "new": "Extra-person and pair pricing for private yoga and strength training. Learn when a second guest costs extra and why boxing is for one person only."
+   },
+   "intro": {
+    "old": "How pair pricing works: yoga and meditation already include a second person, some sessions add a guest fee, and boxing stays one guest.",
+    "new": "A second guest costs extra on eligible private packs. See how to compare a shared session with a group booking and why boxing is for one guest."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+   "primary": "ubud villa session access",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 5,
+    "clicks": 0,
+    "position": 6.4
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Ubud Villa Sessions: Travel, Roads and Access",
+    "new": "Ubud Villa Sessions | Access, Roads and Training Space"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
+   "primary": "south jakarta lobby access home trainer",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 50
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "South Jakarta Lobby Access for a Home Trainer",
+    "new": "South Jakarta Lobby Access Guide for a Home Trainer"
+   },
+   "description": {
+    "old": "South Jakarta lobby access for a home trainer: the lobby, floor and visitor rules in Kemang, Senopati and SCBD that decide whether your session starts on time.",
+    "new": "Plan South Jakarta lobby access for a home trainer in Kemang, Senopati or SCBD. Confirm visitor rules and lift access before your training session."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+   "primary": "can I get a personal trainer to my villa in Bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 6,
+    "clicks": 0,
+    "position": 7.333333333333333
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Can I Get a Personal Trainer to My Villa in Bali?",
+    "new": "Can I Get a Personal Trainer to My Villa in Bali? A Guide"
+   },
+   "description": {
+    "old": "Can you get a personal trainer to your villa in Bali? Yes. A private coach comes to Canggu, Seminyak, Sanur, Ubud or Uluwatu. WhatsApp us.",
+    "new": "Can I get a personal trainer to my villa in Bali? Learn which areas include travel, what space to prepare and how to ask about a private training pack."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/can-a-yoga-teacher-come-to-my-villa-bali",
+   "primary": "can a yoga teacher come to my villa in bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 10
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Can a Yoga Teacher Come to My Villa in Bali?",
+    "new": "Can a Yoga Teacher Come to My Villa in Bali for a Class?"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
+   "primary": "uluwatu bukit trainer",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 4,
+    "clicks": 0,
+    "position": 19
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "A trainer in Uluwatu and the Bukit: private strength training, with Bingin, Pecatu, indoor floors and what we will not sell on a cliff.",
+    "new": "Plan a session with a trainer in Uluwatu or the Bukit. Check access in Bingin or Pecatu and select a flat indoor space before requesting your quote."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/rainy-season-workout-bali",
+   "primary": "rainy season workout bali",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 9,
+    "clicks": 0,
+    "position": 32.33333333333333
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Rainy Season Workout in Bali: Train at Your Villa",
+    "new": "Rainy Season Workout in Bali | Indoor Villa Training"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "primary": "berapa harga personal trainer ke rumah di jakarta",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": 9,
+    "clicks": 0,
+    "position": 5.222222222222222
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Berapa harga personal trainer ke rumah di Jakarta? Harga bergantung pada paket, area dan durasi. Minta penawaran tertulis lewat WhatsApp.",
+    "new": "Berapa harga personal trainer ke rumah di Jakarta? Bandingkan jumlah sesi, lokasi dan jenis latihan, lalu minta penawaran tertulis melalui WhatsApp."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/how-villa-managers-add-wellness-revenue",
+   "primary": "how villa managers add wellness revenue",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "How Villa Managers Add Wellness Revenue in Bali",
+    "new": "How Villa Managers Add Wellness Revenue to Guest Stays"
+   },
+   "description": {
+    "old": "How villa managers add wellness revenue in Bali: guests book group sessions or personal packs at the villa and a coordinator handles the rest. Ask on WhatsApp.",
+    "new": "Learn how villa managers add wellness revenue in Bali. Guests choose a personal pack or a group session while the fitness team handles bookings."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/captains-brokers-onboard-wellness-brief",
+   "primary": "onboard wellness brief for captains and brokers",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Onboard Wellness Brief for Captains and Brokers",
+    "new": "Onboard Wellness Brief for Captains and Charter Brokers"
+   },
+   "description": {
+    "old": "An onboard wellness brief for captains and brokers: what a visiting personal trainer needs from the vessel, the rules they follow and how requests are agreed.",
+    "new": "Use this onboard wellness brief for captains and brokers to agree on safe training areas, vessel rules and guest schedules before a charter starts."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/keep-training-routine-while-travelling",
+   "primary": "keep training routine while travelling",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "How to Keep a Training Routine While Travelling",
+    "new": "How to Keep a Training Routine While Travelling Abroad"
+   },
+   "description": {
+    "old": "How to keep a training routine while travelling without overfilling the trip: a simple framework for time zones, fatigue, changing facilities and rest days.",
+    "new": "Keep your training routine while travelling with a practical plan for time zones, short workouts, changing facilities and rest days between journeys."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/private-wellness-villa-estate-buyout",
+   "primary": "private wellness villa estate buyout",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Private wellness for a villa estate or resort buyout: how hosts and managers plan group sessions, spaces, schedules and a single written proposal for guests.",
+    "new": "Plan private wellness for a villa estate or resort buyout. Compare spaces, group sizes, instructors and schedules before requesting a single proposal."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/travel-trainer-accommodation-working-hours",
+   "primary": "travel trainer accommodation and working hours",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Travel Trainer Accommodation and Working Hours",
+    "new": "Travel Trainer Accommodation and Working Hours Guide"
+   },
+   "description": {
+    "old": "Travel trainer accommodation and working hours explained for hosts: private rooms, meals, rest, privacy, check-ins and boundaries for a multi-day assignment.",
+    "new": "Set travel trainer accommodation and working hours before a trip. Agree on a private room, meals, daily sessions and time off with the host and coach."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/travel-training-couples-and-groups",
+   "primary": "travel training for couples and groups",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Travel Training for Couples, Families and Groups",
+    "new": "Travel Training for Couples and Groups on a Shared Trip"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/travel-training-equipment-packing-list",
+   "primary": "travel training equipment packing list",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "A travel training equipment packing list for private assignments: what the trainer brings, what the property provides and three sessions with almost no kit.",
+    "new": "Use a travel training equipment packing list to agree what the trainer brings, check what the villa supplies and plan workouts with limited kit."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/travel-training-weather-cancellation-changes",
+   "primary": "travel training weather and cancellation",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Travel Training: Weather, Delays and Cancellation",
+    "new": "Travel Training in Bad Weather | Cancellation and Delays"
+   },
+   "description": {
+    "old": "Travel training weather and cancellation planning: indoor back-ups, sea conditions, delayed flights, illness and how changes are agreed in writing in the quote.",
+    "new": "Plan travel training around weather and cancellation risks. Agree on indoor alternatives, changes to sailing times and written terms before departure."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/yacht-crew-fitness-wellness",
+   "primary": "yacht crew fitness and wellness",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Yacht Crew Fitness and Wellness: What to Include",
+    "new": "Yacht Crew Fitness and Wellness Around Watch Schedules"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/yacht-fitness-without-a-gym",
+   "primary": "yacht fitness without a gym",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Yacht Fitness Without a Gym: Space and Equipment",
+    "new": "Yacht Fitness Without a Gym | Space and Equipment Guide"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/yacht-personal-trainer-what-to-expect",
+   "primary": "yacht personal trainer what to expect",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Yacht Personal Trainer: What to Expect On Board",
+    "new": "Yacht Personal Trainer | What to Expect on a Charter"
+   },
+   "description": {
+    "old": "Yacht personal trainer: what to expect on a private charter, from captain approval and deck space to session rhythm, sea conditions and boundaries on board.",
+    "new": "Hiring a yacht personal trainer? Learn what to expect on board, from captain approval and safe deck space to scheduling workouts around sea conditions."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/yacht-training-space-safety-checklist",
+   "primary": "yacht training space checklist",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Yacht Training Space Checklist for Charter Guests",
+    "new": "Yacht Training Space Checklist for Private Charter Guests"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/beginners-private-training",
+   "primary": "personal trainer for beginners at home",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Personal trainer for beginners at home: how to book a first private hour if you have not trained in years, what to write, and why the first session is paid.",
+    "new": "A personal trainer for beginners at home can adapt the first workout to your pace. Learn what to share before booking and how private packs work."
+   },
+   "intro": {
+    "old": "A calm first private training session at your villa or home, if you have not trained in years. This guide covers what to send, and why the first hour is paid.",
+    "new": "Start with a private pack of at least three visits. Here is how to describe your experience, choose a comfortable first workout and plan enough recovery time."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "page": "/resources/couples-private-yoga",
+   "primary": "couples yoga at your villa",
+   "kind": "on-page",
+   "reason": "Consumer booking paths and snippet length brief. Preserve the locked primary and the existing H1.",
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-16",
+   "title": {
+    "old": "Couples Yoga at Your Villa or Home: Yoga for Two",
+    "new": "Couples Yoga at Your Villa | Preparing for a Private Class"
+   }
+  },
+  {
+   "page": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+   "date": "2026-12-19",
+   "kind": "on-page",
+   "primary": "yoga in a jakarta apartment",
+   "evaluateOn": "2027-01-16",
+   "description": {
+    "old": "Yoga in a Jakarta apartment: how much floor you need, what the lobby needs to know, and how a pair books private yoga with a second person included.",
+    "new": "Yoga in a Jakarta apartment: check floor space, arrange lobby access and see how the second-person fee works before you request a written quote."
+   },
+   "intro": {
+    "old": "How private yoga works in a Jakarta apartment: the floor space you need, building access, and how a second person is included.",
+    "new": "Check floor space, arrange access and ask for the second-person fee before booking private yoga in a Jakarta apartment."
+   },
+   "reason": "Use the approved 16 December pack price rules for a second person."
   }
  ]
 }

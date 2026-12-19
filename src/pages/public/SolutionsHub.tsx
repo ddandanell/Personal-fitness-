@@ -1,3 +1,4 @@
+import { seoOverride } from '@/data/seoOverrides'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
@@ -43,9 +44,9 @@ export function SolutionsHub() {
           <div>
             <p className="sol-eyebrow">Companies · Retreats · Property Managers · Travel Trade · Remote Indonesia</p>
             <h1>Fitness and wellness solutions for companies and partners across Indonesia</h1>
-            <p className="sol-lead">
+            <p className="sol-lead">{seoOverride('/solutions')?.intro || <>
               Our own instructors deliver team sessions, retreat programmes and guest sessions for property managers, travel agencies and remote stays.
-            </p>
+            </>}</p>
             <div className="sol-actions">
               <a href="#proposal-form" className="btn-primary">
                 Request a proposal

@@ -10,7 +10,7 @@ const guides: Record<string, JakartaGuide> = {
     service: 'personal-training',
     title: "Which booking fits your week?",
     paragraphs: [
-      "Start with the people who will actually train. If you want feedback on your own lifts, choose private strength training. For two people learning together, private yoga includes both adults. When three or more friends want to exercise together on a particular date, ask about a group session and tell us how much space everyone will have.",
+      "Start with the people who will actually train. If you want feedback on your own lifts, choose private strength training. For two people learning together, private yoga allows a second adult for a fee. When three or more friends want to exercise together on a particular date, ask about a group session and tell us how much space everyone will have.",
       "A private pack covers 3, 5 or 10 visits. To picture the smallest pack, pick three dates you could keep even on a busy week. A Monday at home in Menteng, a Thursday in an SCBD office and a Sunday with friends are three different requests. If you want a repeatable home routine, start with the same address and one clear goal for all three visits.",
     ],
     questions: [
@@ -88,7 +88,7 @@ const guides: Record<string, JakartaGuide> = {
       ],
       [
         "Can two colleagues staying in the same building take yoga together?",
-        "Yes, private yoga includes two adults. Agree on one permitted room, check that each mat has enough space and send the dates both people can attend. Three or more participants need the group format.",
+        "Two adults can share private yoga. The second adult costs extra. Agree on one permitted room, check that each mat has enough space and send the dates both people can attend. Three or more participants need the group format.",
       ],
       [
         "What if my work trip moves by a day?",
@@ -346,7 +346,7 @@ const guides: Record<string, JakartaGuide> = {
     questions: [
       [
         "How much does private yoga in Jakarta cost for two adults?",
-        "Two adults are included in the private yoga format. Ask for a written total for your chosen pack, address and dates. We confirm any agreed extras, including equipment arrangements, before you pay.",
+        "Two adults can share private yoga for a second-person fee. Ask for a written total for your chosen pack, address and dates. We confirm any agreed extras, including equipment arrangements, before you pay.",
       ],
       [
         "Can I book a teacher if I have never taken a yoga class?",

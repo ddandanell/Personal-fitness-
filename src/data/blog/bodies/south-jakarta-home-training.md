@@ -1,4 +1,4 @@
-Home private strength training in South Jakarta is an in-zone apartment or house hour, not a studio pack and not Greater Jakarta coverage. The commercial destination is [Jakarta private strength training](/jakarta/personal-training). This article is the investigation layer: lobby access, a living-room rectangle, and how the quote is built.
+Home private strength training in South Jakarta is an in-zone apartment or house hour, not a studio pack and not Greater Jakarta coverage. For pack options, see [Jakarta private strength training](/jakarta/personal-training). Use this guide to check lobby access, a living-room rectangle, and how the quote is built.
 
 If you searched for a personal trainer in [Kemang](/jakarta/kemang), [Senopati](/jakarta/senopati), [SCBD](/jakarta/scbd) or [Cilandak](/jakarta/cilandak), start with the building name. The session is often won or lost downstairs. The [South Jakarta cluster page](/jakarta/south-jakarta) explains visitor access. Indexable booking still runs through [Jakarta](/jakarta) and the session pages.
 
@@ -16,7 +16,7 @@ Put the building, tower, parking and visitor process in the first message. If a 
 
 A living-room rectangle is enough. A building gym is optional and only useful if it is private. Move the coffee table. Warn anyone on a video call in the next room. Indoor tile or wood beats a balcony over a main road.
 
-Recurring programmes need a standing access note so the professional is not renegotiating the desk every Tuesday. Read [programmes](/programmes) after one paid visit has proved the building.
+Recurring programmes need a standing access note so the professional is not renegotiating the desk every Tuesday. Check access for all dates before choosing [a private pack](/programmes).
 
 Sessions run at your Jakarta home.
 

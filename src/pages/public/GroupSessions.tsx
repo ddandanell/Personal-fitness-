@@ -1,3 +1,4 @@
+import { isIndexablePath } from '@/data/seo/governance'
 import { waGroup } from '@/data/whatsapp'
 import { ArrowRight, ArrowUpRight, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router'
@@ -91,6 +92,7 @@ export default function GroupSessions() {
               <li><span>More than 10 people</span><strong>On request</strong></li>
             </ul>
             <p>Want more than one? Book the next session after the first, or ask for a schedule across your stay.</p>
+            {isIndexablePath('/pricing') && <Link to="/pricing" className="text-link">Compare group and personal pack prices</Link>}
             <a href="#quote-request" className="sol-card-link">Quote a group session<ArrowUpRight size={15} /></a>
           </article>
         </div>

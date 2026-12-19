@@ -4,7 +4,7 @@ If you searched for meditation at home because a group class felt public, start 
 
 ## What the hour is, and what it is not
 
-The professional guides a sit matched to the brief you approved: beginners, returning practitioners, or people who want a structured quiet hour during a stay. Two people are included when the floor allows it. A third person is not a casual extra. Larger groups need space approval and a different quote, the same way [private yoga](/private-yoga) handles extra people.
+The professional guides a sit matched to the brief you approved: beginners, returning practitioners, or people who want a structured quiet hour during a stay. A second person can join for an extra fee when the floor allows it. A third person is not a casual extra. Larger groups need space approval and a different quote, the same way [private yoga](/private-yoga) handles extra people.
 
 The session is fitness-adjacent stillness. It is not psychotherapy. It is not a medical assessment. It is not a promise that anxiety, insomnia or grief will resolve in 60 minutes. If you need a clinician, stop and speak to one. Do not send diagnosis letters in WhatsApp. We will not relabel treatment as meditation to take the payment.
 
@@ -36,7 +36,7 @@ If the apartment shares walls with a renovation, say so. If the building gym is 
 
 There is no free intro sit. The first meditation visit is quoted in writing like any other. You can mix meditation with yoga or private strength training in a block only after the first paid hour proved the room works.
 
-Yoga and meditation are neighbours, not the same product. Yoga includes two people and movement. Meditation includes two people and a sit. Do not ask us to fold both into one 60-minute visit. That is two hours.
+Yoga and meditation are neighbours, not the same product. Yoga involves movement. Meditation is seated. Each allows a second guest for a fee. Do not ask us to fold both into one 60-minute visit. That is two hours.
 
 Pay securely using the payment details in your written quote. Never send card numbers in chat. Cancellation follows the written terms on [refunds](/refunds-rescheduling): more than 24 hours can reschedule once if supply allows; inside 24 hours the session is charged; a professional no-show is not charged.
 
@@ -53,7 +53,7 @@ If the villa is in Seminyak, start at [Seminyak sessions](/bali/seminyak). If th
 1. Confirm you have permission to use the space.
 2. Name the cluster, not only Bali or Jakarta.
 3. Choose a room that can be quiet for 60 minutes.
-4. Decide one person or two. Two are included. Three are not.
+4. Decide one person or two. A second person costs extra. Ask about group options for three.
 5. Write beginner or returning in one line.
 6. Keep medical files out of the chat.
 7. Pick a two-hour window, not a single minute.

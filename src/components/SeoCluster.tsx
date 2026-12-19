@@ -33,6 +33,7 @@ export function Breadcrumbs({ path }: { path: string }) {
 }
 
 export function RelatedLinks({ path, title = 'Keep exploring' }: { path: string; title?: string }) {
+  if (path === '/' || path === '/resources/harga-personal-trainer-ke-rumah-jakarta') return null
   const links = relatedFor(path).filter((link) => {
     const base = canonicalPath(link.to.split(/[?#]/)[0])
     return !base.startsWith('/professionals') && base !== '/reviews' && base !== '/wellness-plan' && !base.includes('massage') && !isNoindexPath(base)

@@ -31,7 +31,7 @@ Use this six-point checklist table to compare any two Bali quotes side by side b
 | --- | --- | --- |
 | **Actual Coaching Time** | Is it 45, 60, or 90 minutes on the mat? | Full 60-minute private coached session (longer options quoted explicitly). |
 | **Travel &amp; Area Zone** | Is instructor transit included or added at the gate? | Travel included across [Canggu](/bali/canggu), [Seminyak](/bali/seminyak), [Sanur](/bali/sanur), and [Ubud](/bali/ubud); other areas quoted upfront. |
-| **Participant Count** | Solo, pair, or group rate? | Clear solo/pair rules on [pricing](/pricing); private yoga covers 2 adults; 3–10 guests use flat-rate [group sessions](/group-sessions). |
+| **Participant Count** | Solo, pair, or group rate? | Clear solo/pair rules on [pricing](/pricing); private yoga allows a second adult for a fee; 3–10 guests use flat-rate [group sessions](/group-sessions). |
 | **Named Instructor &amp; Backup** | Do you know who is arriving and what happens if they are ill? | Coach named in advance on your written quote with coordinator-managed backup cover. |
 | **Rescheduling Window** | What happens if flights or villa plans shift? | Free rescheduling up to 24 hours before the session, as supply allows. |
 | **Payment Safety** | Are card details requested in chat? | Written quote with formal payment details; never send card or ID photos in WhatsApp. |
@@ -39,7 +39,7 @@ Use this six-point checklist table to compare any two Bali quotes side by side b
 Put them in a table, even a note on your phone.
 
 1. Convert both to 60 minutes. A 45-minute session that looks cheaper may be the same value per minute.
-2. Count people. A pair quote against a solo quote is a different product. Our yoga session includes two. Our training session does not.
+2. Count people. A pair quote against a solo quote is a different product. A second person costs extra for both yoga and strength training.
 3. Check the area. Travel is included in Canggu, Seminyak, Sanur and Ubud; anywhere else needs an availability check first.
 4. Check cancellation. Inside 24 hours we charge the session. If another quote is “cancel anytime”, ask who funds the coach’s empty window.
 5. Check payment. Card in WhatsApp is a reason to walk away, including from us if anyone ever asked. They should not.
@@ -78,7 +78,7 @@ Open [pricing](/pricing) and send us the service, Bali, area, duration, people a
 
 Example A. One person, 60 minutes, Canggu villa gym.
 
-Example B. Two people, 60 minutes, Seminyak. Yoga already includes a second guest at its own pair format. Training uses an individual format with a second-guest addition.
+Example B. Two people, 60 minutes, Seminyak. Yoga adds a fee for the second guest. Training uses an individual format with a second-guest addition.
 
 Example C. One person, 60 minutes, Uluwatu. Uluwatu is available on request after the address is checked. If another guest would like to join, the training participant addition still applies and belongs on the accepted written quote.
 
