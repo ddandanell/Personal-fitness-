@@ -110,6 +110,17 @@ export default function IndonesianHome() {
         </div>
       </section>
 
+      <section className="section-compact" lang="id">
+        <div className="shell split-feature">
+          <div>
+            <h2>Mitra kami</h2>
+          </div>
+          <div>
+            <p>Latihan dan makanan enak saling melengkapi. Untuk makan di villa, kami bekerja sama dengan <a href="https://mychef.id/" target="_blank" rel="noopener">koki pribadi myCHEF di Bali</a>, yang juga menangani katering untuk acara dan retreat di villa.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="section" lang="id">
         <div className="content-shell faq-list">
           <div className="section-title"><div><Eyebrow>Pertanyaan</Eyebrow><h2>Penawaran, area layanan, dan konfirmasi.</h2></div></div>

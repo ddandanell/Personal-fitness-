@@ -608,6 +608,14 @@ export function IndonesianRetreats() {
         ['03', 'Pelaksanaan', 'Tim kami datang, memasang peralatan dan menjalankan sesi sesuai jadwal.'],
       ]} />
       <Faqs title="Pertanyaan tentang retreat" faqs={faqs} />
+      <section className="sol-section" lang="id">
+        <div className="shell">
+          <div className="sol-section-head">
+            <h2>Mitra kami</h2>
+            <p className="sol-lead">Sedang merencanakan retreat lengkap? Pelatih kami memimpin sesi yoga, Pilates, dan latihan kekuatan untuk <a href="https://www.retreatpartners.id/" target="_blank" rel="noopener">Retreat Partners</a>, yang merencanakan dan menjalankan retreat villa pribadi maupun perusahaan di Bali dari awal sampai selesai.</p>
+          </div>
+        </div>
+      </section>
       <SolutionsInquiry solutionType="retreats" heading="Minta proposal retreat" subheading="Sebutkan tanggal, lokasi, jumlah peserta dan jenis sesi. Kami membalas dengan proposal tertulis." />
     </div>
   )

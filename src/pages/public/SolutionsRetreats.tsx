@@ -210,6 +210,15 @@ export function SolutionsRetreats() {
         </div>
       </section>
 
+      <section className="sol-section">
+        <div className="shell">
+          <div className="sol-section-head">
+            <h2>Our partners</h2>
+            <p className="sol-lead">Planning a full retreat? Our coaches lead the yoga, Pilates and strength sessions for <a href="https://www.retreatpartners.id/" target="_blank" rel="noopener">Retreat Partners</a>, who plan and run private and corporate villa retreats in Bali from start to finish.</p>
+          </div>
+        </div>
+      </section>
+
       <SolutionsInquiry
         solutionType="retreats"
         heading="Request a retreat coaching and equipment proposal"
