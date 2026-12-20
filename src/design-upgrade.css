@@ -500,6 +500,145 @@ svg.lucide {
   }
 }
 
+.desktop-nav-accordion {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.nav-accordion-header {
+  margin: 0;
+  font: inherit;
+}
+
+.nav-accordion-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+
+.nav-accordion-chevron {
+  flex: 0 0 auto;
+  transition: transform 220ms ease-out;
+}
+
+.nav-accordion-trigger[data-state='open'] .nav-accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.nav-accordion-content {
+  overflow: hidden;
+}
+
+.nav-accordion-content[data-state='open'] {
+  animation: nav-accordion-down 220ms ease-out;
+}
+
+.nav-accordion-content[data-state='closed'] {
+  height: 0;
+  animation: nav-accordion-up 220ms ease-out;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.nav-accordion-content[hidden] {
+  display: block;
+}
+
+@keyframes nav-accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+
+@keyframes nav-accordion-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+
+.desktop-nav .nav-dropdown {
+  position: relative;
+}
+
+.desktop-nav .nav-accordion-content.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% - 4px);
+  left: -18px;
+  width: 340px;
+  opacity: 1;
+  transform: none;
+}
+
+.desktop-nav .nav-accordion-content.nav-dropdown-menu[data-state='open'] {
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.desktop-nav .nav-accordion-content[data-state='closed'] {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.mobile-sheet:not(.is-open) {
+  display: none !important;
+}
+
+.mobile-nav-accordion {
+  display: grid;
+}
+
+.mobile-nav .nav-accordion-trigger {
+  min-height: 48px;
+  padding: 0 2px;
+  border-bottom: 1px solid var(--line);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.mobile-nav .nav-accordion-trigger.nav-active {
+  color: var(--brand);
+}
+
+.mobile-nav .nav-accordion-panel {
+  display: grid;
+  padding: 4px 0 8px 14px;
+}
+
+.mobile-nav .nav-accordion-panel a,
+.mobile-nav .mobile-nav-plain {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.mobile-nav .nav-accordion-panel a.nav-active,
+.mobile-nav .mobile-nav-plain.nav-active {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-accordion-chevron,
+  .nav-accordion-content[data-state='open'],
+  .nav-accordion-content[data-state='closed'] {
+    animation: none;
+    transition: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .js-reveal .reveal-target,
   .js-reveal .reveal-target.reveal-pending,

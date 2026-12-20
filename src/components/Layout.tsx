@@ -2,7 +2,7 @@ import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
 import { indexableServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react'
+import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { hreflangFor, pageMetadata } from '@/lib/metadata'
@@ -15,6 +15,7 @@ import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
 import { isIndonesianPath, languageSwitchTargets } from '@/data/languagePairs'
+import { NavAccordion, NavAccordionItem } from './NavAccordion'
 
 const locationsLinks = [
   { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
@@ -157,23 +158,19 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const isLocationsActive = pathname === '/bali' || pathname.startsWith('/bali/') || pathname === '/jakarta' || pathname.startsWith('/jakarta/') || pathname === '/service-areas'
   const routeKey = pathname + search
   const [openFor, setOpenFor] = useState<string | null>(null)
-  const [solutionsOpenFor, setSolutionsOpenFor] = useState<string | null>(null)
-  const [locationsOpenFor, setLocationsOpenFor] = useState<string | null>(null)
-  const solutionsRef = useRef<HTMLDivElement>(null)
-  const locationsRef = useRef<HTMLDivElement>(null)
+  const [desktopGroup, setDesktopGroup] = useState('')
+  const [mobileGroup, setMobileGroup] = useState('')
+  const desktopNavRef = useRef<HTMLElement>(null)
   const mobileNavRef = useRef<HTMLElement>(null)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
 
   const menuOpen = openFor === routeKey
-  const solutionsOpen = solutionsOpenFor === routeKey
-  const locationsOpen = locationsOpenFor === routeKey
 
-  const closeMenu = () => setOpenFor(null)
+  const closeMenu = () => {
+    setOpenFor(null)
+    setMobileGroup('')
+  }
   const toggleMenu = () => setOpenFor((current) => current === routeKey ? null : routeKey)
-  const closeSolutions = () => setSolutionsOpenFor(null)
-  const toggleSolutions = () => setSolutionsOpenFor((current) => current === routeKey ? null : routeKey)
-  const closeLocations = () => setLocationsOpenFor(null)
-  const toggleLocations = () => setLocationsOpenFor((current) => current === routeKey ? null : routeKey)
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
@@ -226,16 +223,13 @@ export default function Layout({ children }: { children?: ReactNode }) {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         setOpenFor(null)
-        setSolutionsOpenFor(null)
-        setLocationsOpenFor(null)
+        setDesktopGroup('')
+        setMobileGroup('')
       }
     }
     const onPointerDown = (event: MouseEvent) => {
-      if (solutionsRef.current && !solutionsRef.current.contains(event.target as Node)) {
-        setSolutionsOpenFor(null)
-      }
-      if (locationsRef.current && !locationsRef.current.contains(event.target as Node)) {
-        setLocationsOpenFor(null)
+      if (desktopNavRef.current && !desktopNavRef.current.contains(event.target as Node)) {
+        setDesktopGroup('')
       }
     }
     window.addEventListener('keydown', onKeyDown)
@@ -247,13 +241,9 @@ export default function Layout({ children }: { children?: ReactNode }) {
   }, [])
 
   useEffect(() => {
-    document.documentElement.classList.toggle('menu-open', menuOpen)
-    document.body.classList.toggle('menu-open', menuOpen)
-    return () => {
-      document.documentElement.classList.remove('menu-open')
-      document.body.classList.remove('menu-open')
-    }
-  }, [menuOpen])
+    setDesktopGroup('')
+    setMobileGroup('')
+  }, [routeKey])
 
   useEffect(() => {
     if (!menuOpen) return
@@ -305,7 +295,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
             <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
           </Link>
-          <nav className="desktop-nav" aria-label={isId ? 'Navigasi utama' : 'Main navigation'}>
+          <nav ref={desktopNavRef} className="desktop-nav" aria-label={isId ? 'Navigasi utama' : 'Main navigation'}>
             <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Sesi grup' : 'Group sessions'}
             </NavLink>
@@ -315,80 +305,48 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Layanan (EN)' : 'Services'}
             </NavLink>
-            <div
-              className={'nav-dropdown' + (locationsOpen ? ' is-open' : '')}
-              ref={locationsRef}
-              onMouseEnter={() => setLocationsOpenFor(routeKey)}
-              onMouseLeave={closeLocations}
-            >
-              <button
-                type="button"
-                className={'nav-link nav-dropdown-trigger' + (isLocationsActive ? ' nav-active' : '')}
-                aria-expanded={locationsOpen}
-                aria-haspopup="true"
-                aria-controls="locations-dropdown-menu"
-                onClick={toggleLocations}
-              >
-                <span>{isId ? 'Lokasi' : 'Locations'}</span>
-                <ChevronDown size={16} className="nav-dropdown-chevron" aria-hidden="true" />
-              </button>
-              <div
-                id="locations-dropdown-menu"
-                className="nav-dropdown-menu"
-                role="menu"
-                aria-label={isId ? 'Menu lokasi' : 'Locations menu'}
+            <NavAccordion value={desktopGroup} onValueChange={setDesktopGroup} className="desktop-nav-accordion">
+              <NavAccordionItem
+                value="locations"
+                label={isId ? 'Lokasi' : 'Locations'}
+                active={isLocationsActive}
+                className="nav-dropdown"
+                triggerClassName="nav-link nav-dropdown-trigger"
+                contentClassName="nav-dropdown-menu"
               >
                 {(isId ? locationsLinksId : locationsLinks).map((item, idx) => (
                   <Link
                     key={item.to}
                     to={item.to}
-                    role="menuitem"
                     className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
-                    onClick={closeLocations}
+                    onClick={() => setDesktopGroup('')}
                   >
                     <strong>{item.label}{isId && !isIndonesianPath(item.to) ? ' (EN)' : ''}</strong>
                     <span>{item.desc}</span>
                   </Link>
                 ))}
-              </div>
-            </div>
-            <div
-              className={'nav-dropdown' + (solutionsOpen ? ' is-open' : '')}
-              ref={solutionsRef}
-              onMouseEnter={() => setSolutionsOpenFor(routeKey)}
-              onMouseLeave={closeSolutions}
-            >
-              <button
-                type="button"
-                className={'nav-link nav-dropdown-trigger' + (isSolutionsActive ? ' nav-active' : '')}
-                aria-expanded={solutionsOpen}
-                aria-haspopup="true"
-                aria-controls="solutions-dropdown-menu"
-                onClick={toggleSolutions}
-              >
-                <span>{isId ? 'Solusi' : 'Solutions'}</span>
-                <ChevronDown size={16} className="nav-dropdown-chevron" aria-hidden="true" />
-              </button>
-              <div
-                id="solutions-dropdown-menu"
-                className="nav-dropdown-menu"
-                role="menu"
-                aria-label={isId ? 'Menu solusi' : 'Solutions menu'}
+              </NavAccordionItem>
+              <NavAccordionItem
+                value="solutions"
+                label={isId ? 'Solusi' : 'Solutions'}
+                active={isSolutionsActive}
+                className="nav-dropdown"
+                triggerClassName="nav-link nav-dropdown-trigger"
+                contentClassName="nav-dropdown-menu"
               >
                 {(isId ? solutionsLinksId : solutionsLinks).map((item, idx) => (
                   <Link
                     key={item.to}
                     to={item.to}
-                    role="menuitem"
                     className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
-                    onClick={closeSolutions}
+                    onClick={() => setDesktopGroup('')}
                   >
                     <strong>{item.label}{isId && !isIndonesianPath(item.to) ? ' (EN)' : ''}</strong>
                     <span>{item.desc}</span>
                   </Link>
                 ))}
-              </div>
-            </div>
+              </NavAccordionItem>
+            </NavAccordion>
             <NavLink to={isId ? '/id/harga' : '/pricing'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
               {isId ? 'Harga' : 'Pricing'}
             </NavLink>
@@ -420,8 +378,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           </div>
         </div>
       </header>
-      {menuOpen && (
-        <div className="mobile-sheet" role="dialog" aria-modal="true" aria-labelledby="mobile-navigation-title">
+      <div className={'mobile-sheet' + (menuOpen ? ' is-open' : '')} role="dialog" aria-modal={menuOpen ? true : undefined} aria-labelledby="mobile-navigation-title" hidden={!menuOpen}>
           <button className="mobile-sheet-backdrop" type="button" aria-label={isId ? 'Tutup menu' : 'Close menu'} onClick={closeMenu} />
           <nav ref={mobileNavRef} id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
             <div className="mobile-nav-head">
@@ -432,14 +389,27 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 <Link to={switchTo.id} hrefLang="id" lang="id" className={isId ? 'is-current' : undefined} aria-current={isId ? 'true' : undefined} onClick={closeMenu}>ID</Link>
               </div>
             </div>
-            {(isId ? mobileGroupsId : mobileGroups).map((group) => (
-              <div className="mobile-nav-group" key={group.heading}>
-                <p className="footer-heading">{group.heading}</p>
-                {group.links.map(([to, label]) => (
-                  <NavLink key={to} to={to} className={({ isActive }) => isActive ? 'nav-active' : undefined} onClick={closeMenu}>{label}{isId && !isIndonesianPath(to) ? ' (EN)' : ''}</NavLink>
-                ))}
-              </div>
-            ))}
+            <NavAccordion value={mobileGroup} onValueChange={setMobileGroup} className="mobile-nav-accordion">
+              {(isId ? mobileGroupsId : mobileGroups).map((group) => (
+                group.links.length === 1 ? (
+                  <NavLink key={group.links[0][0]} to={group.links[0][0]} className={({ isActive }) => 'mobile-nav-plain' + (isActive ? ' nav-active' : '')} onClick={closeMenu}>
+                    {group.links[0][1]}{isId && !isIndonesianPath(group.links[0][0]) ? ' (EN)' : ''}
+                  </NavLink>
+                ) : (
+                  <NavAccordionItem
+                    key={group.heading}
+                    value={group.heading}
+                    label={group.heading}
+                    active={group.links.some(([to]) => pathname === to || pathname.startsWith(to + '/'))}
+                    className="mobile-nav-group"
+                  >
+                    {group.links.map(([to, label]) => (
+                      <NavLink key={to} to={to} className={({ isActive }) => isActive ? 'nav-active' : undefined} onClick={closeMenu}>{label}{isId && !isIndonesianPath(to) ? ' (EN)' : ''}</NavLink>
+                    ))}
+                  </NavAccordionItem>
+                )
+              ))}
+            </NavAccordion>
             <div className="mobile-nav-cta">
               <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={20} aria-hidden="true" /></Link>
               <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
@@ -447,7 +417,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
             </div>
           </nav>
         </div>
-      )}
       <main id="main-content" tabIndex={-1}>
         <Breadcrumbs path={pathname} />
         {children ?? <Outlet />}
