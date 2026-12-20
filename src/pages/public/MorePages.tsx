@@ -1056,16 +1056,6 @@ export function AboutPage() {
         </div>
       </PageIntro>
 
-      <section className="section-compact">
-        <div className="shell">
-          <ParallaxImage
-            src="/images/editorial/about.webp"
-            alt="Instructors discussing a private home session with adult clients"
-            eager
-          />
-        </div>
-      </section>
-
       <section className="sol-section">
         <div className="shell sol-split">
           <div>

@@ -1,12 +1,12 @@
 import { PolicySummary } from '@/components/PolicyLines'
 import { ArrowUpRight, Check } from 'lucide-react'
 import { Link, useParams } from 'react-router'
-import { Eyebrow, PageIntro, ParallaxImage, TextLink } from '@/components/Primitives'
+import { Eyebrow, PageIntro, TextLink } from '@/components/Primitives'
 import { CtaBand } from '@/components/SiteBlocks'
 import { getService } from '@/data/catalog'
 import { getSeo } from '@/data/seo'
 import { indexableBlogPosts } from '@/data/blog'
-import { INDEXABLE_CITY_SERVICES, indexableServices, sessionPhoto } from '@/data/publicOffer'
+import { INDEXABLE_CITY_SERVICES, indexableServices } from '@/data/publicOffer'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd, serviceJsonLd } from '@/lib/schema'
 import { faqs } from '@/data/content'
@@ -34,8 +34,6 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
     const hay = (pair[0] + ' ' + pair[1]).toLowerCase()
     return hay.includes(service.title.toLowerCase()) || hay.includes(service.slug.replace(/-/g, ' '))
   }).slice(0, 4)
-  const photo = sessionPhoto(service.slug, service.image)
-
   return (
     <>
       <StructuredData data={serviceJsonLd(service, seo?.title, seo?.description)} />
@@ -47,8 +45,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
         </div>
       </PageIntro>
       <section className="section-compact">
-        <div className="shell service-detail-grid">
-          <ParallaxImage src={photo} alt={service.imageAlt} eager />
+        <div className="shell service-detail-grid service-detail-grid--copy">
           <div className="service-detail-copy">
             <Eyebrow>At your location</Eyebrow>
             <h2>{bookingHeadline(service)}</h2>
