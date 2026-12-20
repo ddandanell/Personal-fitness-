@@ -1,7 +1,7 @@
 import { ArrowUpRight, Check, Copy, LoaderCircle } from 'lucide-react'
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
-import { EditorialPhoto, responsiveSource } from './EditorialPhoto'
+import { pageImage, responsiveSource } from './EditorialPhoto'
 import { introParts, seoOverride } from '@/data/seoOverrides'
 
 export function Eyebrow({ children, light = false }: { children: ReactNode; light?: boolean }) {
@@ -16,17 +16,23 @@ export function PageIntro({ eyebrow, title, description, children }: {
 }) {
   const { pathname } = useLocation()
   const override = seoOverride(pathname)
-  const autoPhoto = ['/programmes', '/service-areas', '/professional-standards', '/how-it-works'].includes(pathname)
+  const photo = pageImage(pathname)
+  const caption = pathname.startsWith('/id') || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta' ? PHOTO_CAPTION_ID : PHOTO_CAPTION
   return (
-    <>
-    <section className="page-intro">
-      <div className="shell page-intro-grid">
-        <div><Eyebrow>{eyebrow}</Eyebrow><h1>{override?.h1 || title}</h1></div>
-        <div className="page-intro-copy"><p>{override?.intro ? <IntroText text={override.intro} /> : description}</p>{children}</div>
+    <section className={'page-intro' + (photo ? ' page-intro--media' : '')}>
+      <div className={'shell page-intro-grid' + (photo ? ' page-intro-grid--media' : '')}>
+        <div className="page-intro-main">
+          <div className="page-intro-heading"><Eyebrow>{eyebrow}</Eyebrow><h1>{override?.h1 || title}</h1></div>
+          <div className="page-intro-copy"><p>{override?.intro ? <IntroText text={override.intro} /> : description}</p>{children}</div>
+        </div>
+        {photo && (
+          <figure className="page-intro-media">
+            <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="(max-width: 900px) 92vw, 42vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
+            <figcaption className="photo-policy-caption">{caption}</figcaption>
+          </figure>
+        )}
       </div>
     </section>
-    {autoPhoto && <section className="section-compact"><div className="shell"><EditorialPhoto path={pathname} eager /></div></section>}
-    </>
   )
 }
 

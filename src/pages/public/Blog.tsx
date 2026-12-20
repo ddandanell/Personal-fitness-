@@ -8,7 +8,7 @@ import { isNoindexPath } from '@/data/publicOffer'
 import { getResource, resources } from '@/data/content'
 import { ArticleBody } from '@/lib/articleMarkup'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF, SITE_ORIGIN } from '@/data/company'
-import { EditorialPhoto, pageImage, responsiveSource } from '@/components/EditorialPhoto'
+import { pageImage, responsiveSource } from '@/components/EditorialPhoto'
 import { seoOverride } from '@/data/seoOverrides'
 import { collectionJsonLd } from '@/lib/schema'
 import { trackWhatsApp } from '@/lib/analytics'
@@ -111,7 +111,6 @@ export function BlogArticle() {
           ],
         }} />
         <PageIntro eyebrow={note.eyebrow} title={note.title} description={note.summary} />
-        <section className="section-compact"><div className="shell"><EditorialPhoto path={'/resources/' + note.slug} eager /></div></section>
         <section className="section">
           <div className="content-shell privacy-prose">
             {note.body.map((p) => <p key={p}><IntroText text={p} /></p>)}
@@ -175,7 +174,6 @@ export function BlogArticle() {
       <ArticleSchema post={post} words={words} />
       <PageIntro eyebrow="Panduan kebugaran" title={post.title} description={post.description} />
       <section className="section" lang="id">
-        <div className="shell article-cover"><EditorialPhoto path={'/resources/' + post.slug} eager /></div>
         <div className="article-layout">
           <article><ArticleBody markdown={post.body} /></article>
           <aside className="article-aside">
@@ -208,7 +206,6 @@ export function BlogArticle() {
         <p className="article-kicker">{Math.max(1, Math.round(words / 220))} minute read · PersonalFitness.id editorial</p>
       </PageIntro>
       <section className="section">
-        <div className="shell article-cover"><EditorialPhoto path={'/resources/' + post.slug} eager /></div>
         <div className="article-layout">
           <article>
             <ArticleBody markdown={post.body} />

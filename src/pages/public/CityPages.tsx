@@ -18,7 +18,7 @@ import StructuredData from '@/components/StructuredData'
 import { cityHubJsonLd, cityServiceJsonLd, faqJsonLd } from '@/lib/schema'
 import { getSeo } from '@/data/seo'
 import { LocationGuide, CityPlanningGuide } from '@/components/LocationGuide'
-import { EditorialPhoto, pageImage, responsiveSource } from '@/components/EditorialPhoto'
+import { pageImage, responsiveSource } from '@/components/EditorialPhoto'
 import { DetailedServiceGuide } from '@/components/DetailedServiceGuide'
 import { SITE_ORIGIN } from '@/data/company'
 import Gone from './Gone'
@@ -88,8 +88,7 @@ export function CityPage({ city }: { city: City }) {
         </div>}
       </PageIntro>
       <section className="section">
-        <div className="shell city-feature">
-          <EditorialPhoto path={'/' + cityPath} eager />
+        <div className="shell city-feature city-feature--copy">
           <div className="city-copy">
             <p className="eyebrow"><MapPin size={14} />{city === 'Jakarta' ? 'Jakarta coverage' : 'Bali clusters'}</p>
             <h2>{guide ? 'Where is travel included?' : 'Published areas we come to.'}</h2>
@@ -222,7 +221,6 @@ export function AreaPage() {
       <PageIntro eyebrow={`${area.city} · ${area.cluster}`} title={getSeo('/' + cityPath + '/' + area.slug)?.title || ('Private fitness in ' + area.name)} description={getSeo('/' + cityPath + '/' + area.slug)?.description || area.copy}>
         {guide ? <JakartaBooking area={area} /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
-      <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + area.slug} eager /></div></section>
       {guide && <JakartaPlan guide={guide} area={area} />}
       <section className="section-compact">
         <div className="shell split-feature">
@@ -312,7 +310,7 @@ export function CityServicePage() {
       <PageIntro eyebrow={`${city} · ${service.title}`} title={seo?.title || `${service.title} in ${city}`} description={seo?.description || `${service.short}`}>
         {guide ? <JakartaBooking yoga /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
-      <section className="section-compact"><div className="shell"><EditorialPhoto path={'/' + cityPath + '/' + service.slug} eager /><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
+      <section className="section-compact"><div className="shell"><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
       {guide && <JakartaPlan guide={guide} yoga />}
       {guide && <JakartaQuestions guide={guide} yoga />}
       <DetailedServiceGuide service={service} city={city} />
