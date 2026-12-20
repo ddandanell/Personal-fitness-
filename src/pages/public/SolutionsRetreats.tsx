@@ -65,7 +65,7 @@ export function SolutionsRetreats() {
             <img
               src={photo.src}
               srcSet={responsiveSource(photo.src)}
-              sizes="(max-width: 900px) 92vw, 46vw"
+              sizes="100vw"
               alt={photo.alt}
               width={photo.width}
               height={photo.height}

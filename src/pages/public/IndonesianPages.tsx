@@ -33,7 +33,7 @@ function Hero({ path, eyebrow, fallbackH1, fallbackIntro, photo, actions }: { pa
           <div className="sol-actions">{actions}</div>
         </div>
         <figure className="sol-hero-media">
-          <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="(max-width: 900px) 92vw, 46vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
+          <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="100vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
         </figure>
       </div>
     </section>

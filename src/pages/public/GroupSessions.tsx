@@ -70,7 +70,7 @@ export default function GroupSessions() {
             </div>
           </div>
           <figure className="sol-hero-media">
-            <img src={PHOTO.src} srcSet={responsiveSource(PHOTO.src)} sizes="(max-width: 900px) 92vw, 46vw" alt={PHOTO.alt} width={PHOTO.width} height={PHOTO.height} loading="eager" decoding="async" fetchPriority="high" />
+            <img src={PHOTO.src} srcSet={responsiveSource(PHOTO.src)} sizes="100vw" alt={PHOTO.alt} width={PHOTO.width} height={PHOTO.height} loading="eager" decoding="async" fetchPriority="high" />
           </figure>
         </div>
       </section>

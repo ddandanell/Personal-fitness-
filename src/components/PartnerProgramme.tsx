@@ -312,7 +312,7 @@ export default function PartnerProgramme({ lang }: { lang: 'en' | 'id' }) {
           </div>
         </div>
         <div className="shell">
-          <img className="partner-hero-photo" src="/images/editorial/villa-hotel-partners-20261118.webp" alt={lang === 'id' ? 'Sesi yoga privat di villa Bali' : 'Private yoga session at a Bali villa'} width="1440" height="960" srcSet="/images/editorial/villa-hotel-partners-20261118-640.webp 640w, /images/editorial/villa-hotel-partners-20261118.webp 1440w" sizes="(max-width: 700px) 100vw, 55vw" fetchPriority="high" />
+          <img className="partner-hero-photo" src="/images/editorial/villa-hotel-partners-20261118.webp" alt={lang === 'id' ? 'Sesi yoga privat di villa Bali' : 'Private yoga session at a Bali villa'} width="1440" height="960" srcSet="/images/editorial/villa-hotel-partners-20261118-640.webp 640w, /images/editorial/villa-hotel-partners-20261118.webp 1440w" sizes="100vw" loading="eager" decoding="async" fetchPriority="high" />
         </div>
       </section>
 

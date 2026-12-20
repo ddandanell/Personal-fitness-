@@ -654,7 +654,7 @@ svg.lucide {
 }
 
 /* Below 768px, image-and-text blocks stack with the image first. Desktop layout is unchanged.
-   Mobile hero photos are sized in the rules at the end of this file. */
+   Hero photos are full-bleed backgrounds in the rules at the end of this file. */
 @media (max-width: 767px) {
   .sales-hero-grid,
   .sol-hero-grid,
@@ -711,126 +711,321 @@ svg.lucide {
   }
 }
 
-/* Mobile heroes: the photo is the first screen. Copy and actions sit on a solid panel below it.
-   Desktop from 768px up is unchanged. svh keeps the photo height stable when the iOS address bar moves. */
+/* Full-bleed hero: the photo covers the hero, and the copy sits on a dark overlay.
+   Scoped to the public shell so Villa Sora keeps its own intro. */
+.app-shell main .sales-hero,
+.app-shell main .sol-hero,
+.app-shell main .page-intro,
+.app-shell main .partner-hero,
+.app-shell main .not-found {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: var(--hero-screen);
+  color: var(--dark-ink);
+  background: #101614;
+  border-bottom: 0;
+}
+
+.app-shell main .sales-hero::before,
+.app-shell main .sol-hero::before,
+.app-shell main .page-intro--media::before,
+.app-shell main .partner-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgb(8 12 10 / 0.58) 0%, rgb(8 12 10 / 0.42) 32%, rgb(8 12 10 / 0.84) 100%),
+    linear-gradient(90deg, rgb(8 12 10 / 0.82) 0%, rgb(8 12 10 / 0.58) 48%, rgb(8 12 10 / 0.34) 100%);
+}
+
+.app-shell main .sales-hero,
+.app-shell main .sol-hero,
+.app-shell main .page-intro,
+.app-shell main .partner-hero,
+.app-shell main .not-found {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.app-shell main .sales-hero-grid,
+.app-shell main .sol-hero-grid,
+.app-shell main .page-intro-grid,
+.app-shell main .page-intro-grid--media,
+.app-shell main .partner-hero-top {
+  position: static;
+  z-index: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: min(calc(100% - 48px), 1320px);
+  flex: 1 1 auto;
+  gap: 0;
+  padding-top: clamp(36px, 6vw, 72px);
+  padding-bottom: clamp(32px, 5vw, 64px);
+}
+
+.app-shell main .page-intro-grid:not(.page-intro-grid--media) .page-intro-main {
+  display: block;
+}
+
+.app-shell main .sales-hero-copy,
+.app-shell main .sol-hero-grid > :first-child,
+.app-shell main .page-intro-main,
+.app-shell main .partner-hero-top > div {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+.app-shell main .partner-hero-top {
+  position: static;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 28px 48px;
+  align-items: end;
+  width: min(calc(100% - 48px), 1320px);
+}
+
+.app-shell main .partner-hero-top > div {
+  max-width: none;
+}
+
+.app-shell main .sales-hero .hero-session-image,
+.app-shell main .sales-hero .hero-session-image .session-image,
+.app-shell main .sol-hero-media,
+.app-shell main .page-intro-media,
+.app-shell main .partner-hero > .shell:last-child {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  max-width: none;
+  border-radius: 0;
+}
+
+.app-shell main .sales-hero .hero-session-image .session-image,
+.app-shell main .sales-hero .hero-session-image > img,
+.app-shell main .sales-hero .hero-session-image img,
+.app-shell main .sol-hero-media img,
+.app-shell main .page-intro-media img,
+.app-shell main .partner-hero-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center 32%;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+}
+
+.app-shell main .sales-hero h1,
+.app-shell main .sol-hero h1,
+.app-shell main .page-intro h1,
+.app-shell main .partner-hero h1,
+.app-shell main .not-found h1,
+.app-shell main .sales-hero h1 em,
+.app-shell main .partner-hero h1 em {
+  color: #f7f4ee;
+}
+
+.app-shell main .hero-lede,
+.app-shell main .sol-lead,
+.app-shell main .page-intro-copy > p,
+.app-shell main .partner-hero .large-copy,
+.app-shell main .partner-hero-top > div:last-child > p:not(.large-copy),
+.app-shell main .not-found p,
+.app-shell main .hero-micro,
+.app-shell main .partner-hero-note,
+.app-shell main .partner-hero .small {
+  color: #e4e0d8;
+}
+
+.app-shell main .sales-hero .eyebrow,
+.app-shell main .sol-hero .sol-eyebrow,
+.app-shell main .page-intro .eyebrow,
+.app-shell main .partner-hero .eyebrow,
+.app-shell main .not-found .eyebrow {
+  color: #e7c2ae;
+}
+
+.app-shell main .sales-hero .button-primary,
+.app-shell main .sales-hero .btn-primary,
+.app-shell main .sol-hero .button-primary,
+.app-shell main .sol-hero .btn-primary,
+.app-shell main .page-intro .button-primary,
+.app-shell main .page-intro .btn-primary,
+.app-shell main .partner-hero .button-primary,
+.app-shell main .partner-hero .btn-primary,
+.app-shell main .not-found .button-primary {
+  background: #faf8f4;
+  color: #181a18;
+  border-color: #faf8f4;
+}
+
+.app-shell main .sales-hero .button-outline,
+.app-shell main .sales-hero .btn-secondary,
+.app-shell main .sales-hero .button-outline-light,
+.app-shell main .sol-hero .button-outline,
+.app-shell main .sol-hero .btn-secondary,
+.app-shell main .sol-hero .btn-whatsapp,
+.app-shell main .page-intro .button-outline,
+.app-shell main .page-intro .btn-secondary,
+.app-shell main .partner-hero .button-outline,
+.app-shell main .not-found .button-outline,
+.app-shell main .page-intro .btn-whatsapp {
+  background: rgb(8 12 10 / 0.28);
+  color: #f7f4ee;
+  border-color: rgb(247 244 238 / 0.72);
+}
+
+.app-shell main .page-intro .text-link,
+.app-shell main .page-intro-copy a,
+.app-shell main .jakarta-booking .text-link,
+.app-shell main .partner-hero a,
+.app-shell main .hero-micro svg {
+  color: #f7f4ee;
+  border-bottom-color: rgb(247 244 238 / 0.55);
+}
+
+.app-shell main .partner-hero .muted,
+.app-shell main .partner-hero .small {
+  color: #e4e0d8;
+}
+
+.app-shell main .hero-facts {
+  position: relative;
+  z-index: 2;
+  width: min(calc(100% - 48px), 1320px);
+}
+
+.app-shell main .hero-facts strong,
+.app-shell main .hero-facts span {
+  color: #f7f4ee;
+}
+
+.app-shell main .hero-facts span {
+  color: #e4e0d8;
+}
+
+.app-shell .breadcrumbs,
+.app-shell .breadcrumbs a,
+.app-shell .breadcrumbs span,
+.app-shell .breadcrumbs li:not(:last-child)::after {
+  color: #f7f4ee;
+}
+
+.app-shell main:has(> .breadcrumbs) > .sales-hero,
+.app-shell main:has(> .breadcrumbs) > .sol-hero,
+.app-shell main:has(> .breadcrumbs) > .page-intro,
+.app-shell main:has(> .breadcrumbs) > .partner-hero,
+.app-shell main:has(> .breadcrumbs) > .not-found {
+  padding-top: 36px;
+}
+
+.app-shell main .sales-hero .hero-session-image img[src*="/images/editorial/home"] { object-position: 42% 28%; }
+.app-shell main .sales-hero .hero-session-image img[src*="/images/editorial/pricing"] { object-position: 48% 32%; }
+.app-shell main .page-intro-media img[src*="/images/locations/canggu"] { object-position: 58% 30%; }
+.app-shell main .page-intro-media img[src*="/images/locations/ubud"] { object-position: 42% 28%; }
+.app-shell main .page-intro-media img[src*="/images/locations/jakarta"] { object-position: 52% 30%; }
+.app-shell main .page-intro-media img[src*="/images/editorial/core-private-yoga"] { object-position: 40% 28%; }
+.app-shell main .page-intro-media img[src*="/images/editorial/core-personal-training"] { object-position: 52% 32%; }
+.app-shell main .page-intro-media img[src*="/images/editorial/about"] { object-position: 46% 28%; }
+.app-shell main .sol-hero-media img[src*="/images/editorial/villa-wellness-revenue-guest-training-pavilion"] { object-position: 46% 30%; }
+.app-shell main .partner-hero-photo { object-position: center 40%; }
+
 @media (max-width: 767px) {
-  .sales-hero,
-  .sol-hero,
-  .page-intro,
-  .partner-hero {
-    justify-content: flex-start;
-    min-height: var(--hero-screen);
+  .app-shell main .sales-hero,
+  .app-shell main .sol-hero,
+  .app-shell main .page-intro,
+  .app-shell main .partner-hero,
+  .app-shell main .not-found {
+    justify-content: flex-end;
   }
 
-  .sales-hero-grid,
-  .sol-hero-grid,
-  .page-intro-grid--media {
-    width: 100%;
-    gap: 0;
-    padding-top: 0;
-    padding-bottom: 0;
+  .app-shell main .sales-hero-grid,
+  .app-shell main .sol-hero-grid,
+  .app-shell main .page-intro-grid,
+  .app-shell main .page-intro-grid--media,
+  .app-shell main .partner-hero-top {
+    justify-content: flex-end;
+    margin-top: auto;
   }
 
-  .sales-hero-grid > .session-figure,
-  .sales-hero-grid > .hero-session-image,
-  .sol-hero-grid > .sol-hero-media,
-  .page-intro-grid--media > .page-intro-media {
-    width: 100%;
-    margin: 0;
+  .app-shell main .sales-hero::before,
+  .app-shell main .sol-hero::before,
+  .app-shell main .page-intro--media::before,
+  .app-shell main .partner-hero::before {
+    background:
+      linear-gradient(180deg, rgb(8 12 10 / 0.5) 0%, rgb(8 12 10 / 0.36) 26%, rgb(8 12 10 / 0.86) 100%),
+      rgb(8 12 10 / 0.4);
   }
 
-  .sales-hero .hero-session-image,
-  .sales-hero .hero-session-image .session-image,
-  .sales-hero .hero-session-image > img,
-  .sol-hero-media img,
-  .page-intro-media img,
-  .partner-hero-photo {
-    width: 100%;
-    height: 58svh;
-    min-height: 55svh;
-    max-height: 65svh;
-    aspect-ratio: auto;
-    object-fit: cover;
-    object-position: center center;
-    border-radius: 0;
-    box-shadow: none;
-  }
-
-  .sales-hero .hero-session-image .session-image,
-  .sales-hero .hero-session-image > img,
-  .sol-hero-media img,
-  .page-intro-media img,
-  .partner-hero-photo {
-    height: 58svh;
-    min-height: 55svh;
-    max-height: 65svh;
-  }
-
-  .sales-hero .hero-session-image img,
-  .sales-hero .hero-session-image .session-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .sales-hero-copy,
-  .sol-hero-grid > :first-child,
-  .page-intro-grid--media > .page-intro-main {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 18px 16px 4px;
-  }
-
-  .sales-hero .hero-facts {
+  .app-shell main .sales-hero-grid,
+  .app-shell main .sol-hero-grid,
+  .app-shell main .page-intro-grid,
+  .app-shell main .page-intro-grid--media,
+  .app-shell main .partner-hero-top {
+    justify-content: flex-end;
     width: min(calc(100% - 32px), 1320px);
-    margin-top: 8px;
+    padding-top: 28px;
+    padding-bottom: 28px;
   }
 
-  .partner-hero > .shell:last-child {
-    width: 100%;
-    padding-bottom: 0;
+  .app-shell main .partner-hero-top {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
-  main:has(> .breadcrumbs) > .sales-hero,
-  main:has(> .breadcrumbs) > .sol-hero,
-  main:has(> .breadcrumbs) > .page-intro,
-  main:has(> .breadcrumbs) > .partner-hero {
-    padding-top: 42px;
-  }
+  .app-shell main .sales-hero .hero-session-image img[src*="/images/editorial/home"] { object-position: 32% 8%; }
+  .app-shell main .sales-hero .hero-session-image img[src*="/images/editorial/pricing"] { object-position: 38% 28%; }
+  .app-shell main .page-intro-media img[src*="/images/locations/canggu"] { object-position: 34% 16%; }
+  .app-shell main .page-intro-media img[src*="/images/locations/ubud"] { object-position: 40% center; }
+  .app-shell main .page-intro-media img[src*="/images/locations/jakarta"] { object-position: 42% 24%; }
+  .app-shell main .page-intro-media img[src*="/images/editorial/core-private-yoga"] { object-position: 36% center; }
+  .app-shell main .page-intro-media img[src*="/images/editorial/core-personal-training"] { object-position: 54% center; }
+  .app-shell main .page-intro-media img[src*="/images/editorial/about"] { object-position: 42% 22%; }
+  .app-shell main .sol-hero-media img[src*="/images/editorial/villa-wellness-revenue-guest-training-pavilion"] { object-position: 46% center; }
 
-  /* Landscape session photos crop at the sides once the frame is tall. Keep both faces in view. */
-  .sales-hero .hero-session-image img[src*="/images/editorial/home"] {
-    object-position: 32% center;
-  }
-  .page-intro-media img[src*="/images/locations/canggu"] {
-    object-position: 61% center;
-  }
-  .page-intro-media img[src*="/images/locations/ubud"] {
-    object-position: 40% center;
-  }
-  .page-intro-media img[src*="/images/editorial/core-private-yoga"] {
-    object-position: 36% center;
-  }
-
-  /* Keep the first hero actions clear of the WhatsApp button. */
-  .sales-hero .cluster,
-  .sol-hero .sol-actions,
-  .page-intro-copy .cluster,
-  .page-intro-main .cluster,
-  .partner-hero .cluster {
+  .app-shell main .sales-hero .cluster,
+  .app-shell main .sol-hero .sol-actions,
+  .app-shell main .page-intro-copy .cluster,
+  .app-shell main .page-intro-main .cluster,
+  .app-shell main .partner-hero .cluster,
+  .app-shell main .not-found .cluster {
     padding-right: 62px;
   }
-  .page-intro-copy > .button,
-  .page-intro-copy > a.button {
-    max-width: calc(100% - 62px);
+
+  .app-shell main .hero-facts {
+    width: min(calc(100% - 32px), 1320px);
+    padding-bottom: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .page-intro-media img[src*="/images/editorial/core-personal-training"] {
-    object-position: 54% center;
+
+  .app-shell main .sales-hero .sales-hero-grid {
+    min-height: var(--hero-screen);
+    justify-content: flex-end;
+    padding-bottom: 20px;
   }
-  .sol-hero-media img[src*="/images/editorial/villa-wellness-revenue-guest-training-pavilion"] {
-    object-position: 46% center;
-  }
-  .partner-hero-photo {
-    object-position: center 42%;
+
+  /* Facts can sit below the first screen. Keep the photo on that first screen
+     so the tall crop does not cut the faces out of a landscape session photo. */
+  .app-shell main .sales-hero .hero-session-image,
+  .app-shell main .sales-hero .hero-session-image .session-image,
+  .app-shell main .sales-hero .hero-session-image > img,
+  .app-shell main .sales-hero .hero-session-image img {
+    height: var(--hero-screen);
+    min-height: var(--hero-screen);
+    bottom: auto;
   }
 }
