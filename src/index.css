@@ -8,6 +8,10 @@
    ========================================================================== */
 
 :root {
+  --site-header-h: 76px;
+  --hero-screen: calc(100vh - var(--site-header-h) - env(safe-area-inset-top, 0px));
+  --hero-screen: calc(100svh - var(--site-header-h) - env(safe-area-inset-top, 0px));
+  --hero-screen: calc(100dvh - var(--site-header-h) - env(safe-area-inset-top, 0px));
   /* Core v2 Palette */
   --bg: #FAF8F4;
   --surface-stone: #F2EFE9;
@@ -466,7 +470,7 @@ main p, main a { overflow-wrap: break-word; }
    Header, Desktop Nav + Solutions Dropdown & Mobile Drawer
    ========================================================================== */
 
-#main-content { min-height: 75vh; }
+#main-content { min-height: 75vh; position: relative; }
 .route-fallback { min-height: 75vh; }
 
 .site-header {
@@ -2270,9 +2274,8 @@ body.print-a5 .related-links { display: none !important; }
   .header-cta-short { display: inline; }
 
   .mobile-nav { width: 100%; padding-inline: 18px; padding-top: calc(74px + env(safe-area-inset-top)); }
-  .hero-facts { grid-template-columns: 1fr; gap: 18px; }
-  .hero-facts > div { border-bottom: 1px solid var(--dark-line); padding-bottom: 14px; }
-  .hero-facts > div:last-child { border: 0; padding-bottom: 0; }
+  .hero-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+  .hero-facts > div { border-bottom: 0; padding-bottom: 0; }
   .section-title { align-items: flex-start; flex-direction: column; gap: 14px; padding-bottom: 18px; margin-bottom: 24px; }
 
   .sol-grid-2,
@@ -2416,4 +2419,234 @@ body.print-a5 .related-links { display: none !important; }
   .brand { font-size: 0.84rem; gap: 4px; letter-spacing: -0.045em; }
   .brand > img { width: 24px; height: 24px; flex-basis: 24px; }
   .header-cta { padding-inline: 7px; }
+}
+
+/* ==========================================================================
+   Full-screen heroes: fill the viewport under the sticky header on every page
+   ========================================================================== */
+
+.sales-hero,
+.sol-hero,
+.page-intro,
+.partner-hero,
+.not-found {
+  min-height: var(--hero-screen);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.sales-hero {
+  padding: 0;
+}
+.sales-hero-grid {
+  flex: 1 1 auto;
+  align-items: center;
+  padding-top: clamp(28px, 4vw, 56px);
+  padding-bottom: clamp(20px, 3vw, 36px);
+}
+.sales-hero .hero-session-image,
+.sales-hero .hero-session-image .session-image,
+.sales-hero .hero-session-image img {
+  height: 100%;
+}
+.sales-hero .hero-session-image .session-image,
+.sales-hero .hero-session-image > img {
+  aspect-ratio: auto;
+  min-height: min(52vh, 520px);
+  max-height: min(62vh, 620px);
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+.hero-facts {
+  margin-top: auto;
+  padding-right: 168px;
+}
+
+.sol-hero {
+  padding: clamp(28px, 4vw, 56px) 0;
+}
+.sol-hero-grid {
+  flex: 1 1 auto;
+  width: min(calc(100% - 48px), 1320px);
+  align-items: center;
+}
+.sol-hero-media img {
+  aspect-ratio: auto;
+  height: min(58vh, 560px);
+  object-fit: cover;
+}
+
+.page-intro {
+  padding: clamp(28px, 4vw, 56px) 0;
+}
+.page-intro-main { min-width: 0; }
+.page-intro-grid:not(.page-intro-grid--media) .page-intro-main { display: contents; }
+.page-intro-grid--media {
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+  align-items: center;
+}
+.page-intro-grid--media .page-intro-heading h1 { margin-bottom: 16px; }
+.page-intro-media {
+  margin: 0;
+  min-width: 0;
+}
+.page-intro-media img {
+  width: 100%;
+  height: min(58vh, 560px);
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: var(--surface-stone);
+}
+
+.partner-hero {
+  padding: clamp(28px, 4vw, 48px) 0 0;
+}
+.partner-hero-top {
+  flex: 0 0 auto;
+  padding-bottom: clamp(20px, 3vw, 32px);
+}
+.partner-hero > .shell:last-child {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding-bottom: 16px;
+}
+.partner-hero-photo {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 220px;
+  height: min(42vh, 420px);
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+.not-found {
+  padding: clamp(36px, 6vw, 72px) 0;
+}
+
+main:has(> .breadcrumbs) > .sales-hero,
+main:has(> .breadcrumbs) > .sol-hero,
+main:has(> .breadcrumbs) > .page-intro,
+main:has(> .breadcrumbs) > .partner-hero,
+main:has(> .breadcrumbs) > .not-found {
+  padding-top: 44px;
+}
+
+.breadcrumbs {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  margin: 0 auto;
+}
+main:has(.sales-hero) .breadcrumbs,
+main:has(.sales-hero) .breadcrumbs a,
+main:has(.sales-hero) .breadcrumbs span,
+main:has(.sales-hero) .breadcrumbs li:not(:last-child)::after {
+  color: var(--dark-muted);
+}
+
+.city-feature--copy,
+.service-detail-grid--copy {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 900px) {
+  .sales-hero-grid,
+  .sol-hero-grid,
+  .page-intro-grid,
+  .page-intro-grid--media {
+    grid-template-columns: 1fr;
+    grid-template-areas: none;
+    gap: 16px;
+  }
+  .page-intro-media { align-self: stretch; }
+  .sales-hero .hero-session-image .session-image,
+  .sales-hero .hero-session-image > img,
+  .sol-hero-media img,
+  .page-intro-media img,
+  .partner-hero-photo {
+    min-height: 0;
+    height: min(24vh, 188px);
+    max-height: min(24vh, 188px);
+  }
+  .hero-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+    padding-top: 12px;
+    padding-bottom: 18px;
+  }
+  .hero-facts strong { font-size: 0.92rem; margin-bottom: 2px; }
+  .hero-facts span { font-size: 0.7rem; line-height: 1.35; }
+  .sales-hero { padding-bottom: 8px; }
+  .sales-hero .hero-facts { padding-right: 76px; }
+  .sol-hero, .page-intro { padding-bottom: 28px; }
+}
+
+@media (max-width: 680px) {
+  :root { --site-header-h: 64px; }
+  .sales-hero h1,
+  .sol-hero h1,
+  .page-intro h1,
+  .partner-hero h1,
+  .not-found h1 {
+    font-size: clamp(1.48rem, 6.6vw, 1.92rem);
+    line-height: 1.12;
+    margin-bottom: 10px;
+  }
+  .hero-lede,
+  .sol-lead,
+  .page-intro-copy > p,
+  .partner-hero .large-copy {
+    font-size: 0.92rem;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+  .sales-hero-grid,
+  .sol-hero,
+  .page-intro {
+    padding-top: 18px;
+    padding-bottom: 16px;
+  }
+  .sol-hero-grid,
+  .page-intro-grid { width: min(calc(100% - 28px), 1320px); }
+  .eyebrow, .sol-eyebrow { margin-bottom: 8px; font-size: 0.66rem; }
+  .hero-micro { margin-top: 10px; font-size: 0.72rem; }
+  .cluster, .sol-actions { gap: 8px; }
+  .jakarta-booking { gap: 10px; }
+  .photo-policy-caption { margin: 6px 0 0; font-size: 10px; line-height: 1.4; }
+  main:has(> .breadcrumbs) > .sales-hero,
+  main:has(> .breadcrumbs) > .sol-hero,
+  main:has(> .breadcrumbs) > .page-intro,
+  main:has(> .breadcrumbs) > .partner-hero,
+  main:has(> .breadcrumbs) > .not-found {
+    padding-top: 36px;
+  }
+}
+
+@media (max-width: 680px) and (max-height: 860px) {
+  .sales-hero .hero-session-image .session-image,
+  .sales-hero .hero-session-image > img,
+  .sol-hero-media img,
+  .page-intro-media img,
+  .partner-hero-photo {
+    height: min(18vh, 140px);
+    max-height: min(18vh, 140px);
+  }
+  .sales-hero h1,
+  .sol-hero h1,
+  .page-intro h1,
+  .partner-hero h1 {
+    font-size: clamp(1.38rem, 6.2vw, 1.78rem);
+  }
+  .sales-hero-grid { gap: 12px; padding-top: 14px; padding-bottom: 10px; }
+  .hero-lede { margin-bottom: 10px; }
+  .hero-micro { margin-top: 8px; }
+  .hero-facts { padding-top: 10px; padding-bottom: 12px; gap: 8px 12px; }
+  .hero-facts strong { font-size: 0.84rem; }
+  .hero-facts span { font-size: 0.66rem; }
 }
