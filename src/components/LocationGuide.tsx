@@ -1,3 +1,4 @@
+import { formatPrice, packTotal, PRICING, tierForService } from '@/data/pricing'
 import { jakartaGuide } from '@/data/jakartaGuides'
 import { buildContactHref } from '@/lib/contactHref'
 import { Link } from 'react-router'
@@ -64,7 +65,35 @@ export function LocationGuide({ area }: { area: Area }) {
     <p className="eyebrow">Your local session guide</p>
     <nav className="location-toc" aria-label={`${area.name} guide contents`}><strong>Plan your session</strong><ul>{blocks.filter((_, i) => contents.includes(i)).map(block => <li key={block.title}><a href={'#location-' + blocks.indexOf(block)}>{block.title}</a></li>)}</ul></nav>
     {blocks.map((block, i) => <section id={'location-' + i} key={block.title}><h2>{block.title}</h2><ArticleBody markdown={block.body} /></section>)}
-    <div className="location-rate-table"><h2>Core sessions</h2><p>{area.travelQuote ? 'Available by request; we confirm instructor availability for your address.' : 'In-zone travel is included for an accepted address.'} Every session is confirmed with a written quote.</p><table><thead><tr><th scope="col">Session</th><th scope="col">Included people</th></tr></thead><tbody>{indexableServices.map(service => <tr key={service.slug}><th scope="row"><Link to={INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? `/${area.city.toLowerCase()}/${service.slug}` : `/${service.slug}`}>{service.title}</Link></th><td>{getService(service.slug)?.includedParticipants}</td></tr>)}</tbody></table></div>
+    <div className="location-rate-table">
+      <h2>{localPlan ? 'Private packs for three visits' : 'Core sessions'}</h2>
+      {localPlan ? (
+        <p>
+          {area.travelQuote
+            ? 'These are base prices. We check your address and confirm any travel or access charges in writing.'
+            : 'Standard travel is included for confirmed addresses.'}
+          {' '}A second person adds {formatPrice(PRICING.secondPersonPerSession)} for each visit you share.
+        </p>
+      ) : (
+        <p>{area.travelQuote ? 'Available by request; we confirm instructor availability for your address.' : 'In-zone travel is included for an accepted address.'} Every session is confirmed with a written quote.</p>
+      )}
+      <table>
+        <thead><tr><th scope="col">Session</th><th scope="col">{localPlan ? '3 visits for 1 person' : 'Included people'}</th></tr></thead>
+        <tbody>{indexableServices.map(service => {
+          const tier = tierForService(service.slug)
+          const url = INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number])
+            ? `/${area.city.toLowerCase()}/${service.slug}` : `/${service.slug}`
+          return (
+            <tr key={service.slug}>
+              <th scope="row"><Link to={url}>{service.title}</Link></th>
+              <td>{localPlan
+                ? (tier ? formatPrice(packTotal(tier, 3)) : 'Request a quote')
+                : getService(service.slug)?.includedParticipants}</td>
+            </tr>
+          )
+        })}</tbody>
+      </table>
+    </div>
   </article></section>
 }
 

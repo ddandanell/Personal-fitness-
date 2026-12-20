@@ -14,3 +14,7 @@ Check the updated pages against Search Console on 16 January 2027. Live Search C
 * [Jakarta LRT stations](https://www.lrtjakarta.co.id/schedule)
 * [Menteng and Taman Suropati](https://www.jakarta.go.id/taman-kota)
 * [PIK 2 in Kosambi, Tangerang Regency](https://tangerangkab.go.id/detail-berita/peringatan-hkn-ke-62-tingkat-provinsi-banten-berlangsung-meriah-di-nice-pik-2-kecamatan-kosambi)
+
+## Follow-up after the pricing release
+
+The 14 requested area tables now show three-visit totals for one person. The shared pricing configuration supplies the totals and the additional participant fee. The South Jakarta, Senopati and private yoga answers use the same fee. All 14 tables, three updated answers and 16 booking support descriptions passed local checks.

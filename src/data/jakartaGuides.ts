@@ -1,3 +1,7 @@
+import { formatPrice, PRICING } from './pricing'
+
+const secondPersonFee = formatPrice(PRICING.secondPersonPerSession)
+
 export type JakartaGuide = {
   service: 'personal-training' | 'private-yoga' | 'mat-pilates' | 'mobility-coaching'
   title: string
@@ -62,7 +66,7 @@ const guides: Record<string, JakartaGuide> = {
       ],
       [
         "Can my partner join partway through my programme?",
-        "Tell us which visits you want to share. We can check the room and quote the right participant count for each date. A second adult is included in private yoga, while strength coaching has different terms.",
+        `Tell us which visits you want to share. For private yoga and strength training, a second adult adds ${secondPersonFee} per shared visit. We check the room and list the people joining on each date in your quote.`,
       ],
     ],
   },
@@ -152,7 +156,7 @@ const guides: Record<string, JakartaGuide> = {
       ],
       [
         "Can my neighbour join my mat Pilates pack?",
-        "Tell us which dates you would share and where both mats would go. We will check the extra participant and price before you book. The two-person inclusion for private yoga does not automatically apply to Pilates.",
+        `Tell us which dates you would share and where both mats would go. A second person adds ${secondPersonFee} for each shared Pilates visit. Ask reception whether both residents can use the proposed space with an outside instructor.`,
       ],
     ],
   },
@@ -346,7 +350,7 @@ const guides: Record<string, JakartaGuide> = {
     questions: [
       [
         "How much does private yoga in Jakarta cost for two adults?",
-        "Two adults can share private yoga for a second-person fee. Ask for a written total for your chosen pack, address and dates. We confirm any agreed extras, including equipment arrangements, before you pay.",
+        `Start with the price for one adult in your chosen yoga pack. Add ${secondPersonFee} for each visit you attend together. Tell us which dates you will share so we can confirm the full total, including any agreed travel and equipment costs, before you pay.`,
       ],
       [
         "Can I book a teacher if I have never taken a yoga class?",

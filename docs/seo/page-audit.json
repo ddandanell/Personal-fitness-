@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:10:45.954Z",
+  "generatedAt": "2026-12-20T01:11:40.970Z",
   "pages": [
     {
       "path": "/",
@@ -267,7 +267,7 @@
     },
     {
       "path": "/jakarta/central-jakarta",
-      "mainWords": 1301,
+      "mainWords": 1314,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/central-jakarta",
       "localMinimum": true,
@@ -275,7 +275,7 @@
     },
     {
       "path": "/jakarta/cilandak",
-      "mainWords": 1229,
+      "mainWords": 1242,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/cilandak",
       "localMinimum": true,
@@ -283,7 +283,7 @@
     },
     {
       "path": "/jakarta/east-jakarta",
-      "mainWords": 1265,
+      "mainWords": 1286,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/east-jakarta",
       "localMinimum": true,
@@ -291,7 +291,7 @@
     },
     {
       "path": "/jakarta/gondangdia",
-      "mainWords": 1226,
+      "mainWords": 1239,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/gondangdia",
       "localMinimum": true,
@@ -315,7 +315,7 @@
     },
     {
       "path": "/jakarta/kebon-jeruk",
-      "mainWords": 1260,
+      "mainWords": 1281,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kebon-jeruk",
       "localMinimum": true,
@@ -323,7 +323,7 @@
     },
     {
       "path": "/jakarta/kelapa-gading",
-      "mainWords": 1270,
+      "mainWords": 1291,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kelapa-gading",
       "localMinimum": true,
@@ -331,7 +331,7 @@
     },
     {
       "path": "/jakarta/kemang",
-      "mainWords": 1265,
+      "mainWords": 1278,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/kemang",
       "localMinimum": true,
@@ -355,7 +355,7 @@
     },
     {
       "path": "/jakarta/menteng",
-      "mainWords": 1208,
+      "mainWords": 1221,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/menteng",
       "localMinimum": true,
@@ -363,7 +363,7 @@
     },
     {
       "path": "/jakarta/north-jakarta",
-      "mainWords": 1276,
+      "mainWords": 1297,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/north-jakarta",
       "localMinimum": true,
@@ -379,7 +379,7 @@
     },
     {
       "path": "/jakarta/pik",
-      "mainWords": 1276,
+      "mainWords": 1297,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/pik",
       "localMinimum": true,
@@ -403,7 +403,7 @@
     },
     {
       "path": "/jakarta/private-yoga",
-      "mainWords": 2263,
+      "mainWords": 2275,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/private-yoga",
       "localMinimum": true,
@@ -435,7 +435,7 @@
     },
     {
       "path": "/jakarta/scbd",
-      "mainWords": 1236,
+      "mainWords": 1249,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/scbd",
       "localMinimum": true,
@@ -443,7 +443,7 @@
     },
     {
       "path": "/jakarta/senopati",
-      "mainWords": 1238,
+      "mainWords": 1253,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/senopati",
       "localMinimum": true,
@@ -451,7 +451,7 @@
     },
     {
       "path": "/jakarta/south-jakarta",
-      "mainWords": 1313,
+      "mainWords": 1328,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/south-jakarta",
       "localMinimum": true,
@@ -467,7 +467,7 @@
     },
     {
       "path": "/jakarta/thamrin",
-      "mainWords": 1210,
+      "mainWords": 1223,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/thamrin",
       "localMinimum": true,
@@ -1243,6 +1243,6 @@
     }
   ],
   "locationPages": 41,
-  "minimumLocationWords": 1208,
+  "minimumLocationWords": 1221,
   "uniquePrimaryImages": 100
 }
