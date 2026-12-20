@@ -2,7 +2,7 @@ import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
 import { indexableServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { ArrowUpRight, ChevronDown, Menu, MessageCircle, X } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { hreflangFor, pageMetadata } from '@/lib/metadata'
@@ -519,23 +519,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
         </div>
       </footer>
       <WhatsAppFloat />
-      {pathname !== '/partners/menu' && <div className="mobile-cta-bar">
-        <Link to={quotePath} className="button button-primary">
-          {isId ? 'Minta penawaran' : 'Get a Quote'}
-          <ArrowUpRight size={20} aria-hidden="true" />
-        </Link>
-        <a
-          className="button button-outline"
-          href={waGeneral(isId ? 'id' : 'en')}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={() => trackWhatsApp('mobile_sticky')}
-          aria-label={isId ? `Chat WhatsApp di ${WHATSAPP_DISPLAY}` : `Chat on WhatsApp at ${WHATSAPP_DISPLAY}`}
-        >
-          <MessageCircle size={20} aria-hidden="true" />
-          WhatsApp
-        </a>
-      </div>}
     </div>
   )
 }

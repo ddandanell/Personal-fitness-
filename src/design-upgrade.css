@@ -52,7 +52,6 @@
   --container: 1200px;
   --gutter: clamp(1rem, 4vw, 2rem);
   --tap: 44px;
-  --sticky-cta-h: 72px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -61,10 +60,6 @@
     --duration-base: 0ms;
     --duration-slow: 0ms;
   }
-}
-
-html {
-  scroll-padding-bottom: calc(var(--sticky-cta-h) + env(safe-area-inset-bottom));
 }
 
 body {
@@ -116,7 +111,6 @@ main p,
 .btn-ghost,
 .btn-whatsapp,
 .header-cta,
-.mobile-cta-bar a,
 .lang-switch a,
 .nav-link,
 .nav-dropdown-trigger,
@@ -256,55 +250,6 @@ svg.lucide {
   height: 20px;
 }
 
-/* Sticky mobile CTA — existing labels only */
-.mobile-cta-bar {
-  display: none;
-}
-
-@media (max-width: 960px) {
-  .app-shell {
-    padding-bottom: calc(var(--sticky-cta-h) + env(safe-area-inset-bottom));
-  }
-
-  .mobile-cta-bar {
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 8px;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 80;
-    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-    background: rgba(250, 248, 244, 0.96);
-    border-top: 1px solid var(--line);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
-
-  .mobile-cta-bar .button {
-    width: 100%;
-    min-height: 48px;
-  }
-
-  .wa-float-stack {
-    display: none;
-  }
-
-  .app-shell.is-menu-open .mobile-cta-bar {
-    visibility: hidden;
-    pointer-events: none;
-  }
-
-  .site-footer {
-    padding-bottom: calc(28px + env(safe-area-inset-bottom));
-  }
-
-  .footer-bottom {
-    padding-bottom: 8px;
-  }
-}
-
 @media (max-width: 680px) {
   .shell,
   .content-shell,
@@ -442,15 +387,6 @@ svg.lucide {
   content: '';
 }
 
-body.print-a5 .mobile-cta-bar,
-body.print-a5 .wa-float-stack { display: none !important; }
-body.print-a5 .app-shell { padding-bottom: 0; }
-
-@media print {
-  .mobile-cta-bar,
-  .wa-float-stack { display: none !important; }
-  .app-shell { padding-bottom: 0; }
-}
 
 /* Inspiration layer: Aman restraint, shadcn card hairlines, Magic UI fade-rise, Origin UI tap targets.
    Brand forest/clay stay. No purple gradients, no looping beams, no blur animation. */
@@ -532,10 +468,6 @@ body.print-a5 .app-shell { padding-bottom: 0; }
   background:
     radial-gradient(700px 280px at 10% 0%, rgb(212 164 140 / 0.12), transparent 60%),
     var(--dark-bg);
-}
-
-.mobile-cta-bar {
-  background: rgb(250 248 244 / 0.88);
 }
 
 .js-reveal .reveal-target.reveal-pending {
