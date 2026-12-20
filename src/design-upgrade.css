@@ -325,6 +325,27 @@ svg.lucide {
   }
 }
 
+/* Keep the menu button on screen. The language switch stays in the mobile menu. */
+@media (max-width: 420px) {
+  .site-header .header-actions > .lang-switch {
+    display: none;
+  }
+  .site-header .header-main {
+    gap: 8px;
+  }
+  .site-header .brand {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .site-header .header-actions {
+    flex: 0 0 auto;
+    margin-left: auto;
+  }
+  .site-header .mobile-menu-button {
+    flex: 0 0 44px;
+  }
+}
+
 @media (max-width: 380px) {
   .shell,
   .content-shell,
