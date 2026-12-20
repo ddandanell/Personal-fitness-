@@ -116,7 +116,7 @@ export function BlogArticle() {
           <div className="content-shell privacy-prose">
             {note.body.map((p) => <p key={p}><IntroText text={p} /></p>)}
             {note.slug === 'beginners-private-training' && (
-              <div className="table-scroll" style={{ overflowX: 'auto', margin: '1.5rem 0' }}>
+              <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto', margin: '1.5rem 0' }}>
                 <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                   <thead>
                     <tr>

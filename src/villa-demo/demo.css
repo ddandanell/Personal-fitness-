@@ -473,3 +473,234 @@
 
 .sora .villa-policy-foot { width: min(1240px, calc(100% - 40px)); margin: 28px auto 0; padding: 20px 0; border-top: 1px solid var(--line); color: #6b766b; font-size: 10px; line-height: 1.8; }
 .sora .villa-policy-foot p { margin-bottom: 8px; }
+
+/* Design upgrade — keep Villa Sora brand, raise mobile type, tap targets, contrast, safe areas */
+.sora {
+  --muted: #4f5b50;
+  --tap: 44px;
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.sora .sora-frame,
+.sora .header-inner,
+.sora .guest-footer,
+.sora .villa-policy-foot {
+  width: min(1200px, calc(100% - 32px));
+}
+.sora .icon-button,
+.sora .hero-action,
+.sora .action,
+.sora .service-filters button,
+.sora .time-choices button,
+.sora .choice-row button,
+.sora .sora-tabs a,
+.sora .back-link,
+.sora .text-link,
+.sora .desktop-nav a {
+  min-height: var(--tap);
+}
+.sora .icon-button {
+  width: 44px;
+  height: 44px;
+}
+.sora .service-filters button {
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+.sora .desktop-nav a {
+  display: inline-flex;
+  align-items: center;
+  font-size: 15px;
+}
+.sora .eyebrow,
+.sora .hero-eyebrow,
+.sora .section-heading .eyebrow,
+.sora .service-card-copy .eyebrow,
+.sora .concierge-banner .eyebrow,
+.sora .compact .eyebrow,
+.sora .service-detail-copy > .eyebrow,
+.sora .detail-book-box .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+.sora .hero-copy > p,
+.sora .page-intro > p,
+.sora .detail-lede,
+.sora .request-heading p,
+.sora .section-heading p,
+.sora .service-card-copy > p,
+.sora .concierge-banner p,
+.sora .villa-qr p,
+.sora .stay-longer p,
+.sora .service-accordions details p,
+.sora .help-faq details p,
+.sora .help-faq summary,
+.sora .service-accordions summary,
+.sora .menu-note,
+.sora .photo-caption,
+.sora .quiet,
+.sora .villa-policy-foot,
+.sora .guest-footer,
+.sora .guest-reassurance > span,
+.sora .detail-pills span,
+.sora .card-price strong,
+.sora .card-price small,
+.sora .card-price > span:last-child,
+.sora .field > span,
+.sora .contact-label > span,
+.sora .field small,
+.sora .pack > span:not(.pack-label),
+.sora .pack > small {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.sora .card-price small,
+.sora .card-price > span:last-child,
+.sora .photo-caption,
+.sora .menu-note,
+.sora .villa-policy-foot,
+.sora .guest-footer,
+.sora .quiet {
+  color: #4f5b50;
+  font-size: 14px;
+}
+.sora .hero-copy h1 {
+  font-size: clamp(2.5rem, 8vw, 5.25rem) !important;
+  line-height: 0.98;
+}
+.sora .guest-hero {
+  height: auto;
+  min-height: 420px;
+}
+.sora .field input,
+.sora .field textarea,
+.sora .chat-form input {
+  font-size: 16px;
+  min-height: 48px;
+}
+.sora .action,
+.sora .hero-action {
+  font-size: 15px;
+  border-radius: 10px;
+  min-height: 48px;
+  transition: background-color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
+}
+.sora .action:active,
+.sora .hero-action:active {
+  transform: scale(0.98);
+}
+.sora .sora-tabs {
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+}
+.sora .sora-tabs a {
+  min-height: 52px;
+  font-size: 12px;
+  gap: 4px;
+  color: #4f5b50;
+}
+.sora .eyebrow,
+.sora .section-heading .eyebrow,
+.sora .concierge-banner p,
+.sora .help-contact-card p,
+.sora .help-villa,
+.sora .back-link,
+.sora .guest-request-form legend > span,
+.sora .time-choices button,
+.sora .choice-row button,
+.sora .optional-notes summary,
+.sora .optional-notes summary > span,
+.sora .form-submit > p,
+.sora .form-submit > small,
+.sora .price-reassurance,
+.sora .second-guest,
+.sora .quiet {
+  color: #3f4a40 !important;
+}
+.sora .sora-header {
+  padding-top: env(safe-area-inset-top);
+}
+.sora .guest-service-card,
+.sora .service-card-photo > img {
+  transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
+}
+.sora svg.lucide { stroke-width: 1.75; }
+
+@media (max-width: 800px) {
+  .sora .sora-frame,
+  .sora .header-inner,
+  .sora .guest-footer,
+  .sora .villa-policy-foot {
+    width: calc(100% - 32px);
+  }
+  .sora .hero-copy { padding: 36px 24px; max-width: none; }
+  .sora .hero-copy > p { font-size: 16px; }
+  .sora .guest-reassurance > span { font-size: 14px; white-space: normal; }
+  .sora .service-card-copy h3 { font-size: 1.5rem; min-height: 0; }
+  .sora .service-card-copy > p { font-size: 15px; }
+  .sora .header-actions .icon-button { width: 44px; height: 44px; }
+}
+
+@media (max-width: 580px) {
+  .sora { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  .sora .guest-hero { min-height: 460px; }
+  .sora .hero-copy h1 { font-size: clamp(2.4rem, 12vw, 3.4rem) !important; }
+  .sora .hero-eyebrow,
+  .sora .hero-location,
+  .sora .duration-badge,
+  .sora .demo-label { font-size: 12px; }
+  .sora .sora-mark small { font-size: 10px; }
+  .sora .section-heading h2 { font-size: clamp(1.75rem, 8vw, 2.25rem); }
+  .sora .page-intro h1,
+  .sora .service-detail-copy h1,
+  .sora .request-heading h1,
+  .sora .booking-heading h1,
+  .sora .booking-empty h1 { font-size: clamp(2rem, 9vw, 2.75rem); }
+  .sora .concierge-banner h2,
+  .sora .help-contact-card h2 { font-size: clamp(1.6rem, 7vw, 2rem); }
+  .sora .guest-service-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 360px) {
+  .sora .sora-frame,
+  .sora .header-inner,
+  .sora .guest-footer,
+  .sora .villa-policy-foot {
+    width: calc(100% - 32px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sora *,
+  .sora *::before,
+  .sora *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.sora .sora-header {
+  background: rgb(250 249 245 / 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.sora .guest-hero {
+  box-shadow: 0 18px 40px rgb(37 62 53 / 0.12);
+}
+.sora .guest-service-card {
+  border-radius: 16px;
+}
+.sora .concierge-banner,
+.sora .qr-banner,
+.sora .detail-book-box {
+  border-radius: 16px;
+}
+.sora .sora-tabs {
+  background: rgb(250 249 245 / 0.9);
+}

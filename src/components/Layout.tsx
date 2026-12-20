@@ -2,7 +2,7 @@ import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
 import { indexableServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, Menu, MessageCircle, X } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { hreflangFor, pageMetadata } from '@/lib/metadata'
@@ -161,6 +161,8 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const [locationsOpenFor, setLocationsOpenFor] = useState<string | null>(null)
   const solutionsRef = useRef<HTMLDivElement>(null)
   const locationsRef = useRef<HTMLDivElement>(null)
+  const mobileNavRef = useRef<HTMLElement>(null)
+  const menuButtonRef = useRef<HTMLButtonElement>(null)
 
   const menuOpen = openFor === routeKey
   const solutionsOpen = solutionsOpenFor === routeKey
@@ -253,6 +255,34 @@ export default function Layout({ children }: { children?: ReactNode }) {
     }
   }, [menuOpen])
 
+  useEffect(() => {
+    if (!menuOpen) return
+    const root = mobileNavRef.current
+    if (!root) return
+    const focusable = () => [...root.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+    const items = focusable()
+    items[0]?.focus()
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Tab') return
+      const list = focusable()
+      if (!list.length) return
+      const first = list[0]
+      const last = list[list.length - 1]
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault()
+        last.focus()
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault()
+        first.focus()
+      }
+    }
+    root.addEventListener('keydown', onKeyDown)
+    return () => {
+      root.removeEventListener('keydown', onKeyDown)
+      menuButtonRef.current?.focus()
+    }
+  }, [menuOpen])
+
   return (
     <div className={'app-shell' + (menuOpen ? ' is-menu-open' : '')}>
       <a
@@ -300,7 +330,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 onClick={toggleLocations}
               >
                 <span>{isId ? 'Lokasi' : 'Locations'}</span>
-                <ChevronDown size={14} className="nav-dropdown-chevron" aria-hidden="true" />
+                <ChevronDown size={16} className="nav-dropdown-chevron" aria-hidden="true" />
               </button>
               <div
                 id="locations-dropdown-menu"
@@ -337,7 +367,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 onClick={toggleSolutions}
               >
                 <span>{isId ? 'Solusi' : 'Solutions'}</span>
-                <ChevronDown size={14} className="nav-dropdown-chevron" aria-hidden="true" />
+                <ChevronDown size={16} className="nav-dropdown-chevron" aria-hidden="true" />
               </button>
               <div
                 id="solutions-dropdown-menu"
@@ -375,16 +405,17 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <Link to={quotePath} className="button button-primary header-cta">
               <span className="header-cta-full">{isId ? 'Minta penawaran' : 'Get a Quote'}</span>
               <span className="header-cta-short">{isId ? 'Penawaran' : 'Quote'}</span>
-              <ArrowUpRight size={15} />
+              <ArrowUpRight size={20} aria-hidden="true" />
             </Link>
             <button
+              ref={menuButtonRef}
               className="icon-button mobile-menu-button"
               onClick={toggleMenu}
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
               aria-label={menuOpen ? (isId ? 'Tutup menu' : 'Close menu') : (isId ? 'Buka menu' : 'Open menu')}
             >
-              {menuOpen ? <X size={22} /> : <Menu size={22} />}
+              {menuOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
             </button>
           </div>
         </div>
@@ -392,7 +423,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
       {menuOpen && (
         <div className="mobile-sheet" role="dialog" aria-modal="true" aria-labelledby="mobile-navigation-title">
           <button className="mobile-sheet-backdrop" type="button" aria-label={isId ? 'Tutup menu' : 'Close menu'} onClick={closeMenu} />
-          <nav id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
+          <nav ref={mobileNavRef} id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
             <div className="mobile-nav-head">
               <p className="eyebrow" id="mobile-navigation-title">Menu</p>
               <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
@@ -410,7 +441,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               </div>
             ))}
             <div className="mobile-nav-cta">
-              <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={16} /></Link>
+              <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={20} aria-hidden="true" /></Link>
               <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
@@ -433,7 +464,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>
             {partner.INSTAGRAM_URL && <p className="footer-detail"><a href={partner.INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></p>}
             <p className="footer-detail"><Link to={switchTo.id} hrefLang="id">Bahasa Indonesia</Link> · <Link to={switchTo.en} hrefLang="en">English</Link></p>
-            <Link to={quotePath} className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={15} /></Link>
+            <Link to={quotePath} className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
           <div>
             <p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>
@@ -488,6 +519,23 @@ export default function Layout({ children }: { children?: ReactNode }) {
         </div>
       </footer>
       <WhatsAppFloat />
+      {pathname !== '/partners/menu' && <div className="mobile-cta-bar">
+        <Link to={quotePath} className="button button-primary">
+          {isId ? 'Minta penawaran' : 'Get a Quote'}
+          <ArrowUpRight size={20} aria-hidden="true" />
+        </Link>
+        <a
+          className="button button-outline"
+          href={waGeneral(isId ? 'id' : 'en')}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackWhatsApp('mobile_sticky')}
+          aria-label={isId ? `Chat WhatsApp di ${WHATSAPP_DISPLAY}` : `Chat on WhatsApp at ${WHATSAPP_DISPLAY}`}
+        >
+          <MessageCircle size={20} aria-hidden="true" />
+          WhatsApp
+        </a>
+      </div>}
     </div>
   )
 }

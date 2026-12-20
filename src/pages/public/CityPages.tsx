@@ -350,7 +350,7 @@ export function CityServicePage() {
               <h2>How private yoga formats work at a Bali villa.</h2>
               <p className="large-copy">Whether you are practising solo, sharing the mat with a partner, or hosting a full villa group, participant rules are stated clearly on your written quote before you pay.</p>
             </div>
-            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                 <thead>
                   <tr>

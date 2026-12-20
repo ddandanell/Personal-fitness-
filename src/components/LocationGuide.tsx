@@ -65,7 +65,7 @@ export function LocationGuide({ area }: { area: Area }) {
     <p className="eyebrow">Your local session guide</p>
     <nav className="location-toc" aria-label={`${area.name} guide contents`}><strong>Plan your session</strong><ul>{blocks.filter((_, i) => contents.includes(i)).map(block => <li key={block.title}><a href={'#location-' + blocks.indexOf(block)}>{block.title}</a></li>)}</ul></nav>
     {blocks.map((block, i) => <section id={'location-' + i} key={block.title}><h2>{block.title}</h2><ArticleBody markdown={block.body} /></section>)}
-    <div className="location-rate-table">
+    <div className="location-rate-table" tabIndex={0}>
       <h2>{localPlan ? 'Private packs for three visits' : 'Core sessions'}</h2>
       {localPlan ? (
         <p>

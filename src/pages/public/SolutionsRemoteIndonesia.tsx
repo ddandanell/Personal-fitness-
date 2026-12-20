@@ -116,7 +116,7 @@ export function SolutionsRemoteIndonesia() {
             </p>
           </div>
 
-          <div className="table-scroll" style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
               <thead>
                 <tr>

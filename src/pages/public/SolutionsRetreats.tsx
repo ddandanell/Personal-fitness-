@@ -137,7 +137,7 @@ export function SolutionsRetreats() {
           <div style={{ marginTop: '3rem' }}>
             <p className="sol-eyebrow">Roster &amp; Equipment Sizing</p>
             <h2 style={{ marginBottom: '1rem' }}>Recommended instructor ratios, floor space, and portable kit</h2>
-            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                 <thead>
                   <tr>

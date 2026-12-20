@@ -114,7 +114,7 @@ export function SolutionsTravelAgencies() {
               Trip designers need concrete turnaround windows, transparent billing options, and verified venue rules before quoting a guest itinerary.
             </p>
           </div>
-          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
               <thead>
                 <tr>

@@ -46,7 +46,7 @@ export function ArticleBody({ markdown }: { markdown: string }) {
           const headers = parseRow(lines[0])
           const bodyRows = lines.slice(2).filter((line) => line.trim().startsWith('|')).map(parseRow)
           return (
-            <div key={index} className="table-scroll" style={{ overflowX: 'auto', margin: '1.25rem 0' }}>
+            <div key={index} className="table-scroll" tabIndex={0} style={{ overflowX: 'auto', margin: '1.25rem 0' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem' }}>
                 <thead>
                   <tr>

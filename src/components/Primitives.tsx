@@ -87,32 +87,8 @@ export function ParallaxImage({ src, alt, caption, eager = false, className = ''
   const frame = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (eager) return
     const node = frame.current
-    if (!node || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    let queued = false
-    let armed = false
-    const update = () => {
-      if (!armed) return
-      const rect = node.getBoundingClientRect()
-      const distance = window.innerHeight / 2 - (rect.top + rect.height / 2)
-      const progress = Math.max(-1, Math.min(1, distance / (window.innerHeight + rect.height)))
-      node.style.setProperty('--parallax-y', `${progress * 30}px`)
-      queued = false
-    }
-    const onScroll = () => {
-      armed = true
-      if (!queued) {
-        queued = true
-        window.requestAnimationFrame(update)
-      }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
-    return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-    }
+    if (node) node.style.setProperty('--parallax-y', '0px')
   }, [eager])
 
   return (
