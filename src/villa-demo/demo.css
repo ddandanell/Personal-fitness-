@@ -704,3 +704,18 @@
 .sora .sora-tabs {
   background: rgb(250 249 245 / 0.9);
 }
+
+@media (max-width: 767px) {
+  .sora .request-summary {
+    grid-template-columns: 1fr;
+  }
+  .sora .request-summary > img,
+  .sora .service-detail-image > img {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 14px;
+  }
+}

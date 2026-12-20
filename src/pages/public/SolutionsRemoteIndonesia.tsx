@@ -5,7 +5,6 @@ import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import {
   REMOTE_DURATIONS,
   REMOTE_ENVIRONMENTS,
@@ -76,7 +75,6 @@ export function SolutionsRemoteIndonesia() {
               decoding="async"
               fetchPriority="high"
             />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
           </figure>
         </div>
       </section>

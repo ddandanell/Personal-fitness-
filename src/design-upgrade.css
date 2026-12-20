@@ -513,3 +513,64 @@ svg.lucide {
     transform: none;
   }
 }
+
+/* Below 768px, image-and-text blocks stack with the image first. Desktop layout is unchanged. */
+@media (max-width: 767px) {
+  .sales-hero-grid,
+  .sol-hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .sales-hero-grid > .session-figure,
+  .sales-hero-grid > .hero-session-image,
+  .sol-hero-grid > .sol-hero-media {
+    order: -1;
+    width: 100%;
+  }
+
+  .sales-hero-grid .session-image,
+  .sales-hero-grid .hero-session-image > img,
+  .sol-hero-media img,
+  .service-editorial .session-image,
+  .city-feature .session-image,
+  .city-feature .editorial-photo img,
+  .about-feature .session-image,
+  .profile-feature .session-image,
+  .service-detail-grid .session-image,
+  .editorial-photo img,
+  .article-figure img,
+  .partner-hero-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+  }
+
+  .sales-hero-grid,
+  .sol-hero-grid,
+  .service-editorial,
+  .city-feature,
+  .about-feature,
+  .profile-feature,
+  .service-detail-grid {
+    gap: 20px;
+  }
+
+  .sora .request-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sora .request-summary > img,
+  .sora .service-detail-image > img {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 14px;
+  }
+}

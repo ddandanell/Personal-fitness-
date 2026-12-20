@@ -4,7 +4,6 @@ import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import {
   HUB_PILLARS,
   HUB_STANDARDS,
@@ -77,7 +76,6 @@ export function SolutionsHub() {
               decoding="async"
               fetchPriority="high"
             />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
           </figure>
         </div>
       </section>

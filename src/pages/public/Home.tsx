@@ -125,7 +125,6 @@ export default function Home() {
               <ServiceCard service={service} index={index} key={service.slug} />
             ))}
           </div>
-          <p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
         </div>
       </section>
 

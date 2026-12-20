@@ -6,7 +6,6 @@ import { responsiveSource } from '@/components/EditorialPhoto'
 import { PolicySummary } from '@/components/PolicyLines'
 import QuoteRequest from '@/components/QuoteRequest'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import { PRICING, formatPrice } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 import { solutionServiceJsonLd } from '@/data/solutions'
@@ -72,7 +71,6 @@ export default function GroupSessions() {
           </div>
           <figure className="sol-hero-media">
             <img src={PHOTO.src} srcSet={responsiveSource(PHOTO.src)} sizes="(max-width: 900px) 92vw, 46vw" alt={PHOTO.alt} width={PHOTO.width} height={PHOTO.height} loading="eager" decoding="async" fetchPriority="high" />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
           </figure>
         </div>
       </section>

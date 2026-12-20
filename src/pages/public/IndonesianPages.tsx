@@ -7,7 +7,6 @@ import { GroupPriceTable, PackPriceTable } from '@/components/PriceTables'
 import QuoteRequest, { type PackSelector } from '@/components/QuoteRequest'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION_ID } from '@/data/offerCopy'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 import { SOLUTION_PHOTOS, solutionServiceJsonLd, type SolutionSlug } from '@/data/solutions'
@@ -35,7 +34,6 @@ function Hero({ path, eyebrow, fallbackH1, fallbackIntro, photo, actions }: { pa
         </div>
         <figure className="sol-hero-media">
           <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="(max-width: 900px) 92vw, 46vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
-          <figcaption className="photo-policy-caption">{PHOTO_CAPTION_ID}</figcaption>
         </figure>
       </div>
     </section>
