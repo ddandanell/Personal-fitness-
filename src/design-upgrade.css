@@ -654,7 +654,7 @@ svg.lucide {
 }
 
 /* Below 768px, image-and-text blocks stack with the image first. Desktop layout is unchanged.
-   Hero image height stays with the full-viewport hero rules so the hero still fills the screen. */
+   Mobile hero photos are sized in the rules at the end of this file. */
 @media (max-width: 767px) {
   .sales-hero-grid,
   .sol-hero-grid,
@@ -708,5 +708,129 @@ svg.lucide {
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: 14px;
+  }
+}
+
+/* Mobile heroes: the photo is the first screen. Copy and actions sit on a solid panel below it.
+   Desktop from 768px up is unchanged. svh keeps the photo height stable when the iOS address bar moves. */
+@media (max-width: 767px) {
+  .sales-hero,
+  .sol-hero,
+  .page-intro,
+  .partner-hero {
+    justify-content: flex-start;
+    min-height: var(--hero-screen);
+  }
+
+  .sales-hero-grid,
+  .sol-hero-grid,
+  .page-intro-grid--media {
+    width: 100%;
+    gap: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .sales-hero-grid > .session-figure,
+  .sales-hero-grid > .hero-session-image,
+  .sol-hero-grid > .sol-hero-media,
+  .page-intro-grid--media > .page-intro-media {
+    width: 100%;
+    margin: 0;
+  }
+
+  .sales-hero .hero-session-image,
+  .sales-hero .hero-session-image .session-image,
+  .sales-hero .hero-session-image > img,
+  .sol-hero-media img,
+  .page-intro-media img,
+  .partner-hero-photo {
+    width: 100%;
+    height: 58svh;
+    min-height: 55svh;
+    max-height: 65svh;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .sales-hero .hero-session-image .session-image,
+  .sales-hero .hero-session-image > img,
+  .sol-hero-media img,
+  .page-intro-media img,
+  .partner-hero-photo {
+    height: 58svh;
+    min-height: 55svh;
+    max-height: 65svh;
+  }
+
+  .sales-hero .hero-session-image img,
+  .sales-hero .hero-session-image .session-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .sales-hero-copy,
+  .sol-hero-grid > :first-child,
+  .page-intro-grid--media > .page-intro-main {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 18px 16px 4px;
+  }
+
+  .sales-hero .hero-facts {
+    width: min(calc(100% - 32px), 1320px);
+    margin-top: 8px;
+  }
+
+  .partner-hero > .shell:last-child {
+    width: 100%;
+    padding-bottom: 0;
+  }
+
+  main:has(> .breadcrumbs) > .sales-hero,
+  main:has(> .breadcrumbs) > .sol-hero,
+  main:has(> .breadcrumbs) > .page-intro,
+  main:has(> .breadcrumbs) > .partner-hero {
+    padding-top: 42px;
+  }
+
+  /* Landscape session photos crop at the sides once the frame is tall. Keep both faces in view. */
+  .sales-hero .hero-session-image img[src*="/images/editorial/home"] {
+    object-position: 32% center;
+  }
+  .page-intro-media img[src*="/images/locations/canggu"] {
+    object-position: 61% center;
+  }
+  .page-intro-media img[src*="/images/locations/ubud"] {
+    object-position: 40% center;
+  }
+  .page-intro-media img[src*="/images/editorial/core-private-yoga"] {
+    object-position: 36% center;
+  }
+
+  /* Keep the first hero actions clear of the WhatsApp button. */
+  .sales-hero .cluster,
+  .sol-hero .sol-actions,
+  .page-intro-copy .cluster,
+  .page-intro-main .cluster,
+  .partner-hero .cluster {
+    padding-right: 62px;
+  }
+  .page-intro-copy > .button,
+  .page-intro-copy > a.button {
+    max-width: calc(100% - 62px);
+  }
+  .page-intro-media img[src*="/images/editorial/core-personal-training"] {
+    object-position: 54% center;
+  }
+  .sol-hero-media img[src*="/images/editorial/villa-wellness-revenue-guest-training-pavilion"] {
+    object-position: 46% center;
+  }
+  .partner-hero-photo {
+    object-position: center 42%;
   }
 }
