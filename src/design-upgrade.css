@@ -514,25 +514,25 @@ svg.lucide {
   }
 }
 
-/* Below 768px, image-and-text blocks stack with the image first. Desktop layout is unchanged. */
+/* Below 768px, image-and-text blocks stack with the image first. Desktop layout is unchanged.
+   Hero image height stays with the full-viewport hero rules so the hero still fills the screen. */
 @media (max-width: 767px) {
   .sales-hero-grid,
-  .sol-hero-grid {
+  .sol-hero-grid,
+  .page-intro-grid--media {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 16px;
   }
 
   .sales-hero-grid > .session-figure,
   .sales-hero-grid > .hero-session-image,
-  .sol-hero-grid > .sol-hero-media {
+  .sol-hero-grid > .sol-hero-media,
+  .page-intro-grid--media > .page-intro-media {
     order: -1;
     width: 100%;
   }
 
-  .sales-hero-grid .session-image,
-  .sales-hero-grid .hero-session-image > img,
-  .sol-hero-media img,
   .service-editorial .session-image,
   .city-feature .session-image,
   .city-feature .editorial-photo img,
@@ -540,8 +540,7 @@ svg.lucide {
   .profile-feature .session-image,
   .service-detail-grid .session-image,
   .editorial-photo img,
-  .article-figure img,
-  .partner-hero-photo {
+  .article-figure img {
     display: block;
     width: 100%;
     height: auto;
@@ -550,8 +549,6 @@ svg.lucide {
     border-radius: var(--radius-lg);
   }
 
-  .sales-hero-grid,
-  .sol-hero-grid,
   .service-editorial,
   .city-feature,
   .about-feature,

@@ -17,7 +17,6 @@ export function PageIntro({ eyebrow, title, description, children }: {
   const { pathname } = useLocation()
   const override = seoOverride(pathname)
   const photo = pageImage(pathname)
-  const caption = pathname.startsWith('/id') || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta' ? PHOTO_CAPTION_ID : PHOTO_CAPTION
   return (
     <section className={'page-intro' + (photo ? ' page-intro--media' : '')}>
       <div className={'shell page-intro-grid' + (photo ? ' page-intro-grid--media' : '')}>
@@ -28,7 +27,6 @@ export function PageIntro({ eyebrow, title, description, children }: {
         {photo && (
           <figure className="page-intro-media">
             <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="(max-width: 900px) 92vw, 42vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
-            <figcaption className="photo-policy-caption">{caption}</figcaption>
           </figure>
         )}
       </div>
