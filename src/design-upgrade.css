@@ -1006,6 +1006,13 @@ svg.lucide {
     padding-right: 62px;
   }
 
+  /* Keep the homepage trust line clear of the floating WhatsApp button. */
+  .app-shell main .sales-hero .hero-micro {
+    padding-right: 68px;
+    padding-bottom: 10px;
+    max-width: 100%;
+  }
+
   .app-shell main .hero-facts {
     width: min(calc(100% - 32px), 1320px);
     padding-bottom: 22px;
