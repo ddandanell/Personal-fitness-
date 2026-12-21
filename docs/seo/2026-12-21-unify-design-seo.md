@@ -6,4 +6,11 @@ Service-page H2s that repeated between the short overview and the longer pack gu
 
 On the mobile homepage hero, the trust line now keeps right and bottom clearance so the floating WhatsApp button does not cover the text.
 
-Checks for this pass are recorded after `npm run lint`, `npm run build`, and `npm run check:release`.
+## Checks
+
+- `npm run build` and `npm run check:release` passed. 121 sitemap URLs, 0 leaked internal notes, unique titles and descriptions, one H1, self-canonicals, matching FAQ schema, and logo links to `/` or `/id`.
+- Duplicate H2s are gone on `/personal-training`, `/private-yoga`, and the other service pages.
+- At 375×812 the homepage trust-line text no longer intersects the floating WhatsApp button. Header logo, drawer logo, and Indonesian logo still return home.
+- `npm run lint` still reports the existing ESLint findings already present on `main` and `design/upgrade-all-pages`. This pass did not add new lint files.
+
+Search Console and GA4 were not used.
