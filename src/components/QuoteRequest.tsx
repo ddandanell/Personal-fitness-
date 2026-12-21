@@ -1,33 +1,21 @@
 import { MessageCircle } from 'lucide-react'
 import { useImperativeHandle, useMemo, useRef, useState, type Ref } from 'react'
-import { useLocation, useSearchParams } from 'react-router'
-import { areaPockets, programmes, quoteAreas, type City } from '@/data/catalog'
-import { COMPANY_EMAIL } from '@/data/company'
-import { AVAILABILITY_NOTE, AVAILABILITY_NOTE_ID, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID, serviceNameId } from '@/data/offerCopy'
-import { publicServices, allowsGroup } from '@/data/publicOffer'
-import { PRICING, formatPrice } from '@/data/pricing'
+import { Link, useLocation, useSearchParams } from 'react-router'
+import { publicServices } from '@/data/publicOffer'
+import { serviceNameId } from '@/data/offerCopy'
 import { trackChoice, trackEvent, trackWhatsApp } from '@/lib/analytics'
 import { submitEnquiry } from '@/lib/submitEnquiry'
 import { whatsappDraftUrl } from '@/lib/whatsapp'
-import { groupMessage } from '@/data/whatsapp'
 import { EnquiryNote, HoneypotField } from './EnquiryFields'
-import { CopyButton, Field } from './Primitives'
+import { Field } from './Primitives'
 
-const NOT_SURE = 'not-sure'
 const TRAVEL = 'travel-assignment'
-const TRAVEL_SETTINGS = ['Island stay or private residence', 'Hotel or resort', 'Yacht charter', 'Other or not sure']
-const NOT_SURE_LABEL = 'Not sure, please recommend an option'
 const GROUP = 'group-session'
-const GROUP_GUESTS = '3+'
-const GROUP_SIZES = ['3-5', '6-10', '10+'] as const
-type GroupSize = typeof GROUP_SIZES[number]
-const PRIVATE_GUESTS = '1-2'
-const DEFAULT_PACK = 'pack-3'
 
 export type PackSelector = { selectPack: (size: 3 | 5 | 10) => void }
-const privateOnly = (slug: string) => !allowsGroup(slug)
 
-type Props = { packRef?: Ref<PackSelector>; compact?: boolean; initialService?: string; initialCity?: City; initialProgramme?: string; groupOnly?: boolean }
+type CityChoice = 'Bali' | 'Jakarta' | 'Other Indonesia'
+type Props = { packRef?: Ref<PackSelector>; compact?: boolean; initialService?: string; initialCity?: 'Bali' | 'Jakarta'; initialProgramme?: string; groupOnly?: boolean }
 
 function readQuoteParams(hash: string, searchParams: URLSearchParams): URLSearchParams {
   const cleanHash = hash.startsWith('#') ? hash.slice(1) : hash
@@ -41,7 +29,15 @@ function readQuoteParams(hash: string, searchParams: URLSearchParams): URLSearch
   return searchParams
 }
 
-/** A quote request form. It collects the practical details and sends them by email or WhatsApp. It never shows a price. */
+function looksLikeEmail(value: string) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())
+}
+
+function looksLikePhone(value: string) {
+  return value.replace(/\D/g, '').length >= 8
+}
+
+/** A short quote request: name, WhatsApp or email, place, discipline and a note. */
 export default function QuoteRequest(props: Props) {
   const [searchParams] = useSearchParams()
   const { pathname, hash } = useLocation()
@@ -51,240 +47,215 @@ export default function QuoteRequest(props: Props) {
   return <QuoteRequestForm key={(props.initialService || '') + (props.initialCity || '') + (props.initialProgramme || '') + String(props.groupOnly || '') + paramKey} isId={isId} params={params} {...props} />
 }
 
-function QuoteRequestForm({ packRef, compact = false, isId, params, initialService, initialCity, initialProgramme, groupOnly = false }: Props & { isId: boolean; params: URLSearchParams }) {
-  const first = publicServices.find((item) => (!groupOnly || !privateOnly(item.slug)) && item.slug === (initialService || params.get('service'))) || publicServices[0]
-  const [service, setService] = useState(!groupOnly && (initialService || params.get('service')) === TRAVEL ? TRAVEL : first.slug)
-  const [setting, setSetting] = useState(TRAVEL_SETTINGS[0])
-  const [destination, setDestination] = useState('')
-  const [people, setPeople] = useState('')
-  const travel = service === TRAVEL
-  const [city, setCity] = useState<City>(initialCity || (params.get('city') === 'Jakarta' ? 'Jakarta' : 'Bali'))
-  const [area, setArea] = useState(params.get('area') || '')
-  const requestedProgramme = initialProgramme || params.get('programme') || ''
-  const startProgramme = groupOnly || requestedProgramme === GROUP || programmes.some((item) => item.slug === requestedProgramme) ? (groupOnly ? GROUP : requestedProgramme) : DEFAULT_PACK
-  const startGroup = startProgramme === GROUP && !privateOnly(first.slug)
-  const [participants, setParticipants] = useState(startGroup || (!privateOnly(first.slug) && params.get('participants') === '3+') ? GROUP_GUESTS : PRIVATE_GUESTS)
-  const [groupSize, setGroupSize] = useState<GroupSize>('3-5')
-  const [programme, setProgramme] = useState(startProgramme === GROUP && !startGroup ? DEFAULT_PACK : startProgramme)
-  const [timing, setTiming] = useState('')
-  const [goals, setGoals] = useState('')
-  const [senderName, setSenderName] = useState('')
-  const [senderEmail, setSenderEmail] = useState('')
+function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, initialProgramme, groupOnly = false }: Props & { isId: boolean; params: URLSearchParams }) {
+  const requestedService = initialService || params.get('service') || ''
+  const startService = groupOnly
+    ? (publicServices.find((item) => item.slug === requestedService)?.slug || publicServices[0].slug)
+    : requestedService === TRAVEL
+      ? TRAVEL
+      : (publicServices.find((item) => item.slug === requestedService)?.slug || '')
+  const startCity: CityChoice = initialCity || (params.get('city') === 'Jakarta' ? 'Jakarta' : params.get('city') === 'Other Indonesia' ? 'Other Indonesia' : 'Bali')
+  const startPack = initialProgramme || params.get('programme') || ''
+  const [service, setService] = useState(startService)
+  const [city, setCity] = useState<CityChoice>(startCity)
+  const [programme, setProgramme] = useState(groupOnly ? GROUP : startPack)
+  const [name, setName] = useState('')
+  const [whatsapp, setWhatsapp] = useState('')
+  const [email, setEmail] = useState('')
+  const [note, setNote] = useState('')
   const [sending, setSending] = useState(false)
   const [notice, setNotice] = useState('')
   const [noticeTone, setNoticeTone] = useState<'error' | 'success' | ''>('')
   const honeypot = useRef<HTMLInputElement>(null)
-  const selected = publicServices.find((item) => item.slug === service) || publicServices[0]
-  const cityHubs = useMemo(() => quoteAreas(city), [city])
-  const areaName = cityHubs.flatMap((hub) => [hub, ...areaPockets(hub.slug)]).find((item) => item.slug === area)?.name
-  const serviceName = travel ? (isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training') : isId ? serviceNameId(service, selected.title) : selected.title
-  const groupLabel = isId ? 'Sesi grup (3+ tamu, satu harga grup)' : 'Group session (3+ guests, one group price)'
+
   useImperativeHandle(packRef, () => ({
     selectPack(size) {
       setProgramme('pack-' + size)
       trackChoice('pack', size)
-      setParticipants(PRIVATE_GUESTS)
-      if (travel) setService(publicServices[0].slug)
     },
-  }), [travel])
-  const pack = programmes.find((item) => item.slug === programme)
-  const packTitle = programme === GROUP ? groupLabel : isId
-    ? (pack ? pack.sessions + ' sesi' : 'Mohon rekomendasi paket')
-    : pack?.title || NOT_SURE_LABEL
-  // Shared form: the people choice decides the mode. 1-2 people = private pack (pack dropdown), 3+ people = group session (group size choice, no package dropdown).
-  const groupMode = !travel && !privateOnly(service) && (groupOnly || participants === GROUP_GUESTS)
-  const groupSizeLabel = groupSize === '3-5' ? (isId ? '3–5 orang' : '3–5 people') : groupSize === '6-10' ? (isId ? '6–10 orang' : '6–10 people') : (isId ? 'Lebih dari 10 orang (atas permintaan)' : 'More than 10 (on request)')
-  const groupPrice = groupSize === '3-5' ? PRICING.groupSession.tiers[0].price : groupSize === '6-10' ? PRICING.groupSession.tiers[1].price : null
-  const groupPriceLabel = groupPrice == null ? (isId ? 'Atas permintaan' : 'On request') : formatPrice(groupPrice)
-  const guestsLabel = service === 'boxing-fitness' ? (isId ? '1 orang' : '1 person') : groupMode ? groupSizeLabel : participants === GROUP_GUESTS ? (isId ? '3+ orang (sesi grup)' : '3+ people (group session)') : (isId ? '1–2 orang (paket privat)' : '1–2 people (private pack)')
-  const choosePack = (value: string) => {
-    setProgramme(value)
-    if (value !== NOT_SURE) trackChoice('pack', value)
-  }
-  const chooseBand = (value: GroupSize) => {
-    setGroupSize(value)
-    trackChoice('group', value)
-  }
-  const chooseGuests = (value: string) => { setParticipants(value); if (value === PRIVATE_GUESTS && programme === GROUP) setProgramme(DEFAULT_PACK) }
-  const groupPeople = groupSize === '3-5' ? '3-5' : groupSize === '6-10' ? '6-10' : isId ? 'lebih dari 10' : 'more than 10'
-  const groupDraft = [
-    groupMessage({ people: groupPeople, area: areaName || city, date: timing.trim() || undefined }, isId ? 'id' : 'en'),
-    '',
-    (isId ? 'Layanan: ' : 'Service: ') + serviceName,
-    (isId ? 'Kota: ' : 'City: ') + city,
-    (isId ? 'Area: ' : 'Area: ') + (areaName || (isId ? 'Mohon konfirmasi' : 'Please confirm')),
-    (isId ? 'Jumlah orang: ' : 'Group size: ') + groupSizeLabel,
-    goals ? (isId ? 'Catatan: ' : 'Note: ') + goals : '',
-    isId ? 'Mohon kirim kutipan tertulis.' : 'Please send a written quote.',
-  ].filter(Boolean).join('\n')
-  const message = travel
-    ? [
-        isId ? 'Halo PersonalFitness.id, saya ingin meminta proposal pelatihan perjalanan atau di atas yacht.' : "Hi PersonalFitness.id, I'd like a travel or onboard training proposal.",
-        '',
-        (isId ? 'Layanan: ' : 'Service: ') + serviceName,
-        (isId ? 'Jenis tempat: ' : 'Setting: ') + setting,
-        (isId ? 'Tujuan atau pelabuhan: ' : 'Destination or departure port: ') + (destination.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
-        (isId ? 'Tanggal: ' : 'Dates: ') + (timing.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
-        (isId ? 'Peserta: ' : 'People training: ') + (people.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
-        goals ? (isId ? 'Catatan: ' : 'Note: ') + goals : '',
-        isId ? 'Mohon cek kelayakan dan kirim proposal tertulis.' : 'Please check feasibility and send one written proposal.',
-      ].filter(Boolean).join('\n')
-    : groupMode
-    ? groupDraft
-    : isId
-    ? [
-        `Halo PersonalFitness.id, saya ingin meminta kutipan untuk ${serviceName} di ${areaName || city}${timing ? ' pada ' + timing : ''}.`,
-        '',
-        'Layanan: ' + serviceName,
-        'Kota: ' + city,
-        'Area: ' + (areaName || 'Mohon konfirmasi'),
-        'Paket: ' + packTitle,
-        (groupMode ? 'Jumlah orang: ' : 'Jumlah tamu: ') + guestsLabel,
-        groupMode ? 'Harga sesi grup: ' + groupPriceLabel : '',
-        goals ? 'Catatan: ' + goals : '',
-        'Mohon kirim kutipan tertulis.',
-      ].filter(Boolean).join('\n')
-    : [
-        `Hi PersonalFitness.id, I'd like a quote for ${serviceName} in ${areaName || city}${timing ? ' on ' + timing : ''} for ${guestsLabel}.`,
-        '',
-        'Service: ' + serviceName,
-        'City: ' + city,
-        'Area: ' + (areaName || 'Please confirm'),
-        'Package: ' + packTitle,
-        (groupMode ? 'Group size: ' : 'Guests: ') + guestsLabel,
-        groupMode ? 'Group session price: ' + groupPriceLabel : '',
-        goals ? 'Note: ' + goals : '',
-        'Please send a written quote.',
-      ].filter(Boolean).join('\n')
+  }), [])
 
-  async function sendEmail() {
+  const selected = publicServices.find((item) => item.slug === service)
+  const serviceLabel = service === TRAVEL
+    ? (isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard training')
+    : selected
+      ? (isId ? serviceNameId(selected.slug, selected.title) : selected.title)
+      : (isId ? 'Belum dipilih' : 'Not chosen yet')
+  const packLabel = programme === GROUP
+    ? (isId ? 'Sesi grup' : 'Group session')
+    : programme.startsWith('pack-')
+      ? (isId ? 'Paket ' + programme.slice(5) + ' sesi' : programme.slice(5) + '-session pack')
+      : ''
+  const areaHint = params.get('area') || ''
+
+  const message = [
+    isId ? 'Halo PersonalFitness.id, saya ingin meminta penawaran tertulis.' : 'Hi PersonalFitness.id, I would like a written quote.',
+    '',
+    (isId ? 'Nama: ' : 'Name: ') + (name.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
+    whatsapp.trim() ? 'WhatsApp: ' + whatsapp.trim() : '',
+    email.trim() ? 'Email: ' + email.trim() : '',
+    (isId ? 'Lokasi: ' : 'Where: ') + city + (areaHint ? ' · ' + areaHint : ''),
+    (isId ? 'Sesi: ' : 'Session: ') + serviceLabel,
+    packLabel ? (isId ? 'Format: ' : 'Format: ') + packLabel : '',
+    note.trim() ? (isId ? 'Catatan: ' : 'Note: ') + note.trim() : '',
+    '',
+    isId ? 'Mohon kirim kutipan tertulis. Ini belum pemesanan.' : 'Please send a written quote. This is not a booking yet.',
+  ].filter(Boolean).join('\n')
+
+  const t = isId
+    ? {
+        name: 'Nama Anda',
+        whatsapp: 'Nomor WhatsApp',
+        email: 'Email',
+        contactHint: 'Isi WhatsApp atau email, salah satu cukup.',
+        where: 'Di mana Anda berada?',
+        session: 'Sesi yang diminati',
+        note: 'Catatan singkat',
+        noteHint: 'Opsional. Tujuan umum saja, tanpa detail kesehatan.',
+        send: 'Kirim permintaan',
+        sendBusy: 'Mengirim…',
+        wa: 'Lanjut di WhatsApp',
+        privacy: 'Jangan kirim nomor kartu, identitas, atau detail kesehatan. Lihat ',
+        privacyLink: 'pemberitahuan privasi',
+        needName: 'Isi nama Anda.',
+        needContact: 'Isi nomor WhatsApp atau email agar kami bisa membalas.',
+        needEmail: 'Isi email yang valid, atau gunakan nomor WhatsApp.',
+      }
+    : {
+        name: 'Your name',
+        whatsapp: 'WhatsApp number',
+        email: 'Email',
+        contactHint: 'WhatsApp or email is enough.',
+        where: 'Where are you?',
+        session: 'What are you looking for?',
+        note: 'Short note',
+        noteHint: 'Optional. Practical goals only; no health details.',
+        send: 'Send request',
+        sendBusy: 'Sending…',
+        wa: 'Continue in WhatsApp',
+        privacy: 'Keep card numbers, ID photos and health details out of this form. See our ',
+        privacyLink: 'privacy notice',
+        needName: 'Add your name.',
+        needContact: 'Add a WhatsApp number or email so we can reply.',
+        needEmail: 'Add a valid email, or use a WhatsApp number instead.',
+      }
+
+  function validate() {
+    if (!name.trim()) return t.needName
+    if (!whatsapp.trim() && !email.trim()) return t.needContact
+    if (email.trim() && !looksLikeEmail(email)) return t.needEmail
+    if (!email.trim() && whatsapp.trim() && !looksLikePhone(whatsapp)) return t.needContact
+    return ''
+  }
+
+  async function sendRequest() {
+    const problem = validate()
+    if (problem) {
+      setNoticeTone('error')
+      setNotice(problem)
+      return
+    }
     setSending(true)
     setNotice('')
     setNoticeTone('')
-    const result = await submitEnquiry({ kind: 'quote', name: senderName, email: senderEmail, message, page: window.location.pathname, website: honeypot.current?.value || '' }, isId ? 'id' : 'en')
+    const result = await submitEnquiry({
+      kind: 'quote',
+      name,
+      email: email.trim(),
+      phone: whatsapp.trim(),
+      message,
+      page: window.location.pathname,
+      website: honeypot.current?.value || '',
+    }, isId ? 'id' : 'en')
     setSending(false)
     if (result.ok) {
-      trackEvent('enquiry_email', { kind: 'quote', service, city })
+      trackEvent('enquiry_email', { kind: 'quote', service: service || 'unspecified', city })
       setNoticeTone('success')
-      setNotice(isId ? `Terkirim. Kami akan membalas ke ${senderEmail.trim()}. Tidak ada yang dipesan sampai Anda menerima kutipan tertulis.` : `Sent. We will reply to ${senderEmail.trim()}. Nothing is booked until you accept the written quote.`)
+      setNotice(isId
+        ? `Terkirim. Kami akan membalas${email.trim() ? ' ke ' + email.trim() : ' lewat WhatsApp'}. Tidak ada yang dipesan sampai Anda menerima kutipan tertulis.`
+        : `Sent. We will reply${email.trim() ? ' to ' + email.trim() : ' on WhatsApp'}. Nothing is booked until you accept the written quote.`)
       return
     }
     setNoticeTone('error')
     setNotice(result.message)
   }
 
-  const t = isId
-    ? { service: 'Layanan', city: 'Kota', area: 'Area', later: 'Konfirmasi nanti', guests: 'Jumlah peserta', one: '1–2 orang · paket privat', two: '2 orang', group: '3+ orang · sesi grup', pack: 'Paket (minimal 3 sesi)', window: 'Jadwal yang diinginkan', pref: 'Preferensi umum', prefHint: 'Tujuan praktis saja. Jangan tulis detail kesehatan di formulir ini.', name: 'Nama Anda', email: 'Email Anda', emailHint: 'Kami membalas ke alamat ini.', result: 'Kutipan tertulis', total: 'Kami kirim kutipan untuk Anda', send: 'Kirim lewat email', sendBusy: 'Mengirim…', wa: 'Lanjutkan di WhatsApp', copy: 'Salin permintaan', note: `Kirim permintaan ini lewat email ke ${COMPANY_EMAIL}, atau buka WhatsApp dan kirim sendiri drafnya. Tidak ada yang dipesan sampai Anda menerima kutipan tertulis.`, travel: city === 'Bali' ? TRAVEL_DISCLAIMER_ID : 'Perjalanan termasuk di Jakarta Selatan dan Pusat. Jakarta Utara, Barat, dan Timur dikutip setelah cek waktu.', avail: AVAILABILITY_NOTE_ID, boxing: 'Boxing hanya satu lawan satu, sebagai paket personal 3, 5 atau 10 sesi.', pair: '1–2 orang: paket personal 3, 5 atau 10 sesi. 3+ orang: sesi grup dengan satu harga grup.' }
-    : { service: 'Service', city: 'City', area: 'Area cluster', later: 'Confirm later', guests: 'People', one: '1–2 people · private pack', two: '2 Guests', group: '3+ people · group session', pack: 'Package (minimum 3 sessions)', window: 'Preferred window', pref: 'General preference', prefHint: 'Practical goals only. Keep health details out of this form.', name: 'Your name', email: 'Your email', emailHint: 'We reply to this address.', result: 'Written quote', total: 'We send a quote for your request', send: 'Email this request', sendBusy: 'Sending…', wa: 'Continue in WhatsApp', copy: 'Copy request', note: `Email this request to ${COMPANY_EMAIL}, or open WhatsApp when you want to send the draft yourself. Nothing is booked until you accept the written quote.`, travel: city === 'Bali' ? TRAVEL_DISCLAIMER : 'South and Central Jakarta include travel. North, West and East Jakarta are quoted after a timing check.', avail: AVAILABILITY_NOTE, boxing: 'Boxing is coached one to one, as a personal pack of 3, 5 or 10 sessions.', pair: '1–2 people: a personal pack of 3, 5 or 10 sessions. 3+ people: a group session at one group price.' }
+  const disciplines = [
+    ...publicServices.map((item) => ({ slug: item.slug, label: isId ? serviceNameId(item.slug, item.title) : item.title })),
+    { slug: TRAVEL, label: isId ? 'Perjalanan / yacht' : 'Travel / yacht' },
+  ]
 
   return (
-    <div className={'estimator ' + (compact ? 'estimator-compact' : '')}>
-      <form className="estimator-form" onSubmit={(event) => { event.preventDefault(); void sendEmail() }}>
-        <div className="form-grid">
-          <Field label={t.service}>
-            <select value={service} onChange={(event) => { setService(event.target.value); if (privateOnly(event.target.value)) { setParticipants(PRIVATE_GUESTS); if (programme === GROUP) setProgramme(DEFAULT_PACK) } }}>
-              {publicServices.filter((item) => !groupOnly || !privateOnly(item.slug)).map((item) => <option value={item.slug} key={item.slug}>{isId ? serviceNameId(item.slug, item.title) : item.title}</option>)}
-              {!groupOnly && <option value={TRAVEL}>{isId ? 'Pelatih perjalanan atau yacht' : 'Travel or onboard personal training'}</option>}
-            </select>
+    <div className="estimator estimator-simple">
+      <form className="estimator-form" onSubmit={(event) => { event.preventDefault(); void sendRequest() }} noValidate>
+        <div className="quote-simple-grid">
+          <Field label={t.name}>
+            <input value={name} onChange={(event) => setName(event.target.value)} maxLength={100} autoComplete="name" required />
           </Field>
-          {travel ? (
-            <>
-              <Field label={isId ? 'Jenis tempat' : 'Setting'}>
-                <select value={setting} onChange={(event) => setSetting(event.target.value)}>
-                  {TRAVEL_SETTINGS.map((item) => <option key={item}>{item}</option>)}
-                </select>
-              </Field>
-              <Field label={isId ? 'Tujuan atau pelabuhan keberangkatan' : 'Destination or departure port'}>
-                <input value={destination} onChange={(event) => setDestination(event.target.value)} placeholder={isId ? 'mis. villa di Lombok, atau charter dari Labuan Bajo' : 'e.g. island villa in Lombok, or charter from Labuan Bajo'} maxLength={120} />
-              </Field>
-              <Field label={isId ? 'Jumlah peserta' : 'People training'}>
-                <input value={people} onChange={(event) => setPeople(event.target.value)} placeholder={isId ? 'mis. 2 dewasa' : 'e.g. 2 adults, shared sessions'} maxLength={80} />
-              </Field>
-            </>
-          ) : (<>
-          <Field label={t.city}>
-            <select value={city} onChange={(event) => { setCity(event.target.value as City); setArea('') }}>
-              <option>Bali</option>
-              <option>Jakarta</option>
-            </select>
+          <Field label={t.whatsapp} hint={t.contactHint}>
+            <input type="tel" value={whatsapp} onChange={(event) => setWhatsapp(event.target.value)} maxLength={40} autoComplete="tel" />
           </Field>
-          <Field label={t.area}>
-            <select value={area} onChange={(event) => setArea(event.target.value)}>
-              <option value="">{t.later}</option>
-              {cityHubs.map((hub) => {
-                const pockets = areaPockets(hub.slug)
-                const label = (item: typeof hub) => item.name + (item.travelQuote ? (isId ? ' (atas permintaan)' : ' (by request)') : '')
-                if (!pockets.length) return <option value={hub.slug} key={hub.slug}>{label(hub)}</option>
-                return (
-                  <optgroup label={hub.name} key={hub.slug}>
-                    <option value={hub.slug}>{label(hub)}</option>
-                    {pockets.map((item) => <option value={item.slug} key={item.slug}>{label(item)}</option>)}
-                  </optgroup>
-                )
-              })}
-            </select>
+          <Field label={t.email}>
+            <input type="email" value={email} onChange={(event) => setEmail(event.target.value)} maxLength={180} autoComplete="email" />
           </Field>
-          {!groupOnly && (
-          <fieldset className="guest-toggle-field">
-              <legend>{t.guests}</legend>
-              <div className="guest-toggle" role="radiogroup" aria-label={t.guests}>
-                <button type="button" aria-pressed={participants === PRIVATE_GUESTS} onClick={() => chooseGuests(PRIVATE_GUESTS)}>{service === 'boxing-fitness' ? (isId ? '1 orang' : '1 person') : t.one}</button>
-                {!privateOnly(service) && <button type="button" aria-pressed={participants === GROUP_GUESTS} onClick={() => chooseGuests(GROUP_GUESTS)}>{t.group}</button>}
-              </div>
-              <p className="small muted">{service === 'boxing-fitness' ? t.boxing : service === 'guided-meditation' ? (isId ? 'Meditasi terpandu untuk satu atau dua orang.' : 'Guided meditation is for one or two guests.') : t.pair}</p>
-            </fieldset>
-
-          )}
-          {groupMode && (
-          <fieldset className="guest-toggle-field">
-              <legend>{isId ? 'Jumlah orang' : 'Group size'}</legend>
-              <div className="guest-toggle" role="radiogroup" aria-label={isId ? 'Jumlah orang' : 'Group size'}>
-                <button type="button" aria-pressed={groupSize === '3-5'} onClick={() => chooseBand('3-5')}>{isId ? '3–5 orang' : '3–5 people'}</button>
-                <button type="button" aria-pressed={groupSize === '6-10'} onClick={() => chooseBand('6-10')}>{isId ? '6–10 orang' : '6–10 people'}</button>
-                <button type="button" aria-pressed={groupSize === '10+'} onClick={() => chooseBand('10+')}>{isId ? 'Lebih dari 10 (atas permintaan)' : 'More than 10 (on request)'}</button>
-              </div>
-              <p className="small muted">{(isId ? 'Harga sesi grup: ' : 'Group session price: ') + groupPriceLabel + (isId ? '. ' : '. ')}</p>
-            </fieldset>
-
-          )}
-          </>)}
-          {!travel && !groupMode && (
-            <Field label={t.pack}>
-              <select value={programme} onChange={(event) => choosePack(event.target.value)}>
-                {programmes.map((item) => <option value={item.slug} key={item.slug}>{isId ? 'Paket ' + item.sessions + ' sesi' : item.title}</option>)}
-                <option value={NOT_SURE}>{isId ? 'Belum yakin, mohon rekomendasi' : NOT_SURE_LABEL}</option>
-              </select>
-            </Field>
-          )}
-          {!compact && (
-            <>
-              <Field label={travel ? (isId ? 'Tanggal' : 'Dates') : t.window}>
-                <input value={timing} onChange={(event) => setTiming(event.target.value)} placeholder={travel ? (isId ? 'mis. 3 sampai 10 Maret' : 'e.g. 3 to 10 March, flexible by a day') : isId ? 'mis. 18 Des, 07:00-09:00' : 'e.g. 18 Dec, 07:00-09:00'} maxLength={120} />
-              </Field>
-              <Field label={t.pref} hint={t.prefHint}>
-                <input value={goals} onChange={(event) => setGoals(event.target.value)} placeholder={isId ? 'mis. kekuatan pemula, mobilitas yang tenang' : 'e.g. beginner strength, a calm mobility session'} maxLength={200} />
-              </Field>
-            </>
-          )}
-          <Field label={t.name}><input value={senderName} onChange={(event) => setSenderName(event.target.value)} maxLength={100} autoComplete="name" /></Field>
-          <Field label={t.email} hint={t.emailHint}><input type="email" value={senderEmail} onChange={(event) => setSenderEmail(event.target.value)} maxLength={180} autoComplete="email" /></Field>
         </div>
+
+        <fieldset className="quote-pill-field">
+          <legend>{t.where}</legend>
+          <div className="quote-pills" role="radiogroup" aria-label={t.where}>
+            {(['Bali', 'Jakarta', 'Other Indonesia'] as CityChoice[]).map((choice) => (
+              <button
+                key={choice}
+                type="button"
+                aria-pressed={city === choice}
+                onClick={() => setCity(choice)}
+              >
+                {isId && choice === 'Other Indonesia' ? 'Indonesia lainnya' : choice}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset className="quote-pill-field">
+          <legend>{t.session}</legend>
+          <div className="quote-pills" role="radiogroup" aria-label={t.session}>
+            {disciplines.map((item) => (
+              <button
+                key={item.slug}
+                type="button"
+                aria-pressed={service === item.slug}
+                onClick={() => setService(item.slug)}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <Field label={t.note} hint={t.noteHint}>
+          <textarea value={note} onChange={(event) => setNote(event.target.value)} maxLength={400} rows={3} placeholder={isId ? 'mis. yoga pagi di Canggu minggu depan' : 'e.g. morning yoga in Canggu next week'} />
+        </Field>
+
         <HoneypotField inputRef={honeypot} />
-        <p className="small muted">{t.note}</p>
-      </form>
-      <aside className="estimator-result">
-        <p className="eyebrow eyebrow-light">{t.result}</p>
-        <p className="estimate-total estimate-total-small">{t.total}</p>
-        <p>{travel ? serviceName + ' · ' + setting : serviceName + ' · ' + guestsLabel + ' · ' + (areaName || city)}</p>
-        <p className="small muted">{travel ? (isId ? 'Kelayakan dicek untuk setiap tujuan. Tujuan, jadwal, profesional, pengaturan dan harga lengkap disepakati secara tertulis dalam proposal.' : 'Feasibility is checked for each destination. The destination, schedule, professional, arrangements and full price are agreed in writing in the proposal.') : t.travel}</p>
-        <p className="small muted">{t.avail}</p>
-        <div className="cluster">
-          <button type="button" className="button button-outline-light" disabled={sending} onClick={() => void sendEmail()}>{sending ? t.sendBusy : t.send}</button>
-          <a className="button button-primary" href={whatsappDraftUrl(message)} target="_blank" rel="noreferrer" onClick={() => { trackWhatsApp('quote_request', { service, city }); trackEvent('quote_request_used', { service, city }) }}><MessageCircle size={16} />{t.wa}</a>
-          <CopyButton value={message} label={t.copy} />
+        <p className="small quote-privacy">
+          {t.privacy}
+          <Link to="/privacy">{t.privacyLink}</Link>.
+        </p>
+        <div className="cluster quote-actions">
+          <button type="submit" className="button button-primary" disabled={sending}>{sending ? t.sendBusy : t.send}</button>
+          <a
+            className="button button-outline"
+            href={whatsappDraftUrl(message)}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => { trackWhatsApp('quote_request', { service: service || 'unspecified', city }); trackEvent('quote_request_used', { service: service || 'unspecified', city }) }}
+          >
+            <MessageCircle size={16} />
+            {t.wa}
+          </a>
         </div>
         <EnquiryNote text={notice} tone={noticeTone} />
-      </aside>
+      </form>
     </div>
   )
 }

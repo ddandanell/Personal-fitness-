@@ -316,6 +316,18 @@
       ],
       "anchor": "how to book a personal trainer at home"
     },
+    "/id/kontak": {
+      "type": "conversion",
+      "money": false,
+      "status": "live",
+      "priority": "P3",
+      "primary": "hubungi personalfitness.id whatsapp",
+      "secondary": [
+        "kontak personalfitness.id",
+        "whatsapp personal trainer bali"
+      ],
+      "anchor": "hubungi kami via WhatsApp"
+    },
     "/id": {
       "type": "home",
       "money": true,

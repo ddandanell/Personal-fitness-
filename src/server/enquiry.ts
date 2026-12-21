@@ -3,7 +3,7 @@ import { extractAddress, safeFromHeader, smtpSend, type OutboundMail } from './s
 import { storeEnquiry } from './supabaseStore.js'
 
 export type EnquiryKind = 'contact' | 'quote' | 'partner' | 'schedule'
-export type EnquiryCode = 'invalid' | 'missing_name' | 'invalid_email' | 'missing_message' | 'invalid_kind' | 'unavailable' | 'rate' | 'forbidden' | 'send_failed'
+export type EnquiryCode = 'invalid' | 'missing_name' | 'invalid_email' | 'missing_contact' | 'missing_message' | 'invalid_kind' | 'unavailable' | 'rate' | 'forbidden' | 'send_failed'
 
 type EnquiryEnv = NodeJS.ProcessEnv
 
@@ -83,8 +83,11 @@ function parseEnquiry(raw: unknown): { ok: true; value: ParsedEnquiry } | { ok: 
   if (!KINDS.has(kind)) return { ok: false, code: 'invalid_kind', error: 'Check the form and try again.' }
   const name = cleanLine(input.name, 100)
   if (name.length < 1) return { ok: false, code: 'missing_name', error: 'Add your name.' }
-  const email = extractAddress(cleanLine(input.email, 180))
-  if (!email) return { ok: false, code: 'invalid_email', error: 'Add a valid email address so we can reply.' }
+  const emailRaw = cleanLine(input.email, 180)
+  const email = emailRaw ? (extractAddress(emailRaw) || '') : ''
+  const phone = cleanLine(input.phone, 40)
+  if (emailRaw && !email) return { ok: false, code: 'invalid_email', error: 'Add a valid email address so we can reply.' }
+  if (!email && phone.replace(/\D/g, '').length < 8) return { ok: false, code: 'missing_contact', error: 'Add a WhatsApp number or email so we can reply.' }
   const message = String(input.message ?? '').replace(/\r\n/g, '\n').replace(/\r/g, '\n').trim()
   if (message.length < 10 || message.length > 8000) return { ok: false, code: 'missing_message', error: 'Add the practical details of the request.' }
   if (looksLikePaymentCard(message)) return { ok: false, code: 'invalid', error: 'Keep card numbers and long ID numbers out of this message.' }
@@ -96,7 +99,7 @@ function parseEnquiry(raw: unknown): { ok: true; value: ParsedEnquiry } | { ok: 
       kind,
       name,
       email,
-      phone: cleanLine(input.phone, 40),
+      phone,
       company: cleanLine(input.company, 120),
       message,
       page: safePage,
@@ -111,14 +114,14 @@ function mailFor(env: EnquiryEnv, enquiry: ParsedEnquiry): OutboundMail {
   return {
     from,
     to,
-    replyTo: enquiry.email,
+    replyTo: enquiry.email || COMPANY_EMAIL,
     subject: `${labels[enquiry.kind]} enquiry from ${enquiry.name}`.slice(0, 140),
     text: [
       `Website ${labels[enquiry.kind].toLowerCase()} enquiry`,
       `Page: ${enquiry.page || 'not supplied'}`,
       '',
       `Name: ${enquiry.name}`,
-      `Email: ${enquiry.email}`,
+      `Email: ${enquiry.email || '—'}`,
       `Phone: ${enquiry.phone || '—'}`,
       `Company: ${enquiry.company || '—'}`,
       '',

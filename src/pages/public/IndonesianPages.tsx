@@ -5,6 +5,9 @@ import { responsiveSource } from '@/components/EditorialPhoto'
 import { PolicySummary } from '@/components/PolicyLines'
 import { GroupPriceTable, PackPriceTable } from '@/components/PriceTables'
 import QuoteRequest, { type PackSelector } from '@/components/QuoteRequest'
+import { PageIntro } from '@/components/Primitives'
+import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
+import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
@@ -840,6 +843,39 @@ export function IndonesianRemoteIndonesia() {
       ]} />
       <Faqs title="Pertanyaan tentang penugasan terpencil" faqs={faqs} />
       <SolutionsInquiry solutionType="remote-indonesia" heading="Minta proposal penugasan terpencil" subheading="Sebutkan tujuan, tanggal dan jumlah orang. Kami mengecek kelayakan dan membalas dengan proposal tertulis." />
+    </div>
+  )
+}
+
+/* -------------------------------- /id/kontak -------------------------------- */
+
+export function IndonesianContact() {
+  return (
+    <div lang="id">
+      <PageIntro
+        eyebrow="Kontak"
+        title="Hubungi PersonalFitness.id via WhatsApp"
+        description="Kirim nama, lokasi dan sesi yang Anda mau. Kami balas dengan kutipan tertulis. WhatsApp atau email sudah cukup untuk mulai."
+      >
+        <div className="cluster">
+          <a href="#private-enquiry" className="btn-primary">Minta penawaran tertulis</a>
+          <a href={waGeneral('id')} target="_blank" rel="noopener noreferrer" className="btn-whatsapp" onClick={() => trackWhatsApp('id_contact')}>WhatsApp {WHATSAPP_DISPLAY}</a>
+        </div>
+      </PageIntro>
+      <section className="sol-section" id="private-enquiry">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <p className="sol-eyebrow">Permintaan singkat</p>
+              <h2>Nama, lokasi, dan catatan singkat sudah cukup.</h2>
+              <p className="sol-lead">Isi WhatsApp atau email. Pilih Bali, Jakarta, atau Indonesia lainnya, lalu kirim. Tidak ada yang dipesan sampai Anda menerima kutipan tertulis.</p>
+            </div>
+          </div>
+          <QuoteRequest />
+          <p className="small muted">Email <a href={COMPANY_EMAIL_HREF}>{COMPANY_EMAIL}</a>. WhatsApp {WHATSAPP_DISPLAY}. Balasan 08.00–20.00 waktu Bali.</p>
+          <div style={{ marginTop: '1.25rem' }}><PolicySummary lang="id" /></div>
+        </div>
+      </section>
     </div>
   )
 }

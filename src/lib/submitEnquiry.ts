@@ -18,7 +18,8 @@ const unavailable = `We could not send this from the website just now. Email ${C
 
 const english: Record<string, string> = {
   missing_name: 'Add your name.',
-  invalid_email: 'Add a valid email address so we can reply.',
+  invalid_email: 'Add a valid email address, or a WhatsApp number so we can reply.',
+  missing_contact: 'Add a WhatsApp number or email so we can reply.',
   missing_message: 'Add the practical details of the request.',
   invalid_kind: 'Check the form and try again.',
   invalid: 'Check the form and try again.',
@@ -30,7 +31,8 @@ const english: Record<string, string> = {
 
 const indonesian: Record<string, string> = {
   missing_name: 'Isi nama Anda.',
-  invalid_email: 'Isi email yang valid agar kami bisa membalas.',
+  invalid_email: 'Isi email yang valid, atau nomor WhatsApp agar kami bisa membalas.',
+  missing_contact: 'Isi nomor WhatsApp atau email agar kami bisa membalas.',
   missing_message: 'Lengkapi detail praktis permintaannya.',
   invalid_kind: 'Periksa formulirnya, lalu coba lagi.',
   invalid: 'Periksa formulirnya, lalu coba lagi.',

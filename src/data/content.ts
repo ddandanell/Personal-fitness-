@@ -121,6 +121,7 @@ export const pageMeta: Record<string, [string, string]> = {
   '/reviews': ['Guest Notes', 'What people notice when the quote, access and session actually match.'],
   '/faq': ['Personal Trainer Bali and Jakarta FAQ', 'How packages are quoted, which areas are in-zone, extra people, cancellation and what we will not book.'],
   '/contact': ['Book via WhatsApp, Personal Trainer Bali and Jakarta', 'Request a quote and continue in WhatsApp +62 811-3803-488. Nothing is booked until the written quote is accepted.'],
+  '/id/kontak': ['Hubungi Kami via WhatsApp Bali Jakarta', 'Hubungi PersonalFitness.id via WhatsApp atau email untuk sesi privat di Bali dan Jakarta. Kutipan tertulis sebelum Anda membayar. Balasan 08.00-20.00 WITA.'],
   '/resources': ['Personal Trainer Bali and Jakarta Guides', 'Personal trainer Bali and Jakarta guides, private yoga, mat Pilates, boxing, meditation, quotes and programmes.'],
   '/blog': ['Blog', 'Personal trainer Bali and Jakarta guides, private yoga, mat Pilates, quotes and programmes.'],
   '/privacy': ['Privacy Notice', 'What this website stores, what WhatsApp is for, and what never belongs in chat.'],

@@ -252,6 +252,15 @@ const hubs: SeoRecord[] = [
     crumbs: [HOME, { to: '/contact', label: 'Contact' }],
   },
   {
+    path: '/id/kontak',
+    primaryKeyword: 'hubungi personalfitness.id whatsapp',
+    title: 'Hubungi Kami via WhatsApp Bali Jakarta | PersonalFitness.id',
+    description: 'Hubungi PersonalFitness.id via WhatsApp atau email untuk sesi privat di Bali dan Jakarta. Kutipan tertulis sebelum Anda membayar. Balasan 08.00-20.00 WITA.',
+    group: 'page', lastmod: '2026-12-21',
+    related: [{ to: '/id', label: 'Beranda Indonesia' }, { to: '/id/harga', label: 'Harga' }, { to: '/id/paket-personal', label: 'Paket personal' }, { to: '/contact', label: 'English contact' }],
+    crumbs: [{ to: '/id', label: 'Bahasa Indonesia' }, { to: '/id/kontak', label: 'Kontak' }],
+  },
+  {
     path: '/about',
     primaryKeyword: 'PersonalFitness.id private fitness company',
     title: 'About PersonalFitness.id',

@@ -16,19 +16,23 @@ export function PageIntro({ eyebrow, title, description, children }: {
 }) {
   const { pathname } = useLocation()
   const override = seoOverride(pathname)
-  const photo = pageImage(pathname)
+  const photo = pageImage(pathname) || {
+    src: '/images/editorial/home.webp',
+    alt: 'A private fitness session at a villa or home',
+    width: 1440,
+    height: 960,
+    origin: 'generated-illustration',
+  }
   return (
-    <section className={'page-intro' + (photo ? ' page-intro--media' : '')}>
-      <div className={'shell page-intro-grid' + (photo ? ' page-intro-grid--media' : '')}>
+    <section className="page-intro page-intro--media">
+      <div className="shell page-intro-grid page-intro-grid--media">
         <div className="page-intro-main">
           <div className="page-intro-heading"><Eyebrow>{eyebrow}</Eyebrow><h1>{override?.h1 || title}</h1></div>
           <div className="page-intro-copy"><p>{override?.intro ? <IntroText text={override.intro} /> : description}</p>{children}</div>
         </div>
-        {photo && (
-          <figure className="page-intro-media">
-            <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="100vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
-          </figure>
-        )}
+        <figure className="page-intro-media">
+          <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="100vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
+        </figure>
       </div>
     </section>
   )

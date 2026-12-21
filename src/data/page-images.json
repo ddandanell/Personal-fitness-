@@ -985,5 +985,110 @@
     "width": 1440,
     "height": 1080,
     "origin": "generated-illustration"
+  },
+  "/contact": {
+    "src": "/images/editorial/can-i-get-a-personal-trainer-to-my-villa-bali-couple.webp",
+    "alt": "A couple talking with a trainer about a private villa session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/id/kontak": {
+    "src": "/images/editorial/home-workout-rainy-season-bali-living-room.webp",
+    "alt": "Latihan privat di ruang tamu villa saat musim hujan",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/faq": {
+    "src": "/images/editorial/mat-pilates-couple-ubud-villa-living-room.webp",
+    "alt": "A couple preparing mats for a private session in a villa living room",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/resources": {
+    "src": "/images/editorial/personal-trainer-apartemen-jakarta-sesi-band.webp",
+    "alt": "A trainer coaching a resistance-band session in a Jakarta apartment",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/services": {
+    "src": "/images/editorial/one-week-vs-two-week-private-training-2.webp",
+    "alt": "A trainer planning a short private training stay with an adult client",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/team": {
+    "src": "/images/editorial/villa-hotel-partners.webp",
+    "alt": "Instructors preparing a villa session space for arriving guests",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/partner-terms": {
+    "src": "/images/editorial/hotel-villa-yacht-training-space-2.webp",
+    "alt": "A prepared training space in a villa, hotel or yacht setting",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/privacy": {
+    "src": "/images/editorial/travel-training-enquiry-template-2.webp",
+    "alt": "A guest writing a practical enquiry for a private session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/terms": {
+    "src": "/images/editorial/travel-trainer-vs-local-or-online-2.webp",
+    "alt": "A trainer discussing session arrangements with an adult client",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/refunds-rescheduling": {
+    "src": "/images/editorial/travel-training-weather-cancellation-changes-2.webp",
+    "alt": "A trainer reviewing a schedule change before a private session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/safety": {
+    "src": "/images/editorial/travel-training-equipment-packing-list-2.webp",
+    "alt": "Portable training equipment packed for a safe home session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/editorial-policy": {
+    "src": "/images/editorial/what-a-travel-personal-trainer-does-2.webp",
+    "alt": "A trainer preparing notes before a private session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/swimming": {
+    "src": "/images/editorial/keep-training-routine-while-travelling-2.webp",
+    "alt": "An adult keeping a simple training routine while travelling",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/nutrition-consultation": {
+    "src": "/images/editorial/one-week-yacht-wellness-programme-2.webp",
+    "alt": "A calm wellness setting prepared for a private session",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
+  },
+  "/physiotherapy": {
+    "src": "/images/editorial/captains-brokers-onboard-wellness-brief-2.webp",
+    "alt": "A coordinator reviewing a private wellness brief",
+    "width": 1440,
+    "height": 960,
+    "origin": "generated-illustration"
   }
 }

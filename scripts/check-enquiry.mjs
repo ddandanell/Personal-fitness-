@@ -148,6 +148,31 @@ try {
   })
   assert.equal(storeFailed.status, 200)
 
+  const phoneOnly = await enquiry.handleEnquiry({
+    kind: 'quote',
+    name: 'Ada',
+    email: '',
+    phone: '+62 812-3456-7890',
+    message: 'Hi PersonalFitness.id, I would like a written quote for morning yoga in Canggu.',
+    page: '/contact',
+  }, {
+    env: { RESEND_API_KEY: 'x' },
+    ip: '203.0.113.80',
+    origin: 'https://www.personalfitness.id',
+    send: async (mail) => { sent = mail },
+  })
+  assert.equal(phoneOnly.status, 200)
+  assert.equal(sent.replyTo, email)
+  assert.equal(sent.text.includes('+62 812-3456-7890'), true)
+
+  const missingContact = await enquiry.handleEnquiry({ ...valid, email: '', phone: '' }, {
+    env: {},
+    ip: '203.0.113.81',
+    origin: 'https://www.personalfitness.id',
+  })
+  assert.equal(missingContact.status, 400)
+  assert.equal(missingContact.body.code, 'missing_contact')
+
   const savedNoMail = await enquiry.handleEnquiry(valid, {
     env: {},
     ip: '203.0.113.74',

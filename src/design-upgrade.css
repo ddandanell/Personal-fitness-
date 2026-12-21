@@ -270,7 +270,7 @@ svg.lucide {
   }
 }
 
-/* Keep the menu button on screen. The language switch stays in the mobile menu. */
+/* Keep the menu button and compact language toggle on screen. */
 @media (max-width: 420px) {
   .site-header .header-actions > .lang-switch {
     display: none;
@@ -503,7 +503,8 @@ svg.lucide {
 .desktop-nav-accordion {
   display: flex;
   align-items: center;
-  gap: 0;
+  justify-content: center;
+  gap: clamp(10px, 1.4vw, 22px);
 }
 
 .nav-accordion-header {
@@ -568,23 +569,69 @@ svg.lucide {
   position: relative;
 }
 
+.desktop-nav .nav-dropdown::after {
+  content: '';
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  top: 100%;
+  height: 14px;
+}
+
+.desktop-nav .nav-accordion-trigger {
+  width: auto;
+  min-height: 44px;
+  padding: 26px 0 24px;
+  justify-content: flex-start;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.desktop-nav .nav-accordion-chevron {
+  width: 14px;
+  height: 14px;
+  opacity: 0.72;
+}
+
 .desktop-nav .nav-accordion-content.nav-dropdown-menu {
   position: absolute;
-  top: calc(100% - 4px);
-  left: -18px;
-  width: 340px;
-  opacity: 1;
-  transform: none;
+  top: calc(100% - 2px);
+  left: -14px;
+  width: min(320px, 72vw);
+  padding: 10px 8px 8px;
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  transform: translateY(6px);
+  animation: none;
+  height: auto !important;
 }
 
 .desktop-nav .nav-accordion-content.nav-dropdown-menu[data-state='open'] {
   visibility: visible;
   pointer-events: auto;
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .desktop-nav .nav-accordion-content[data-state='closed'] {
   visibility: hidden;
   pointer-events: none;
+  height: auto !important;
+  animation: none;
+}
+
+.desktop-nav .nav-dropdown-item {
+  min-height: 42px;
+  padding: 10px 12px;
+}
+
+.desktop-nav .nav-dropdown-item strong {
+  font-size: 0.86rem;
 }
 
 .mobile-sheet:not(.is-open) {
@@ -764,7 +811,8 @@ svg.lucide {
 .app-shell main .sales-hero::before,
 .app-shell main .sol-hero::before,
 .app-shell main .page-intro--media::before,
-.app-shell main .partner-hero::before {
+.app-shell main .partner-hero::before,
+.app-shell main .not-found:has(.page-intro-media)::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -810,7 +858,8 @@ svg.lucide {
 .app-shell main .sales-hero-copy,
 .app-shell main .sol-hero-grid > :first-child,
 .app-shell main .page-intro-main,
-.app-shell main .partner-hero-top > div {
+.app-shell main .partner-hero-top > div,
+.app-shell main .not-found > .content-shell {
   position: relative;
   z-index: 2;
   max-width: 720px;
@@ -833,7 +882,8 @@ svg.lucide {
 .app-shell main .sales-hero .hero-session-image .session-image,
 .app-shell main .sol-hero-media,
 .app-shell main .page-intro-media,
-.app-shell main .partner-hero > .shell:last-child {
+.app-shell main .partner-hero > .shell:last-child,
+.app-shell main .not-found > .page-intro-media {
   position: absolute;
   inset: 0;
   z-index: 0;
@@ -849,7 +899,8 @@ svg.lucide {
 .app-shell main .sales-hero .hero-session-image img,
 .app-shell main .sol-hero-media img,
 .app-shell main .page-intro-media img,
-.app-shell main .partner-hero-photo {
+.app-shell main .partner-hero-photo,
+.app-shell main .not-found > .page-intro-media img {
   display: block;
   width: 100%;
   height: 100%;
@@ -873,16 +924,33 @@ svg.lucide {
   color: #f7f4ee;
 }
 
-.app-shell main .hero-lede,
-.app-shell main .sol-lead,
-.app-shell main .page-intro-copy > p,
+.app-shell main .sales-hero .hero-lede,
+.app-shell main .sol-hero .sol-lead,
+.app-shell main .page-intro .page-intro-copy > p,
 .app-shell main .partner-hero .large-copy,
 .app-shell main .partner-hero-top > div:last-child > p:not(.large-copy),
 .app-shell main .not-found p,
-.app-shell main .hero-micro,
+.app-shell main .sales-hero .hero-micro,
 .app-shell main .partner-hero-note,
 .app-shell main .partner-hero .small {
   color: #e4e0d8;
+}
+
+.app-shell main .sol-section:not(.sol-section--dark) .sol-lead,
+.app-shell main .section:not(.section-dark) .sol-lead,
+.app-shell main .journey-cover .sol-lead,
+.app-shell main .journey-cover .large-copy,
+.app-shell main .journey-cover p,
+.app-shell main .sol-card p,
+.app-shell main .sol-card-tag {
+  color: #3a3f3b;
+}
+
+.app-shell main .sol-section--dark .sol-lead,
+.app-shell main .section-dark .sol-lead,
+.app-shell main .sol-section--dark p,
+.app-shell main .section-dark p {
+  color: #d7ddd8;
 }
 
 .app-shell main .sales-hero .eyebrow,

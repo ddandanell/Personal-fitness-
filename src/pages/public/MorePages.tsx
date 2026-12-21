@@ -958,7 +958,7 @@ export function ContactPage() {
               <Eyebrow>Pack or group brief</Eyebrow>
               <h2>Request a written quote for your villa, home or hotel.</h2>
               <p className="sol-lead">
-                Keep card numbers, ID photos and detailed medical files out of this form and WhatsApp. Your area, window, headcount and a one-line goal are enough.
+                Name, WhatsApp or email, and where you are is enough to start. Keep card numbers, ID photos and detailed medical files out of this form and WhatsApp.
               </p>
             </div>
           </div>
