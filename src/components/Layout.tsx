@@ -259,10 +259,16 @@ export default function Layout({ children }: { children?: ReactNode }) {
   useEffect(() => {
     if (!menuOpen) return
     const root = mobileNavRef.current
-    if (!root) return
-    const focusable = () => [...root.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+    const header = document.querySelector<HTMLElement>('.site-header')
+    if (!root || !header) return
+    const isShown = (el: HTMLElement) => el.getClientRects().length > 0
+    const focusable = () => {
+      const headerItems = [...header.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')].filter(isShown)
+      const drawerItems = [...root.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter((el) => isShown(el) && !el.closest('.nav-accordion-content[data-state="closed"]'))
+      return [...headerItems, ...drawerItems]
+    }
     const items = focusable()
-    items[0]?.focus()
+    items.find((el) => root.contains(el))?.focus()
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key !== 'Tab') return
       const list = focusable()
@@ -277,10 +283,11 @@ export default function Layout({ children }: { children?: ReactNode }) {
         first.focus()
       }
     }
-    root.addEventListener('keydown', onKeyDown)
+    document.addEventListener('keydown', onKeyDown)
+    const menuButton = menuButtonRef.current
     return () => {
-      root.removeEventListener('keydown', onKeyDown)
-      menuButtonRef.current?.focus()
+      document.removeEventListener('keydown', onKeyDown)
+      menuButton?.focus()
     }
   }, [menuOpen])
 
@@ -393,11 +400,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           <button className="mobile-sheet-backdrop" type="button" aria-label={isId ? 'Tutup menu' : 'Close menu'} onClick={closeMenu} />
           <nav ref={mobileNavRef} id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
             <div className="mobile-nav-head">
-              <Link to={homePath} className="brand" aria-label={homeLabel} onClick={goHome}>
-                <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
-                <span>PersonalFitness<b>.id</b></span>
-              </Link>
-              <p className="sr-only" id="mobile-navigation-title">Menu</p>
+              <p className="eyebrow" id="mobile-navigation-title">Menu</p>
               <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
                 <Link to={switchTo.en} hrefLang="en" lang="en" className={isId ? undefined : 'is-current'} aria-current={isId ? undefined : 'true'} onClick={closeMenu}>EN</Link>
                 <span aria-hidden="true">|</span>
