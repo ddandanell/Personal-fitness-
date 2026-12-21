@@ -29,7 +29,7 @@ export function PackPriceTable({ lang = 'en', serviceSlug }: { lang?: Lang; serv
   const tiers: TierId[] = only ? [only] : TIER_IDS
   return (
     <div className="price-block">
-      <div className="price-scroll">
+      <div className="price-scroll" tabIndex={0}>
         <table className="wellness-price-table pack-price-table">
           <thead>
             <tr>
@@ -65,7 +65,7 @@ export function GroupPriceTable({ lang = 'en' }: { lang?: Lang }) {
   const t = copy[lang]
   return (
     <div className="price-block">
-      <div className="price-scroll">
+      <div className="price-scroll" tabIndex={0}>
         <table className="wellness-price-table group-price-table">
           <thead><tr><th>{t.groupHead}</th><th>{t.groupPrice}</th></tr></thead>
           <tbody>

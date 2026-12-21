@@ -136,7 +136,7 @@ export function TravelTrainerPage() {
       <section className="section">
         <div className="shell">
           <SectionTitle eyebrow="Choose the right format" title="Travel personal trainer vs. local sessions vs. online coaching" copy="A dedicated travel assignment gives you one professional and one plan across moving stops. When a simpler format fits your trip better, we will tell you." />
-          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem' }}>
               <thead>
                 <tr>
@@ -213,7 +213,7 @@ export function TravelTrainerPage() {
             <h2>What changes the total?</h2>
             <p>We do not hide multi-day travel costs inside an arbitrary session rate. Every cost component appears on its own line in your written proposal before you accept. Review <Link to="/pricing">how packages and quotes work</Link> for Bali and Jakarta stays.</p>
           </div>
-          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
               <thead>
                 <tr>
@@ -323,7 +323,7 @@ export function YachtTrainerPage() {
       <section className="section">
         <div className="shell">
           <SectionTitle eyebrow="Sample onboard rhythm" title="How a one-week yacht wellness programme typically runs" copy="Every charter schedule adapts to anchorages, dive or shore excursions, sea state, and the captain's daily briefing. Below is a realistic seven-day structure for 2–6 active guests." />
-          <div className="table-scroll" style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
               <thead>
                 <tr>

@@ -4,7 +4,6 @@ import { Link } from 'react-router'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import {
   HUB_PILLARS,
   HUB_STANDARDS,
@@ -69,7 +68,7 @@ export function SolutionsHub() {
             <img
               src={photo.src}
               srcSet={responsiveSource(photo.src)}
-              sizes="(max-width: 900px) 92vw, 46vw"
+              sizes="100vw"
               alt={photo.alt}
               width={photo.width}
               height={photo.height}
@@ -77,7 +76,6 @@ export function SolutionsHub() {
               decoding="async"
               fetchPriority="high"
             />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
           </figure>
         </div>
       </section>
@@ -120,7 +118,7 @@ export function SolutionsHub() {
           <div style={{ marginTop: '3rem' }}>
             <p className="sol-eyebrow">Track Comparison</p>
             <h2 style={{ marginBottom: '1rem' }}>Compare scope, billing, and lead time across all five tracks</h2>
-            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                 <thead>
                   <tr>

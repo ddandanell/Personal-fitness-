@@ -5,7 +5,6 @@ import { responsiveSource } from '@/components/EditorialPhoto'
 import { PolicySummary } from '@/components/PolicyLines'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
 import { seoOverride } from '@/data/seoOverrides'
 import { SOLUTION_PHOTOS, solutionServiceJsonLd } from '@/data/solutions'
@@ -56,8 +55,7 @@ export default function SolutionsPropertyManagers() {
             </div>
           </div>
           <figure className="sol-hero-media">
-            <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="(max-width: 900px) 92vw, 46vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
+            <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="100vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
           </figure>
         </div>
       </section>

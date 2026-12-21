@@ -1,0 +1,61 @@
+import * as Accordion from '@radix-ui/react-accordion'
+import { ChevronDown } from 'lucide-react'
+import type { ReactNode } from 'react'
+
+export function NavAccordion({
+  value,
+  onValueChange,
+  className,
+  children,
+}: {
+  value: string
+  onValueChange: (value: string) => void
+  className?: string
+  children: ReactNode
+}) {
+  return (
+    <Accordion.Root
+      type="single"
+      collapsible
+      value={value}
+      onValueChange={onValueChange}
+      className={className}
+    >
+      {children}
+    </Accordion.Root>
+  )
+}
+
+export function NavAccordionItem({
+  value,
+  label,
+  active = false,
+  className,
+  triggerClassName,
+  contentClassName,
+  children,
+}: {
+  value: string
+  label: ReactNode
+  active?: boolean
+  className?: string
+  triggerClassName?: string
+  contentClassName?: string
+  children: ReactNode
+}) {
+  return (
+    <Accordion.Item value={value} className={className}>
+      <Accordion.Header asChild>
+        <div className="nav-accordion-header">
+          <Accordion.Trigger className={'nav-accordion-trigger' + (active ? ' nav-active' : '') + (triggerClassName ? ' ' + triggerClassName : '')}>
+            <span>{label}</span>
+            <ChevronDown size={18} className="nav-accordion-chevron" aria-hidden="true" />
+          </Accordion.Trigger>
+        </div>
+      </Accordion.Header>
+      <Accordion.Content forceMount className={'nav-accordion-content' + (contentClassName ? ' ' + contentClassName : '')}>
+        <div className="nav-accordion-panel">{children}</div>
+      </Accordion.Content>
+    </Accordion.Item>
+  )
+}
