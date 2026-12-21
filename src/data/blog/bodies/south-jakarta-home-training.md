@@ -76,5 +76,5 @@ Read the [private strength training service details](/personal-training) before 
 
 ## Practical notes for South Jakarta homes
 
-South Jakarta homes range from landed houses with garages to high-rise apartments with strict lobby rules. Tell us which one you live in. For a house, say where the professional should park and which room has the most floor. For a tower, share the tower name, the floor and any registration the building needs. Traffic around Kemang, Senopati and SCBD is heavy at peak times, so a window slightly outside rush hour makes the visit calmer for everyone.
+South Jakarta homes range from landed houses with garages to high-rise apartments with strict lobby rules. Tell us which one you live in. For a house, say where the instructor should park and which room has the most floor. For a tower, share the tower name, the floor and any registration the building needs. Traffic around Kemang, Senopati and SCBD is heavy at peak times, so a window slightly outside rush hour makes the visit calmer for everyone.
 

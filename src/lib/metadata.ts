@@ -11,7 +11,7 @@ import { seoOverride } from '@/data/seoOverrides'
 import { languagePairFor } from '@/data/languagePairs'
 
 const OG_BY_PATH: Record<string, { src: string; alt: string; width: string; height: string }> = {
-  '/services': { src: '/images/editorial/core-personal-training.webp', alt: 'Private private strength training at home', width: '1440', height: '960' },
+  '/services': { src: '/images/editorial/core-personal-training.webp', alt: 'Private strength training at home', width: '1440', height: '960' },
   '/resources': { src: '/images/editorial/how-it-works.webp', alt: 'Planning a private home session', width: '1440', height: '960' },
   '/contact': { src: '/images/editorial/pricing.webp', alt: 'Discussing a private session quote', width: '1440', height: '960' },
   '/faq': { src: '/images/editorial/about.webp', alt: 'Coordinator discussing a private session', width: '1440', height: '960' },

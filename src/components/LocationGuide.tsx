@@ -35,8 +35,8 @@ function locationBlocks(area: Area, localPlan = false): Block[] {
       : 'a villa indoor room, a shaded deck or a cleared living space'
   const typical = area.bestFor.length ? area.bestFor.join('; ') : 'private training, yoga or a quiet sit'
   const localLead = `${area.copy || `Published ${area.city} sessions run at an agreed ${venue}.`} Rooms that usually work in ${area.name}: ${venueNote}. Typical requests here: ${typical}. ${area.driveNote}`
-  const yogaLead = `Quiet floor space in ${area.name} matters more than a view. ${area.venues[1] || area.venues[0] || venueNote} is the usual yoga or meditation setup when two people can sit or stand without blocking a corridor.`
-  const pilatesLead = `Mat work in ${area.name} needs a dry, even floor. ${area.copy || 'Move furniture first; a reformer is not part of these sessions.'}`
+  const yogaLead = `Quiet floor space in ${area.name} matters more than a view. ${area.venues[1] || area.venues[0] || venueNote} are a usual yoga or meditation setup when two people can sit or stand without blocking a corridor.`
+  const pilatesLead = `Mat work in ${area.name} needs a dry, even floor. Move furniture first. A reformer is not part of these sessions.`
   const boxingLead = `Pad-only boxing in ${area.name} follows a space and noise check. ${area.driveNote || 'Allow extra time if access is gated.'} Ceiling height, nearby glass and neighbours decide whether the sessions can run.`
   return [
     { title: brief[0], body: brief[1] },
