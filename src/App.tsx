@@ -13,7 +13,7 @@ import { CityPage, CityOrAreaOrService } from '@/pages/public/CityPages'
 import { AboutPage, ContactPage, FaqPage, LegalPage, PricingPage, Programmes, ServiceAreas, ServicesHub, Standards } from '@/pages/public/MorePages'
 import { BlogArticle, BlogIndex } from '@/pages/public/Blog'
 import HowItWorksPage from '@/pages/public/WellnessHowItWorks'
-import { IndonesianGroupSessions, IndonesianPersonalPacks, IndonesianPricing, IndonesianSolutionsHub, IndonesianCorporate, IndonesianRetreats, IndonesianPropertyManagers, IndonesianTravelAgencies, IndonesianRemoteIndonesia } from '@/pages/public/IndonesianPages'
+import { IndonesianGroupSessions, IndonesianPersonalPacks, IndonesianPricing, IndonesianSolutionsHub, IndonesianCorporate, IndonesianRetreats, IndonesianPropertyManagers, IndonesianTravelAgencies, IndonesianRemoteIndonesia, IndonesianContact } from '@/pages/public/IndonesianPages'
 import PartnerTerms from '@/pages/public/PartnerTerms'
 import PartnerMenu from '@/pages/public/PartnerMenu'
 import Team from '@/pages/public/Team'
@@ -68,6 +68,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/id" element={<IndonesianHome />} />
           <Route path="/id/harga" element={<IndonesianPricing />} />
+          <Route path="/id/kontak" element={<IndonesianContact />} />
           <Route path="/id/sesi-grup" element={<IndonesianGroupSessions />} />
           <Route path="/id/paket-personal" element={<IndonesianPersonalPacks />} />
           <Route path="/id/solusi" element={<IndonesianSolutionsHub />} />

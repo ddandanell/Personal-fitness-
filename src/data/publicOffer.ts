@@ -114,6 +114,7 @@ export const indexableStaticPaths = [
   '/yacht-personal-trainer',
   '/how-it-works',
   '/contact',
+  '/id/kontak',
   '/about',
   '/faq',
   '/bali',

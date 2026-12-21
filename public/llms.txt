@@ -46,6 +46,7 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 - https://www.personalfitness.id/how-it-works
 - https://www.personalfitness.id/resources
 - https://www.personalfitness.id/contact
+- https://www.personalfitness.id/id/kontak
 - https://www.personalfitness.id/about
 - https://www.personalfitness.id/faq
 - https://www.personalfitness.id/partner-terms

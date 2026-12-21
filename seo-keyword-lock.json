@@ -13,6 +13,11 @@
       "role": "hub-or-service",
       "commercialOwner": "/id"
     },
+    "/id/kontak": {
+      "primaryKeyword": "hubungi personalfitness.id whatsapp",
+      "role": "hub-or-service",
+      "commercialOwner": "/id/kontak"
+    },
     "/services": {
       "primaryKeyword": "private wellness services at home",
       "role": "hub-or-service",

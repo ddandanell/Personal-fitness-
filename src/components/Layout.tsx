@@ -15,147 +15,17 @@ import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
 import { isIndonesianPath, languageSwitchTargets } from '@/data/languagePairs'
+import { groupIsActive, navGroupsFor } from '@/data/navGroups'
+import { solutionsLinks, solutionsLinksId } from '@/data/navSolutions'
 import { NavAccordion, NavAccordionItem } from './NavAccordion'
-
-const locationsLinks = [
-  { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
-  { to: '/jakarta', label: 'Jakarta', desc: 'South & Central Jakarta, SCBD, Senopati, Thamrin & PIK' },
-  { to: '/service-areas', label: 'All Service Areas', desc: 'Full Bali and Jakarta coverage directory' },
-]
-
-const locationsLinksId = [
-  { to: '/bali', label: 'Bali', desc: 'Canggu, Seminyak, Ubud, Sanur & Uluwatu' },
-  { to: '/jakarta', label: 'Jakarta', desc: 'Jakarta Selatan & Pusat, SCBD, Senopati, Thamrin & PIK' },
-  { to: '/service-areas', label: 'Semua Lokasi', desc: 'Daftar lengkap wilayah Bali dan Jakarta' },
-]
-
-const solutionsLinks = [
-  { to: '/solutions', label: 'All Solutions', desc: 'For companies & partners across Indonesia' },
-  { to: '/solutions/corporate', label: 'Corporate Wellness', desc: 'Regular team sessions in Bali & Jakarta: pilot, then subscription' },
-  { to: '/solutions/retreats', label: 'Retreats', desc: 'Coaching team, equipment & on-site coordination' },
-  { to: '/solutions/property-managers', label: 'Property Managers', desc: 'Guest sessions at your properties, no work for your team' },
-  { to: '/solutions/travel-agencies', label: 'Travel Agencies & DMCs', desc: 'Group & family wellness packages across itineraries' },
-  { to: '/solutions/remote-indonesia', label: 'Remote Indonesia', desc: 'Our instructors on yachts, islands & estates' },
-]
-
-const solutionsLinksId = [
-  { to: '/id/solusi', label: 'Semua Solusi', desc: 'Solusi untuk perusahaan dan mitra di Indonesia' },
-  { to: '/id/solusi/perusahaan', label: 'Wellness Perusahaan', desc: 'Sesi tim rutin di Jakarta & Bali: sesi percobaan, lalu langganan' },
-  { to: '/id/solusi/retreat', label: 'Retreat', desc: 'Tim instruktur, peralatan & pengaturan di lokasi' },
-  { to: '/id/solusi/property-manager', label: 'Pengelola Properti', desc: 'Sesi untuk tamu properti Anda, tanpa pekerjaan bagi tim Anda' },
-  { to: '/id/solusi/agen-perjalanan', label: 'Agen Perjalanan & DMC', desc: 'Paket wellness grup & keluarga selama perjalanan' },
-  { to: '/id/solusi/remote-indonesia', label: 'Indonesia Terpencil', desc: 'Instruktur kami di yacht, pulau & estate' },
-]
-
-const mobileGroupsId = [
-  {
-    heading: 'Pesan',
-    links: [
-      ['/id/sesi-grup', 'Sesi grup'],
-      ['/id/paket-personal', 'Paket personal'],
-      ['/id/harga', 'Harga'],
-      ['/id/harga#quote-request', 'Minta penawaran'],
-    ],
-  },
-  {
-    heading: 'Solusi',
-    links: solutionsLinksId.map((item) => [item.to, item.label]),
-  },
-  {
-    heading: 'Layanan',
-    links: [
-      ['/services', 'Semua layanan'],
-      ['/personal-training', 'Latihan kekuatan privat'],
-      ['/private-yoga', 'Yoga privat'],
-      ['/mat-pilates', 'Mat Pilates'],
-      ['/mobility-coaching', 'Mobilitas'],
-      ['/zumba-dance-fitness', 'Zumba & dance fitness'],
-    ],
-  },
-  {
-    heading: 'Info',
-    links: [
-      ['/how-it-works', 'Cara kerja'],
-      ['/about', 'Tentang kami'],
-      ['/faq', 'FAQ'],
-      ['/id/solusi/property-manager', 'Pengelola villa & properti'],
-    ],
-  },
-  {
-    heading: 'Lokasi',
-    links: [
-      ['/service-areas', 'Semua lokasi'],
-      ['/bali', 'Bali'],
-      ['/jakarta', 'Jakarta'],
-      ['/jakarta/south-jakarta', 'Jakarta Selatan'],
-      ['/jakarta/central-jakarta', 'Jakarta Pusat'],
-    ],
-  },
-]
-
-const mobileGroups = [
-  {
-    heading: 'Book',
-    links: [
-      ['/group-sessions', 'Group sessions'],
-      ['/programmes', 'Personal packs'],
-      ['/pricing', 'Pricing'],
-      ['/contact', 'Contact'],
-    ],
-  },
-  {
-    heading: 'Solutions',
-    links: [
-      ['/solutions', 'All Solutions'],
-      ['/solutions/corporate', 'Corporate Wellness'],
-      ['/solutions/retreats', 'Retreats'],
-      ['/solutions/property-managers', 'Property Managers'],
-      ['/solutions/travel-agencies', 'Travel Agencies & DMCs'],
-      ['/solutions/remote-indonesia', 'Remote Indonesia'],
-    ],
-  },
-  {
-    heading: 'Sessions',
-    links: [
-      ['/services', 'All Services'],
-      ['/personal-training', 'Private Strength Training'],
-      ['/private-yoga', 'Private Yoga'],
-      ['/mat-pilates', 'Mat Pilates'],
-      ['/mobility-coaching', 'Mobility Coaching'],
-      ['/zumba-dance-fitness', 'Zumba & Dance Fitness'],
-    ],
-  },
-  {
-    heading: 'Plan & Info',
-    links: [
-      ['/how-it-works', 'How It Works'],
-      ['/about', 'About'],
-      ['/resources', 'Guides'],
-      ['/faq', 'FAQ'],
-    ],
-  },
-  {
-    heading: 'Locations',
-    links: [
-      ['/service-areas', 'All Locations'],
-      ['/bali', 'Bali'],
-      ['/jakarta', 'Jakarta'],
-      ['/jakarta/south-jakarta', 'South Jakarta'],
-      ['/jakarta/central-jakarta', 'Central Jakarta'],
-      ['/jakarta/kemang', 'Kemang'],
-      ['/jakarta/menteng', 'Menteng'],
-    ],
-  },
-]
+import { LanguageCorner } from './LanguageCorner'
 
 export default function Layout({ children }: { children?: ReactNode }) {
   const { pathname, search, hash } = useLocation()
   const isId = isIndonesianPath(pathname) || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta'
   const switchTo = languageSwitchTargets(pathname)
-  const quotePath = !isId ? '/contact' : pathname.startsWith('/id/solusi') ? pathname + '#proposal-form'
-    : (['/id', '/id/harga', '/id/paket-personal', '/id/sesi-grup'].includes(pathname) ? pathname : '/id/harga') + '#quote-request'
-  const isSolutionsActive = isId ? pathname === '/id/solusi' || pathname.startsWith('/id/solusi/') : pathname === '/solutions' || pathname.startsWith('/solutions/')
-  const isLocationsActive = pathname === '/bali' || pathname.startsWith('/bali/') || pathname === '/jakarta' || pathname.startsWith('/jakarta/') || pathname === '/service-areas'
+  const quotePath = !isId ? '/contact' : pathname.startsWith('/id/solusi') ? pathname + '#proposal-form' : '/id/kontak'
+  const navGroups = navGroupsFor(isId)
   const routeKey = pathname + search
   const [openFor, setOpenFor] = useState<string | null>(null)
   const [desktopGroup, setDesktopGroup] = useState('')
@@ -163,6 +33,22 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const desktopNavRef = useRef<HTMLElement>(null)
   const mobileNavRef = useRef<HTMLElement>(null)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
+  const hoverCloseTimer = useRef<number | null>(null)
+
+  const clearHoverClose = () => {
+    if (hoverCloseTimer.current != null) {
+      window.clearTimeout(hoverCloseTimer.current)
+      hoverCloseTimer.current = null
+    }
+  }
+  const openDesktopGroup = (heading: string) => {
+    clearHoverClose()
+    setDesktopGroup(heading)
+  }
+  const scheduleDesktopClose = () => {
+    clearHoverClose()
+    hoverCloseTimer.current = window.setTimeout(() => setDesktopGroup(''), 180)
+  }
 
   const menuOpen = openFor === routeKey
 
@@ -236,6 +122,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
         setOpenFor(null)
         setDesktopGroup('')
         setMobileGroup('')
+        clearHoverClose()
       }
     }
     const onPointerDown = (event: MouseEvent) => {
@@ -248,6 +135,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
     return () => {
       window.removeEventListener('keydown', onKeyDown)
       document.removeEventListener('mousedown', onPointerDown)
+      clearHoverClose()
     }
   }, [])
 
@@ -313,71 +201,41 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
             <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
           </Link>
-          <nav ref={desktopNavRef} className="desktop-nav" aria-label={isId ? 'Navigasi utama' : 'Main navigation'}>
-            <NavLink to={isId ? '/id/sesi-grup' : '/group-sessions'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Sesi grup' : 'Group sessions'}
-            </NavLink>
-            <NavLink to={isId ? '/id/paket-personal' : '/programmes'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Paket personal' : 'Personal packs'}
-            </NavLink>
-            <NavLink to="/services" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Layanan (EN)' : 'Services'}
-            </NavLink>
+          <nav
+            ref={desktopNavRef}
+            className="desktop-nav"
+            aria-label={isId ? 'Navigasi utama' : 'Main navigation'}
+            onMouseLeave={scheduleDesktopClose}
+          >
             <NavAccordion value={desktopGroup} onValueChange={setDesktopGroup} className="desktop-nav-accordion">
-              <NavAccordionItem
-                value="locations"
-                label={isId ? 'Lokasi' : 'Locations'}
-                active={isLocationsActive}
-                className="nav-dropdown"
-                triggerClassName="nav-link nav-dropdown-trigger"
-                contentClassName="nav-dropdown-menu"
-              >
-                {(isId ? locationsLinksId : locationsLinks).map((item, idx) => (
-                  <Link
-                    key={item.to}
-                    to={item.to}
-                    className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
-                    onClick={() => setDesktopGroup('')}
-                  >
-                    <strong>{item.label}{isId && !isIndonesianPath(item.to) ? ' (EN)' : ''}</strong>
-                    <span>{item.desc}</span>
-                  </Link>
-                ))}
-              </NavAccordionItem>
-              <NavAccordionItem
-                value="solutions"
-                label={isId ? 'Solusi' : 'Solutions'}
-                active={isSolutionsActive}
-                className="nav-dropdown"
-                triggerClassName="nav-link nav-dropdown-trigger"
-                contentClassName="nav-dropdown-menu"
-              >
-                {(isId ? solutionsLinksId : solutionsLinks).map((item, idx) => (
-                  <Link
-                    key={item.to}
-                    to={item.to}
-                    className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === item.to ? ' is-current' : '')}
-                    onClick={() => setDesktopGroup('')}
-                  >
-                    <strong>{item.label}{isId && !isIndonesianPath(item.to) ? ' (EN)' : ''}</strong>
-                    <span>{item.desc}</span>
-                  </Link>
-                ))}
-              </NavAccordionItem>
+              {navGroups.map((group) => (
+                <NavAccordionItem
+                  key={group.heading}
+                  value={group.heading}
+                  label={group.heading}
+                  active={groupIsActive(group, pathname)}
+                  className="nav-dropdown"
+                  triggerClassName="nav-link nav-dropdown-trigger"
+                  contentClassName="nav-dropdown-menu"
+                  onMouseEnter={() => openDesktopGroup(group.heading)}
+                  onFocus={() => openDesktopGroup(group.heading)}
+                >
+                  {group.links.map(([to, label], idx) => (
+                    <Link
+                      key={to}
+                      to={to}
+                      className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === to.split('#')[0] ? ' is-current' : '')}
+                      onClick={() => setDesktopGroup('')}
+                    >
+                      <strong>{label}{isId && !isIndonesianPath(to) ? ' (EN)' : ''}</strong>
+                    </Link>
+                  ))}
+                </NavAccordionItem>
+              ))}
             </NavAccordion>
-            <NavLink to={isId ? '/id/harga' : '/pricing'} className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Harga' : 'Pricing'}
-            </NavLink>
-            <NavLink to="/contact" className={({ isActive }) => isActive ? 'nav-link nav-active' : 'nav-link'}>
-              {isId ? 'Kontak (EN)' : 'Contact'}
-            </NavLink>
           </nav>
           <div className="header-actions">
-            <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
-              <Link to={switchTo.en} hrefLang="en" lang="en" className={isId ? undefined : 'is-current'} aria-current={isId ? undefined : 'true'} onClick={closeMenu}>EN</Link>
-              <span aria-hidden="true">|</span>
-              <Link to={switchTo.id} hrefLang="id" lang="id" className={isId ? 'is-current' : undefined} aria-current={isId ? 'true' : undefined} onClick={closeMenu}>ID</Link>
-            </div>
+            <LanguageCorner isId={isId} switchTo={switchTo} menuOpen={menuOpen} onNavigate={closeMenu} />
             <Link to={quotePath} className="button button-primary header-cta">
               <span className="header-cta-full">{isId ? 'Minta penawaran' : 'Get a Quote'}</span>
               <span className="header-cta-short">{isId ? 'Penawaran' : 'Quote'}</span>
@@ -408,7 +266,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               </div>
             </div>
             <NavAccordion value={mobileGroup} onValueChange={setMobileGroup} className="mobile-nav-accordion">
-              {(isId ? mobileGroupsId : mobileGroups).map((group) => (
+              {navGroups.map((group) => (
                 group.links.length === 1 ? (
                   <NavLink key={group.links[0][0]} to={group.links[0][0]} className={({ isActive }) => 'mobile-nav-plain' + (isActive ? ' nav-active' : '')} onClick={closeMenu}>
                     {group.links[0][1]}{isId && !isIndonesianPath(group.links[0][0]) ? ' (EN)' : ''}

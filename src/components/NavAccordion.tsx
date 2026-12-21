@@ -33,6 +33,9 @@ export function NavAccordionItem({
   className,
   triggerClassName,
   contentClassName,
+  onMouseEnter,
+  onMouseLeave,
+  onFocus,
   children,
 }: {
   value: string
@@ -41,13 +44,24 @@ export function NavAccordionItem({
   className?: string
   triggerClassName?: string
   contentClassName?: string
+  onMouseEnter?: () => void
+  onMouseLeave?: () => void
+  onFocus?: () => void
   children: ReactNode
 }) {
   return (
-    <Accordion.Item value={value} className={className}>
+    <Accordion.Item
+      value={value}
+      className={className}
+      onMouseEnter={onMouseEnter}
+      onMouseLeave={onMouseLeave}
+    >
       <Accordion.Header asChild>
         <div className="nav-accordion-header">
-          <Accordion.Trigger className={'nav-accordion-trigger' + (active ? ' nav-active' : '') + (triggerClassName ? ' ' + triggerClassName : '')}>
+          <Accordion.Trigger
+            className={'nav-accordion-trigger' + (active ? ' nav-active' : '') + (triggerClassName ? ' ' + triggerClassName : '')}
+            onFocus={onFocus}
+          >
             <span>{label}</span>
             <ChevronDown size={18} className="nav-accordion-chevron" aria-hidden="true" />
           </Accordion.Trigger>

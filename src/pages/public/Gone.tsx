@@ -4,6 +4,18 @@ import { Link } from 'react-router'
 export default function Gone() {
   return (
     <section className="not-found">
+      <figure className="page-intro-media">
+        <img
+          src="/images/editorial/private-island-personal-trainer-2.webp"
+          srcSet="/images/editorial/private-island-personal-trainer-2-640.webp 640w, /images/editorial/private-island-personal-trainer-2.webp 1440w"
+          sizes="100vw"
+          alt="A quiet private training setting prepared for a home session"
+          width="1440"
+          height="960"
+          loading="eager"
+          decoding="async"
+        />
+      </figure>
       <div className="content-shell">
         <p className="eyebrow">410 / No longer published</p>
         <h1>This page is no longer available.</h1>

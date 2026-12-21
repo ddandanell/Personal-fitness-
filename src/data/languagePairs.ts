@@ -2,6 +2,7 @@
 export const LANGUAGE_PAIRS: ReadonlyArray<readonly [string, string]> = [
   ['/', '/id'],
   ['/pricing', '/id/harga'],
+  ['/contact', '/id/kontak'],
   ['/group-sessions', '/id/sesi-grup'],
   ['/programmes', '/id/paket-personal'],
   ['/solutions', '/id/solusi'],

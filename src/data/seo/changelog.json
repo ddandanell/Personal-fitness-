@@ -5604,6 +5604,18 @@
     "new": "Private yoga at home: a teacher comes to your villa or apartment in Bali and Jakarta for one or two people. Book on WhatsApp for a written quote."
    },
    "evaluateOn": "2027-01-18"
+  },
+  {
+   "date": "2026-12-21",
+   "page": "/id/kontak",
+   "primary": "hubungi personalfitness.id whatsapp",
+   "kind": "new-page",
+   "reason": "Indonesian contact page paired with /contact so visitors can send a short quote request in Bahasa Indonesia.",
+   "title": {
+    "old": "",
+    "new": "Hubungi Kami via WhatsApp Bali Jakarta | PersonalFitness.id"
+   },
+   "evaluateOn": "2027-01-18"
   }
  ]
 }

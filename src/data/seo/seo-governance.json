@@ -111,6 +111,12 @@
       "publish_priority": 100
     },
     {
+      "path": "/id/kontak",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 90
+    },
+    {
       "path": "/id/paket-personal",
       "seo_status": "indexable",
       "redirect_to": null,
