@@ -197,7 +197,7 @@
         "slug": "exercise-assessment-and-written-plan",
         "name": "Exercise assessment and written plan",
         "description": "Review fitness goals and leave with an exercise plan.",
-        "requirement": "Non-diagnostic coaching assessment; specify written deliverable.",
+        "requirement": "A coaching review of goals, with a simple written plan if you ask for one.",
         "durationMin": 90,
         "participants": 1,
         "quoteOnly": false,
@@ -364,7 +364,7 @@
         "slug": "beginner-mat-pilates",
         "name": "Beginner mat Pilates",
         "description": "Learn Pilates fundamentals at a comfortable pace.",
-        "requirement": "A format variant on the main Pilates page.",
+        "requirement": "A Pilates class matched to the people in the room.",
         "durationMin": 60,
         "participants": 1,
         "quoteOnly": false,
@@ -483,7 +483,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/nadia-putri.webp",
-    "imageAlt": "Indonesian professional in a private private barre fitness setting",
+    "imageAlt": "Indonesian professional in a private barre fitness setting",
     "cities": [
       "Bali"
     ],
@@ -619,7 +619,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/lila-prameswari.webp",
-    "imageAlt": "Indonesian professional in a private private yoga setting",
+    "imageAlt": "Indonesian professional in a private yoga setting",
     "cities": [
       "Bali",
       "Jakarta"
@@ -655,7 +655,7 @@
         "slug": "private-vinyasa-yoga",
         "name": "Private Vinyasa yoga",
         "description": "A flowing yoga session matched to pace and ability.",
-        "requirement": "Style variant on the existing private yoga page.",
+        "requirement": "A flowing yoga class matched to pace and ability.",
         "durationMin": 60,
         "participants": 2,
         "quoteOnly": false,
@@ -683,7 +683,7 @@
         "slug": "restorative-yoga",
         "name": "Restorative yoga",
         "description": "A supported and gentle yoga practice with additional props.",
-        "requirement": "Bolsters, blankets and setup included in the approved quote.",
+        "requirement": "Bolsters, blankets and setup are listed on the written quote.",
         "durationMin": 75,
         "participants": 2,
         "quoteOnly": false,
@@ -711,7 +711,7 @@
         "slug": "beginner-yoga",
         "name": "Beginner yoga",
         "description": "Learn foundational positions, breathing and practice habits.",
-        "requirement": "Do not create a duplicate generic SEO page.",
+        "requirement": "A first yoga class that teaches basic shapes, breath and how to practise.",
         "durationMin": 60,
         "participants": 2,
         "quoteOnly": false,
@@ -1464,7 +1464,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/putu-adi.webp",
-    "imageAlt": "Indonesian professional in a private private swimming lessons setting",
+    "imageAlt": "Indonesian professional in a private swimming lessons setting",
     "cities": [
       "Bali"
     ],
@@ -1574,7 +1574,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/putu-adi.webp",
-    "imageAlt": "Indonesian professional in a private private aqua fitness setting",
+    "imageAlt": "Indonesian professional in a private aqua fitness setting",
     "cities": [
       "Bali"
     ],
@@ -1724,7 +1724,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/daniel-hartono.webp",
-    "imageAlt": "Indonesian professional in a private private sport conditioning setting",
+    "imageAlt": "Indonesian professional in a private sport conditioning setting",
     "cities": [
       "Bali"
     ],
@@ -1823,7 +1823,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/dewi-lestari.webp",
-    "imageAlt": "Indonesian professional in a private private massage and bodywork setting",
+    "imageAlt": "Indonesian professional in a private massage and bodywork setting",
     "cities": [
       "Bali"
     ],
@@ -2140,7 +2140,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/rizky-aditya.webp",
-    "imageAlt": "Indonesian professional in a private private recovery sessions setting",
+    "imageAlt": "Indonesian professional in a private recovery sessions setting",
     "cities": [
       "Bali"
     ],
@@ -2551,7 +2551,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/wayan-artha.webp",
-    "imageAlt": "Indonesian professional in a private private sound baths setting",
+    "imageAlt": "Indonesian professional in a private sound baths setting",
     "cities": [
       "Bali"
     ],
@@ -3073,7 +3073,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/made-surya.webp",
-    "imageAlt": "Indonesian professional in a private private healthy cooking classes setting",
+    "imageAlt": "Indonesian professional in a private healthy cooking classes setting",
     "cities": [
       "Bali"
     ],
@@ -3141,7 +3141,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/made-surya.webp",
-    "imageAlt": "Indonesian professional in a private private chef and meal preparation setting",
+    "imageAlt": "Indonesian professional in a private chef and meal preparation setting",
     "cities": [
       "Bali"
     ],
@@ -3704,7 +3704,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/ayu-kartika.webp",
-    "imageAlt": "Indonesian professional in a private private facials and skincare setting",
+    "imageAlt": "Indonesian professional in a private facials and skincare setting",
     "cities": [
       "Bali"
     ],
@@ -3786,7 +3786,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/dewi-lestari.webp",
-    "imageAlt": "Indonesian professional in a private private body spa setting",
+    "imageAlt": "Indonesian professional in a private body spa setting",
     "cities": [
       "Bali"
     ],
@@ -3868,7 +3868,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/services/scalp-spa.webp",
-    "imageAlt": "Indonesian professional in a private private scalp and head spa setting",
+    "imageAlt": "Indonesian professional in a private scalp and head spa setting",
     "cities": [
       "Bali"
     ],
@@ -3936,7 +3936,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/services/private-nail-care.webp",
-    "imageAlt": "Indonesian professional in a private private manicure and pedicure setting",
+    "imageAlt": "Indonesian professional in a private manicure and pedicure setting",
     "cities": [
       "Bali"
     ],
@@ -4046,7 +4046,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/ayu-kartika.webp",
-    "imageAlt": "Indonesian professional in a private private hair styling setting",
+    "imageAlt": "Indonesian professional in a private hair styling setting",
     "cities": [
       "Bali"
     ],
@@ -4388,7 +4388,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/fitri-handayani.webp",
-    "imageAlt": "Indonesian professional in a private private psychology consultation setting",
+    "imageAlt": "Indonesian professional in a private psychology consultation setting",
     "cities": [
       "Bali"
     ],
@@ -4606,7 +4606,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/eka-pranata.webp",
-    "imageAlt": "Indonesian professional in a private private villa wellness mornings setting",
+    "imageAlt": "Indonesian professional in a private villa wellness mornings setting",
     "cities": [
       "Bali"
     ],
@@ -4742,7 +4742,7 @@
       "A clear finish and any practical next steps within professional scope"
     ],
     "image": "/images/professionals/sari-melati.webp",
-    "imageAlt": "Indonesian professional in a private private fitness programmes setting",
+    "imageAlt": "Indonesian professional in a private fitness programmes setting",
     "cities": [
       "Bali"
     ],

@@ -337,7 +337,7 @@ export const areas: Area[] = [
     cluster: 'Canggu to Seminyak cluster',
     travelFee: 0,
     driveNote: 'In-zone. Travel is included for core services.',
-    copy: 'Canggu is the first Bali cluster we coordinate: villas, compounds and rented homes around Berawa, Batu Bolong, Pererenan and Echo Beach. Sessions run in private spaces with permission, not on packed beach clubs.',
+    copy: 'Canggu sessions run in villas, compounds and rented homes around Berawa, Batu Bolong, Pererenan and Echo Beach. Training stays in a private space with permission, not on packed beach clubs.',
     venues: ['Private villas', 'Rented homes with a clear indoor floor', 'Compound gym rooms', 'Shaded decks with neighbour-aware noise'],
     bestFor: ['Sunrise private strength training', 'Couple yoga before the heat', 'Mat Pilates in a living room'],
     services: ['personal-training', 'private-yoga', 'mat-pilates', 'mobility-coaching', 'boxing-fitness', 'guided-meditation', 'zumba-dance-fitness', 'swimming'],
@@ -468,7 +468,7 @@ export const cities: Record<City, {
   Jakarta: {
     slug: 'jakarta',
     headline: 'Home personal trainer in Jakarta.',
-    lede: 'Private private strength training, yoga, mat Pilates, mobility coaching, boxing fitness and guided meditation at your apartment or house. South Jakarta pockets such as Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan, plus Central Jakarta pockets such as Menteng, Gondangdia and Thamrin, are in-zone. North, West and East neighbourhoods are available by request.',
+    lede: 'Private strength training, yoga, mat Pilates, mobility coaching, boxing fitness and guided meditation at your apartment or house. South Jakarta pockets such as Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan, plus Central Jakarta pockets such as Menteng, Gondangdia and Thamrin, are in-zone. North, West and East neighbourhoods are available by request.',
     audience: ['Professionals training before or after work', 'Beginners starting at home', 'Households sharing one coach', 'People who want a four-week block, not a one-off class'],
     clusters: ['South Jakarta in-zone, including Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan', 'Central Jakarta in-zone, including Menteng, Gondangdia and Thamrin', 'North, West, East and BSD by request'],
     notes: [
