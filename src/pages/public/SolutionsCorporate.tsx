@@ -4,7 +4,6 @@ import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import {
   CORPORATE_CADENCES,
   CORPORATE_FAQS,
@@ -67,7 +66,7 @@ export function SolutionsCorporate() {
             <img
               src={photo.src}
               srcSet={responsiveSource(photo.src)}
-              sizes="(max-width: 900px) 92vw, 46vw"
+              sizes="100vw"
               alt={photo.alt}
               width={photo.width}
               height={photo.height}
@@ -75,7 +74,6 @@ export function SolutionsCorporate() {
               decoding="async"
               fetchPriority="high"
             />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
           </figure>
         </div>
       </section>

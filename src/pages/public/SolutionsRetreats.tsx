@@ -4,7 +4,6 @@ import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { responsiveSource } from '@/components/EditorialPhoto'
 import SolutionsInquiry from '@/components/SolutionsInquiry'
 import StructuredData from '@/components/StructuredData'
-import { PHOTO_CAPTION } from '@/data/offerCopy'
 import {
   RETREAT_FAQS,
   RETREAT_FORMATS,
@@ -66,7 +65,7 @@ export function SolutionsRetreats() {
             <img
               src={photo.src}
               srcSet={responsiveSource(photo.src)}
-              sizes="(max-width: 900px) 92vw, 46vw"
+              sizes="100vw"
               alt={photo.alt}
               width={photo.width}
               height={photo.height}
@@ -74,7 +73,6 @@ export function SolutionsRetreats() {
               decoding="async"
               fetchPriority="high"
             />
-            <figcaption className="photo-policy-caption">{PHOTO_CAPTION}</figcaption>
           </figure>
         </div>
       </section>
@@ -137,7 +135,7 @@ export function SolutionsRetreats() {
           <div style={{ marginTop: '3rem' }}>
             <p className="sol-eyebrow">Roster &amp; Equipment Sizing</p>
             <h2 style={{ marginBottom: '1rem' }}>Recommended instructor ratios, floor space, and portable kit</h2>
-            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                 <thead>
                   <tr>

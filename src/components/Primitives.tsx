@@ -1,4 +1,3 @@
-import { PHOTO_CAPTION, PHOTO_CAPTION_ID } from '@/data/offerCopy'
 import { ArrowUpRight, Check, Copy, LoaderCircle } from 'lucide-react'
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
@@ -18,7 +17,6 @@ export function PageIntro({ eyebrow, title, description, children }: {
   const { pathname } = useLocation()
   const override = seoOverride(pathname)
   const photo = pageImage(pathname)
-  const caption = pathname.startsWith('/id') || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta' ? PHOTO_CAPTION_ID : PHOTO_CAPTION
   return (
     <section className={'page-intro' + (photo ? ' page-intro--media' : '')}>
       <div className={'shell page-intro-grid' + (photo ? ' page-intro-grid--media' : '')}>
@@ -28,8 +26,7 @@ export function PageIntro({ eyebrow, title, description, children }: {
         </div>
         {photo && (
           <figure className="page-intro-media">
-            <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="(max-width: 900px) 92vw, 42vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
-            <figcaption className="photo-policy-caption">{caption}</figcaption>
+            <img src={photo.src} srcSet={responsiveSource(photo.src)} sizes="100vw" alt={photo.alt} width={photo.width} height={photo.height} loading="eager" decoding="async" fetchPriority="high" />
           </figure>
         )}
       </div>
@@ -89,44 +86,19 @@ export function ParallaxImage({ src, alt, caption, eager = false, className = ''
   eager?: boolean
   className?: string
 }) {
-  const isId = useLocation().pathname.startsWith('/id')
   const frame = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (eager) return
     const node = frame.current
-    if (!node || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    let queued = false
-    let armed = false
-    const update = () => {
-      if (!armed) return
-      const rect = node.getBoundingClientRect()
-      const distance = window.innerHeight / 2 - (rect.top + rect.height / 2)
-      const progress = Math.max(-1, Math.min(1, distance / (window.innerHeight + rect.height)))
-      node.style.setProperty('--parallax-y', `${progress * 30}px`)
-      queued = false
-    }
-    const onScroll = () => {
-      armed = true
-      if (!queued) {
-        queued = true
-        window.requestAnimationFrame(update)
-      }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
-    return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-    }
+    if (node) node.style.setProperty('--parallax-y', '0px')
   }, [eager])
 
   return (
     <figure className={`session-figure ${className}`}>
       <div className="session-image" ref={frame}>
-        <img src={src} srcSet={responsiveSource(src)} alt={alt} width={responsiveSource(src) ? 1440 : 880} height={responsiveSource(src) ? 960 : 968} sizes={eager ? '(max-width: 700px) 92vw, 42vw' : '(max-width: 700px) 92vw, 50vw'} loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} fetchPriority={eager ? 'high' : 'auto'} />
+        <img src={src} srcSet={responsiveSource(src)} alt={alt} width={responsiveSource(src) ? 1440 : 880} height={responsiveSource(src) ? 960 : 968} sizes={className.includes('hero-session-image') ? '100vw' : eager ? '(max-width: 700px) 92vw, 42vw' : '(max-width: 700px) 92vw, 50vw'} loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} fetchPriority={eager ? 'high' : 'auto'} />
       </div>
-      <figcaption className="photo-policy-caption">{caption && <span>{caption}<br /></span>}{isId ? PHOTO_CAPTION_ID : PHOTO_CAPTION}</figcaption>
+      {caption ? <figcaption className="photo-policy-caption">{caption}</figcaption> : null}
     </figure>
   )
 }

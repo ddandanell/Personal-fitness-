@@ -144,7 +144,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
               <h2>Mat Pilates at home: what you need, and what you do not.</h2>
               <p className="large-copy">Classic mat Pilates builds core strength and control on your own floor. You do not need a reformer.</p>
             </div>
-            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                 <thead>
                   <tr>

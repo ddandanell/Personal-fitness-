@@ -23,7 +23,7 @@ export function GuestDialog({ title, children, onClose }: { title: string; child
     return () => { dialog?.close(); document.body.style.overflow = previousOverflow }
   }, [])
   return <dialog ref={ref} className="sora-dialog" aria-label={title} onCancel={onClose} onClick={(event) => { if (event.target === event.currentTarget) onClose() }}>
-    <div className="dialog-heading"><h2>{title}</h2><button className="icon-button" type="button" onClick={onClose} aria-label="Close dialog"><X size={20} /></button></div>
+    <div className="dialog-heading"><h2>{title}</h2><button className="icon-button" type="button" onClick={onClose} aria-label="Close dialog"><X size={20} aria-hidden="true" /></button></div>
     {children}
   </dialog>
 }
@@ -64,14 +64,14 @@ export function DemoShell({ children }: { children: ReactNode }) {
     <a className="skip-link" href="#villa-demo-main">Skip to content</a>
     <header className="sora-header">
       <div className="header-inner">
-        <DemoLink to="/" className="sora-mark"><span className="brand-symbol"><Leaf size={25} strokeWidth={1.2} /></span><span><strong>Villa Sora</strong><small>WELLNESS AT YOUR VILLA</small></span></DemoLink>
+        <DemoLink to="/" className="sora-mark"><span className="brand-symbol"><Leaf size={24} strokeWidth={1.75} aria-hidden="true" /></span><span><strong>Villa Sora</strong><small>WELLNESS AT YOUR VILLA</small></span></DemoLink>
         <nav className="desktop-nav" aria-label="Guest navigation">{guestNav.map(({ to, label }) => <DemoLink key={to} to={to} className={isActive(to) ? 'is-active' : ''}>{label}</DemoLink>)}</nav>
-        <div className="header-actions"><span className="location-label"><MapPin size={14} /> Canggu, Bali</span><button className="icon-button" type="button" aria-label="Open villa QR code" onClick={() => setQr(true)}><QrCode size={21} strokeWidth={1.4} /></button></div>
+        <div className="header-actions"><span className="location-label"><MapPin size={16} aria-hidden="true" /> Canggu, Bali</span><button className="icon-button" type="button" aria-label="Open villa QR code" onClick={() => setQr(true)}><QrCode size={20} strokeWidth={1.75} aria-hidden="true" /></button></div>
       </div>
     </header>
     <div className="sora-frame"><main id="villa-demo-main">{children}</main></div>
-    <div className="villa-policy-foot"><p>{RESCHEDULE_NOTE}</p><p>{TRAVEL_DISCLAIMER}</p><p>{REPLY_HOURS}</p></div><footer className="guest-footer"><span className="footer-brand"><Leaf size={16} /> Villa Sora</span><span>Powered by <a href="https://www.personalfitness.id/" target="_blank" rel="noreferrer">Personal Fitness <ArrowUpRight size={12} /></a></span><span className="demo-label">GUEST EXPERIENCE DEMO</span></footer>
-    <nav className="sora-tabs" aria-label="Guest mobile navigation">{guestNav.map(({ to, label, icon: Icon }) => <DemoLink key={to} to={to} className={isActive(to) ? 'is-on' : ''}><Icon size={20} strokeWidth={1.5} /><span>{label}</span></DemoLink>)}</nav>
+    <div className="villa-policy-foot"><p>{RESCHEDULE_NOTE}</p><p>{TRAVEL_DISCLAIMER}</p><p>{REPLY_HOURS}</p></div><footer className="guest-footer"><span className="footer-brand"><Leaf size={16} aria-hidden="true" /> Villa Sora</span><span>Powered by <a href="https://www.personalfitness.id/" target="_blank" rel="noreferrer">Personal Fitness <ArrowUpRight size={16} aria-hidden="true" /></a></span><span className="demo-label">GUEST EXPERIENCE DEMO</span></footer>
+    <nav className="sora-tabs" aria-label="Guest mobile navigation">{guestNav.map(({ to, label, icon: Icon }) => <DemoLink key={to} to={to} className={isActive(to) ? 'is-on' : ''}><Icon size={20} strokeWidth={1.75} aria-hidden="true" /><span>{label}</span></DemoLink>)}</nav>
     {qr && <GuestDialog title="Your wellness menu, on your phone" onClose={() => setQr(false)}><VillaQr /><p className="qr-address">villademo.personalfitness.id</p><button type="button" className="action" onClick={() => setQr(false)}>Back to my villa</button></GuestDialog>}
   </div>
 }

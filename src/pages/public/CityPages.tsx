@@ -117,7 +117,7 @@ export function CityPage({ city }: { city: City }) {
           <div className="service-card-grid">
             {indexableServices.filter((item) => item.cities.includes(city)).map((service, index) => (
               <Link to={INDEXABLE_CITY_SERVICES.includes(service.slug as typeof INDEXABLE_CITY_SERVICES[number]) ? `/${cityPath}/${service.slug}` : `/${service.slug}`} className="service-card" key={service.slug}>
-                <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div><p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
+                <div className="service-card-image"><img src={sessionPhoto(service.slug, service.image)} srcSet={responsiveSource(sessionPhoto(service.slug, service.image))} sizes="(max-width: 700px) 90vw, 30vw" alt={service.imageAlt} width="800" height="870" loading="lazy" decoding="async" /></div>
                 <span className="service-index">0{index + 1}</span>
                 <h3>{service.title}</h3>
                 <p>{service.short}</p>
@@ -387,7 +387,7 @@ export function CityServicePage() {
               <h2>How private yoga formats work at a Bali villa.</h2>
               <p className="large-copy">Whether you are practising solo, sharing the mat with a partner, or hosting a full villa group, participant rules are stated clearly on your written quote before you pay.</p>
             </div>
-            <div className="table-scroll" style={{ overflowX: 'auto' }}>
+            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
               <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
                 <thead>
                   <tr>

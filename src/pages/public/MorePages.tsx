@@ -82,7 +82,7 @@ export function Programmes() {
             <h2>Why structured packs deliver better results than isolated drop-ins.</h2>
             <p className="large-copy">Booking 3, 5 or 10 sessions as one written pack lets your assigned instructor track loads, posture, and recovery from visit one instead of restarting an intake every time.</p>
           </div>
-          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
               <thead>
                 <tr>
@@ -514,7 +514,6 @@ export function ServicesHub() {
               </Link>
             ))}
           </div>
-          <p className="photo-policy-caption">Photos are illustrative. Your instructor is named on the quote.</p>
         </div>
       </section>
 
@@ -522,7 +521,7 @@ export function ServicesHub() {
         <div className="shell">
           <h2>Which activities can you book together?</h2>
           <p className="sol-lead">Choose a <Link to="/programmes">private pack</Link> for three or more visits or book one <Link to="/group-sessions">group session</Link> at a time.</p>
-          <div className="price-scroll">
+          <div className="price-scroll" tabIndex={0}>
             <table className="wellness-price-table">
               <thead><tr><th scope="col">Activity</th><th scope="col">Private pack</th><th scope="col">Group of 3+</th></tr></thead>
               <tbody>{publicServices.map(service => (
@@ -1083,7 +1082,7 @@ export function AboutPage() {
           </div>
         </div>
         <div className="shell" style={{ marginTop: '2.5rem' }}>
-          <div className="table-scroll" style={{ overflowX: 'auto' }}>
+          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
             <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
               <thead>
                 <tr>

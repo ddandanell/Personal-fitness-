@@ -166,7 +166,6 @@ first.pushOperators(pushGraphicsState(), rectangle(M, imageY, W, imageH), clip()
 const scale = W / photo.width
 first.drawImage(photo, { x: M, y: imageY - (photo.height * scale - imageH) / 2, width: W, height: photo.height * scale })
 first.pushOperators(popGraphicsState())
-text(first, 'Photos are illustrative. Your instructor is named on the quote.', M, 485, 7.2, regular, C.muted)
 
 rect(first, M, 419, W, 53, C.forest)
 text(first, 'Simple for your team.', M + 15, 450, 14, serif, C.white)
