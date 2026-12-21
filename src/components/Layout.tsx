@@ -172,6 +172,18 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const toggleSolutions = () => setSolutionsOpenFor((current) => current === routeKey ? null : routeKey)
   const closeLocations = () => setLocationsOpenFor(null)
   const toggleLocations = () => setLocationsOpenFor((current) => current === routeKey ? null : routeKey)
+  const homePath = isId ? '/id' : '/'
+  const homeLabel = isId ? 'Beranda PersonalFitness.id' : 'PersonalFitness.id home'
+  const goHome = (event: { preventDefault: () => void }) => {
+    closeMenu()
+    setSolutionsOpenFor(null)
+    setLocationsOpenFor(null)
+    const current = pathname.replace(/\/+$/, '') || '/'
+    if (current === homePath && !hash && !search) {
+      event.preventDefault()
+      window.scrollTo({ top: 0, behavior: 'instant' })
+    }
+  }
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
@@ -271,7 +283,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <StructuredData data={siteGraph()} />
       <header className="site-header">
         <div className="shell header-main">
-          <Link to={isId ? '/id' : '/'} className="brand" aria-label={isId ? 'Beranda PersonalFitness.id' : 'PersonalFitness.id home'}>
+          <Link to={homePath} className="brand" aria-label={homeLabel} onClick={goHome}>
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
             <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
           </Link>
@@ -394,7 +406,11 @@ export default function Layout({ children }: { children?: ReactNode }) {
           <button className="mobile-sheet-backdrop" type="button" aria-label={isId ? 'Tutup menu' : 'Close menu'} onClick={closeMenu} />
           <nav id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
             <div className="mobile-nav-head">
-              <p className="eyebrow" id="mobile-navigation-title">Menu</p>
+              <Link to={homePath} className="brand" aria-label={homeLabel} onClick={goHome}>
+                <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
+                <span>PersonalFitness<b>.id</b></span>
+              </Link>
+              <p className="sr-only" id="mobile-navigation-title">Menu</p>
               <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
                 <Link to={switchTo.en} hrefLang="en" lang="en" className={isId ? undefined : 'is-current'} aria-current={isId ? undefined : 'true'} onClick={closeMenu}>EN</Link>
                 <span aria-hidden="true">|</span>
@@ -425,7 +441,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <footer className="site-footer">
         <div className="shell footer-grid footer-grid-v2">
           <div className="footer-brand">
-            <Link to={isId ? '/id' : '/'} className="brand brand-light">
+            <Link to={homePath} className="brand brand-light" aria-label={homeLabel} onClick={goHome}>
               <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
               <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
             </Link>
