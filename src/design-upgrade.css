@@ -596,12 +596,17 @@ svg.lucide {
 }
 
 .mobile-nav .nav-accordion-trigger {
-  min-height: 48px;
-  padding: 0 2px;
+  min-height: 40px;
+  padding: 6px 2px;
   border-bottom: 1px solid var(--line);
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--ink);
+}
+
+.mobile-nav .nav-accordion-chevron {
+  width: 16px;
+  height: 16px;
 }
 
 .mobile-nav .nav-accordion-trigger.nav-active {
@@ -610,16 +615,17 @@ svg.lucide {
 
 .mobile-nav .nav-accordion-panel {
   display: grid;
-  padding: 4px 0 8px 14px;
+  padding: 2px 0 4px 12px;
 }
 
 .mobile-nav .nav-accordion-panel a,
 .mobile-nav .mobile-nav-plain {
   display: flex;
   align-items: center;
-  min-height: 48px;
+  min-height: 38px;
+  padding: 6px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 0.92rem;
+  font-size: 0.84rem;
   font-weight: 500;
   color: var(--ink);
 }
@@ -628,6 +634,34 @@ svg.lucide {
 .mobile-nav .mobile-nav-plain.nav-active {
   color: var(--brand);
   font-weight: 600;
+}
+
+.mobile-nav-head .lang-switch {
+  min-height: 36px;
+  padding: 0 6px;
+  gap: 4px;
+  font-size: 0.75rem;
+}
+
+.mobile-nav-head .lang-switch a {
+  min-width: 32px;
+  min-height: 36px;
+  padding: 0 6px;
+}
+
+.mobile-nav-cta .button,
+.mobile-nav-cta .button-primary,
+.mobile-nav-cta .button-outline {
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.mobile-nav,
+.mobile-nav-cta,
+.mobile-nav-cta .button {
+  max-width: 100%;
 }
 
 @media (prefers-reduced-motion: reduce) {
