@@ -1036,3 +1036,143 @@ svg.lucide {
     bottom: auto;
   }
 }
+
+/* Hero headline and vertical balance: larger H1, airier copy block, still full-screen. */
+.app-shell main .sales-hero h1,
+.app-shell main .sol-hero h1,
+.app-shell main .page-intro h1,
+.app-shell main .partner-hero h1,
+.app-shell main .not-found h1 {
+  font-size: clamp(2.7rem, 4.8vw, 4.35rem);
+  line-height: 1.05;
+  letter-spacing: -0.028em;
+  margin-bottom: 1.15rem;
+  max-width: 22ch;
+  text-wrap: balance;
+}
+
+.app-shell main .hero-lede,
+.app-shell main .page-intro-copy > p,
+.app-shell main .sol-hero .sol-lead {
+  font-size: clamp(1.08rem, 1.35vw, 1.28rem);
+  line-height: 1.55;
+  max-width: 38rem;
+  margin-bottom: 1.5rem;
+}
+
+.app-shell main .sales-hero-copy,
+.app-shell main .page-intro-main,
+.app-shell main .sol-hero-grid > :first-child {
+  max-width: 46rem;
+}
+
+.app-shell main .sales-hero-grid,
+.app-shell main .sol-hero-grid,
+.app-shell main .page-intro-grid,
+.app-shell main .page-intro-grid--media,
+.app-shell main .partner-hero-top {
+  justify-content: center;
+  padding-top: clamp(48px, 8vh, 88px);
+  padding-bottom: clamp(48px, 8vh, 88px);
+}
+
+@media (max-width: 767px) {
+  .app-shell main .sales-hero,
+  .app-shell main .sol-hero,
+  .app-shell main .page-intro,
+  .app-shell main .partner-hero,
+  .app-shell main .not-found {
+    justify-content: center;
+  }
+
+  .app-shell main .sales-hero-grid,
+  .app-shell main .sol-hero-grid,
+  .app-shell main .page-intro-grid,
+  .app-shell main .page-intro-grid--media,
+  .app-shell main .partner-hero-top,
+  .app-shell main .sales-hero .sales-hero-grid {
+    justify-content: center;
+    margin-top: 0;
+    min-height: var(--hero-screen);
+    padding-top: clamp(36px, 7vh, 56px);
+    padding-bottom: clamp(72px, 12vh, 96px);
+  }
+
+  .app-shell main .sales-hero h1,
+  .app-shell main .sol-hero h1,
+  .app-shell main .page-intro h1,
+  .app-shell main .partner-hero h1,
+  .app-shell main .not-found h1 {
+    font-size: clamp(2.05rem, 8.6vw, 2.55rem);
+    line-height: 1.12;
+    margin-bottom: 0.9rem;
+    max-width: 16ch;
+  }
+
+  .app-shell main .hero-lede,
+  .app-shell main .page-intro-copy > p,
+  .app-shell main .sol-hero .sol-lead {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin-bottom: 1.15rem;
+  }
+
+  .app-shell main .sales-hero .hero-micro {
+    padding-right: 72px;
+    padding-bottom: 8px;
+  }
+}
+
+.journey-who,
+.journey-why,
+.journey-work,
+.journey-cover {
+  padding-block: clamp(2.4rem, 5vw, 4.2rem);
+}
+
+.journey-why-list,
+.journey-steps {
+  display: grid;
+  gap: 14px;
+}
+
+.journey-why-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journey-why-list li,
+.journey-step {
+  background: #fff;
+  border: 1px solid rgb(24 26 24 / 0.08);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.15rem;
+}
+
+.journey-why-list strong,
+.journey-step h3 {
+  display: block;
+  margin: 0 0 0.4rem;
+}
+
+.journey-steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1.5rem;
+}
+
+.journey-step-num {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  color: var(--accent-dark, #9e5a3c);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 800px) {
+  .journey-why-list,
+  .journey-steps {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T03:58:57.688Z",
+  "generatedAt": "2026-12-21T04:17:05.709Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 1481,
+      "mainWords": 1570,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/id",
-      "mainWords": 1071,
+      "mainWords": 1239,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id",
       "localMinimum": false,
@@ -523,7 +523,7 @@
     },
     {
       "path": "/personal-training",
-      "mainWords": 2847,
+      "mainWords": 2713,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/personal-training",
       "localMinimum": false,
@@ -555,7 +555,7 @@
     },
     {
       "path": "/private-yoga",
-      "mainWords": 2465,
+      "mainWords": 2366,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/private-yoga",
       "localMinimum": false,

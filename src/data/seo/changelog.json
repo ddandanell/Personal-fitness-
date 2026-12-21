@@ -5556,6 +5556,54 @@
    "kind": "on-page",
    "reason": "Added practical booking or venue guidance and aligned the links to the relevant offer or policy.",
    "evaluateOn": "2027-01-16"
+  },
+  {
+   "date": "2026-12-21",
+   "page": "/",
+   "primary": "personal trainer at your villa or home Bali Jakarta",
+   "kind": "on-page",
+   "reason": "Hero intro now states the home-visit offer in one sentence and no longer leads with pack shopping.",
+   "intro": {
+    "old": "Choose a private pack of 3, 5 or 10 sessions or bring your group together for one workout. Your coach brings the agreed equipment. You get a written quote before payment.",
+    "new": "A personal trainer comes to your villa or home in Bali and Jakarta. Strength, yoga, Pilates and mobility arrive with a named coach. You get a written quote before payment."
+   },
+   "evaluateOn": "2027-01-18"
+  },
+  {
+   "date": "2026-12-21",
+   "page": "/id",
+   "primary": "personal trainer datang ke rumah",
+   "kind": "on-page",
+   "reason": "Indonesian homepage intro now mirrors the clearer home-visit sentence and keeps the locked keyword.",
+   "intro": {
+    "old": "Private strength training, yoga, Pilates, dan lainnya diantar ke villa, rumah, atau hotel Anda di Bali dan Jakarta. Pesan lewat WhatsApp dan dapatkan kutipan tertulis.",
+    "new": "Personal trainer datang ke rumah di Bali dan Jakarta. Latihan kekuatan, yoga, Pilates, dan mobilitas hadir bersama instruktur yang disebut. Anda mendapat kutipan tertulis sebelum bayar."
+   },
+   "evaluateOn": "2027-01-18"
+  },
+  {
+   "date": "2026-12-21",
+   "page": "/personal-training",
+   "primary": "private strength training at home",
+   "kind": "on-page",
+   "reason": "Service hero intro now states the home strength offer without leading on pack sizes.",
+   "intro": {
+    "old": "Private strength training at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session. Book on WhatsApp.",
+    "new": "Private strength training at home with a personal trainer in Bali and Jakarta. Your coach comes to the villa or apartment. A written quote comes first."
+   },
+   "evaluateOn": "2027-01-18"
+  },
+  {
+   "date": "2026-12-21",
+   "page": "/private-yoga",
+   "primary": "private yoga at home",
+   "kind": "on-page",
+   "reason": "Yoga hero intro now states the home class offer without leading on pack sizes.",
+   "intro": {
+    "old": "Private yoga at your villa or home in Bali and Jakarta, in packs of 3, 5 or 10 sessions or as a group session. Book on WhatsApp.",
+    "new": "Private yoga at home: a teacher comes to your villa or apartment in Bali and Jakarta for one or two people. Book on WhatsApp for a written quote."
+   },
+   "evaluateOn": "2027-01-18"
   }
  ]
 }

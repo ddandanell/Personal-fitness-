@@ -5,11 +5,12 @@ import { Eyebrow, IntroText, SectionTitle, TextLink } from '@/components/Primiti
 import QuoteRequest from '@/components/QuoteRequest'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
-import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
+import { COMPANY_EMAIL_HREF } from '@/data/company'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import { indexableServices } from '@/data/publicOffer'
 import { seoOverride } from '@/data/seoOverrides'
-import { BookingPaths } from '@/components/BookingPaths'
+import { waGeneral } from '@/data/whatsapp'
+import { leadCoaches } from '@/data/trainers'
 
 const ID_SEO = seoOverride('/id')
 
@@ -23,6 +24,20 @@ const faqs = [
   ['Wilayah Jakarta mana yang masuk zona?', 'Jakarta Selatan (Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah, Kuningan) dan Jakarta Pusat (Menteng, Gondangdia, Thamrin) masuk zona. Utara, Barat, Timur, dan PIK tersedia atas permintaan; kami konfirmasi ketersediaan instruktur untuk alamat Anda.'],
 ] as const
 
+const whyUs = [
+  ['Instruktur yang disebut', 'Viona memimpin yoga setelah pelatihan 200 jam Yoga Alliance. Putri memimpin Pilates. Indra memimpin latihan kekuatan dan telah melatih lebih dari 100 klien di Bali sejak 2022. Nama instruktur ada di kutipan.'],
+  ['Peralatan dibawa pelatih', 'Matras, band, dan alat portabel datang bersama sesi, jadi Anda bisa berlatih di villa, rumah, atau kantor.'],
+  ['Program yang disesuaikan', 'Kebanyakan klien mengambil paket dan menjaga ritme mingguan. Rencana mengikuti jadwal dan tujuan Anda.'],
+  ['Kutipan tertulis sebelum bayar', 'Kutipan menyebut pelatih, jam, tempat, dan total. Penjadwalan ulang gratis hingga 24 jam sebelumnya, jika tersedia.'],
+  ['Bahasa Inggris dan Indonesia', 'Minta bahasa yang Anda mau. Kami membalas pukul 08:00-20:00 waktu Bali.'],
+]
+
+const steps = [
+  ['01', 'Kirim pesan WhatsApp', 'Tulis kota, area, jenis sesi, jumlah orang, dan jendela dua jam. Kami balas dengan langkah berikutnya.'],
+  ['02', 'Baca kutipan tertulis', 'Kami mencocokkan pelatih, mengecek ruang, lalu mengirim satu kutipan tertulis sebelum Anda bayar.'],
+  ['03', 'Berlatih di tempat Anda', 'Pelatih datang ke villa, rumah, atau kantor dengan alat yang disepakati, pada jam di kutipan.'],
+]
+
 export default function IndonesianHome() {
   return (
     <>
@@ -30,12 +45,12 @@ export default function IndonesianHome() {
       <section className="sales-hero" lang="id">
         <div className="shell sales-hero-grid">
           <div className="sales-hero-copy">
-            <Eyebrow light>Bali · Jakarta</Eyebrow>
+            <Eyebrow light>Bali · Jakarta · Indonesia</Eyebrow>
             <h1>{ID_SEO?.h1 || 'Personal trainer datang ke rumah di Bali dan Jakarta'}</h1>
-            <p className="hero-lede">{ID_SEO?.intro ? <IntroText text={ID_SEO.intro} /> : 'Private strength training, yoga, Pilates, dan lainnya diantar ke villa, rumah, atau hotel Anda di Bali dan Jakarta. Pesan lewat WhatsApp dan dapatkan kutipan tertulis.'}</p>
+            <p className="hero-lede">{ID_SEO?.intro ? <IntroText text={ID_SEO.intro} /> : 'Personal trainer datang ke rumah di Bali dan Jakarta. Latihan kekuatan, yoga, Pilates, dan mobilitas hadir bersama instruktur yang disebut. Anda mendapat kutipan tertulis sebelum bayar.'}</p>
             <div className="cluster">
-              <Link to="/id/paket-personal" className="button button-primary">Bandingkan paket personal<ArrowUpRight size={17} /></Link>
-              <Link to="/id/sesi-grup" className="button button-outline-light">Rencanakan sesi grup</Link>
+              <Link to="/id/harga#quote-request" className="button button-primary">Minta kutipan tertulis<ArrowUpRight size={17} /></Link>
+              <a href={waGeneral('id')} target="_blank" rel="noopener noreferrer" className="button button-outline-light">WhatsApp kami</a>
             </div>
             <p className="hero-micro">Kutipan tertulis sebelum Anda bayar. WhatsApp {WHATSAPP_DISPLAY}.</p>
           </div>
@@ -43,34 +58,38 @@ export default function IndonesianHome() {
             <img src="/images/editorial/home.webp" srcSet="/images/editorial/home-640.webp 640w, /images/editorial/home.webp 1440w" sizes="100vw" width="1440" height="960" alt="Pelatih privat mendampingi klien dewasa di villa" loading="eager" decoding="async" fetchPriority="high" />
           </div>
         </div>
-        <div className="shell hero-facts">
-          <div><strong>Tempat Anda</strong><span>Villa, rumah, atau hotel.</span></div>
-          <div><strong>Pesan lewat WhatsApp</strong><span>Kirim area dan jendela waktu. Kami balas dengan kutipan tertulis.</span></div>
-          <div><strong>Tujuh pilihan</strong><span>Latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, dan meditasi terpandu.</span></div>
-        </div>
       </section>
 
-      <BookingPaths lang="id" />
-
-      <section className="section" lang="id">
+      <section className="section journey-who" lang="id">
         <div className="shell split-feature">
           <div>
-            <Eyebrow>Untuk paket Anda</Eyebrow>
-            <h2>Anda berlatih di villa, rumah, atau hotel, dengan instruktur privat.</h2>
-            <p className="large-copy">Anda memilih latihan kekuatan, yoga, Pilates, mobilitas, tinju, tari, atau meditasi. Instruktur datang ke tempat Anda. Ini sesi privat, bukan keanggotaan studio dan bukan layanan klinis.</p>
-            <p>Nama instruktur ada di penawaran tertulis. Cadangan disebut jika tersedia. Jadwal mengikuti ketersediaan instruktur dan konfirmasi lokasi.</p>
+            <Eyebrow>Siapa kami</Eyebrow>
+            <h2>Pelatih kebugaran yang datang ke tempat Anda.</h2>
+            <p className="large-copy">PersonalFitness.id adalah tim pelatih yang dikelola perusahaan untuk latihan personal, kekuatan, yoga, Pilates, mobilitas, dan wellness. Kami melayani individu dan keluarga, grup villa dan retreat, serta perusahaan yang ingin sesi tim rutin.</p>
+            <p>Ini latihan di ruang Anda, bukan keanggotaan studio. Lihat <Link to="/id/solusi">solusi untuk perusahaan dan mitra</Link>.</p>
           </div>
           <ul className="check-list large-list">
-            {['Instruktur privat profesional, namanya di kutipan', 'Cadangan disebut jika tersedia', 'Kutipan tertulis sebelum Anda bayar', `WhatsApp ${WHATSAPP_DISPLAY} dan ${COMPANY_EMAIL}`].map((item) => (
+            {['Individu dan keluarga', 'Grup villa dan retreat', 'Perusahaan dan tim kantor', 'Sesi dalam bahasa Inggris atau Indonesia'].map((item) => (
               <li key={item}><Check size={19} />{item}</li>
             ))}
           </ul>
         </div>
       </section>
 
-      <section className="section section-light" lang="id">
+      <section className="section section-light journey-why" lang="id">
         <div className="shell">
-          <SectionTitle eyebrow="Yang kami tawarkan" title="Tujuh disiplin di villa, rumah, atau hotel Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju kebugaran, tari kebugaran, atau meditasi terpandu. Peserta kedua dapat ikut yoga dan meditasi dengan biaya tambahan jika ruangnya cukup. Boxing hanya untuk satu orang." action={<TextLink to="/services">Semua sesi (EN)</TextLink>} />
+          <SectionTitle eyebrow="Mengapa memilih kami" title="Pelatih yang jelas, nama yang disebut, rencana tertulis." copy="Ini fakta yang kami tulis di setiap kutipan. Rincian paket ada di halaman harga jika Anda ingin memeriksanya." />
+          <ul className="journey-why-list">
+            {whyUs.map(([title, copy]) => (
+              <li key={title}><strong>{title}</strong><span>{copy}</span></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section journey-work" lang="id">
+        <div className="shell">
+          <SectionTitle eyebrow="Yang kami lakukan" title="Tujuh disiplin, disusun mengikuti minggu Anda." copy="Pilih latihan kekuatan, yoga, mat Pilates, mobilitas, tinju, tari, atau meditasi. Kami menyusun program yang mengikuti jam, ruang, dan tujuan Anda." action={<TextLink to="/services">Semua sesi (EN)</TextLink>} />
           <div className="service-card-grid">
             {indexableServices.map((service) => (
               <Link to={`/${service.slug}`} className="service-card" key={service.slug}>
@@ -83,13 +102,35 @@ export default function IndonesianHome() {
         </div>
       </section>
 
-      <section className="section" lang="id">
+      <section className="section section-light" lang="id">
+        <div className="shell">
+          <div className="sol-section-head">
+            <div>
+              <Eyebrow>Cara kami bekerja</Eyebrow>
+              <h2>Paket privat, grup villa, atau program perusahaan.</h2>
+              <p>Klien perorangan biasanya menjaga paket 3, 5, atau 10 sesi. Grup memesan satu jam bersama. Perusahaan dapat menjalankan sesi tim rutin. Lihat <Link to="/id/paket-personal">paket personal</Link>, <Link to="/id/sesi-grup">sesi grup</Link>, atau <Link to="/id/solusi">solusi</Link>.</p>
+              <p>Jika Anda ingin melihat angka paket, buka <Link to="/id/harga">harga</Link>. WhatsApp {WHATSAPP_DISPLAY}.</p>
+            </div>
+          </div>
+          <div className="journey-steps">
+            {steps.map(([number, title, copy]) => (
+              <div className="journey-step" key={number}>
+                <span className="journey-step-num">{number}</span>
+                <h3>{title}</h3>
+                <p>{copy}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section journey-cover" lang="id">
         <div className="shell split-feature">
           <div>
-            <Eyebrow>Lokasi</Eyebrow>
-            <h2>Klaster yang kami terbitkan, bukan seluruh pulau.</h2>
-            <p className="large-copy">Perjalanan Bali termasuk di Canggu, Seminyak, Sanur, dan Ubud. Canggu mencakup Berawa, Batu Bolong, Pererenan, dan Echo Beach. Petitenget termasuk Seminyak.</p>
-            <p>Jakarta dalam zona: Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, Menteng, dan Thamrin. Area lain atas permintaan. Utara, Barat, Timur Jakarta, dan PIK dicek setelah alamat dikirim.</p>
+            <Eyebrow>Cakupan di Indonesia</Eyebrow>
+            <h2>Bali dan Jakarta adalah dua zona utama.</h2>
+            <p className="large-copy">PersonalFitness.id bekerja di seluruh Indonesia. Sebagian besar sesi berjalan di Bali — Canggu, Seminyak, Ubud, Sanur, dan Uluwatu — serta di Jakarta Selatan dan Jakarta Pusat. Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area Bali lain, termasuk Uluwatu, serta Jakarta Utara, Barat, dan Timur dikonfirmasi secara tertulis.</p>
+            <p>Canggu mencakup Berawa, Batu Bolong, Pererenan, dan Echo Beach. Petitenget termasuk Seminyak.</p>
             <div className="cluster">
               <Link to="/bali" className="button button-dark">Bali<MapPin size={16} /></Link>
               <Link to="/jakarta" className="button button-outline">Jakarta<MapPin size={16} /></Link>
@@ -100,6 +141,21 @@ export default function IndonesianHome() {
               <li key={item}><Check size={19} />{item}</li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="section section-light" lang="id">
+        <div className="shell">
+          <SectionTitle eyebrow="Pelatih utama" title="Kenali pelatih utama kami." copy="Nama instruktur untuk paket Anda tertulis di kutipan sebelum Anda konfirmasi." />
+          <div className="grid-3">
+            {leadCoaches.map((coach) => (
+              <article key={coach.name}>
+                <h3>{coach.name}</h3>
+                <p className="eyebrow">{coach.role}</p>
+                <p>{coach.name === 'Viona' ? 'Viona mengajar Hatha, Vinyasa, dan Gentle Flow. Ia menyelesaikan pelatihan guru 200 jam Yoga Alliance di Bali Yoga Hub, Ubud. Sesi dalam bahasa Inggris.' : coach.name === 'Putri' ? 'Putri mengajar mat Pilates untuk seluruh tubuh dan inti. Ia pernah mengajar di studio Pilates di Bali, dari Canggu hingga Renon, dan berlatih Pilates berbasis postur di Vor Academy. Sesi dalam bahasa Inggris.' : 'Indra melatih kekuatan dan atletik di Bali sejak 2022, dengan lebih dari 100 klien. Sesi dalam bahasa Indonesia dan Inggris.'}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -14,6 +14,7 @@ import { WaysToBook } from '@/components/BookingPaths'
 import { PackPriceTable } from '@/components/PriceTables'
 import { coachesForService, servicePageCopy } from '@/data/servicePageCopy'
 import { buildContactHref } from '@/lib/contactHref'
+import { CoreServiceJourney } from '@/components/CoreServiceJourney'
 import NotFound from './NotFound'
 
 /** Heading under the hero: packs of 3, 5 or 10, plus group sessions (boxing stays one to one). */
@@ -35,16 +36,26 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
   const copy = servicePageCopy(service.slug)
   const pageFaqs = copy?.faqs || []
   const coaches = coachesForService(service.slug)
+  const journey = service.slug === 'personal-training' || service.slug === 'private-yoga'
   return (
     <>
       <StructuredData data={serviceJsonLd(service, seo?.title, seo?.description)} />
       {pageFaqs.length >= 2 && <StructuredData data={faqJsonLd(pageFaqs)} />}
-      <PageIntro eyebrow={service.slug === 'boxing-fitness' ? 'Personal packs · Minimum 3 sessions' : 'Personal packs · Group sessions'} title={seo?.title || service.title} description={seo?.description || service.description}>
+      <PageIntro eyebrow={service.slug === 'boxing-fitness' ? 'Personal packs · Minimum 3 sessions' : journey ? 'Bali · Jakarta · Indonesia' : 'Personal packs · Group sessions'} title={seo?.title || service.title} description={seo?.description || service.description}>
         <div className="cluster" style={{ marginTop: 22 }}>
-          <Link to={request} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>
-          <Link to="/pricing" className="button button-outline">See pack prices</Link>
+          <Link to={request} className="button button-primary">{journey ? 'Request a written quote' : 'Check availability'}<ArrowUpRight size={16} /></Link>
+          <Link to="/pricing" className="button button-outline">{journey ? 'See pack details' : 'See pack prices'}</Link>
         </div>
       </PageIntro>
+      {journey && <CoreServiceJourney slug={service.slug} />}
+      {journey && service.slug === 'personal-training' && (
+        <section className="section-compact">
+          <div className="shell">
+            <p>New to private coaching? Read our <Link to="/resources/beginners-private-training">beginners guide to private training at home</Link>, or compare quotes in <Link to="/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like">Bali</Link> and <Link to="/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs">Jakarta</Link>.</p>
+          </div>
+        </section>
+      )}
+      {!journey && <>
       <section className="section-compact">
         <div className="shell service-detail-grid service-detail-grid--copy">
           <div className="service-detail-copy">
@@ -135,6 +146,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
           </div>
         </section>
       )}
+      </>}
       <DetailedServiceGuide service={service} />
       {service.slug === 'mat-pilates' && (
         <section className="section-compact">
