@@ -20,6 +20,8 @@ import { getSeo } from '@/data/seo'
 import { LocationGuide, CityPlanningGuide } from '@/components/LocationGuide'
 import { pageImage, responsiveSource } from '@/components/EditorialPhoto'
 import { DetailedServiceGuide } from '@/components/DetailedServiceGuide'
+import { CITY_SERVICE_FAQS, coachesForService, servicePageCopy } from '@/data/servicePageCopy'
+import { PackPriceTable } from '@/components/PriceTables'
 import { SITE_ORIGIN } from '@/data/company'
 import Gone from './Gone'
 import HeldService from './HeldService'
@@ -298,10 +300,9 @@ export function CityServicePage() {
   ).slice(0, 3)
   const guide = city === 'Jakarta' && service.slug === 'private-yoga' ? jakartaGuide(service.slug) : undefined
   const bookingHref = buildContactHref({ city, service: service.slug })
-  const pageFaqs = guide ? [] : faqs.filter((pair) => {
-    const hay = (pair[0] + ' ' + pair[1]).toLowerCase()
-    return hay.includes(service.title.toLowerCase()) || hay.includes(service.slug.replace(/-/g, ' '))
-  }).slice(0, 4)
+  const copy = servicePageCopy(service.slug)
+  const coaches = coachesForService(service.slug)
+  const pageFaqs = guide ? [] : (CITY_SERVICE_FAQS[cityPath + '/' + service.slug] || copy?.faqs || [])
 
   return (
     <>
@@ -311,9 +312,47 @@ export function CityServicePage() {
         {guide ? <JakartaBooking yoga /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
       <section className="section-compact"><div className="shell"><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
+      {copy && (
+        <section className="section-compact">
+          <div className="shell split-feature">
+            <div>
+              <Eyebrow>Who it is for</Eyebrow>
+              <h2>{city === 'Bali' ? `${service.title} at your Bali villa` : `${service.title} at your Jakarta home`}</h2>
+              <p className="large-copy">{city === 'Bali'
+                ? `A ${service.title.toLowerCase()} session in Bali happens at your villa or rented home. Travel is included in Canggu, Seminyak, Sanur and Ubud. Canggu includes Berawa, Batu Bolong, Pererenan and Echo Beach. Petitenget sits with Seminyak.`
+                : `A ${service.title.toLowerCase()} session in Jakarta happens at your apartment or house. South and Central Jakarta are in-zone. North, West and East Jakarta are available by request. Use WIB for the time window.`}</p>
+            </div>
+            <ul className="check-list large-list">
+              {(copy.included).map((item) => <li key={item}><Check size={19} />{item}</li>)}
+            </ul>
+          </div>
+        </section>
+      )}
       {guide && <JakartaPlan guide={guide} yoga />}
       {guide && <JakartaQuestions guide={guide} yoga />}
       <DetailedServiceGuide service={service} city={city} />
+      <section className="section-compact section-light">
+        <div className="shell">
+          <div className="section-title"><div><Eyebrow>Prices</Eyebrow><h2>{service.title} pack prices</h2><p>Current pack rates are below. The written quote confirms the total. <Link to="/pricing">See all prices</Link>.</p></div></div>
+          <PackPriceTable serviceSlug={service.slug} />
+        </div>
+      </section>
+      {coaches.length > 0 && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="section-title"><div><Eyebrow>Lead coaches</Eyebrow><h2>Coaches for {service.title.toLowerCase()} in {city}</h2><p>The instructor for your pack is named on the written quote.</p></div></div>
+            <div className="grid-3">
+              {coaches.map((coach) => (
+                <article key={coach.name}>
+                  <h3>{coach.name}</h3>
+                  <p className="eyebrow">{coach.role}</p>
+                  <p>{coach.bio}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
       {city === 'Jakarta' && service.slug === 'mat-pilates' && (
         <section className="section-compact">
           <div className="content-shell">
@@ -382,8 +421,8 @@ export function CityServicePage() {
       <section className="section-compact">
         <div className="shell split-feature">
           <div>
-            <h2>{service.title} working rules in {city}.</h2>
-            <p className="large-copy">{guide ? 'Choose a slower class with pauses for questions or ask about a flowing sequence. Your teacher can adapt the pace for a shared practice.' : cities[city].lede}</p>
+            <h2>{city === 'Bali' ? `Villa access for ${service.title.toLowerCase()} in Bali` : `Apartment and home access for ${service.title.toLowerCase()} in Jakarta`}</h2>
+            <p className="large-copy">{guide ? 'Choose a slower class with pauses for questions or ask about a flowing sequence. Your teacher can adapt the pace for a shared practice.' : (city === 'Bali' ? 'Villa gates, staff notes and a dry indoor floor matter more than a listing photo.' : 'Lobby rules, visitor passes and a clear indoor floor matter more than the building name alone.')}</p>
             <p>{access}</p>
             {citySpace[service.slug]?.[city] && <p>{citySpace[service.slug][city]}</p>}
           </div>
@@ -430,7 +469,7 @@ export function CityServicePage() {
       {pageFaqs.length > 0 && (
         <section className="section-compact section-light">
           <div className="content-shell faq-list">
-            <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>{service.title} in {city}.</h2></div></div>
+            <div className="section-title"><div><Eyebrow>Questions</Eyebrow><h2>{service.title} in {city}: common questions</h2></div></div>
             {pageFaqs.map(([question, answer]) => (
               <details className="faq-item" key={question}>
                 <summary><span>{question}</span></summary>

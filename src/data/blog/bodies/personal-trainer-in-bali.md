@@ -12,7 +12,7 @@ A click on a website is not a booking. Tentative trainer interest is not supply.
 
 ## What the 60 minutes actually include
 
-In-zone here means the Canggu–Seminyak cluster, including Berawa, Pererenan and Petitenget. The hour covers a session matched to the goal you approved, a professional approved for private strength training in that cluster, and travel that is already included when you are in-zone.
+In-zone here means the Canggu–Seminyak cluster. Canggu includes Berawa, Batu Bolong, Pererenan and Echo Beach. Seminyak includes Petitenget. The hour covers a session matched to the goal you approved, a professional approved for private strength training in that cluster, and travel that is already included when you are in-zone.
 
 Simple kit on site can be used: a mat, a band, a pair of dumbbells if they exist. We do not assume a villa gym. We also do not pretend a glossy pool deck at 13:00 is a studio. Indoor tile or wood with a mat is the default. Outdoor work is possible when shade, heat and neighbours allow it. Say so in the first message.
 

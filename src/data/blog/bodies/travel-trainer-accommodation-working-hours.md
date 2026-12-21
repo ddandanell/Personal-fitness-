@@ -97,7 +97,7 @@ Before the assignment, hosts confirm:
 - Training spaces and times they can be used.
 - Equipment the property can provide.
 - The property contact for the professional.
-- Any house rules the professional should know.
+- Any house rules the instructor should know.
 
 ## How accommodation and hours affect the proposal
 

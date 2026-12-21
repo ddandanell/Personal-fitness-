@@ -57,8 +57,8 @@ export default function IndonesianHome() {
           <div>
             <Eyebrow>Untuk paket Anda</Eyebrow>
             <h2>Anda berlatih di villa, rumah, atau hotel, dengan instruktur privat.</h2>
-            <p className="large-copy">Paketnya privat: strength training, yoga, Pilates, mobilitas, boxing, dance fitness, atau meditasi. Anda mendapat sesi yang selesai, bukan keanggotaan studio atau diagnosis klinis.</p>
-            <p>Instruktur disebut di kutipan tertulis. Cadangan disebut jika tersedia. Sesi tergantung ketersediaan instruktur dan konfirmasi lokasi.</p>
+            <p className="large-copy">Anda memilih latihan kekuatan, yoga, Pilates, mobilitas, tinju, tari, atau meditasi. Instruktur datang ke tempat Anda. Ini sesi privat, bukan keanggotaan studio dan bukan layanan klinis.</p>
+            <p>Nama instruktur ada di penawaran tertulis. Cadangan disebut jika tersedia. Jadwal mengikuti ketersediaan instruktur dan konfirmasi lokasi.</p>
           </div>
           <ul className="check-list large-list">
             {['Instruktur privat profesional, namanya di kutipan', 'Cadangan disebut jika tersedia', 'Kutipan tertulis sebelum Anda bayar', `WhatsApp ${WHATSAPP_DISPLAY} dan ${COMPANY_EMAIL}`].map((item) => (
@@ -88,8 +88,8 @@ export default function IndonesianHome() {
           <div>
             <Eyebrow>Lokasi</Eyebrow>
             <h2>Klaster yang kami terbitkan, bukan seluruh pulau.</h2>
-            <p className="large-copy">Perjalanan Bali termasuk di Canggu, Seminyak, Sanur, dan Ubud. Jakarta dalam zona: Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, Menteng, dan Thamrin.</p>
-            <p>Perjalanan sudah termasuk di Canggu, Seminyak, Sanur, dan Ubud. Area lain atas permintaan. Utara, Barat, Timur Jakarta, dan PIK dikutip setelah cek waktu.</p>
+            <p className="large-copy">Perjalanan Bali termasuk di Canggu, Seminyak, Sanur, dan Ubud. Canggu mencakup Berawa, Batu Bolong, Pererenan, dan Echo Beach. Petitenget termasuk Seminyak.</p>
+            <p>Jakarta dalam zona: Jakarta Selatan dan Jakarta Pusat, termasuk Kemang, Senopati, Menteng, dan Thamrin. Area lain atas permintaan. Utara, Barat, Timur Jakarta, dan PIK dicek setelah alamat dikirim.</p>
             <div className="cluster">
               <Link to="/bali" className="button button-dark">Bali<MapPin size={16} /></Link>
               <Link to="/jakarta" className="button button-outline">Jakarta<MapPin size={16} /></Link>

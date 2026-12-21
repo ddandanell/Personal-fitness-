@@ -29,7 +29,7 @@ A pool does not make swimming a published service, and a treatment room does not
 
 Before choosing example windows, look at how the villa runs. Breakfast service, housekeeping, pool maintenance, gardening, airport transfers and checkout all compete for the same spaces. A beautiful terrace is not useful for a private yoga visit if staff are setting breakfast tables there at the proposed time.
 
-Choose windows when a dry indoor fallback is available. Identify the entrance the professional should use, the person who can open the gate and the room that will stay clear for the full appointment. If the villa has several units, put the exact villa name or number on the request.
+Choose windows when a dry indoor fallback is available. Identify the entrance the instructor should use, the person who can open the gate and the room that will stay clear for the full appointment. If the villa has several units, put the exact villa name or number on the request.
 
 The weekly plan should also respect guests who do not want to participate. Keep walking routes open, move pets safely and avoid using a shared room without permission. A private wellness option should not take over the whole property.
 

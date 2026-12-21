@@ -153,9 +153,17 @@ export function IndonesianGroupSessions() {
     areaServed: ['Bali', 'Jakarta'],
     photo: GROUP_PHOTO,
   })
+  const faqs: Item[] = [
+    ['Berapa harga satu sesi grup?', 'Harga sesi grup tetap untuk seluruh grup. Lihat tarif 3–5 orang dan 6–10 orang di tabel harga. Lebih dari 10 orang atas permintaan.'],
+    ['Aktivitas apa yang bisa dipesan untuk grup?', 'Yoga, mat Pilates, sirkuit kekuatan, Zumba dan dance fitness, serta mobilitas. Meditasi terpandu hanya untuk satu atau dua orang. Tinju hanya untuk satu orang.'],
+    ['Apakah instruktur membawa matras?', 'Ya. Kami membawa matras dan peralatan portabel sesuai jumlah peserta dan jenis sesi.'],
+    ['Di area mana perjalanan sudah termasuk?', 'Perjalanan sudah termasuk di Canggu, Seminyak, Sanur dan Ubud, serta di Jakarta Selatan dan Jakarta Pusat. Area lain atas permintaan.'],
+    ['Bagaimana cara memesan sesi grup?', 'Kirim tanggal, area, jumlah orang dan jenis sesi lewat WhatsApp. Kami cek ketersediaan lalu mengirim penawaran tertulis sebelum Anda membayar.'],
+  ]
   return (
     <div lang="id">
       <StructuredData data={data} />
+      <StructuredData data={faqJsonLd(faqs.map(([q, a]) => [q, a]))} />
       <Hero
         path="/id/sesi-grup"
         eyebrow="Grup villa · Teman · Keluarga · Perayaan"
@@ -211,6 +219,7 @@ export function IndonesianGroupSessions() {
 
       <LinkBand eyebrow="Untuk perusahaan" title="Sesi tim rutin untuk perusahaan Anda" lead="Mulai dengan sesi percobaan untuk tim Anda, lalu lanjut ke langganan bulanan di Bali atau Jakarta." links={[['/id/solusi/perusahaan', 'Sesi tim perusahaan'], ['/id/paket-personal', 'Paket personal']]} />
 
+      <Faqs title="Pertanyaan tentang sesi grup" faqs={faqs} />
       <section className="sol-section sol-section--stone" id="quote-request" lang="id">
         <div className="shell">
           <div className="sol-section-head">
@@ -249,6 +258,13 @@ export function IndonesianPersonalPacks() {
   return (
     <div lang="id">
       <StructuredData data={data} />
+      <StructuredData data={faqJsonLd([
+        ['Berapa minimal paket latihan personal?', 'Minimal 3 sesi. Paket tersedia untuk 3, 5 atau 10 sesi.'],
+        ['Apakah harga paket sama untuk setiap disiplin?', 'Tidak. Yoga, meditasi dan tari ada di satu tingkat harga. Latihan kekuatan dan mobilitas di tingkat lain. Mat Pilates dan tinju di tingkat berikutnya. Lihat tabel harga di halaman ini.'],
+        ['Bisakah dua orang ikut satu paket?', 'Untuk paket yang mengizinkan peserta kedua, biaya tambahan berlaku per sesi. Tinju hanya untuk satu orang. Tiga orang atau lebih memesan sesi grup.'],
+        ['Kapan saya membayar?', 'Setelah Anda menerima penawaran tertulis. Ikuti petunjuk pembayaran di penawaran. Jangan kirim data kartu atau rekening di WhatsApp.'],
+        ['Bagaimana jika jadwal berubah?', 'Perubahan jadwal gratis hingga 24 jam sebelum sesi, jika memungkinkan. Kurang dari 24 jam, sesi tetap dikenakan biaya.'],
+      ])} />
       <Hero
         path="/id/paket-personal"
         eyebrow="Paket personal · Minimal 3 sesi"
@@ -307,6 +323,13 @@ export function IndonesianPersonalPacks() {
         </div>
       </section>
 
+      <Faqs title="Pertanyaan tentang paket personal" faqs={[
+        ['Berapa minimal paket latihan personal?', 'Minimal 3 sesi. Paket tersedia untuk 3, 5 atau 10 sesi.'],
+        ['Apakah harga paket sama untuk setiap disiplin?', 'Tidak. Yoga, meditasi dan tari ada di satu tingkat harga. Latihan kekuatan dan mobilitas di tingkat lain. Mat Pilates dan tinju di tingkat berikutnya. Lihat tabel harga di halaman ini.'],
+        ['Bisakah dua orang ikut satu paket?', 'Untuk paket yang mengizinkan peserta kedua, biaya tambahan berlaku per sesi. Tinju hanya untuk satu orang. Tiga orang atau lebih memesan sesi grup.'],
+        ['Kapan saya membayar?', 'Setelah Anda menerima penawaran tertulis. Ikuti petunjuk pembayaran di penawaran. Jangan kirim data kartu atau rekening di WhatsApp.'],
+        ['Bagaimana jika jadwal berubah?', 'Perubahan jadwal gratis hingga 24 jam sebelum sesi, jika memungkinkan. Kurang dari 24 jam, sesi tetap dikenakan biaya.'],
+      ]} />
       <section className="sol-section" id="quote-request" lang="id">
         <div className="shell">
           <div className="sol-section-head">
@@ -346,6 +369,13 @@ export function IndonesianPricing() {
     <div lang="id">
       <StructuredData data={data} />
       <StructuredData data={priceCatalogJsonLd('id')} />
+      <StructuredData data={faqJsonLd([
+        ['Di mana saya melihat harga paket personal trainer?', 'Harga paket 3, 5 atau 10 sesi dan harga sesi grup ada di halaman ini. Penawaran tertulis mengonfirmasi total untuk tanggal dan area Anda.'],
+        ['Apakah perjalanan sudah termasuk?', 'Perjalanan sudah termasuk di Canggu, Seminyak, Sanur dan Ubud, serta di Jakarta Selatan dan Jakarta Pusat. Area lain atas permintaan.'],
+        ['Apa bedanya paket personal dan sesi grup?', 'Paket personal untuk satu orang, atau dua orang dengan biaya peserta kedua. Sesi grup untuk 3–10 orang dengan satu harga tetap untuk seluruh grup.'],
+        ['Bagaimana latihan personal dipesan?', 'Latihan personal dijual dalam paket, minimal 3 sesi. Sesi grup dipesan satu kali kunjungan untuk seluruh grup.'],
+        ['Bagaimana cara meminta penawaran?', 'Kirim kota, area, jenis sesi, jumlah orang dan jendela waktu lewat WhatsApp. Kami membalas dengan penawaran tertulis sebelum Anda membayar.'],
+      ])} />
       <Hero
         path="/id/harga"
         eyebrow="Paket & penawaran tertulis · Bali, Jakarta & Indonesia"
@@ -405,6 +435,13 @@ export function IndonesianPricing() {
         </div>
       </section>
 
+      <Faqs title="Pertanyaan tentang harga" faqs={[
+        ['Di mana saya melihat harga paket personal trainer?', 'Harga paket 3, 5 atau 10 sesi dan harga sesi grup ada di halaman ini. Penawaran tertulis mengonfirmasi total untuk tanggal dan area Anda.'],
+        ['Apakah perjalanan sudah termasuk?', 'Perjalanan sudah termasuk di Canggu, Seminyak, Sanur dan Ubud, serta di Jakarta Selatan dan Jakarta Pusat. Area lain atas permintaan.'],
+        ['Apa bedanya paket personal dan sesi grup?', 'Paket personal untuk satu orang, atau dua orang dengan biaya peserta kedua. Sesi grup untuk 3–10 orang dengan satu harga tetap untuk seluruh grup.'],
+        ['Bagaimana latihan personal dipesan?', 'Latihan personal dijual dalam paket, minimal 3 sesi. Sesi grup dipesan satu kali kunjungan untuk seluruh grup.'],
+        ['Bagaimana cara meminta penawaran?', 'Kirim kota, area, jenis sesi, jumlah orang dan jendela waktu lewat WhatsApp. Kami membalas dengan penawaran tertulis sebelum Anda membayar.'],
+      ]} />
       <section className="sol-section" id="quote-request" lang="id">
         <div className="shell">
           <div className="sol-section-head">
@@ -439,6 +476,13 @@ export function IndonesianSolutionsHub() {
         description: 'Sesi tim, program retreat dan sesi tamu di Bali, Jakarta dan Indonesia, dijalankan oleh instruktur PersonalFitness.id.',
         path: '/id/solusi', serviceType: 'Solusi kebugaran dan wellness', areaServed: ['Bali', 'Jakarta', 'Indonesia'], photo,
       })} />
+      <StructuredData data={faqJsonLd([
+        ['Untuk siapa halaman solusi ini?', 'Untuk perusahaan, penyelenggara retreat, pengelola properti, agen perjalanan dan penugasan di lokasi terpencil Indonesia.'],
+        ['Apakah harga sama dengan paket tamu?', 'Tidak. Program perusahaan dan mitra selalu memakai proposal tertulis khusus.'],
+        ['Bagaimana cara meminta proposal?', 'Kirim organisasi, lokasi, tanggal dan jumlah orang. Kami cek kelayakan lalu membalas dengan proposal tertulis.'],
+        ['Apakah instruktur membawa peralatan?', 'Ya. Kami menilai tempat lebih dulu, lalu membawa peralatan portabel yang sesuai.'],
+        ['Di mana sesi bisa diadakan?', 'Di kantor, villa, venue retreat atau lokasi lain yang disepakati di Bali, Jakarta dan Indonesia.'],
+      ])} />
       <Hero
         path="/id/solusi"
         eyebrow="Perusahaan · Retreat · Pengelola Properti · Agen Perjalanan · Indonesia Terpencil"
@@ -481,6 +525,13 @@ export function IndonesianSolutionsHub() {
         ['Cadangan & keselamatan', 'Instruktur cadangan disiapkan jika tersedia, dan sesi menyesuaikan kondisi cuaca dan tempat.'],
       ]} />
 
+      <Faqs title="Pertanyaan tentang solusi kebugaran" faqs={[
+        ['Untuk siapa halaman solusi ini?', 'Untuk perusahaan, penyelenggara retreat, pengelola properti, agen perjalanan dan penugasan di lokasi terpencil Indonesia.'],
+        ['Apakah harga sama dengan paket tamu?', 'Tidak. Program perusahaan dan mitra selalu memakai proposal tertulis khusus.'],
+        ['Bagaimana cara meminta proposal?', 'Kirim organisasi, lokasi, tanggal dan jumlah orang. Kami cek kelayakan lalu membalas dengan proposal tertulis.'],
+        ['Apakah instruktur membawa peralatan?', 'Ya. Kami menilai tempat lebih dulu, lalu membawa peralatan portabel yang sesuai.'],
+        ['Di mana sesi bisa diadakan?', 'Di kantor, villa, venue retreat atau lokasi lain yang disepakati di Bali, Jakarta dan Indonesia.'],
+      ]} />
       <LinkBand eyebrow="Mitra villa & perjalanan privat" title="Mencari menu tamu di villa atau latihan di charter privat?" lead="Selain lima jalur di atas, kami bekerja sama dengan pengelola villa dan menawarkan latihan perjalanan di yacht atau pulau privat." links={[['/id/solusi/property-manager', 'Pengelola villa & properti'], ['/travel-personal-trainer', 'Latihan perjalanan privat'], ['/id/sesi-grup', 'Sesi grup untuk 3 orang atau lebih']]} />
 
       <SolutionsInquiry solutionType="general" heading="Minta proposal B2B yang sesuai kebutuhan" subheading="Sebutkan organisasi, lokasi, tanggal dan jumlah orang. Kami cek kelayakan dan membalas dengan proposal tertulis yang jelas sebelum ada komitmen." />
@@ -632,6 +683,13 @@ export function IndonesianPropertyManagers() {
         description: 'Sesi grup dan paket latihan personal di properti untuk tamu pengelola villa dan properti di Bali, dijalankan oleh instruktur PersonalFitness.id, dengan komisi dibayar bulanan.',
         path: '/id/solusi/property-manager', serviceType: 'Sesi wellness tamu untuk pengelola properti', areaServed: ['Bali'], photo,
       })} />
+      <StructuredData data={faqJsonLd([
+        ['Siapa yang membayar sesi tamu?', 'Tamu membayar kepada kami. Kami membayar komisi Anda setiap bulan dengan laporan.'],
+        ['Apa yang bisa dipesan tamu?', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi di properti Anda.'],
+        ['Apakah tim villa perlu mengatur jadwal?', 'Tidak. Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
+        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Area lain atas permintaan.'],
+        ['Bagaimana cara mulai?', 'Kirim nama perusahaan, jumlah villa dan area. Kami mengirim rate card dan ketentuan mitra secara tertulis.'],
+      ])} />
       <Hero
         path="/id/solusi/property-manager"
         eyebrow="Pengelola villa · Pengelola properti · Perusahaan villa · Sewa liburan"
@@ -681,6 +739,13 @@ export function IndonesianPropertyManagers() {
           </div>
         </div>
       </section>
+      <Faqs title="Pertanyaan dari pengelola properti" faqs={[
+        ['Siapa yang membayar sesi tamu?', 'Tamu membayar kepada kami. Kami membayar komisi Anda setiap bulan dengan laporan.'],
+        ['Apa yang bisa dipesan tamu?', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi di properti Anda.'],
+        ['Apakah tim villa perlu mengatur jadwal?', 'Tidak. Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
+        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Area lain atas permintaan.'],
+        ['Bagaimana cara mulai?', 'Kirim nama perusahaan, jumlah villa dan area. Kami mengirim rate card dan ketentuan mitra secara tertulis.'],
+      ]} />
       <LinkBand eyebrow="Rate card" title="Dapatkan rate card untuk properti Anda" lead="Sebutkan perusahaan, jumlah villa atau properti dan area Anda. Kami mengirim rate card dan ketentuan mitra." links={[['/partner-terms', 'Ketentuan mitra']]} />
       <SolutionsInquiry solutionType="property-managers" heading="Minta rate card" subheading="Sebutkan perusahaan, villa atau properti dan area Anda. Kami membalas dengan rate card dan ketentuan mitra secara tertulis." />
     </div>
