@@ -4,28 +4,30 @@ import { ArrowUpRight, Check, MapPin, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, IntroText, ParallaxImage, SectionTitle, TextLink } from '@/components/Primitives'
 import TrainerProfiles from '@/components/TrainerProfiles'
-import { BookingPaths } from '@/components/BookingPaths'
 import QuoteRequest from '@/components/QuoteRequest'
+import { ContactCTA } from '@/components/ContactCTA'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { indexableServices, sessionPhoto } from '@/data/publicOffer'
 import { faqs } from '@/data/content'
 import StructuredData from '@/components/StructuredData'
 import { faqJsonLd } from '@/lib/schema'
 import { seoOverride } from '@/data/seoOverrides'
+import { waGeneral } from '@/data/whatsapp'
 
 const HOME_SEO = seoOverride('/')
 
-const standardsBar = [
-  ['Qualified coaches', 'English-speaking instructors named on your written quote.'],
-  ['Equipment delivered', 'Mats, bands and portable gear brought to your space.'],
-  ['Written quote first', 'Full total, inclusions and 24-hour terms before payment.'],
-  ['Bali, Jakarta & beyond', 'In-villa sessions plus assignments across Indonesia.'],
+const whyUs = [
+  ['Named coaches', 'Viona, Putri and Indra lead yoga, Pilates and strength. Indra has coached more than 100 clients in Bali since 2022. Your instructor is named on the quote.'],
+  ['Equipment comes with the coach', 'Mats, bands and portable kit arrive with the session, so you can train in a villa, home or office.'],
+  ['Ongoing tailored programs', 'Most clients book a personal pack and keep a weekly rhythm. The plan follows your schedule and goals.'],
+  ['Written quote before payment', 'The quote names the coach, time, place and total. Free rescheduling is available up to 24 hours before, if supply allows.'],
+  ['English and Indonesian', 'Ask for the language you prefer. Replies go out between 08:00 and 20:00 Bali time.'],
 ]
 
 const steps = [
-  ['01', 'Share your brief', 'Send your city, area, discipline, headcount and preferred two-hour window via our form or WhatsApp.'],
-  ['02', 'Confirm space & written quote', 'We check instructor availability and venue suitability, then send one written quote naming your instructor before you pay.'],
-  ['03', 'Seamless arrival at your door', 'Your coach arrives on time with agreed equipment. Free rescheduling up to 24 hours before your session, as supply allows.'],
+  ['01', 'Send a WhatsApp message', 'Share the city, area, discipline, headcount and a two-hour window. We reply with the next check.'],
+  ['02', 'Read the written quote', 'We match a named coach, confirm the room, and send one written quote before you pay.'],
+  ['03', 'Train where you are', 'Your coach arrives at the villa, home or office with the agreed kit, at the time on the quote.'],
 ]
 
 const homeFaqs = [
@@ -70,23 +72,23 @@ export default function Home() {
       <section className="sales-hero">
         <div className="shell sales-hero-grid">
           <div className="sales-hero-copy">
-            <Eyebrow light>Bali · Jakarta</Eyebrow>
+            <Eyebrow light>Bali · Jakarta · Indonesia</Eyebrow>
             <h1>{HOME_SEO?.h1 || 'Personal trainer at your villa or home in Bali and Jakarta'}</h1>
             <p className="hero-lede">
               {HOME_SEO?.intro ? (
                 <IntroText text={HOME_SEO.intro} />
               ) : (
-                'Private strength training, yoga, Pilates and mobility delivered to your villa, residence or hotel—plus team, retreat and partner programmes across Indonesia.'
+                'A personal trainer comes to your villa or home in Bali and Jakarta. Strength, yoga, Pilates and mobility arrive with a named coach. You get a written quote before payment.'
               )}
             </p>
             <div className="cluster">
-              <Link to="/programmes" className="btn-primary">
-                Compare personal packs
+              <ContactCTA className="btn-primary">
+                Request a written quote
                 <ArrowUpRight size={17} />
-              </Link>
-              <Link to="/group-sessions" className="button button-outline-light">
-                Plan a group session
-              </Link>
+              </ContactCTA>
+              <a href={waGeneral()} target="_blank" rel="noopener noreferrer" className="button button-outline-light">
+                WhatsApp us
+              </a>
             </div>
             <p className="hero-micro">
               <ShieldCheck size={16} />
@@ -100,25 +102,53 @@ export default function Home() {
             className="hero-session-image"
           />
         </div>
-        <div className="shell hero-facts">
-          {standardsBar.map(([title, copy]) => (
-            <div key={title}>
-              <strong>{title}</strong>
-              <span>{copy}</span>
-            </div>
-          ))}
+      </section>
+
+      <section className="sol-section journey-who">
+        <div className="shell split-feature">
+          <div>
+            <Eyebrow>Who we are</Eyebrow>
+            <h2>Personal fitness coaching that comes to you.</h2>
+            <p className="large-copy">
+              PersonalFitness.id is a company-managed team of coaches for personal training, strength, yoga, Pilates, mobility and wellness. We work with private individuals and families, villa groups and retreats, and companies that want a regular team session.
+            </p>
+            <p>
+              The work is personal fitness at your place, not a studio membership. Learn more <Link to="/about">about PersonalFitness.id</Link>, or browse <Link to="/services">all services</Link>.
+            </p>
+          </div>
+          <ul className="check-list large-list">
+            {['Private individuals and families', 'Villa groups and retreats', 'Companies and corporate teams', 'Sessions in English or Indonesian'].map((item) => (
+              <li key={item}><Check size={19} />{item}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      <BookingPaths />
-
-      <section className="sol-section sol-section--stone">
+      <section className="sol-section sol-section--stone journey-why">
         <div className="shell">
           <SectionTitle
-            eyebrow="What we offer"
-            title="Seven disciplines at your villa, home or hotel."
-            copy="Explore five activities below. We also offer pad-only boxing for one guest and guided meditation for one or two. Ask about either in your quote."
-            action={<TextLink to="/services">All services & scope</TextLink>}
+            eyebrow="Why choose us"
+            title="Clear coaching, named people, and a written plan."
+            copy="These are the facts we put on every quote. Pack details live on the pricing page when you want to inspect them."
+          />
+          <ul className="journey-why-list">
+            {whyUs.map(([title, copy]) => (
+              <li key={title}>
+                <strong>{title}</strong>
+                <span>{copy}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="sol-section journey-work">
+        <div className="shell">
+          <SectionTitle
+            eyebrow="What we do"
+            title="Seven disciplines, built around your week."
+            copy="Choose strength, yoga, mat Pilates, mobility, boxing, dance fitness or guided meditation. We shape an ongoing program around your hours, your room and your goal."
+            action={<TextLink to="/services">All services and scope</TextLink>}
           />
           <div className="service-card-grid">
             {indexableServices.map((service, index) => (
@@ -132,10 +162,10 @@ export default function Home() {
         <div className="shell">
           <div className="sol-section-head">
             <div>
-              <Eyebrow light>How a managed session works</Eyebrow>
-              <h2>From first brief to a prepared coach at your door.</h2>
-              <p>Before paying, check <Link to="/resources/what-your-quote-contains"><u>what your written quote should include</u></Link>.</p>
-              <p>Learn <Link to="/about"><u>about PersonalFitness.id</u></Link> or browse our <Link to="/resources"><u>fitness guides</u></Link>.</p>
+              <Eyebrow light>How we work</Eyebrow>
+              <h2>A personal pack, a villa group, or a company program.</h2>
+              <p>One-to-one clients usually keep a pack of 3, 5 or 10 sessions. Groups book a shared hour. Companies can run regular team sessions. See <Link to="/programmes"><u>personal packs</u></Link>, <Link to="/group-sessions"><u>group sessions</u></Link> or <Link to="/solutions"><u>company programs</u></Link>.</p>
+              <p>When you want the pack numbers, open <Link to="/pricing"><u>pricing</u></Link>. Before paying, check <Link to="/resources/what-your-quote-contains"><u>what your written quote should include</u></Link> and <Link to="/how-it-works"><u>how booking works</u></Link>.</p>
             </div>
             <Link to="/how-it-works" className="button button-light">
               Read the full process
@@ -154,15 +184,13 @@ export default function Home() {
         </div>
       </section>
 
-      <TrainerProfiles />
-
-      <section className="sol-section">
+      <section className="sol-section journey-cover">
         <div className="shell sol-split">
           <div>
             <Eyebrow>Coverage across Indonesia</Eyebrow>
-            <h2>Bali, Jakarta, and remote destinations across the archipelago.</h2>
+            <h2>Bali and Jakarta are the two main zones.</h2>
             <p className="sol-lead">
-              Travel is included across our core Bali areas (Canggu, Seminyak, Sanur and Ubud) and South &amp; Central Jakarta (including Kemang, Senopati, Menteng and Thamrin). Extended areas and remote Indonesia deployments are quoted in writing.
+              PersonalFitness.id works across Indonesia. Most sessions run in Bali — Canggu, Seminyak, Ubud, Sanur and Uluwatu — and in South and Central Jakarta. Travel is included in Canggu, Seminyak, Sanur and Ubud. Other Bali areas, including Uluwatu, and North, West and East Jakarta are confirmed in writing.
             </p>
             <div className="cluster" style={{ marginTop: '1.5rem' }}>
               <Link to="/bali" className="btn-primary">
@@ -180,14 +208,14 @@ export default function Home() {
             </div>
           </div>
           <div className="sol-card">
-            <p className="sol-card-tag">Direct area &amp; partner links</p>
-            <h3>Plan around your exact stay or property.</h3>
+            <p className="sol-card-tag">Direct area and partner links</p>
+            <h3>Plan around your stay, home or office.</h3>
             <ul className="sol-checklist">
               <li>
                 <Check size={17} />
                 <span>
                   Bali hubs: <Link to="/bali/canggu">Canggu</Link>, <Link to="/bali/seminyak">Seminyak</Link>,{' '}
-                  <Link to="/bali/ubud">Ubud</Link>, <Link to="/bali/sanur">Sanur</Link> &amp;{' '}
+                  <Link to="/bali/ubud">Ubud</Link>, <Link to="/bali/sanur">Sanur</Link> and{' '}
                   <Link to="/bali/uluwatu">Uluwatu</Link>
                 </span>
               </li>
@@ -197,19 +225,13 @@ export default function Home() {
                   Jakarta hubs: <Link to="/jakarta/scbd">SCBD</Link>, <Link to="/jakarta/senopati">Senopati</Link>,{' '}
                   <Link to="/jakarta/kemang">Kemang</Link>, <Link to="/jakarta/cilandak">Cilandak</Link>,{' '}
                   <Link to="/jakarta/thamrin">Thamrin</Link>, <Link to="/jakarta/menteng">Menteng</Link>,{' '}
-                  <Link to="/jakarta/pik">PIK</Link> &amp; <Link to="/service-areas">all service areas</Link>
+                  <Link to="/jakarta/pik">PIK</Link> and <Link to="/service-areas">all service areas</Link>
                 </span>
               </li>
               <li>
                 <Check size={17} />
                 <span>
-                  Review <Link to="/pricing">packages and written quotes</Link> or <Link to="/programmes">3, 5 &amp; 10-session packs</Link>
-                </span>
-              </li>
-              <li>
-                <Check size={17} />
-                <span>
-                  Travelling by island or yacht? See <Link to="/travel-personal-trainer">travel</Link> &amp;{' '}
+                  Travelling by island or yacht? See <Link to="/travel-personal-trainer">travel</Link> and{' '}
                   <Link to="/yacht-personal-trainer">yacht coaching</Link>
                 </span>
               </li>
@@ -224,6 +246,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <TrainerProfiles />
 
       <section className="section-compact">
         <div className="shell split-feature">
@@ -261,6 +285,7 @@ export default function Home() {
         <div className="shell">
           <h2>Planning a retreat or a team programme?</h2>
           <TextLink to="/solutions">Fitness for companies, travel agencies and villa partners</TextLink>
+          <p style={{ marginTop: 12 }}><TextLink to="/resources">Fitness guides</TextLink></p>
         </div>
       </section>
       <section className="sol-section sol-section--stone" id="quote-request">
@@ -285,13 +310,13 @@ export default function Home() {
         <div className="shell final-cta-inner">
           <Eyebrow light>Begin with a brief</Eyebrow>
           <h2>Check availability for your next session or program.</h2>
-          <p>Share your location, dates and group size. We reply with availability and a written quote for a group session or a 3, 5 or 10-session pack.</p>
+          <p>Share your location, dates and group size. We reply with availability and a written quote for a personal pack, a group session or a company program.</p>
           <div className="cluster">
-            <Link to="/contact" className="btn-primary">
+            <ContactCTA className="btn-primary">
               Request a Written Quote
               <ArrowUpRight size={17} />
-            </Link>
-            <Link to="/pricing" className="button button-outline-light">Check prices</Link>
+            </ContactCTA>
+            <Link to="/pricing" className="button button-outline-light">See pack details</Link>
             <a href={COMPANY_EMAIL_HREF} className="button button-outline-light">
               Email {COMPANY_EMAIL}
             </a>
