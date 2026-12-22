@@ -1,3 +1,4 @@
+import { whereIndexable } from './seo/governance'
 import { solutionsLinksId } from './navSolutions'
 
 export type NavGroup = {
@@ -107,7 +108,9 @@ export const mobileGroups: NavGroup[] = [
 ]
 
 export function navGroupsFor(isId: boolean) {
-  return isId ? mobileGroupsId : mobileGroups
+  return (isId ? mobileGroupsId : mobileGroups)
+    .map((group) => ({ ...group, links: whereIndexable(group.links, ([to]) => to) }))
+    .filter((group) => group.links.length > 0)
 }
 
 export function groupIsActive(group: NavGroup, pathname: string) {

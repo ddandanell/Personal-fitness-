@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import { waGeneral } from '@/data/whatsapp'
 import { trackWhatsApp } from '@/lib/analytics'
 import { useLocation } from 'react-router'
@@ -16,9 +17,38 @@ function WhatsAppMark() {
 
 export default function WhatsAppFloat() {
   const { pathname } = useLocation()
+  const floatRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const button = floatRef.current
+    if (!button || !('IntersectionObserver' in window)) return
+    // Watch only the corner occupied by the shortcut, leaving forms and links unobstructed.
+    let observer: IntersectionObserver
+    const watchCorner = () => {
+      observer?.disconnect()
+      const { top, left } = button.getBoundingClientRect()
+      const covered = new Set<Element>()
+      observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) covered.add(entry.target)
+          else covered.delete(entry.target)
+        }
+        button.toggleAttribute('data-covered', covered.size > 0)
+      }, { rootMargin: `${8 - Math.floor(top)}px 0px 0px ${8 - Math.floor(left)}px` })
+      document.querySelectorAll('main form, main .brief-bar, main .cluster, main .sol-actions, main .hero-micro, main .seo-related, .site-footer')
+        .forEach((element) => observer.observe(element))
+    }
+    watchCorner()
+    window.addEventListener('resize', watchCorner)
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', watchCorner)
+    }
+  }, [pathname])
+
   const isId = pathname === '/id' || pathname.startsWith('/id/') || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta'
   return (
-    <div className="wa-float-stack">
+    <div ref={floatRef} className="wa-float-stack">
       <a
         className="wa-float"
         href={waGeneral(isId ? 'id' : 'en')}

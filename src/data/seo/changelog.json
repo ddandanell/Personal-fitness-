@@ -5616,6 +5616,25 @@
     "new": "Hubungi Kami via WhatsApp Bali Jakarta | PersonalFitness.id"
    },
    "evaluateOn": "2027-01-18"
+  },
+  {
+   "date": "2026-12-22",
+   "page": "/editorial-policy",
+   "primary": "PersonalFitness.id editorial policy",
+   "kind": "keyword-lock",
+   "reason": "Restore the required snippet length after the photo caption reference was removed. Describe the correction process for pages and quotes.",
+   "description": {
+    "old": "Read the PersonalFitness.id editorial policy to see how we review fitness guides, verify booking information and correct errors.",
+    "new": "Read the PersonalFitness.id editorial policy to see how we verify session details, review fitness guides and correct errors in pages and written quotes."
+   },
+   "baseline": {
+    "window": "2026-09-02..2026-12-01",
+    "source": "Archived GSC page export, no row for this URL",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-19"
   }
  ]
 }

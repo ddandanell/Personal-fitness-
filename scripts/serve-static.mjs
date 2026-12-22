@@ -7,7 +7,7 @@ const flag = (name, fallback) => args.includes(name) ? args[args.indexOf(name) +
 const port = Number(flag('--port', process.env.PORT || '4173'))
 const host = flag('--host', '127.0.0.1')
 const root = path.resolve('dist')
-const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' }
+const mime = { '.woff2': 'font/woff2', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' }
 const ledger = JSON.parse(await fs.readFile('src/data/seo/seo-redirects.json', 'utf8'))
 const redirects = new Map(ledger.redirects.map(entry => [entry.source, entry]))
 const headers = {

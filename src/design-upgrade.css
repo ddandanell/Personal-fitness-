@@ -110,10 +110,6 @@ main p,
 .btn-secondary,
 .btn-ghost,
 .btn-whatsapp,
-.header-cta,
-.lang-switch a,
-.nav-link,
-.nav-dropdown-trigger,
 .icon-button,
 .mobile-menu-button,
 .text-link,
@@ -147,32 +143,9 @@ main p,
   transform: scale(0.98);
 }
 
-.header-cta {
-  min-height: var(--tap);
-  border-radius: var(--radius-md);
-}
-
-.lang-switch {
-  min-height: var(--tap);
-  padding: 0 10px;
-  gap: 8px;
-}
-.lang-switch a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: var(--tap);
-  min-height: var(--tap);
-  padding: 0 6px;
-}
-
 .icon-button,
 .mobile-menu-button {
   min-width: var(--tap);
-  min-height: var(--tap);
-}
-
-.nav-dropdown-item {
   min-height: var(--tap);
 }
 
@@ -258,36 +231,9 @@ svg.lucide {
     width: min(calc(100% - 32px), var(--container));
   }
 
-  .header-cta {
-    min-height: var(--tap);
-    padding: 10px 14px;
-    font-size: 0.8125rem;
-  }
-
   .cluster,
   .sol-actions {
     gap: 12px;
-  }
-}
-
-/* Keep the menu button and compact language toggle on screen. */
-@media (max-width: 420px) {
-  .site-header .header-actions > .lang-switch {
-    display: none;
-  }
-  .site-header .header-main {
-    gap: 8px;
-  }
-  .site-header .brand {
-    min-width: 0;
-    flex: 1 1 auto;
-  }
-  .site-header .header-actions {
-    flex: 0 0 auto;
-    margin-left: auto;
-  }
-  .site-header .mobile-menu-button {
-    flex: 0 0 44px;
   }
 }
 
@@ -295,14 +241,8 @@ svg.lucide {
   .shell,
   .content-shell,
   .breadcrumbs,
-  .article-layout,
-  .site-header .shell.header-main {
+  .article-layout {
     width: calc(100% - 32px);
-  }
-
-  .header-cta {
-    min-height: var(--tap);
-    padding-inline: 10px;
   }
 
   .brand {
@@ -317,13 +257,6 @@ svg.lucide {
     overflow-x: clip;
     max-width: 100%;
   }
-}
-
-.nav-dropdown-menu {
-  transition:
-    opacity var(--duration-base) var(--ease-out),
-    transform var(--duration-base) var(--ease-out),
-    visibility var(--duration-base) var(--ease-out);
 }
 
 .sol-card,
@@ -497,226 +430,6 @@ svg.lucide {
   .hero-facts > div {
     border-bottom: 0;
     padding-bottom: 16px;
-  }
-}
-
-.desktop-nav-accordion {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(10px, 1.4vw, 22px);
-}
-
-.nav-accordion-header {
-  margin: 0;
-  font: inherit;
-}
-
-.nav-accordion-trigger {
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  width: 100%;
-  min-height: 48px;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  font: inherit;
-  color: inherit;
-  text-align: left;
-}
-
-.nav-accordion-chevron {
-  flex: 0 0 auto;
-  transition: transform 220ms ease-out;
-}
-
-.nav-accordion-trigger[data-state='open'] .nav-accordion-chevron {
-  transform: rotate(180deg);
-}
-
-.nav-accordion-content {
-  overflow: hidden;
-}
-
-.nav-accordion-content[data-state='open'] {
-  animation: nav-accordion-down 220ms ease-out;
-}
-
-.nav-accordion-content[data-state='closed'] {
-  height: 0;
-  animation: nav-accordion-up 220ms ease-out;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.nav-accordion-content[hidden] {
-  display: block;
-}
-
-@keyframes nav-accordion-down {
-  from { height: 0; }
-  to { height: var(--radix-accordion-content-height); }
-}
-
-@keyframes nav-accordion-up {
-  from { height: var(--radix-accordion-content-height); }
-  to { height: 0; }
-}
-
-.desktop-nav .nav-dropdown {
-  position: relative;
-}
-
-.desktop-nav .nav-dropdown::after {
-  content: '';
-  position: absolute;
-  left: -8px;
-  right: -8px;
-  top: 100%;
-  height: 14px;
-}
-
-.desktop-nav .nav-accordion-trigger {
-  width: auto;
-  min-height: 44px;
-  padding: 26px 0 24px;
-  justify-content: flex-start;
-  gap: 5px;
-  font-size: 0.84rem;
-  font-weight: 500;
-  color: var(--ink-soft);
-}
-
-.desktop-nav .nav-accordion-chevron {
-  width: 14px;
-  height: 14px;
-  opacity: 0.72;
-}
-
-.desktop-nav .nav-accordion-content.nav-dropdown-menu {
-  position: absolute;
-  top: calc(100% - 2px);
-  left: -14px;
-  width: min(320px, 72vw);
-  padding: 10px 8px 8px;
-  background: var(--surface-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-lg);
-  opacity: 0;
-  transform: translateY(6px);
-  animation: none;
-  height: auto !important;
-}
-
-.desktop-nav .nav-accordion-content.nav-dropdown-menu[data-state='open'] {
-  visibility: visible;
-  pointer-events: auto;
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.desktop-nav .nav-accordion-content[data-state='closed'] {
-  visibility: hidden;
-  pointer-events: none;
-  height: auto !important;
-  animation: none;
-}
-
-.desktop-nav .nav-dropdown-item {
-  min-height: 42px;
-  padding: 10px 12px;
-}
-
-.desktop-nav .nav-dropdown-item strong {
-  font-size: 0.86rem;
-}
-
-.mobile-sheet:not(.is-open) {
-  display: none !important;
-}
-
-.mobile-nav-accordion {
-  display: grid;
-}
-
-.mobile-nav .nav-accordion-trigger {
-  min-height: 40px;
-  padding: 6px 2px;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.mobile-nav .nav-accordion-chevron {
-  width: 16px;
-  height: 16px;
-}
-
-.mobile-nav .nav-accordion-trigger.nav-active {
-  color: var(--brand);
-}
-
-.mobile-nav .nav-accordion-panel {
-  display: grid;
-  padding: 2px 0 4px 12px;
-}
-
-.mobile-nav .nav-accordion-panel a,
-.mobile-nav .mobile-nav-plain {
-  display: flex;
-  align-items: center;
-  min-height: 38px;
-  padding: 6px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.84rem;
-  font-weight: 500;
-  color: var(--ink);
-}
-
-.mobile-nav .nav-accordion-panel a.nav-active,
-.mobile-nav .mobile-nav-plain.nav-active {
-  color: var(--brand);
-  font-weight: 600;
-}
-
-.mobile-nav-head .lang-switch {
-  min-height: 36px;
-  padding: 0 6px;
-  gap: 4px;
-  font-size: 0.75rem;
-}
-
-.mobile-nav-head .lang-switch a {
-  min-width: 32px;
-  min-height: 36px;
-  padding: 0 6px;
-}
-
-.mobile-nav-cta .button,
-.mobile-nav-cta .button-primary,
-.mobile-nav-cta .button-outline {
-  min-height: 40px;
-  padding: 8px 14px;
-  font-size: 0.8rem;
-  white-space: nowrap;
-}
-
-.mobile-nav,
-.mobile-nav-cta,
-.mobile-nav-cta .button {
-  max-width: 100%;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .nav-accordion-chevron,
-  .nav-accordion-content[data-state='open'],
-  .nav-accordion-content[data-state='closed'] {
-    animation: none;
-    transition: none;
   }
 }
 
@@ -1099,22 +812,6 @@ svg.lucide {
   .app-shell main .page-intro-media img[src*="/images/editorial/about"] { object-position: 42% 22%; }
   .app-shell main .sol-hero-media img[src*="/images/editorial/villa-wellness-revenue-guest-training-pavilion"] { object-position: 46% center; }
 
-  .app-shell main .sales-hero .cluster,
-  .app-shell main .sol-hero .sol-actions,
-  .app-shell main .page-intro-copy .cluster,
-  .app-shell main .page-intro-main .cluster,
-  .app-shell main .partner-hero .cluster,
-  .app-shell main .not-found .cluster {
-    padding-right: 62px;
-  }
-
-  /* Keep the homepage trust line clear of the floating WhatsApp button. */
-  .app-shell main .sales-hero .hero-micro {
-    padding-right: 68px;
-    padding-bottom: 10px;
-    max-width: 100%;
-  }
-
   .app-shell main .hero-facts {
     width: min(calc(100% - 32px), 1320px);
     padding-bottom: 22px;
@@ -1220,7 +917,7 @@ svg.lucide {
   }
 
   .app-shell main .sales-hero .hero-micro {
-    padding-right: 72px;
+    font-size: 0.8125rem;
     padding-bottom: 8px;
   }
 }
@@ -1264,7 +961,7 @@ svg.lucide {
   margin-top: 1.5rem;
 }
 
-.journey-step-num {
+.journey-step > .journey-step-num {
   display: inline-block;
   margin-bottom: 0.55rem;
   color: var(--accent-dark, #9e5a3c);
@@ -1310,10 +1007,6 @@ svg.lucide {
   transform: scaleX(0);
   pointer-events: none;
   z-index: 40;
-}
-
-.nav-dropdown-menu {
-  transform-origin: top left;
 }
 
 .button:active,
@@ -2044,82 +1737,5 @@ svg.lucide {
   .sol-step {
     transform: none !important;
     transition: none !important;
-  }
-}
-
-/* ==========================================================================
-   Inline Navigation Language Selector (replaces first-visit pop-up)
-   ========================================================================== */
-
-.pf-lang-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  min-height: 44px;
-  padding: 3px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--line-strong);
-  background: var(--surface-card);
-  flex-shrink: 0;
-}
-
-.pf-lang-option {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 38px;
-  min-height: 36px;
-  padding: 0 11px;
-  border-radius: var(--radius-pill);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1;
-  color: var(--muted);
-  text-decoration: none;
-  transition:
-    background-color var(--duration-fast) var(--ease-out),
-    color var(--duration-fast) var(--ease-out);
-}
-
-.pf-lang-option:hover {
-  color: var(--brand);
-  background: var(--brand-soft);
-}
-
-.pf-lang-option.is-active {
-  background: var(--brand);
-  color: var(--dark-ink);
-}
-
-.pf-lang-option:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-@media (max-width: 640px) {
-  .pf-lang-pill {
-    min-height: 40px;
-    padding: 2px;
-  }
-  .pf-lang-option {
-    min-width: 32px;
-    min-height: 34px;
-    padding: 0 8px;
-    font-size: 0.74rem;
-  }
-}
-
-@media (max-width: 380px) {
-  .site-header .header-main {
-    gap: 6px;
-  }
-  .site-header .header-actions {
-    gap: 6px;
-  }
-  .pf-lang-option {
-    min-width: 28px;
-    padding: 0 6px;
-    font-size: 0.7rem;
   }
 }

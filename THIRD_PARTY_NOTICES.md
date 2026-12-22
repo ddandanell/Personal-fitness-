@@ -2,6 +2,10 @@
 
 Design patterns in this branch were adapted from publicly documented, commercially usable sources. Runtime packages already in the repo stay as they were, except where noted.
 
+## Self-hosted fonts
+
+The site serves the Latin variable fonts [Plus Jakarta Sans](https://www.npmjs.com/package/@fontsource-variable/plus-jakarta-sans) and [Cormorant Garamond](https://www.npmjs.com/package/@fontsource-variable/cormorant-garamond) from Fontsource 5.3.1. Both use the SIL Open Font License 1.1. The original copyright and licence files are in `public/assets/fonts/`.
+
 ## Lucide
 
 - Source: https://github.com/lucide-icons/lucide

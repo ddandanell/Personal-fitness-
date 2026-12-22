@@ -209,7 +209,7 @@ function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, 
 
         <fieldset className="quote-pill-field">
           <legend>{t.where}</legend>
-          <div className="quote-pills" role="radiogroup" aria-label={t.where}>
+          <div className="quote-pills" role="group" aria-label={t.where}>
             {(['Bali', 'Jakarta', 'Other Indonesia'] as CityChoice[]).map((choice) => (
               <button
                 key={choice}
@@ -247,7 +247,7 @@ function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, 
 
         <fieldset className="quote-pill-field">
           <legend>{t.session}</legend>
-          <div className="quote-pills" role="radiogroup" aria-label={t.session}>
+          <div className="quote-pills" role="group" aria-label={t.session}>
             {disciplines.map((item) => (
               <button
                 key={item.slug}

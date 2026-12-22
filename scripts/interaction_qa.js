@@ -27,14 +27,36 @@ async page => {
   await page.setViewportSize({ width: 1280, height: 900 })
   await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], { origin })
 
+  async function checkMenuRows(nav) {
+    const problems = await nav.locator('.nav-accordion-trigger').evaluateAll(buttons => buttons.flatMap(button => {
+      const label = button.querySelector('.nav-label')
+      const icon = label.querySelector('svg').getBoundingClientRect()
+      const box = button.getBoundingClientRect()
+      const text = document.createRange()
+      text.selectNodeContents(label.lastChild)
+      const line = text.getBoundingClientRect()
+      const misaligned = icon.width && (icon.right > line.left || Math.abs(icon.top + icon.height / 2 - line.top - line.height / 2) > 4)
+      return misaligned || box.height < 44 || box.left < 0 || box.right > innerWidth ? [label.textContent] : []
+    }))
+    if (problems.length) throw new Error('Menu layout failed for ' + problems.join(', '))
+  }
+
   await test('Desktop navigation and route metadata', async () => {
     await page.goto(`${origin}/`, { waitUntil: 'networkidle' })
-    await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link', { name: 'Pricing', exact: true }).click()
+    const nav = page.getByRole('navigation', { name: 'Main navigation' })
+    await checkMenuRows(nav)
+    const book = nav.getByRole('button', { name: 'Book', exact: true })
+    const pricing = nav.getByRole('link', { name: 'Pricing', exact: true })
+    await book.hover()
+    await pricing.waitFor()
+    await book.click()
+    if (!await pricing.isVisible()) throw new Error('Click dismissed a hovered group')
+    await pricing.click()
     await page.waitForURL('**/pricing')
-    await page.waitForFunction(() => document.title.includes('Clear Personalised Session Quotes'))
+    await page.waitForFunction(() => document.title.includes('Personal Trainer Prices in Bali and Jakarta'))
     const title = await page.title()
     const description = await page.locator('meta[name="description"]').getAttribute('content')
-    if (!title.includes('Clear Personalised Session Quotes') || !description.includes('private session quote')) {
+    if (!title.includes('Personal Trainer Prices in Bali and Jakarta') || !description.includes('personal trainer prices')) {
       throw new Error(`Incorrect metadata: ${title} / ${description}`)
     }
     return title
@@ -133,10 +155,15 @@ async page => {
     await page.getByRole('button', { name: 'Open menu' }).click()
     const nav = page.getByRole('navigation', { name: 'Mobile navigation' })
     await nav.waitFor()
+    await checkMenuRows(nav)
     await page.keyboard.press('Escape')
-    if (await nav.count()) throw new Error('Escape did not close the mobile menu')
+    await nav.waitFor({ state: 'hidden' })
+    if (!await page.locator('.mobile-menu-button').evaluate(el => document.activeElement === el)) {
+      throw new Error('Escape did not restore focus to the menu button')
+    }
     await page.getByRole('button', { name: 'Open menu' }).click()
-    await nav.getByRole('link', { name: 'Services', exact: true }).click()
+    await nav.getByRole('button', { name: 'Sessions', exact: true }).click()
+    await nav.getByRole('link', { name: 'All Services', exact: true }).click()
     await page.waitForURL('**/services')
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
     if (overflow > 2) throw new Error(`Mobile overflow ${overflow}px`)

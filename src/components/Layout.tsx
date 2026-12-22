@@ -2,11 +2,11 @@ import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
 import { indexableServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { ArrowUpRight01Icon, Briefcase01Icon, Clock01Icon, File01Icon, Location01Icon, Menu01Icon, Cancel01Icon, WhatsappIcon, Yoga01Icon } from '@hugeicons/core-free-icons'
+import { ArrowUpRight01Icon, Menu01Icon, Cancel01Icon, WhatsappIcon } from '@hugeicons/core-free-icons'
 import { AppIcon } from './AppIcon'
 import { EntranceLoader } from './EntranceLoader'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { Link, Outlet, useLocation } from 'react-router'
 import { hreflangFor, pageMetadata } from '@/lib/metadata'
 import { installAnalytics, trackEvent, trackPageView, trackWhatsApp } from '@/lib/analytics'
 import { partner } from '@/config/partner'
@@ -17,9 +17,9 @@ import StructuredData from './StructuredData'
 import { Breadcrumbs, RelatedLinks } from './SeoCluster'
 import { siteGraph } from '@/lib/schema'
 import { isIndonesianPath, languageSwitchTargets } from '@/data/languagePairs'
-import { groupIsActive, navGroupsFor } from '@/data/navGroups'
+import { whereIndexable } from '@/data/seo/governance'
 import { solutionsLinks, solutionsLinksId } from '@/data/navSolutions'
-import { NavAccordion, NavAccordionItem } from './NavAccordion'
+import { NavAccordion } from './NavAccordion'
 import { LanguageCorner } from './LanguageCorner'
 import { SmoothScrollEngine } from './SmoothScrollEngine'
 
@@ -28,52 +28,14 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const isId = isIndonesianPath(pathname) || pathname === '/resources/harga-personal-trainer-ke-rumah-jakarta'
   const switchTo = languageSwitchTargets(pathname)
   const quotePath = !isId ? '/contact' : pathname.startsWith('/id/solusi') ? pathname + '#proposal-form' : '/id/kontak'
-  const navGroups = navGroupsFor(isId)
-  const routeKey = pathname + search
-  const [openFor, setOpenFor] = useState<string | null>(null)
-  const [desktopGroup, setDesktopGroup] = useState('')
-  const [mobileGroup, setMobileGroup] = useState('')
+  const [menuOpen, setMenuOpen] = useState(false)
+  const drawerRef = useRef<HTMLDialogElement>(null)
   const [headerScrolled, setHeaderScrolled] = useState(false)
-  const desktopNavRef = useRef<HTMLElement>(null)
-  const mobileNavRef = useRef<HTMLElement>(null)
-  const menuButtonRef = useRef<HTMLButtonElement>(null)
   const progressBarRef = useRef<HTMLDivElement>(null)
-  const hoverCloseTimer = useRef<number | null>(null)
-
-  const clearHoverClose = () => {
-    if (hoverCloseTimer.current != null) {
-      window.clearTimeout(hoverCloseTimer.current)
-      hoverCloseTimer.current = null
-    }
-  }
-  const openDesktopGroup = (heading: string) => {
-    clearHoverClose()
-    setDesktopGroup(heading)
-  }
-  const scheduleDesktopClose = () => {
-    clearHoverClose()
-    hoverCloseTimer.current = window.setTimeout(() => setDesktopGroup(''), 180)
-  }
-
-  const menuOpen = openFor === routeKey
-
-  const closeMenu = () => {
-    setOpenFor(null)
-    setMobileGroup('')
-  }
-  const toggleMenu = () => setOpenFor((current) => current === routeKey ? null : routeKey)
+  const closeMenu = () => drawerRef.current?.close()
   const homePath = isId ? '/id' : '/'
   const homeLabel = isId ? 'Beranda PersonalFitness.id' : 'PersonalFitness.id home'
-  const navIcon = (heading: string) => {
-    if (/session|layanan|sesi/i.test(heading)) return Yoga01Icon
-    if (/location|lokasi/i.test(heading)) return Location01Icon
-    if (/solution|solusi/i.test(heading)) return Briefcase01Icon
-    if (/book|pesan/i.test(heading)) return File01Icon
-    return Clock01Icon
-  }
   const goHome = (event: { preventDefault: () => void }) => {
-    closeMenu()
-    setDesktopGroup('')
     const current = pathname.replace(/\/+$/, '') || '/'
     if (current === homePath && !hash && !search) {
       event.preventDefault()
@@ -129,27 +91,14 @@ export default function Layout({ children }: { children?: ReactNode }) {
   }, [pathname, hash])
 
   useEffect(() => {
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        setOpenFor(null)
-        setDesktopGroup('')
-        setMobileGroup('')
-        clearHoverClose()
-      }
-    }
-    const onPointerDown = (event: MouseEvent) => {
-      if (desktopNavRef.current && !desktopNavRef.current.contains(event.target as Node)) {
-        setDesktopGroup('')
-      }
-    }
-    window.addEventListener('keydown', onKeyDown)
-    document.addEventListener('mousedown', onPointerDown)
-    return () => {
-      window.removeEventListener('keydown', onKeyDown)
-      document.removeEventListener('mousedown', onPointerDown)
-      clearHoverClose()
-    }
+    const wide = window.matchMedia('(min-width: 64em)')
+    wide.addEventListener('change', closeMenu)
+    return () => wide.removeEventListener('change', closeMenu)
   }, [])
+
+  useEffect(() => {
+    closeMenu()
+  }, [pathname, search, hash])
 
   useEffect(() => {
     let raf = 0
@@ -177,46 +126,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
     }
   }, [pathname])
 
-  useEffect(() => {
-    setDesktopGroup('')
-    setMobileGroup('')
-  }, [routeKey])
-
-  useEffect(() => {
-    if (!menuOpen) return
-    const root = mobileNavRef.current
-    const header = document.querySelector<HTMLElement>('.site-header')
-    if (!root || !header) return
-    const isShown = (el: HTMLElement) => el.getClientRects().length > 0
-    const focusable = () => {
-      const headerItems = [...header.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')].filter(isShown)
-      const drawerItems = [...root.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter((el) => isShown(el) && !el.closest('.nav-accordion-content[data-state="closed"]'))
-      return [...headerItems, ...drawerItems]
-    }
-    const items = focusable()
-    items.find((el) => root.contains(el))?.focus()
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== 'Tab') return
-      const list = focusable()
-      if (!list.length) return
-      const first = list[0]
-      const last = list[list.length - 1]
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault()
-        last.focus()
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault()
-        first.focus()
-      }
-    }
-    document.addEventListener('keydown', onKeyDown)
-    const menuButton = menuButtonRef.current
-    return () => {
-      document.removeEventListener('keydown', onKeyDown)
-      menuButton?.focus()
-    }
-  }, [menuOpen])
-
   return (
     <div className={'app-shell' + (menuOpen ? ' is-menu-open' : '')}>
       <a
@@ -226,7 +135,8 @@ export default function Layout({ children }: { children?: ReactNode }) {
           const target = document.getElementById('main-content')
           if (target) {
             event.preventDefault()
-            target.scrollIntoView({ behavior: 'smooth' })
+            target.focus({ preventScroll: true })
+            target.scrollIntoView({ block: 'start' })
           }
         }}
       >
@@ -238,45 +148,15 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <header className={'site-header' + (headerScrolled ? ' is-scrolled' : '')}>
         <div ref={progressBarRef} className="pf-scroll-progress" aria-hidden="true" />
         <div className="shell header-main">
-          <Link to={homePath} className="brand" aria-label={homeLabel} onClick={goHome}>
+          <Link to={homePath} className="brand" title={homeLabel} onClick={goHome}>
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
             <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
           </Link>
-          <nav
-            ref={desktopNavRef}
-            className="desktop-nav"
-            aria-label={isId ? 'Navigasi utama' : 'Main navigation'}
-            onMouseLeave={scheduleDesktopClose}
-          >
-            <NavAccordion value={desktopGroup} onValueChange={setDesktopGroup} className="desktop-nav-accordion">
-              {navGroups.map((group) => (
-                <NavAccordionItem
-                  key={group.heading}
-                  value={group.heading}
-                  label={<><AppIcon icon={navIcon(group.heading)} size={15} />{group.heading}</>}
-                  active={groupIsActive(group, pathname)}
-                  className="nav-dropdown"
-                  triggerClassName="nav-link nav-dropdown-trigger"
-                  contentClassName="nav-dropdown-menu"
-                  onMouseEnter={() => openDesktopGroup(group.heading)}
-                  onFocus={() => openDesktopGroup(group.heading)}
-                >
-                  {group.links.map(([to, label], idx) => (
-                    <Link
-                      key={to}
-                      to={to}
-                      className={'nav-dropdown-item' + (idx === 0 ? ' nav-dropdown-item--all' : '') + (pathname === to.split('#')[0] ? ' is-current' : '')}
-                      onClick={() => setDesktopGroup('')}
-                    >
-                      <strong>{label}{isId && !isIndonesianPath(to) ? ' (EN)' : ''}</strong>
-                    </Link>
-                  ))}
-                </NavAccordionItem>
-              ))}
-            </NavAccordion>
+          <nav className="desktop-nav" aria-label={isId ? 'Navigasi utama' : 'Main navigation'}>
+            <NavAccordion key={pathname} mode="desktop" isId={isId} />
           </nav>
           <div className="header-actions">
-            <LanguageCorner isId={isId} switchTo={switchTo} menuOpen={menuOpen} onNavigate={closeMenu} />
+            <LanguageCorner isId={isId} switchTo={switchTo} />
             <a className="header-whatsapp" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('header')} aria-label="WhatsApp">
               <AppIcon icon={WhatsappIcon} size={18} />
             </a>
@@ -286,58 +166,52 @@ export default function Layout({ children }: { children?: ReactNode }) {
               <AppIcon icon={ArrowUpRight01Icon} size={18} />
             </Link>
             <button
-              ref={menuButtonRef}
+              type="button"
               className="icon-button mobile-menu-button"
-              onClick={toggleMenu}
+              onClick={(event) => {
+                // Safari does not focus a tapped button before the dialog records its opener.
+                event.currentTarget.focus({ preventScroll: true })
+                drawerRef.current?.showModal()
+                drawerRef.current?.querySelector('.mobile-nav')?.scrollTo(0, 0)
+                setMenuOpen(true)
+              }}
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
-              aria-label={menuOpen ? (isId ? 'Tutup menu' : 'Close menu') : (isId ? 'Buka menu' : 'Open menu')}
+              aria-haspopup="dialog"
+              aria-label={isId ? 'Buka menu' : 'Open menu'}
             >
-              {menuOpen ? <AppIcon icon={Cancel01Icon} size={22} /> : <AppIcon icon={Menu01Icon} size={22} />}
+              <AppIcon icon={Menu01Icon} size={24} />
             </button>
           </div>
         </div>
       </header>
-      <div className={'mobile-sheet' + (menuOpen ? ' is-open' : '')} role="dialog" aria-modal={menuOpen ? true : undefined} aria-labelledby="mobile-navigation-title" hidden={!menuOpen}>
-          <button className="mobile-sheet-backdrop" type="button" aria-label={isId ? 'Tutup menu' : 'Close menu'} onClick={closeMenu} />
-          <nav ref={mobileNavRef} id="mobile-navigation" className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
-            <div className="mobile-nav-head">
-              <p className="eyebrow" id="mobile-navigation-title">Menu</p>
-              <div className="lang-switch" role="group" aria-label={isId ? 'Pilih bahasa' : 'Choose language'}>
-                <Link to={switchTo.en} hrefLang="en" lang="en" className={isId ? undefined : 'is-current'} aria-current={isId ? undefined : 'true'} onClick={closeMenu}>EN</Link>
-                <span aria-hidden="true">|</span>
-                <Link to={switchTo.id} hrefLang="id" lang="id" className={isId ? 'is-current' : undefined} aria-current={isId ? 'true' : undefined} onClick={closeMenu}>ID</Link>
-              </div>
-            </div>
-            <NavAccordion value={mobileGroup} onValueChange={setMobileGroup} className="mobile-nav-accordion">
-              {navGroups.map((group) => (
-                group.links.length === 1 ? (
-                  <NavLink key={group.links[0][0]} to={group.links[0][0]} className={({ isActive }) => 'mobile-nav-plain' + (isActive ? ' nav-active' : '')} onClick={closeMenu}>
-                    <AppIcon icon={navIcon(group.heading)} size={16} />
-                    {group.links[0][1]}{isId && !isIndonesianPath(group.links[0][0]) ? ' (EN)' : ''}
-                  </NavLink>
-                ) : (
-                  <NavAccordionItem
-                    key={group.heading}
-                    value={group.heading}
-                    label={<><AppIcon icon={navIcon(group.heading)} size={16} />{group.heading}</>}
-                    active={group.links.some(([to]) => pathname === to || pathname.startsWith(to + '/'))}
-                    className="mobile-nav-group"
-                  >
-                    {group.links.map(([to, label]) => (
-                      <NavLink key={to} to={to} className={({ isActive }) => isActive ? 'nav-active' : undefined} onClick={closeMenu}>{label}{isId && !isIndonesianPath(to) ? ' (EN)' : ''}</NavLink>
-                    ))}
-                  </NavAccordionItem>
-                )
-              ))}
-            </NavAccordion>
-            <div className="mobile-nav-cta">
-              <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<AppIcon icon={ArrowUpRight01Icon} size={18} /></Link>
-              <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}><AppIcon icon={WhatsappIcon} size={16} />WhatsApp {WHATSAPP_DISPLAY}</a>
-              <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
-            </div>
-          </nav>
+      <dialog
+        ref={drawerRef}
+        id="mobile-navigation"
+        className="mobile-sheet"
+        aria-labelledby="mobile-navigation-title"
+        data-lenis-prevent=""
+        onClose={() => setMenuOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) closeMenu()
+        }}
+      >
+        <div className="mobile-nav-head">
+          <h2 id="mobile-navigation-title">Menu</h2>
+          <LanguageCorner isId={isId} switchTo={switchTo} onNavigate={closeMenu} />
+          <button type="button" className="icon-button" onClick={closeMenu} aria-label={isId ? 'Tutup menu' : 'Close menu'}>
+            <AppIcon icon={Cancel01Icon} size={24} />
+          </button>
         </div>
+        <nav className="mobile-nav" aria-label={isId ? 'Navigasi seluler' : 'Mobile navigation'}>
+          <NavAccordion key={String(menuOpen)} mode="mobile" isId={isId} onNavigate={closeMenu} />
+          <div className="mobile-nav-cta">
+            <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<AppIcon icon={ArrowUpRight01Icon} size={18} /></Link>
+            <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}><AppIcon icon={WhatsappIcon} size={18} />WhatsApp {WHATSAPP_DISPLAY}</a>
+            <a className="mobile-nav-email" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
+          </div>
+        </nav>
+      </dialog>
       <main id="main-content" tabIndex={-1}>
         <Breadcrumbs path={pathname} />
         {children ?? <Outlet />}
@@ -346,7 +220,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
       <footer className="site-footer">
         <div className="shell footer-grid footer-grid-v2">
           <div className="footer-brand">
-            <Link to={homePath} className="brand brand-light" aria-label={homeLabel} onClick={goHome}>
+            <Link to={homePath} className="brand brand-light" title={homeLabel} onClick={goHome}>
               <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />
               <span>PersonalFitness<b>.id</b><small>{isId ? 'KEBUGARAN ANDA. TEMPAT ANDA.' : 'YOUR WELLNESS. YOUR PLACE.'}</small></span>
             </Link>
@@ -367,7 +241,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
           </div>
           <div>
             <p className="footer-heading">{isId ? 'Solusi' : 'Solutions'}</p>
-            {(isId ? solutionsLinksId : solutionsLinks).map(({ to, label }) => (
+            {whereIndexable(isId ? solutionsLinksId : solutionsLinks).map(({ to, label }) => (
               <Link key={to} to={to}>
                 {to === '/solutions/property-managers' ? 'For villa & property managers: partner with us'
                   : to === '/id/solusi/property-manager' ? 'Untuk pengelola villa & properti: bermitra dengan kami'
