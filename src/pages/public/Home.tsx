@@ -366,30 +366,6 @@ function PricingComparator() {
   )
 }
 
-const realSessions = [
-  {
-    title: 'Private Strength Training',
-    copy: 'Indra spotting and coaching a 1:1 strength session in a private villa gym.',
-    photo: '/images/sessions/real/strength-indra.webp',
-    alt: 'Indra spotting a client during a private bench press session in a villa gym',
-    to: '/personal-training',
-  },
-  {
-    title: 'Private Villa Yoga',
-    copy: 'Viona guiding Vinyasa, Hatha and breathwork in an open villa bale.',
-    photo: '/images/sessions/real/yoga-viona.webp',
-    alt: 'Viona guiding a client through a standing yoga pose in an open villa bale',
-    to: '/private-yoga',
-  },
-  {
-    title: 'Mat Pilates & Mobility',
-    copy: 'Putri giving hands-on alignment cues and guided stretching on the mat.',
-    photo: '/images/sessions/real/mobility-putri.webp',
-    alt: 'Putri giving hands-on guidance during a side stretch on the mat at a villa',
-    to: '/mat-pilates',
-  },
-] as const
-
 export default function Home() {
   return (
     <>
@@ -495,33 +471,6 @@ export default function Home() {
                 </ContactCTA>
               )
             })}
-          </div>
-        </div>
-      </section>
-
-      <section className="sol-section real-sessions" aria-label="Real sessions in Bali villas">
-        <div className="shell">
-          <div data-reveal="">
-            <SectionTitle
-              eyebrow="Real sessions"
-              title="Real sessions in Bali villas"
-              copy="Photos from real private sessions with our instructors, delivered at the villa."
-            />
-          </div>
-          <div className="service-card-grid real-sessions-grid" data-stagger="">
-            {realSessions.map((item) => (
-              <Link to={item.to} className="service-card motion-card" key={item.to}>
-                <div className="service-card-image" data-picture="">
-                  <WellnessImage src={item.photo} alt={item.alt} width={1200} height={900} sizes="(max-width: 700px) 90vw, 30vw" />
-                </div>
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-                <span className="text-link">
-                  Explore {item.title.toLowerCase()}
-                  <AppIcon icon={ArrowUpRight01Icon} size={15} />
-                </span>
-              </Link>
-            ))}
           </div>
         </div>
       </section>
