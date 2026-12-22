@@ -1,4 +1,6 @@
 import { Link } from 'react-router'
+import { LanguageCircleIcon } from '@hugeicons/core-free-icons'
+import { AppIcon } from './AppIcon'
 
 /**
  * Clean, always-visible inline language selector in the header navigation.
@@ -22,6 +24,7 @@ export function LanguageCorner({
       role="group"
       aria-label={isId ? 'Pilih bahasa' : 'Language'}
     >
+      <AppIcon icon={LanguageCircleIcon} size={15} />
       <Link
         to={switchTo.en}
         hrefLang="en"

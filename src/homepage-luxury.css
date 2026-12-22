@@ -1,0 +1,616 @@
+/* Homepage luxury layer: limestone, basalt, bronze, and moving still photography. */
+
+.tabular-price,
+.entrance-loader-count,
+.pricing-hero-rate {
+  font-variant-numeric: tabular-nums;
+}
+
+.wellness-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  background: #ece7dd;
+}
+
+.wellness-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wellness-image.is-loaded img {
+  opacity: 1;
+}
+
+.wellness-image-shimmer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, #ece7dd 0%, #f5f2eb 42%, #e4d3bf 50%, #f5f2eb 58%, #ece7dd 100%);
+  background-size: 220% 100%;
+  animation: wellness-shimmer 1.4s linear infinite;
+}
+
+.wellness-image.is-loaded .wellness-image-shimmer {
+  opacity: 0;
+  transition: opacity 280ms ease;
+}
+
+@keyframes wellness-shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}
+
+.entrance-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 160;
+  display: grid;
+  place-items: center;
+  color: #f5f2eb;
+  pointer-events: none;
+}
+
+.entrance-loader-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.5%;
+  background: #111312;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.entrance-loader-panel--left { left: 0; }
+.entrance-loader-panel--right { right: 0; }
+
+.entrance-loader.is-opening .entrance-loader-panel--left { transform: translateX(-102%); }
+.entrance-loader.is-opening .entrance-loader-panel--right { transform: translateX(102%); }
+
+.entrance-loader-mark {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  transition: opacity 240ms ease;
+}
+
+.entrance-loader.is-opening .entrance-loader-mark { opacity: 0; }
+
+.entrance-loader-brand {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.entrance-loader-tag,
+.entrance-loader-count {
+  margin: 0.35rem 0 0;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+}
+
+.entrance-loader-bar {
+  display: block;
+  width: 148px;
+  height: 1px;
+  margin: 1.1rem auto 0;
+  background: #b8895a;
+  transform-origin: center;
+  animation: entrance-breathe 1s ease-in-out infinite;
+}
+
+@keyframes entrance-breathe {
+  0%, 100% { transform: scaleX(0.42); opacity: 0.55; }
+  50% { transform: scaleX(1); opacity: 1; }
+}
+
+html.pf-entrance-pending,
+html.pf-entrance-pending body {
+  overflow: hidden;
+}
+
+.living-hero-stage,
+.living-hero .hero-trust-strip,
+.living-hero .hero-micro {
+  position: relative;
+  z-index: 2;
+}
+
+.living-hero-stage {
+  min-height: 280px;
+  width: 100%;
+}
+
+.living-hero-photo,
+.living-hero-detail,
+.living-quote-card {
+  transform-style: preserve-3d;
+}
+
+.living-hero-photo {
+  margin: 0;
+  overflow: hidden;
+  min-height: 280px;
+  border: 1px solid rgba(245, 242, 236, 0.16);
+}
+
+.living-hero-photo img {
+  object-position: 34% 28%;
+}
+
+.living-hero-ken,
+.living-hero-photo .wellness-image,
+.living-hero-detail .wellness-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+}
+
+.living-hero-ken {
+  overflow: hidden;
+  transform-origin: center center;
+}
+
+.living-hero-detail {
+  position: absolute;
+  left: 4%;
+  bottom: 8%;
+  width: 30%;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(245, 242, 236, 0.28);
+  box-shadow: 0 18px 40px rgba(17, 19, 18, 0.28);
+  z-index: 2;
+}
+
+.living-hero-detail .wellness-image { min-height: 132px; }
+
+.living-quote-card {
+  position: absolute;
+  right: 3%;
+  bottom: 7%;
+  top: auto;
+  width: min(248px, 42%);
+  padding: 0.9rem 1rem;
+  background: rgba(245, 242, 236, 0.96);
+  color: #191c1a;
+  border: 1px solid rgba(184, 137, 90, 0.45);
+  backdrop-filter: blur(10px);
+  z-index: 3;
+}
+
+.living-hero .photo-policy-caption {
+  color: #f5f2eb;
+  margin: 0.7rem 0 0;
+}
+
+.living-hero .hero-micro {
+  align-items: flex-start;
+}
+
+.living-hero .hero-micro span {
+  flex: 1 1 14rem;
+}
+
+.living-quote-card p { margin: 0.4rem 0 0; color: #2c302c; line-height: 1.45; }
+
+.hero-trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-trust-strip li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #f5f2eb;
+  font-size: 0.86rem;
+}
+
+.living-hero .hero-trust-strip svg,
+.living-hero .hero-micro svg {
+  color: #d4b48a;
+}
+
+.brief-bar {
+  background: #ece7dd;
+  border-block: 1px solid rgba(25, 28, 26, 0.08);
+  padding: clamp(1.5rem, 4vw, 2.5rem) 0;
+}
+
+.brief-bar-inner {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.brief-bar-controls {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.brief-bar fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.brief-bar legend {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.86rem;
+}
+
+.brief-select {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+  min-width: min(100%, 180px);
+  font-size: 0.86rem;
+}
+
+.brief-select > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.brief-pills,
+.coverage-tabs,
+.brief-bar-actions,
+.trust-emblem-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.brief-pills button,
+.coverage-tabs button,
+.brief-select select {
+  min-height: 44px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid rgba(25, 28, 26, 0.14);
+  background: #f5f2eb;
+  color: #191c1a;
+  cursor: pointer;
+}
+
+.brief-pills button[aria-pressed='true'],
+.coverage-tabs button[aria-selected='true'] {
+  background: #191c1a;
+  color: #f5f2eb;
+  border-color: #191c1a;
+}
+
+.brief-select select { width: 100%; }
+
+.button.is-busy,
+.coverage-tabs button.is-busy,
+.coverage-panel.is-busy,
+.pricing-panel.is-busy {
+  opacity: 0.72;
+}
+
+.trust-emblem-row {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.trust-emblem-row li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+}
+
+.discipline-showcase .service-card-image,
+.coverage-card .wellness-image {
+  overflow: hidden;
+}
+
+.motion-card {
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.motion-card:hover {
+  transform: translateY(-6px) rotateX(2deg) rotateY(-1.5deg);
+  border-color: rgba(184, 137, 90, 0.7);
+  box-shadow: 0 16px 32px rgba(184, 137, 90, 0.16);
+}
+
+.pricing-tier-grid,
+.b2b-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.pricing-tier-grid[hidden] {
+  display: none;
+}
+
+.pricing-tier-card,
+.b2b-card,
+.coverage-card {
+  background: #f5f2eb;
+  border: 1px solid rgba(25, 28, 26, 0.1);
+  padding: 1.1rem;
+}
+
+.pricing-tier-card ul,
+.coverage-list {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pricing-tier-card li,
+.coverage-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 0.55rem;
+  align-items: center;
+  margin-top: 0.55rem;
+}
+
+.pricing-tier-card li strong,
+.pricing-tier-card li em {
+  grid-column: 2;
+  font-style: normal;
+}
+
+.pricing-hero-rate {
+  font-family: var(--serif);
+  font-size: 2rem;
+  margin: 0.4rem 0 0;
+}
+
+.coverage-card {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.coverage-list span {
+  grid-column: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #5e7163;
+  font-size: 0.82rem;
+}
+
+.coverage-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.b2b-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.header-hours,
+.header-whatsapp {
+  display: none;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.header-whatsapp {
+  justify-content: center;
+  width: 44px;
+  color: var(--ink);
+}
+
+.header-hours--menu {
+  display: inline-flex;
+}
+
+.trainer-card-head,
+.trainer-card-identity,
+.trainer-pills,
+.trainer-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.trainer-card-head {
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(25, 28, 26, 0.09);
+}
+
+.trainer-monogram {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  background: #191c1a;
+  color: #f5f2eb;
+  display: grid;
+  place-items: center;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+}
+
+.trainer-card-name { margin: 0.15rem 0 0; }
+.trainer-card-index { color: #5e7163; font-size: 0.75rem; letter-spacing: 0.08em; }
+.trainer-card-bio { margin: 0 0 1rem; color: #4e554f; line-height: 1.65; }
+.trainer-pills { flex-wrap: wrap; gap: 0.5rem; }
+.trainer-pill {
+  min-height: 32px;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid rgba(94, 113, 99, 0.35);
+  color: #191c1a;
+  font-size: 0.78rem;
+  background: rgba(94, 113, 99, 0.08);
+}
+
+.b2b-card-photo {
+  overflow: hidden;
+  margin: -1.1rem -1.1rem 0.9rem;
+  min-height: 160px;
+}
+
+.b2b-card-photo .wellness-image { min-height: 160px; }
+
+.pf-lang-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav-dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+@media (min-width: 900px) {
+  .app-shell main .sales-hero.living-hero .living-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(360px, 0.98fr);
+    grid-template-areas:
+      "copy stage"
+      "trust stage"
+      "micro stage";
+    align-items: center;
+    justify-content: stretch;
+    gap: 0.85rem clamp(28px, 4vw, 56px);
+    width: min(calc(100% - 48px), 1320px);
+  }
+
+  .app-shell main .sales-hero.living-hero .sales-hero-copy {
+    grid-area: copy;
+    max-width: 38rem;
+  }
+
+  .app-shell main .sales-hero.living-hero .living-hero-stage { grid-area: stage; }
+  .app-shell main .sales-hero.living-hero .hero-trust-strip { grid-area: trust; margin-top: 0.2rem; }
+  .app-shell main .sales-hero.living-hero .hero-micro { grid-area: micro; margin-top: 0; }
+
+  .living-hero-stage {
+    min-height: min(68vh, 640px);
+    padding: 1.25rem 0.75rem 2.25rem;
+  }
+
+  .living-hero .photo-policy-caption {
+    max-width: calc(100% - 17.5rem);
+  }
+
+  .living-quote-card {
+    bottom: 5.75rem;
+  }
+
+  .living-hero-detail {
+    bottom: 5.5rem;
+  }
+
+  .living-hero-photo,
+  .living-hero-photo .wellness-image,
+  .living-hero-ken {
+    min-height: min(62vh, 600px);
+  }
+
+  .brief-bar-inner { grid-template-columns: 0.8fr 1.2fr; align-items: start; }
+  .pricing-tier-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .b2b-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .coverage-card { grid-template-columns: 0.9fr 1.1fr; }
+  .header-hours,
+  .header-whatsapp { display: inline-flex; }
+}
+
+@media (max-width: 899px) {
+  .app-shell main .sales-hero.living-hero .living-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "copy"
+      "stage"
+      "trust"
+      "micro";
+    gap: 1rem;
+  }
+
+  .app-shell main .sales-hero.living-hero .sales-hero-copy { grid-area: copy; }
+  .app-shell main .sales-hero.living-hero .living-hero-stage { grid-area: stage; }
+  .app-shell main .sales-hero.living-hero .hero-trust-strip { grid-area: trust; }
+  .app-shell main .sales-hero.living-hero .hero-micro { grid-area: micro; }
+
+  .living-hero-detail,
+  .living-quote-card {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 0.75rem;
+  }
+
+  .living-hero-detail {
+    width: calc(100% - 4.75rem);
+  }
+
+  .living-hero-stage {
+    padding-bottom: 4.75rem;
+  }
+
+  .living-hero .photo-policy-caption {
+    padding-right: 4.25rem;
+    margin-bottom: 4.25rem;
+  }
+
+  .living-hero-photo,
+  .living-hero-photo .wellness-image,
+  .living-hero-ken {
+    min-height: 228px;
+    height: 228px;
+  }
+
+  .brief-bar-actions {
+    padding-bottom: 4.5rem;
+  }
+
+  .pricing-tier-card,
+  .service-card,
+  .b2b-card,
+  .trainer-card,
+  .coverage-card {
+    padding-right: 3.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wellness-image-shimmer,
+  .entrance-loader-bar,
+  .living-hero-photo img {
+    animation: none;
+  }
+  .motion-card,
+  .wellness-image img,
+  .entrance-loader-panel {
+    transition: none;
+  }
+}

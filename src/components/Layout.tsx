@@ -2,7 +2,9 @@ import { waGeneral } from '@/data/whatsapp'
 import { PolicySummary } from './PolicyLines'
 import { indexableServices } from '@/data/publicOffer'
 import { serviceNameId, TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } from '@/data/offerCopy'
-import { ArrowUpRight, Menu, X } from 'lucide-react'
+import { ArrowUpRight01Icon, Briefcase01Icon, Clock01Icon, File01Icon, Location01Icon, Menu01Icon, Cancel01Icon, WhatsappIcon, Yoga01Icon } from '@hugeicons/core-free-icons'
+import { AppIcon } from './AppIcon'
+import { EntranceLoader } from './EntranceLoader'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { hreflangFor, pageMetadata } from '@/lib/metadata'
@@ -62,6 +64,13 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const toggleMenu = () => setOpenFor((current) => current === routeKey ? null : routeKey)
   const homePath = isId ? '/id' : '/'
   const homeLabel = isId ? 'Beranda PersonalFitness.id' : 'PersonalFitness.id home'
+  const navIcon = (heading: string) => {
+    if (/session|layanan|sesi/i.test(heading)) return Yoga01Icon
+    if (/location|lokasi/i.test(heading)) return Location01Icon
+    if (/solution|solusi/i.test(heading)) return Briefcase01Icon
+    if (/book|pesan/i.test(heading)) return File01Icon
+    return Clock01Icon
+  }
   const goHome = (event: { preventDefault: () => void }) => {
     closeMenu()
     setDesktopGroup('')
@@ -225,6 +234,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
       </a>
       <StructuredData data={siteGraph()} />
       <SmoothScrollEngine />
+      <EntranceLoader />
       <header className={'site-header' + (headerScrolled ? ' is-scrolled' : '')}>
         <div ref={progressBarRef} className="pf-scroll-progress" aria-hidden="true" />
         <div className="shell header-main">
@@ -243,7 +253,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
                 <NavAccordionItem
                   key={group.heading}
                   value={group.heading}
-                  label={group.heading}
+                  label={<><AppIcon icon={navIcon(group.heading)} size={15} />{group.heading}</>}
                   active={groupIsActive(group, pathname)}
                   className="nav-dropdown"
                   triggerClassName="nav-link nav-dropdown-trigger"
@@ -266,11 +276,18 @@ export default function Layout({ children }: { children?: ReactNode }) {
             </NavAccordion>
           </nav>
           <div className="header-actions">
+            <p className="header-hours">
+              <AppIcon icon={Clock01Icon} size={15} />
+              <span>08:00–20:00 WITA</span>
+            </p>
             <LanguageCorner isId={isId} switchTo={switchTo} menuOpen={menuOpen} onNavigate={closeMenu} />
+            <a className="header-whatsapp" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('header')} aria-label="WhatsApp">
+              <AppIcon icon={WhatsappIcon} size={18} />
+            </a>
             <Link to={quotePath} className="button button-primary header-cta">
               <span className="header-cta-full">{isId ? 'Minta penawaran' : 'Get a Quote'}</span>
               <span className="header-cta-short">{isId ? 'Penawaran' : 'Quote'}</span>
-              <ArrowUpRight size={20} aria-hidden="true" />
+              <AppIcon icon={ArrowUpRight01Icon} size={18} />
             </Link>
             <button
               ref={menuButtonRef}
@@ -280,7 +297,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
               aria-controls="mobile-navigation"
               aria-label={menuOpen ? (isId ? 'Tutup menu' : 'Close menu') : (isId ? 'Buka menu' : 'Open menu')}
             >
-              {menuOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
+              {menuOpen ? <AppIcon icon={Cancel01Icon} size={22} /> : <AppIcon icon={Menu01Icon} size={22} />}
             </button>
           </div>
         </div>
@@ -300,13 +317,14 @@ export default function Layout({ children }: { children?: ReactNode }) {
               {navGroups.map((group) => (
                 group.links.length === 1 ? (
                   <NavLink key={group.links[0][0]} to={group.links[0][0]} className={({ isActive }) => 'mobile-nav-plain' + (isActive ? ' nav-active' : '')} onClick={closeMenu}>
+                    <AppIcon icon={navIcon(group.heading)} size={16} />
                     {group.links[0][1]}{isId && !isIndonesianPath(group.links[0][0]) ? ' (EN)' : ''}
                   </NavLink>
                 ) : (
                   <NavAccordionItem
                     key={group.heading}
                     value={group.heading}
-                    label={group.heading}
+                    label={<><AppIcon icon={navIcon(group.heading)} size={16} />{group.heading}</>}
                     active={group.links.some(([to]) => pathname === to || pathname.startsWith(to + '/'))}
                     className="mobile-nav-group"
                   >
@@ -318,8 +336,9 @@ export default function Layout({ children }: { children?: ReactNode }) {
               ))}
             </NavAccordion>
             <div className="mobile-nav-cta">
-              <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<ArrowUpRight size={20} aria-hidden="true" /></Link>
-              <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}>WhatsApp {WHATSAPP_DISPLAY}</a>
+              <p className="header-hours header-hours--menu"><AppIcon icon={Clock01Icon} size={15} /><span>08:00–20:00 WITA</span></p>
+              <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<AppIcon icon={ArrowUpRight01Icon} size={18} /></Link>
+              <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}><AppIcon icon={WhatsappIcon} size={16} />WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>
             </div>
           </nav>
@@ -340,7 +359,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
             <p className="footer-detail"><a href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'footer' })}>{COMPANY_EMAIL}</a></p>
             {partner.INSTAGRAM_URL && <p className="footer-detail"><a href={partner.INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></p>}
             <p className="footer-detail"><Link to={switchTo.id} hrefLang="id">Bahasa Indonesia</Link> · <Link to={switchTo.en} hrefLang="en">English</Link></p>
-            <Link to={quotePath} className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<ArrowUpRight size={16} aria-hidden="true" /></Link>
+            <Link to={quotePath} className="text-link">{isId ? 'Minta kutipan tertulis' : 'Get a quote'}<AppIcon icon={ArrowUpRight01Icon} size={16} /></Link>
           </div>
           <div>
             <p className="footer-heading">{isId ? 'Sesi' : 'Sessions'}</p>

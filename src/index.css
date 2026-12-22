@@ -13,23 +13,24 @@
   --hero-screen: calc(100svh - var(--site-header-h) - env(safe-area-inset-top, 0px));
   --hero-screen: calc(100dvh - var(--site-header-h) - env(safe-area-inset-top, 0px));
   /* Core v2 Palette */
-  --bg: #FAF8F4;
-  --surface-stone: #F2EFE9;
-  --surface-card: #FFFFFF;
-  --ink: #181A18;
+  --bg: #F5F2EB;
+  --surface-stone: #ECE7DD;
+  --surface-card: #F5F2EB;
+  --ink: #191C1A;
   --ink-soft: #2C302C;
-  --muted: #555A55;
-  --brand: #1F332B;
-  --brand-hover: #162620;
-  --brand-soft: #EBF0ED;
-  --accent: #9E5A3C;
-  --accent-dark: #7F462D;
-  --accent-light: #D4A48C;
+  --muted: #4E554F;
+  --brand: #191C1A;
+  --brand-hover: #111312;
+  --brand-soft: #E7E1D6;
+  --accent: #B8895A;
+  --accent-dark: #8A6238;
+  --accent-light: #D4B48A;
+  --sage: #5E7163;
 
   /* Dark Editorial Band */
-  --dark-bg: #161E1B;
-  --dark-surface: #1F2A25;
-  --dark-ink: #F5F2EC;
+  --dark-bg: #111312;
+  --dark-surface: #191C1A;
+  --dark-ink: #F5F2EB;
   --dark-muted: #B6BEB8;
   --dark-line: rgba(245, 242, 236, 0.14);
 

@@ -1,5 +1,6 @@
-import { MessageCircle } from 'lucide-react'
+import { WhatsappIcon } from '@hugeicons/core-free-icons'
 import { useImperativeHandle, useMemo, useRef, useState, type Ref } from 'react'
+import { AppIcon } from './AppIcon'
 import { Link, useLocation, useSearchParams } from 'react-router'
 import { publicServices } from '@/data/publicOffer'
 import { serviceNameId } from '@/data/offerCopy'
@@ -15,7 +16,7 @@ const GROUP = 'group-session'
 export type PackSelector = { selectPack: (size: 3 | 5 | 10) => void }
 
 type CityChoice = 'Bali' | 'Jakarta' | 'Other Indonesia'
-type Props = { packRef?: Ref<PackSelector>; compact?: boolean; initialService?: string; initialCity?: 'Bali' | 'Jakarta'; initialProgramme?: string; groupOnly?: boolean }
+type Props = { packRef?: Ref<PackSelector>; compact?: boolean; initialService?: string; initialCity?: 'Bali' | 'Jakarta'; initialProgramme?: string; groupOnly?: boolean; briefDetails?: boolean }
 
 function readQuoteParams(hash: string, searchParams: URLSearchParams): URLSearchParams {
   const cleanHash = hash.startsWith('#') ? hash.slice(1) : hash
@@ -44,10 +45,10 @@ export default function QuoteRequest(props: Props) {
   const isId = pathname.startsWith('/id')
   const params = useMemo(() => readQuoteParams(hash, searchParams), [hash, searchParams])
   const paramKey = ['city', 'area', 'service', 'programme', 'participants'].map((key) => key + '=' + (params.get(key) || '')).join('&')
-  return <QuoteRequestForm key={(props.initialService || '') + (props.initialCity || '') + (props.initialProgramme || '') + String(props.groupOnly || '') + paramKey} isId={isId} params={params} {...props} />
+  return <QuoteRequestForm key={(props.initialService || '') + (props.initialCity || '') + (props.initialProgramme || '') + String(props.groupOnly || '') + String(props.briefDetails || '') + paramKey} isId={isId} params={params} {...props} />
 }
 
-function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, initialProgramme, groupOnly = false }: Props & { isId: boolean; params: URLSearchParams }) {
+function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, initialProgramme, groupOnly = false, briefDetails = false }: Props & { isId: boolean; params: URLSearchParams }) {
   const requestedService = initialService || params.get('service') || ''
   const startService = groupOnly
     ? (publicServices.find((item) => item.slug === requestedService)?.slug || publicServices[0].slug)
@@ -63,7 +64,11 @@ function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, 
   const [whatsapp, setWhatsapp] = useState('')
   const [email, setEmail] = useState('')
   const [note, setNote] = useState('')
+  const [area, setArea] = useState(params.get('area') || '')
+  const [headcount, setHeadcount] = useState(params.get('participants') || '1')
+  const [windowLabel, setWindowLabel] = useState('08:00–10:00')
   const [sending, setSending] = useState(false)
+  const [drafting, setDrafting] = useState(false)
   const [notice, setNotice] = useState('')
   const [noticeTone, setNoticeTone] = useState<'error' | 'success' | ''>('')
   const honeypot = useRef<HTMLInputElement>(null)
@@ -94,9 +99,11 @@ function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, 
     (isId ? 'Nama: ' : 'Name: ') + (name.trim() || (isId ? 'Akan dikonfirmasi' : 'To confirm')),
     whatsapp.trim() ? 'WhatsApp: ' + whatsapp.trim() : '',
     email.trim() ? 'Email: ' + email.trim() : '',
-    (isId ? 'Lokasi: ' : 'Where: ') + city + (areaHint ? ' · ' + areaHint : ''),
+    (isId ? 'Lokasi: ' : 'Where: ') + city + ((briefDetails ? area : areaHint) ? ' · ' + (briefDetails ? area : areaHint) : ''),
     (isId ? 'Sesi: ' : 'Session: ') + serviceLabel,
     packLabel ? (isId ? 'Format: ' : 'Format: ') + packLabel : '',
+    briefDetails ? 'Headcount: ' + headcount : '',
+    briefDetails ? 'Two-hour window: ' + windowLabel : '',
     note.trim() ? (isId ? 'Catatan: ' : 'Note: ') + note.trim() : '',
     '',
     isId ? 'Mohon kirim kutipan tertulis. Ini belum pemesanan.' : 'Please send a written quote. This is not a booking yet.',
@@ -216,6 +223,28 @@ function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, 
           </div>
         </fieldset>
 
+        {briefDetails && !isId ? (
+          <div className="quote-simple-grid">
+            <Field label="Area">
+              <input value={area} onChange={(event) => setArea(event.target.value)} maxLength={80} placeholder="e.g. Canggu or SCBD" />
+            </Field>
+            <Field label="Headcount">
+              <select value={headcount} onChange={(event) => setHeadcount(event.target.value)}>
+                {['1', '2', '3', '4', '5', '6', '7', '8', '9', '10'].map((count) => (
+                  <option key={count} value={count}>{count}</option>
+                ))}
+              </select>
+            </Field>
+            <Field label="Two-hour window">
+              <select value={windowLabel} onChange={(event) => setWindowLabel(event.target.value)}>
+                {['08:00–10:00', '10:00–12:00', '12:00–14:00', '14:00–16:00', '16:00–18:00', '18:00–20:00'].map((item) => (
+                  <option key={item} value={item}>{item}</option>
+                ))}
+              </select>
+            </Field>
+          </div>
+        ) : null}
+
         <fieldset className="quote-pill-field">
           <legend>{t.session}</legend>
           <div className="quote-pills" role="radiogroup" aria-label={t.session}>
@@ -244,14 +273,19 @@ function QuoteRequestForm({ packRef, isId, params, initialService, initialCity, 
         <div className="cluster quote-actions">
           <button type="submit" className="button button-primary" disabled={sending}>{sending ? t.sendBusy : t.send}</button>
           <a
-            className="button button-outline"
+            className={'button button-outline' + (drafting ? ' is-busy' : '')}
             href={whatsappDraftUrl(message)}
             target="_blank"
             rel="noreferrer"
-            onClick={() => { trackWhatsApp('quote_request', { service: service || 'unspecified', city }); trackEvent('quote_request_used', { service: service || 'unspecified', city }) }}
+            onClick={() => {
+              setDrafting(true)
+              trackWhatsApp('quote_request', { service: service || 'unspecified', city })
+              trackEvent('quote_request_used', { service: service || 'unspecified', city })
+              window.setTimeout(() => setDrafting(false), 700)
+            }}
           >
-            <MessageCircle size={16} />
-            {t.wa}
+            <AppIcon icon={WhatsappIcon} size={16} />
+            {drafting ? (isId ? 'Menyiapkan draf…' : 'Preparing draft…') : t.wa}
           </a>
         </div>
         <EnquiryNote text={notice} tone={noticeTone} />

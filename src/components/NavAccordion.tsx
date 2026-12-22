@@ -1,6 +1,7 @@
 import * as Accordion from '@radix-ui/react-accordion'
-import { ChevronDown } from 'lucide-react'
+import { ArrowDown01Icon } from '@hugeicons/core-free-icons'
 import type { ReactNode } from 'react'
+import { AppIcon } from './AppIcon'
 
 export function NavAccordion({
   value,
@@ -63,7 +64,7 @@ export function NavAccordionItem({
             onFocus={onFocus}
           >
             <span>{label}</span>
-            <ChevronDown size={18} className="nav-accordion-chevron" aria-hidden="true" />
+            <AppIcon icon={ArrowDown01Icon} size={16} className="nav-accordion-chevron" />
           </Accordion.Trigger>
         </div>
       </Accordion.Header>

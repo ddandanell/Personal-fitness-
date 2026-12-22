@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T04:39:22.711Z",
+  "generatedAt": "2026-12-22T08:08:18.108Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 1456,
+      "mainWords": 2032,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -43,7 +43,7 @@
     },
     {
       "path": "/bali/canggu",
-      "mainWords": 1477,
+      "mainWords": 1786,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/canggu",
       "localMinimum": true,
@@ -67,7 +67,7 @@
     },
     {
       "path": "/bali/personal-training",
-      "mainWords": 2074,
+      "mainWords": 2468,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/personal-training",
       "localMinimum": true,
@@ -75,7 +75,7 @@
     },
     {
       "path": "/bali/private-yoga",
-      "mainWords": 2167,
+      "mainWords": 2483,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/private-yoga",
       "localMinimum": true,
@@ -91,7 +91,7 @@
     },
     {
       "path": "/bali/seminyak",
-      "mainWords": 1447,
+      "mainWords": 1761,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/seminyak",
       "localMinimum": true,
@@ -99,7 +99,7 @@
     },
     {
       "path": "/bali/ubud",
-      "mainWords": 1473,
+      "mainWords": 1784,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/ubud",
       "localMinimum": true,
@@ -379,7 +379,7 @@
     },
     {
       "path": "/jakarta/personal-training",
-      "mainWords": 2213,
+      "mainWords": 2599,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/personal-training",
       "localMinimum": true,
@@ -547,7 +547,7 @@
     },
     {
       "path": "/pricing",
-      "mainWords": 1843,
+      "mainWords": 2247,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/pricing",
       "localMinimum": false,
@@ -579,7 +579,7 @@
     },
     {
       "path": "/programmes",
-      "mainWords": 952,
+      "mainWords": 1268,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,
@@ -1235,7 +1235,7 @@
     },
     {
       "path": "/yacht-personal-trainer",
-      "mainWords": 950,
+      "mainWords": 1083,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/yacht-personal-trainer",
       "localMinimum": false,
@@ -1243,7 +1243,7 @@
     },
     {
       "path": "/zumba-dance-fitness",
-      "mainWords": 1768,
+      "mainWords": 2168,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/zumba-dance-fitness",
       "localMinimum": false,
