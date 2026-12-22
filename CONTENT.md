@@ -10,7 +10,7 @@ Everything below is plain files in the repository. Push to `main` and Vercel bui
    - `- ` bullet lists and `1. ` numbered lists. Every line in the block must use the marker.
    - `**bold**` text.
    - `[anchor](/internal-path)` internal links, and `[anchor](https://wa.me/628113803488?text=...)` external links.
-   - An image on its own block, written as `![accurate alt text](/images/editorial/<name>.webp)`. A `<name>-640.webp` file must sit next to it. The caption "Photos are illustrative…" is added automatically.
+   - An image on its own block, written as `![accurate alt text](/images/editorial/<name>.webp)`. A `<name>-640.webp` file must sit next to it. Do not add a photo caption.
    - Tables, raw HTML and emoji bullets are **not** rendered. Turn a table into a bullet list.
 2. **Images.** Save a 1440×960 WebP at `public/images/editorial/<slug>.webp` and a 640px-wide copy at `<slug>-640.webp`. Each must be under 400 KB and must not be used on any other page. Add the route to `src/data/page-images.json` like this: `{ "src", "alt", "width": 1440, "height": 960, "origin" }`.
 3. **Record.** Append an object to `src/data/blog/posts.json` with these fields:

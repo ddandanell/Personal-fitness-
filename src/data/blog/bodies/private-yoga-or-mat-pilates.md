@@ -54,6 +54,5 @@ For a mixed household routine, keep each appointment’s participants visible. Y
 
 Send the location, venue type, preferred activity, participant count and one or two possible windows. Mention a preference for instruction in English, your general experience level and any equipment or access requirement. You can say that you are undecided between yoga and mat Pilates and explain what you want from the appointment.
 
-There is no need to send identity documents or detailed health records in a general scheduling message. If the request needs a different professional scope, ask the coordinator to arrange an appropriate private next step. A service photograph is illustrative and does not assign the person shown to your booking.
-
+There is no need to send identity documents or detailed health records in a general scheduling message. If the request needs a different professional scope, ask the coordinator to arrange an appropriate private next step.
 When ready, [request availability](/contact). PersonalFitness.id will check the practical request and provide a written quote for an appointment it can offer. The enquiry itself does not reserve a time. The useful decision is the service, setting and schedule you can actually use, with the terms clear before payment.

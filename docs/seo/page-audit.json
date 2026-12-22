@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T08:08:18.108Z",
+  "generatedAt": "2026-12-22T08:35:17.235Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 2032,
+      "mainWords": 1995,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -75,7 +75,7 @@
     },
     {
       "path": "/bali/private-yoga",
-      "mainWords": 2483,
+      "mainWords": 2465,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/private-yoga",
       "localMinimum": true,
@@ -115,7 +115,7 @@
     },
     {
       "path": "/boxing-fitness",
-      "mainWords": 1824,
+      "mainWords": 1818,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/boxing-fitness",
       "localMinimum": false,
@@ -155,7 +155,7 @@
     },
     {
       "path": "/guided-meditation",
-      "mainWords": 1656,
+      "mainWords": 1650,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/guided-meditation",
       "localMinimum": false,
@@ -411,7 +411,7 @@
     },
     {
       "path": "/jakarta/private-yoga",
-      "mainWords": 2384,
+      "mainWords": 2360,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/private-yoga",
       "localMinimum": true,
@@ -491,7 +491,7 @@
     },
     {
       "path": "/mat-pilates",
-      "mainWords": 2257,
+      "mainWords": 2251,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mat-pilates",
       "localMinimum": false,
@@ -499,7 +499,7 @@
     },
     {
       "path": "/mobility-coaching",
-      "mainWords": 1910,
+      "mainWords": 1904,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mobility-coaching",
       "localMinimum": false,
@@ -531,7 +531,7 @@
     },
     {
       "path": "/personal-training",
-      "mainWords": 2713,
+      "mainWords": 2699,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/personal-training",
       "localMinimum": false,
@@ -563,7 +563,7 @@
     },
     {
       "path": "/private-yoga",
-      "mainWords": 2366,
+      "mainWords": 2353,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/private-yoga",
       "localMinimum": false,
@@ -827,7 +827,7 @@
     },
     {
       "path": "/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
-      "mainWords": 1617,
+      "mainWords": 1602,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
       "localMinimum": false,
@@ -923,7 +923,7 @@
     },
     {
       "path": "/resources/what-your-quote-contains",
-      "mainWords": 803,
+      "mainWords": 791,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/what-your-quote-contains",
       "localMinimum": false,

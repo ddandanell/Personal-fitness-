@@ -79,7 +79,7 @@ Both sessions need a private, usable floor and a clear arrival route. For a Bali
 
 For mobility coaching, mention a stable chair, wall and mat if you have them. For private strength training, mention any dumbbells, bands or other equipment you expect to use. Keep an indoor alternative when heat, rain or a busy pool area could interrupt the session.
 
-The professional shown in an illustrative website image is not an assigned person. The actual professional, scope and appointment are confirmed through the written booking process.
+The actual professional, scope and appointment are confirmed through the written booking process.
 
 ## What to put in the first message
 

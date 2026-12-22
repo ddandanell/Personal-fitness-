@@ -276,10 +276,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
             </NavAccordion>
           </nav>
           <div className="header-actions">
-            <p className="header-hours">
-              <AppIcon icon={Clock01Icon} size={15} />
-              <span>08:00–20:00 WITA</span>
-            </p>
             <LanguageCorner isId={isId} switchTo={switchTo} menuOpen={menuOpen} onNavigate={closeMenu} />
             <a className="header-whatsapp" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('header')} aria-label="WhatsApp">
               <AppIcon icon={WhatsappIcon} size={18} />
@@ -336,7 +332,6 @@ export default function Layout({ children }: { children?: ReactNode }) {
               ))}
             </NavAccordion>
             <div className="mobile-nav-cta">
-              <p className="header-hours header-hours--menu"><AppIcon icon={Clock01Icon} size={15} /><span>08:00–20:00 WITA</span></p>
               <Link to={quotePath} className="button button-primary" onClick={closeMenu}>{isId ? 'Minta penawaran' : 'Get a Quote'}<AppIcon icon={ArrowUpRight01Icon} size={18} /></Link>
               <a className="button button-outline" href={waGeneral(isId ? 'id' : 'en')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsApp('mobile_menu')}><AppIcon icon={WhatsappIcon} size={16} />WhatsApp {WHATSAPP_DISPLAY}</a>
               <a className="button button-outline" href={COMPANY_EMAIL_HREF} onClick={() => trackEvent('email_click', { location: 'mobile_menu' })}>{COMPANY_EMAIL}</a>

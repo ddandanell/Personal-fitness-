@@ -134,7 +134,7 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
       {coaches.length > 0 && (
         <section className="section-compact section-light">
           <div className="shell">
-            <div className="section-title"><div><Eyebrow>Lead coaches</Eyebrow><h2>Named coaches for this service</h2><p>The instructor for your pack is named on the written quote. Photos on the site are illustrative.</p></div></div>
+            <div className="section-title"><div><Eyebrow>Lead coaches</Eyebrow><h2>Named coaches for this service</h2><p>The instructor for your pack is named on the written quote.</p></div></div>
             <div className="grid-3">
               {coaches.map((coach) => (
                 <article key={coach.name}>

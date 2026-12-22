@@ -213,12 +213,6 @@ function LivingHero() {
               sizes="180px"
             />
           </figure>
-          <aside className="living-quote-card" data-tilt="">
-            <p className="sol-card-tag">Written quote preview</p>
-            <strong>Coach named before payment</strong>
-            <p>City, area, discipline, headcount and a two-hour window. Keep card details and ID photos out of WhatsApp.</p>
-          </aside>
-          <p className="photo-policy-caption">Photos are illustrative. The professional for your hour is named on the quote.</p>
         </div>
         <ul className="hero-trust-strip">
           {trust.map((item) => (
