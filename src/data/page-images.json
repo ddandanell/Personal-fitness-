@@ -210,11 +210,11 @@
     "origin": "generated-illustration"
   },
   "/mobility-coaching": {
-    "src": "/images/locations/mobility-coaching.webp",
-    "alt": "Male Indonesian mobility instructor aged thirty demonstrating a seated shoulder mobility movement to an adult Australian female client",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/mobility-putri.webp",
+    "alt": "Putri giving hands-on guidance during a side stretch on the mat at a villa",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes": {
     "src": "/images/editorial/personal-trainer-in-bali-what-a-managed-in-villa-session-includes.webp",
@@ -350,18 +350,18 @@
     "origin": "generated-illustration"
   },
   "/pricing": {
-    "src": "/images/editorial/pricing.webp",
-    "alt": "Male Indonesian fitness coach discussing a blank tablet with an adult Australian couple at a villa table, clear home exercise area behind them",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/pricing-indra.webp",
+    "alt": "Indra coaching a client one to one on a cable machine in a villa gym",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/about": {
-    "src": "/images/editorial/about.webp",
-    "alt": "Female Indonesian instructor and a male Indonesian instructor meeting an adult European couple beside a prepared home workout area, warm approachable professional scene",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/bali-villa-bale.webp",
+    "alt": "Private yoga session in an open bale beside a Bali villa pool",
+    "width": 1600,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/professional-standards": {
     "src": "/images/editorial/professional-standards.webp",
@@ -574,25 +574,25 @@
     "origin": "generated-illustration"
   },
   "/personal-training": {
-    "src": "/images/editorial/core-personal-training.webp",
-    "alt": "Male Indonesian trainer coaching an adult Australian woman doing a bodyweight squat",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/strength-indra.webp",
+    "alt": "Indra spotting a client during a private bench press session in a villa gym",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/private-yoga": {
-    "src": "/images/editorial/core-private-yoga.webp",
-    "alt": "Female Indonesian yoga instructor guiding an adult European couple through a standing side stretch",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/yoga-viona.webp",
+    "alt": "Viona guiding a client through a standing yoga pose in an open villa bale",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/mat-pilates": {
-    "src": "/images/editorial/core-mat-pilates.webp",
-    "alt": "Male Indonesian Pilates instructor guiding an adult European woman sitting upright with knees bent on a mat",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/pilates-putri.webp",
+    "alt": "Putri coaching a client through a mat Pilates exercise with a ball on a villa deck",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/boxing-fitness": {
     "src": "/images/editorial/core-boxing-fitness.webp",
@@ -602,11 +602,11 @@
     "origin": "generated-illustration"
   },
   "/guided-meditation": {
-    "src": "/images/editorial/core-guided-meditation.webp",
-    "alt": "Male Indonesian meditation instructor guiding an adult European couple seated cross-legged on separate cushions",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/meditation-viona.webp",
+    "alt": "Viona guiding a client through a seated meditation beside a villa pool",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/resources/how-to-prepare-a-quiet-room-for-guided-meditation-at-home": {
     "src": "/images/editorial/how-to-prepare-a-quiet-room-for-guided-meditation-at-home.webp",

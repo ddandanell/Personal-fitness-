@@ -1739,3 +1739,11 @@ svg.lucide {
     transition: none !important;
   }
 }
+
+/* Real session photos (Dec 2026): keep the coach and client in frame inside the wide hero banners. */
+.app-shell main .page-intro-media img[src*="/images/sessions/real/strength-indra"] { object-position: center 75%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/yoga-viona"] { object-position: center 70%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/pilates-putri"] { object-position: center 70%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/mobility-putri"] { object-position: center 60%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/meditation-viona"] { object-position: center 60%; }
+.app-shell main .sales-hero .hero-session-image img[src*="/images/sessions/real/pricing-indra"] { object-position: center 60%; }

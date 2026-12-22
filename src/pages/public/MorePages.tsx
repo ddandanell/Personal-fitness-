@@ -675,8 +675,8 @@ export function PricingPage() {
             </p>
           </div>
           <ParallaxImage
-            src="/images/editorial/pricing.webp"
-            alt="Instructor discussing the appointment details with adult clients"
+            src="/images/sessions/real/pricing-indra.webp"
+            alt="Indra coaching a client one to one on a cable machine in a villa gym"
             eager
             className="hero-session-image"
           />

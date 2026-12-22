@@ -68,10 +68,10 @@ export const SOLUTION_PHOTOS: Record<SolutionSlug, SolutionPhoto> = {
     height: 960,
   },
   'property-managers': {
-    src: '/images/editorial/villa-yoga-instructor-ubud-pavilion.webp',
-    alt: 'Indonesian yoga instructor guiding a guest through a seated stretch in an open villa pavilion above Ubud rice terraces',
-    width: 1440,
-    height: 1080,
+    src: '/images/sessions/real/bali-villa-bale.webp',
+    alt: 'Private yoga session in an open bale beside a Bali villa pool',
+    width: 1600,
+    height: 900,
   },
 }
 
