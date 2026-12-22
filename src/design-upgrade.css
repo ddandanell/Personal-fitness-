@@ -1326,12 +1326,23 @@ svg.lucide {
 
 /* --- Answer-First AI/GEO Summary Box --- */
 .pf-answer-box {
+  position: relative;
+  overflow: hidden;
   background: var(--surface-card);
   border: 1px solid var(--line-strong);
-  border-left: 3px solid var(--brand);
   border-radius: var(--radius-lg);
-  padding: clamp(1.25rem, 2.5vw, 1.85rem);
+  padding: clamp(1.25rem, 2.5vw, 1.85rem) clamp(1.25rem, 2.5vw, 1.85rem) clamp(1.25rem, 2.5vw, 1.85rem) clamp(1.45rem, 2.8vw, 2.1rem);
   box-shadow: var(--shadow-sm);
+}
+
+.pf-answer-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: var(--brand);
 }
 
 .pf-answer-box .eyebrow {
@@ -1782,5 +1793,256 @@ svg.lucide {
   .pf-pack-card,
   .pf-pack-indicator {
     transition: none;
+  }
+}
+
+/* ==========================================================================
+   Awwwards design-system-flows Layer (2026-12-22)
+   Hero Ambient Parallax · 6-Col Architectural Bento · Editorial Duo · Magnetic
+   ========================================================================== */
+
+.pf-hero-layered {
+  position: relative;
+  overflow: hidden;
+  --mx: 0;
+  --my: 0;
+}
+
+.pf-hero-ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.pf-unicorn-slot {
+  position: absolute;
+  inset: 0;
+}
+
+.pf-hero-sheen {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(80px);
+  opacity: 0.42;
+  will-change: transform;
+  transition: transform 600ms var(--ease-out);
+}
+
+.pf-hero-sheen--pine {
+  width: 56vw;
+  height: 56vw;
+  top: -18vw;
+  left: -12vw;
+  background: radial-gradient(circle, rgba(31, 51, 43, 0.72) 0%, rgba(31, 51, 43, 0) 72%);
+  transform: translate3d(calc(var(--mx) * 20px), calc(var(--my) * 14px), 0);
+}
+
+.pf-hero-sheen--bronze {
+  width: 44vw;
+  height: 44vw;
+  bottom: -16vw;
+  right: -8vw;
+  background: radial-gradient(circle, rgba(158, 90, 60, 0.36) 0%, rgba(158, 90, 60, 0) 72%);
+  transform: translate3d(calc(var(--mx) * -18px), calc(var(--my) * -12px), 0);
+}
+
+.pf-hero-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.032;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.9) 0.6px, transparent 0.6px);
+  background-size: 3px 3px;
+}
+
+.pf-hero-layered .sales-hero-grid {
+  position: relative;
+  z-index: 2;
+}
+
+.pf-hero-layered .hero-session-image {
+  transform: translate3d(calc(var(--mx) * -8px), calc(var(--my) * -6px), 0) scale(1.035);
+  transition: transform 650ms var(--ease-out);
+  will-change: transform;
+}
+
+.pf-magnetic {
+  display: inline-flex;
+  transition: transform 280ms var(--ease-out);
+  will-change: transform;
+}
+
+/* --- 6-Column Architectural Bento Grid (Why Choose Us) --- */
+.pf-bento-why {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pf-bento-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  background: var(--surface-card);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 2.2vw, 1.7rem);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--duration-base) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out);
+}
+
+.pf-bento-card--wide {
+  grid-column: span 3;
+}
+
+.pf-bento-card--third {
+  grid-column: span 2;
+}
+
+.pf-bento-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand);
+  box-shadow: var(--shadow-md);
+}
+
+.pf-bento-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.pf-bento-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background: var(--brand-soft);
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.pf-bento-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+}
+
+.pf-bento-card strong {
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 1.15rem + 0.4vw, 1.55rem);
+  line-height: 1.18;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.pf-bento-card > span:last-child {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* --- Subtle Architectural Motif on Dark Editorial Bands --- */
+.pf-dark-motif {
+  position: relative;
+  overflow: hidden;
+  background-image:
+    url('/assets/editorial-grid-motif.svg'),
+    radial-gradient(ellipse 60% 50% at 88% 12%, rgba(158, 90, 60, 0.14) 0%, transparent 70%);
+  background-repeat: no-repeat, no-repeat;
+  background-position: right top, center;
+  background-size: 640px auto, cover;
+}
+
+.sol-step {
+  transition:
+    transform var(--duration-base) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    background-color var(--duration-base) var(--ease-out);
+}
+
+.sol-step:hover {
+  transform: translateY(-2px);
+  border-color: rgba(212, 164, 140, 0.48);
+}
+
+/* --- Consolidated Editorial Duo (Partners + Teams/Planning) --- */
+.pf-editorial-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.pf-duo-card {
+  background: var(--surface-card);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-xl);
+  padding: clamp(1.5rem, 2.8vw, 2.25rem);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.pf-duo-card--stone {
+  background: var(--surface-stone);
+}
+
+.pf-duo-card h2 {
+  font-size: clamp(1.45rem, 1.25rem + 0.7vw, 1.9rem);
+  margin: 0.1rem 0 0.25rem;
+}
+
+.pf-duo-card p {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .pf-bento-why {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pf-bento-card--wide,
+  .pf-bento-card--third {
+    grid-column: span 1;
+  }
+  .pf-bento-why > li:last-child {
+    grid-column: span 2;
+  }
+  .pf-editorial-duo {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .pf-bento-why {
+    grid-template-columns: 1fr;
+  }
+  .pf-bento-why > li:last-child {
+    grid-column: span 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-hero-sheen,
+  .pf-hero-layered .hero-session-image,
+  .pf-magnetic,
+  .pf-bento-card,
+  .sol-step {
+    transform: none !important;
+    transition: none !important;
   }
 }

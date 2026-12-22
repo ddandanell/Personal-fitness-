@@ -19,6 +19,7 @@ import { groupIsActive, navGroupsFor } from '@/data/navGroups'
 import { solutionsLinks, solutionsLinksId } from '@/data/navSolutions'
 import { NavAccordion, NavAccordionItem } from './NavAccordion'
 import { LanguageCorner } from './LanguageCorner'
+import { SmoothScrollEngine } from './SmoothScrollEngine'
 
 export default function Layout({ children }: { children?: ReactNode }) {
   const { pathname, search, hash } = useLocation()
@@ -223,6 +224,7 @@ export default function Layout({ children }: { children?: ReactNode }) {
         {isId ? 'Lewati ke konten' : 'Skip to content'}
       </a>
       <StructuredData data={siteGraph()} />
+      <SmoothScrollEngine />
       <header className={'site-header' + (headerScrolled ? ' is-scrolled' : '')}>
         <div ref={progressBarRef} className="pf-scroll-progress" aria-hidden="true" />
         <div className="shell header-main">

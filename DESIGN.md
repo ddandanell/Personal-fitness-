@@ -72,5 +72,26 @@
 - `src/components/Layout.tsx` — Sticky frosted header, 2px GPU scroll-progress hairline (`.pf-scroll-progress`), 5-group desktop dropdowns, compact mobile drawer, breadcrumbs, related guides, floating WhatsApp.
 - `src/components/InteractiveSessionPlanner.tsx` — Interactive session & pack configurator backed by the Exode blueprint (`design/exode/session-planner-card.exode`). Pure `src/data/pricing.ts` amounts + deterministic `<ContactCTA />` (`/contact#...`).
 - `src/components/PriceTables.tsx` — Authoritative pack & group tables (paired cleanly with `InteractiveSessionPlanner`).
-- `src/design-upgrade.css` — Token layer, `.pf-answer-box` (AI-citation / Answer-First summary cards), `.pf-compare-table` (clean mobile-scrollable comparison tables), `.pf-planner-*` (interactive state machine styles), `.pf-scroll-progress`.
+- `src/design-upgrade.css` — Token layer, `.pf-answer-box` (AI-citation / Answer-First summary cards), `.pf-compare-table` (clean mobile-scrollable comparison tables), `.pf-planner*` (interactive state machine styles), `.pf-scroll-progress`, `.pf-hero-ambient`, `.pf-bento-why`, `.pf-editorial-duo`, `.pf-magnetic`.
 - `design/exode/session-planner-card.exode` — Lightweight native-object Exode blueprint (Rectangle + Text only, Boolean inputs `isHovered` + `isActive`, Hover/Click interaction rules, zero effects).
+- `public/assets/editorial-grid-motif.svg` — Lightweight hairline geometric motif SVG (zero `<text>`) layered quietly inside dark editorial bands.
+
+---
+
+## 6. Awwwards `design-system-flows` Architecture (7-Step Homepage Flow)
+
+### Homepage Conversion Flow (`src/pages/public/Home.tsx`)
+1. **Cinematic Hero (`sales-hero` + `HeroAmbientLayer`):** Locked H1 + sub-35w intro, mouse-reactive ambient depth layer (Unicorn Studio embed-ready), magnetic primary CTA (`Request a written quote`), WhatsApp secondary CTA.
+2. **Who We Are (`journey-who`):** Concise brand authority split with 4-point audience checklist.
+3. **Why Choose Us (`pf-bento-why`):** Balanced **6-column architectural bento grid** (top 2 cards span 3 cols, bottom 3 cards span 2 cols) with consistent `lucide-react` stroke-rounded icons (`UserCheck`, `Briefcase`, `CalendarCheck`, `FileCheck2`, `Languages`).
+4. **Seven Disciplines (`journey-work`):** Editorial photo card grid linking all indexable disciplines.
+5. **How We Work (`home-journey` — Dark Editorial Band):** Subtle `editorial-grid-motif.svg` accent + 3-step horizontal flow (`01 → 02 → 03`) with quiet hairline glow.
+6. **Coverage & Trust (`journey-cover` + `TrainerProfiles` + `pf-editorial-duo` + `FAQ`):** Bali & Jakarta hubs, coach continuity, consolidated Partners (`myCHEF`) + Retreats/Guides duo card, expandable FAQ accordion.
+7. **Conversion Anchor (`#quote-request` + `final-cta`):** Full inline quote brief + magnetic final CTA.
+
+### Motion Engine Specifications
+- **Smooth Scroll (`src/components/SmoothScrollEngine.tsx`):** `Lenis` (`lerp: 0.09`, `smoothWheel: true`) synced with `GSAP ScrollTrigger` via `gsap.ticker`. Active **only** on desktop `pointer: fine` (`>= 900px`) and **never** under `prefers-reduced-motion: reduce`.
+- **Staggered Reveals:** `[data-reveal]` and `[data-stagger]` animate `y` & `opacity` **only when positioned below the initial viewport fold** so SSR/prerendered HTML and no-JS users always see 100% visible content at `opacity: 1`.
+- **Hero Ambient Wrapper (`src/components/HeroAmbientLayer.tsx`):** Optional `unicornProjectId` prop mounts a Unicorn Studio WebGL scene when supplied; default fallback renders a GPU-only warm-pine/bronze light sheen + subtle `2.5%` grain texture + desktop `--mx`/`--my` mouse-reactive parallax.
+- **Magnetic Buttons (`src/components/MagneticButton.tsx`):** Subtle `±6px` cursor attraction on `pointer: fine` desktop (`transform` only, `280ms` spring return).
+- **Icon Standard:** 100% unified `lucide-react` stroke-rounded icons (zero mixed icon packs, zero emoji icons, zero hand-drawn decorative SVGs with text).

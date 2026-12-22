@@ -12,6 +12,7 @@ import { faqJsonLd, serviceJsonLd } from '@/lib/schema'
 import { DetailedServiceGuide } from '@/components/DetailedServiceGuide'
 import { WaysToBook } from '@/components/BookingPaths'
 import { PackPriceTable } from '@/components/PriceTables'
+import { InteractiveSessionPlanner } from '@/components/InteractiveSessionPlanner'
 import { coachesForService, servicePageCopy } from '@/data/servicePageCopy'
 import { buildContactHref } from '@/lib/contactHref'
 import { CoreServiceJourney } from '@/components/CoreServiceJourney'
@@ -147,6 +148,65 @@ export default function ServicePage({ slug: slugProp }: { slug?: string }) {
         </section>
       )}
       </>}
+      {service.slug === 'zumba-dance-fitness' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Private Dance Fitness</p>
+              <h2>Can you book private, women-only Zumba at your villa or home?</h2>
+              <p>Yes. Private Zumba and dance fitness runs inside your villa, apartment or private terrace so you train with complete privacy and zero studio crowds. You can note a female instructor preference in your enquiry before confirmation, subject to schedule availability. Choose a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, backed by 24-hour rescheduling terms.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Privacy &amp; instructor preference</strong>
+                  <span>Request a female instructor when sending your enquiry. Sessions take place strictly inside your agreed private space.</span>
+                </div>
+                <div>
+                  <strong>Space &amp; music checklist</strong>
+                  <span>A dry, non-slip indoor floor or shaded deck works best. Mention whether you have a speaker or want playlist guidance.</span>
+                </div>
+                <div>
+                  <strong>Bali &amp; Jakarta travel</strong>
+                  <span>Travel is included in Canggu, Seminyak, Sanur and Ubud, plus South and Central Jakarta. Other areas on request.</span>
+                </div>
+              </div>
+            </div>
+            <div className="pf-compare-wrap" style={{ marginBottom: '2rem' }} tabIndex={0}>
+              <table className="pf-compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Format</th>
+                    <th scope="col">Participants</th>
+                    <th scope="col">Best For &amp; Booking Path</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Personal Pack (3, 5 or 10)</th>
+                    <td>1–2 adults</td>
+                    <td>Steady cardio routine at home or during a stay; lower per-session rate on 5- and 10-session blocks.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Small Group Dance Class</th>
+                    <td>3–5 guests</td>
+                    <td>One flat-rate <Link to="/group-sessions">group session</Link> for friends or family sharing a villa living room or pavilion.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Villa Group Party Class</th>
+                    <td>6–10 guests</td>
+                    <td>One flat-rate <Link to="/group-sessions">group session</Link> on a wider terrace or lawn; over 10 guests quoted on request.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              defaultService="zumba-dance-fitness"
+              heading="Plan your private Zumba or dance session."
+              subheading="Pick a personal pack or a flat-rate group class for 3–10 guests to preview exact published rates."
+            />
+          </div>
+        </section>
+      )}
       <DetailedServiceGuide service={service} />
       {service.slug === 'mat-pilates' && (
         <section className="section-compact">

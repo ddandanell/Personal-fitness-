@@ -284,7 +284,27 @@ export function YachtTrainerPage() {
       </section>
 
       <section className="section">
-        <div className="shell split-feature">
+        <div className="shell">
+          <div className="pf-answer-box" style={{ marginBottom: '2.5rem' }}>
+            <p className="eyebrow">Charter Direct Answer</p>
+            <h2>How does hiring a yacht personal trainer work in Indonesia?</h2>
+            <p>A yacht personal trainer assignment is scoped as a custom written proposal matched to your vessel, embarkation port, itinerary and guest count across Bali, Lombok, Komodo and Raja Ampat. Training runs in captain-approved gym, shaded deck or saloon spaces using portable marine-safe kit—no onboard gym is required. Guest sessions and crew sessions remain separate agreements, and itinerary or 24-hour change terms are confirmed in writing before departure.</p>
+            <div className="pf-answer-grid">
+              <div>
+                <strong>Common embarkation routes</strong>
+                <span>Bali harbours, Lombok, Labuan Bajo / Komodo and Sorong / Raja Ampat charters, reviewed per vessel.</span>
+              </div>
+              <div>
+                <strong>Captain keeps authority</strong>
+                <span>Every deck zone, anchor-time window, tender landing and weather pause requires vessel operator approval.</span>
+              </div>
+              <div>
+                <strong>Custom proposal only</strong>
+                <span>Positioning transit, onboard cabin or ashore lodging, meals and working/rest limits are itemized separately.</span>
+              </div>
+            </div>
+          </div>
+          <div className="split-feature">
           <div>
             <Eyebrow>Built around the vessel</Eyebrow>
             <h2>Not a hotel workout moved onto a deck.</h2>
@@ -293,6 +313,7 @@ export function YachtTrainerPage() {
           <ul className="check-list large-list">
             {['Guest preferences and the agreed training scope', 'Session locations and times approved by the captain', 'Gym, deck or shore options, without assuming any deck is suitable', 'Equipment that suits the vessel and the conditions', 'Itinerary, weather, tender and port changes', 'Accommodation, rest, privacy and check-ins for the professional', 'Clear responsibilities for us, the vessel, the charter team and the client'].map((item) => <li key={item}><Check size={19} />{item}</li>)}
           </ul>
+        </div>
         </div>
       </section>
 
@@ -323,40 +344,40 @@ export function YachtTrainerPage() {
       <section className="section">
         <div className="shell">
           <SectionTitle eyebrow="Sample onboard rhythm" title="How a one-week yacht wellness programme typically runs" copy="Every charter schedule adapts to anchorages, dive or shore excursions, sea state, and the captain's daily briefing. Below is a realistic seven-day structure for 2–6 active guests." />
-          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
-            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+          <div className="pf-compare-wrap" tabIndex={0} style={{ marginBottom: '2.5rem' }}>
+            <table className="pf-compare-table">
               <thead>
                 <tr>
-                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Charter Day</th>
-                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Primary Session Focus</th>
-                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Deck / Shore Adaptation</th>
+                  <th scope="col">Charter Day</th>
+                  <th scope="col">Primary Session Focus</th>
+                  <th scope="col">Deck / Shore Adaptation</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Day 1 · Embarkation</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>30–45 min travel-recovery mobility &amp; vessel space walkthrough with captain/chief stew.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Confirm shaded deck zones, non-slip mats, and kit stowage before departure.</td>
+                  <th scope="row">Day 1 · Embarkation</th>
+                  <td>30–45 min travel-recovery mobility &amp; vessel space walkthrough with captain/chief stew.</td>
+                  <td>Confirm shaded deck zones, non-slip mats, and kit stowage before departure.</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Days 2 &amp; 3 · Early Anchorages</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Morning full-body strength (bands, suspension/bodyweight) before peak sun; optional late-afternoon decompression stretch.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Low-stance, stable footwork while at anchor; timed around morning dives or tender runs.</td>
+                  <th scope="row">Days 2 &amp; 3 · Early Anchorages</th>
+                  <td>Morning full-body strength (bands, suspension/bodyweight) before peak sun; optional late-afternoon decompression stretch.</td>
+                  <td>Low-stance, stable footwork while at anchor; timed around morning dives or tender runs.</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Day 4 · Mid-Charter Recovery</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Guided mobility, spine/hip release, or calm yoga flow; lighter load during longer sea crossings.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Moved indoors to saloon or sheltered aft deck if swell or wind rises.</td>
+                  <th scope="row">Day 4 · Mid-Charter Recovery</th>
+                  <td>Guided mobility, spine/hip release, or calm yoga flow; lighter load during longer sea crossings.</td>
+                  <td>Moved indoors to saloon or sheltered aft deck if swell or wind rises.</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Days 5 &amp; 6 · Progressive Training</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Split upper/lower conditioning or mixed-ability partner circuits for guests with different fitness levels.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Beach or quiet shore sessions added only where captain approves tender landing and shade.</td>
+                  <th scope="row">Days 5 &amp; 6 · Progressive Training</th>
+                  <td>Split upper/lower conditioning or mixed-ability partner circuits for guests with different fitness levels.</td>
+                  <td>Beach or quiet shore sessions added only where captain approves tender landing and shade.</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Day 7 · Disembarkation</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>30–45 min pre-flight mobility &amp; practical take-home continuity plan.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Kit cleaned, packed, and cleared from guest areas ahead of port arrival.</td>
+                  <th scope="row">Day 7 · Disembarkation</th>
+                  <td>30–45 min pre-flight mobility &amp; practical take-home continuity plan.</td>
+                  <td>Kit cleaned, packed, and cleared from guest areas ahead of port arrival.</td>
                 </tr>
               </tbody>
             </table>

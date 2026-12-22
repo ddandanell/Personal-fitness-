@@ -105,6 +105,7 @@ export default defineConfig({
         manualChunks: {
           react: ['react', 'react-dom', 'react-router'],
           icons: ['lucide-react'],
+          motion: ['lenis', 'gsap'],
         },
       },
     },

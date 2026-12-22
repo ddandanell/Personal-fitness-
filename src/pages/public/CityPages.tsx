@@ -257,6 +257,70 @@ export function AreaPage() {
           </div>
         </section>
       )}
+      {area.slug === 'ubud' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Ubud Direct Answer</p>
+              <h2>How does a personal trainer in Ubud reach your villa?</h2>
+              <p>A named instructor comes straight to your Ubud villa or home with portable equipment and zero extra travel fee inside Ubud. We coordinate access notes across central Ubud, Penestanan, Sayan, Nyuh Kuning and Mas—including scooter-only lanes and wet-season indoor setups. Choose a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, with 24-hour rescheduling terms confirmed in writing.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Included Ubud pockets</strong>
+                  <span>Central Ubud, Penestanan, Sayan, Nyuh Kuning and Mas. Share your villa pin and lane access before confirmation.</span>
+                </div>
+                <div>
+                  <strong>Rainy-morning setup</strong>
+                  <span>A dry covered joglo or enclosed living room keeps your session running safely when rice-field paths are wet.</span>
+                </div>
+                <div>
+                  <strong>Popular Ubud disciplines</strong>
+                  <span><Link to="/bali/personal-training">Strength training</Link>, <Link to="/bali/private-yoga">private yoga</Link>, <Link to="/bali/mat-pilates">mat Pilates</Link> and <Link to="/pricing">all pack rates</Link>.</span>
+                </div>
+              </div>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              defaultArea="ubud"
+              defaultService="personal-training"
+              heading="Plan your Ubud villa sessions."
+              subheading="Travel is included across Ubud. Choose a personal pack or group session for exact published rates."
+            />
+          </div>
+        </section>
+      )}
+      {area.slug === 'seminyak' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Seminyak Direct Answer</p>
+              <h2>How does a personal trainer in Seminyak work at your villa or hotel?</h2>
+              <p>A named instructor travels to your Seminyak villa, gated compound or approved hotel suite with portable kit and zero extra travel fee. Send your gate or reception procedure across Seminyak, Petitenget, Oberoi and Batu Belig along with a dry indoor or shaded floor note. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, with 24-hour rescheduling terms written into your quote.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Included Seminyak pockets</strong>
+                  <span>Seminyak, Petitenget, Oberoi and Batu Belig. Include reception or villa-staff sign-in notes in your enquiry.</span>
+                </div>
+                <div>
+                  <strong>Coastal traffic windows</strong>
+                  <span>Early mornings (06:30–09:00) avoid peak Seminyak–Petitenget traffic and midday poolside heat.</span>
+                </div>
+                <div>
+                  <strong>Explore nearby &amp; rates</strong>
+                  <span><Link to="/bali/personal-training">Bali strength training</Link>, <Link to="/bali/private-yoga">private yoga</Link>, <Link to="/bali/canggu">Canggu</Link> and <Link to="/pricing">all pack rates</Link>.</span>
+                </div>
+              </div>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              defaultArea="seminyak"
+              defaultService="personal-training"
+              heading="Plan your Seminyak villa sessions."
+              subheading="Travel is included across Seminyak, Petitenget and Oberoi. Select your format to preview exact published rates."
+            />
+          </div>
+        </section>
+      )}
       <section className="section-compact">
         <div className="shell split-feature">
           <div><Eyebrow>Venues we can use</Eyebrow><h2>{area.driveNote}</h2><BookingChoice /></div>

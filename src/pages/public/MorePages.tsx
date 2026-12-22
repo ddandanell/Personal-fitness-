@@ -64,7 +64,35 @@ export function Programmes() {
       <PageIntro eyebrow="Personal packs · Minimum 3 sessions" title="Personal training packs: 3, 5 or 10 sessions." description="Personal training comes in packs of 3, 5 or 10 sessions. Minimum 3 sessions. Every pack is quoted in writing for your dates.">
         <a href="#schedule-builder" className="button button-primary">Plan my sessions<ArrowUpRight size={16} /></a>
       </PageIntro>
-      <section className="section"><div className="shell"><ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /><p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
+      <section className="section">
+        <div className="shell">
+          <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+            <p className="eyebrow">Packages Direct Answer</p>
+            <h2>Which personal training package fits your Bali or Jakarta stay?</h2>
+            <p>Personal training packages come in 3, 5 or 10 prepaid 60-minute sessions with one named instructor assigned across your dates and a clear validity window written on your quote. Choose a 3-session pack for a short visit, 5 sessions for one to two weeks, or 10 sessions for the lowest published per-session rate on longer stays and resident routines. Training with 3 to 10 people at once? Book a flat-rate group session instead.</p>
+            <div className="pf-answer-grid">
+              <div>
+                <strong>Mix disciplines on request</strong>
+                <span>Ask to combine strength, yoga, Pilates or mobility inside one written stay block.</span>
+              </div>
+              <div>
+                <strong>Two-address flexibility</strong>
+                <span>Moving between Canggu, Seminyak, Sanur or Ubud mid-pack? We re-check the second address in writing.</span>
+              </div>
+              <div>
+                <strong>24-hour rescheduling</strong>
+                <span>Free rescheduling up to 24 hours before your session, if supply allows. Inside 24 hours, the session is charged.</span>
+              </div>
+            </div>
+          </div>
+          <div style={{ marginBottom: '2.25rem' }}>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              heading="Compare 3, 5 and 10-session personal packs."
+              subheading="Switch between Bali and Jakarta, pick a discipline and preview exact published pack totals."
+            />
+          </div>
+          <ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /><p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
       <section className="section-compact section-light">
         <div className="shell split-feature">
           <div>
@@ -83,30 +111,30 @@ export function Programmes() {
             <h2>Why structured packs deliver better results than isolated drop-ins.</h2>
             <p className="large-copy">Booking 3, 5 or 10 sessions as one written pack lets your assigned instructor track loads, posture, and recovery from visit one instead of restarting an intake every time.</p>
           </div>
-          <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
-            <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+          <div className="pf-compare-wrap" tabIndex={0}>
+            <table className="pf-compare-table">
               <thead>
                 <tr>
-                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Factor</th>
-                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Personal Pack (3, 5 or 10)</th>
-                  <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Ad-Hoc Drop-In Approach</th>
+                  <th scope="col">Factor</th>
+                  <th scope="col">Personal Pack (3, 5 or 10)</th>
+                  <th scope="col">Ad-Hoc Drop-In Approach</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Coach continuity</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Same assigned instructor confirmed across your dates, with backup cover if needed.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Rotating availability and repeated warm-up assessments.</td>
+                  <th scope="row">Coach continuity</th>
+                  <td>Same assigned instructor confirmed across your dates, with backup cover if needed.</td>
+                  <td>Rotating availability and repeated warm-up assessments.</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Progression &amp; value</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Lower per-session price on 5- and 10-session packs with planned progression.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Higher administrative overhead per visit and no multi-week arc.</td>
+                  <th scope="row">Progression &amp; value</th>
+                  <td>Lower per-session price on 5- and 10-session packs with planned progression.</td>
+                  <td>Higher administrative overhead per visit and no multi-week arc.</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>3+ guests together</strong></td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Book a flat-price <Link to="/group-sessions">group session</Link> for 3–10 guests instead.</td>
-                  <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Often billed unpredictably per head on arrival.</td>
+                  <th scope="row">3+ guests together</th>
+                  <td>Book a flat-price <Link to="/group-sessions">group session</Link> for 3–10 guests instead.</td>
+                  <td>Often billed unpredictably per head on arrival.</td>
                 </tr>
               </tbody>
             </table>

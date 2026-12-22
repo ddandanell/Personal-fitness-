@@ -1,11 +1,13 @@
 import { PolicySummary } from '@/components/PolicyLines'
 import { responsiveSource } from '@/components/EditorialPhoto'
-import { ArrowUpRight, Check, MapPin, ShieldCheck } from 'lucide-react'
+import { ArrowUpRight, Briefcase, CalendarCheck, Check, FileCheck2, Languages, MapPin, ShieldCheck, UserCheck } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, IntroText, ParallaxImage, SectionTitle, TextLink } from '@/components/Primitives'
 import TrainerProfiles from '@/components/TrainerProfiles'
 import QuoteRequest from '@/components/QuoteRequest'
 import { ContactCTA } from '@/components/ContactCTA'
+import { HeroAmbientLayer } from '@/components/HeroAmbientLayer'
+import { MagneticButton } from '@/components/MagneticButton'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { indexableServices, sessionPhoto } from '@/data/publicOffer'
 import { faqs } from '@/data/content'
@@ -17,12 +19,12 @@ import { waGeneral } from '@/data/whatsapp'
 const HOME_SEO = seoOverride('/')
 
 const whyUs = [
-  ['Named coaches', 'Viona, Putri and Indra lead yoga, Pilates and strength. Indra has coached more than 100 clients in Bali since 2022. Your instructor is named on the quote.'],
-  ['Equipment comes with the coach', 'Mats, bands and portable kit arrive with the session, so you can train in a villa, home or office.'],
-  ['Ongoing tailored programs', 'Most clients book a personal pack and keep a weekly rhythm. The plan follows your schedule and goals.'],
-  ['Written quote before payment', 'The quote names the coach, time, place and total. Free rescheduling is available up to 24 hours before, if supply allows.'],
-  ['English and Indonesian', 'Ask for the language you prefer. Replies go out between 08:00 and 20:00 Bali time.'],
-]
+  { Icon: UserCheck, tag: 'Continuity', title: 'Named coaches', copy: 'Viona, Putri and Indra lead yoga, Pilates and strength. Indra has coached more than 100 clients in Bali since 2022. Your instructor is named on the quote.', span: 'wide' },
+  { Icon: Briefcase, tag: 'Setup', title: 'Equipment comes with the coach', copy: 'Mats, bands and portable kit arrive with the session, so you can train in a villa, home or office.', span: 'wide' },
+  { Icon: CalendarCheck, tag: 'Rhythm', title: 'Ongoing tailored programs', copy: 'Most clients book a personal pack and keep a weekly rhythm. The plan follows your schedule and goals.', span: 'third' },
+  { Icon: FileCheck2, tag: 'Transparency', title: 'Written quote before payment', copy: 'The quote names the coach, time, place and total. Free rescheduling is available up to 24 hours before, if supply allows.', span: 'third' },
+  { Icon: Languages, tag: 'Languages', title: 'English and Indonesian', copy: 'Ask for the language you prefer. Replies go out between 08:00 and 20:00 Bali time.', span: 'third' },
+] as const
 
 const steps = [
   ['01', 'Send a WhatsApp message', 'Share the city, area, discipline, headcount and a two-hour window. We reply with the next check.'],
@@ -69,7 +71,8 @@ function ServiceCard({ service, index }: { service: (typeof indexableServices)[n
 export default function Home() {
   return (
     <>
-      <section className="sales-hero">
+      <section className="sales-hero pf-hero-layered">
+        <HeroAmbientLayer />
         <div className="shell sales-hero-grid">
           <div className="sales-hero-copy">
             <Eyebrow light>Bali · Jakarta · Indonesia</Eyebrow>
@@ -82,10 +85,12 @@ export default function Home() {
               )}
             </p>
             <div className="cluster">
-              <ContactCTA className="btn-primary">
-                Request a written quote
-                <ArrowUpRight size={17} />
-              </ContactCTA>
+              <MagneticButton>
+                <ContactCTA className="btn-primary">
+                  Request a written quote
+                  <ArrowUpRight size={17} />
+                </ContactCTA>
+              </MagneticButton>
               <a href={waGeneral()} target="_blank" rel="noopener noreferrer" className="button button-outline-light">
                 WhatsApp us
               </a>
@@ -105,7 +110,7 @@ export default function Home() {
       </section>
 
       <section className="sol-section journey-who">
-        <div className="shell split-feature">
+        <div className="shell split-feature" data-reveal="">
           <div>
             <Eyebrow>Who we are</Eyebrow>
             <h2>Personal fitness coaching that comes to you.</h2>
@@ -126,14 +131,22 @@ export default function Home() {
 
       <section className="sol-section sol-section--stone journey-why">
         <div className="shell">
-          <SectionTitle
-            eyebrow="Why choose us"
-            title="Clear coaching, named people, and a written plan."
-            copy="These are the facts we put on every quote. Pack details live on the pricing page when you want to inspect them."
-          />
-          <ul className="journey-why-list">
-            {whyUs.map(([title, copy]) => (
-              <li key={title}>
+          <div data-reveal="">
+            <SectionTitle
+              eyebrow="Why choose us"
+              title="Clear coaching, named people, and a written plan."
+              copy="These are the facts we put on every quote. Pack details live on the pricing page when you want to inspect them."
+            />
+          </div>
+          <ul className="pf-bento-why" data-stagger="">
+            {whyUs.map(({ Icon, tag, title, copy, span }) => (
+              <li key={title} className={'pf-bento-card pf-bento-card--' + span}>
+                <div className="pf-bento-head">
+                  <span className="pf-bento-icon" aria-hidden="true">
+                    <Icon size={18} strokeWidth={1.75} />
+                  </span>
+                  <span className="pf-bento-tag">{tag}</span>
+                </div>
                 <strong>{title}</strong>
                 <span>{copy}</span>
               </li>
@@ -144,13 +157,15 @@ export default function Home() {
 
       <section className="sol-section journey-work">
         <div className="shell">
-          <SectionTitle
-            eyebrow="What we do"
-            title="Seven disciplines, built around your week."
-            copy="Choose strength, yoga, mat Pilates, mobility, boxing, dance fitness or guided meditation. We shape an ongoing program around your hours, your room and your goal."
-            action={<TextLink to="/services">All services and scope</TextLink>}
-          />
-          <div className="service-card-grid">
+          <div data-reveal="">
+            <SectionTitle
+              eyebrow="What we do"
+              title="Seven disciplines, built around your week."
+              copy="Choose strength, yoga, mat Pilates, mobility, boxing, dance fitness or guided meditation. We shape an ongoing program around your hours, your room and your goal."
+              action={<TextLink to="/services">All services and scope</TextLink>}
+            />
+          </div>
+          <div className="service-card-grid" data-stagger="">
             {indexableServices.map((service, index) => (
               <ServiceCard service={service} index={index} key={service.slug} />
             ))}
@@ -158,9 +173,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sol-section sol-section--dark home-journey">
+      <section className="sol-section sol-section--dark home-journey pf-dark-motif">
         <div className="shell">
-          <div className="sol-section-head">
+          <div className="sol-section-head" data-reveal="">
             <div>
               <Eyebrow light>How we work</Eyebrow>
               <h2>A personal pack, a villa group, or a company program.</h2>
@@ -172,7 +187,7 @@ export default function Home() {
               <ArrowUpRight size={16} />
             </Link>
           </div>
-          <div className="sol-steps">
+          <div className="sol-steps" data-stagger="">
             {steps.map(([number, title, copy]) => (
               <div className="sol-step" key={number}>
                 <span className="sol-step-num">{number}</span>
@@ -185,7 +200,7 @@ export default function Home() {
       </section>
 
       <section className="sol-section journey-cover">
-        <div className="shell sol-split">
+        <div className="shell sol-split" data-reveal="">
           <div>
             <Eyebrow>Coverage across Indonesia</Eyebrow>
             <h2>Bali and Jakarta are the two main zones.</h2>
@@ -250,19 +265,27 @@ export default function Home() {
       <TrainerProfiles />
 
       <section className="section-compact">
-        <div className="shell split-feature">
-          <div>
+        <div className="shell pf-editorial-duo" data-stagger="">
+          <article className="pf-duo-card">
+            <Eyebrow>Partners</Eyebrow>
             <h2>Our partners</h2>
-          </div>
-          <div>
             <p>Training and good food go together. For meals in your villa, we work with <a className="inline-link" href="https://mychef.id/" target="_blank" rel="noopener">myCHEF private chefs in Bali</a>, who also handle catering for villa events and retreats.</p>
-          </div>
+          </article>
+          <article className="pf-duo-card pf-duo-card--stone">
+            <Eyebrow>Teams &amp; Planning</Eyebrow>
+            <h2>Planning a retreat or a team programme?</h2>
+            <p>Explore structured proposals for villas, hotels, retreats and corporate teams, or browse practical setup guides before booking.</p>
+            <div className="cluster" style={{ marginTop: '0.9rem' }}>
+              <TextLink to="/solutions">Fitness for companies, travel agencies and villa partners</TextLink>
+              <TextLink to="/resources">Fitness guides</TextLink>
+            </div>
+          </article>
         </div>
       </section>
 
       <section className="sol-section">
         <StructuredData data={faqJsonLd(homeFaqs)} />
-        <div className="content-shell sol-faq-list">
+        <div className="content-shell sol-faq-list" data-reveal="">
           <SectionTitle
             eyebrow="Common questions"
             title="Quotes, areas and how confirmation works."
@@ -280,16 +303,8 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      <section className="section-compact">
-        <div className="shell">
-          <h2>Planning a retreat or a team programme?</h2>
-          <TextLink to="/solutions">Fitness for companies, travel agencies and villa partners</TextLink>
-          <p style={{ marginTop: 12 }}><TextLink to="/resources">Fitness guides</TextLink></p>
-        </div>
-      </section>
       <section className="sol-section sol-section--stone" id="quote-request">
-        <div className="shell">
+        <div className="shell" data-reveal="">
           <div className="sol-section-head">
             <div>
               <Eyebrow>Request a written quote</Eyebrow>
@@ -306,16 +321,18 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section final-cta">
-        <div className="shell final-cta-inner">
+      <section className="section final-cta pf-dark-motif">
+        <div className="shell final-cta-inner" data-reveal="">
           <Eyebrow light>Begin with a brief</Eyebrow>
           <h2>Check availability for your next session or program.</h2>
           <p>Share your location, dates and group size. We reply with availability and a written quote for a personal pack, a group session or a company program.</p>
           <div className="cluster">
-            <ContactCTA className="btn-primary">
-              Request a Written Quote
-              <ArrowUpRight size={17} />
-            </ContactCTA>
+            <MagneticButton>
+              <ContactCTA className="btn-primary">
+                Request a Written Quote
+                <ArrowUpRight size={17} />
+              </ContactCTA>
+            </MagneticButton>
             <Link to="/pricing" className="button button-outline-light">See pack details</Link>
             <a href={COMPANY_EMAIL_HREF} className="button button-outline-light">
               Email {COMPANY_EMAIL}
