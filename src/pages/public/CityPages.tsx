@@ -22,6 +22,7 @@ import { pageImage, responsiveSource } from '@/components/EditorialPhoto'
 import { DetailedServiceGuide } from '@/components/DetailedServiceGuide'
 import { CITY_SERVICE_FAQS, coachesForService, servicePageCopy } from '@/data/servicePageCopy'
 import { PackPriceTable } from '@/components/PriceTables'
+import { InteractiveSessionPlanner } from '@/components/InteractiveSessionPlanner'
 import { SITE_ORIGIN } from '@/data/company'
 import Gone from './Gone'
 import HeldService from './HeldService'
@@ -224,6 +225,38 @@ export function AreaPage() {
         {guide ? <JakartaBooking area={area} /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
       {guide && <JakartaPlan guide={guide} area={area} />}
+      {area.slug === 'canggu' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Canggu Direct Answer</p>
+              <h2>How does a personal trainer in Canggu come to your villa?</h2>
+              <p>A named instructor comes directly to your villa or home in Berawa, Batu Bolong, Pererenan or Echo Beach with portable equipment and zero extra travel fee. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests. Send your pin, a shaded floor note and a two-hour window to receive a written quote with 24-hour rescheduling terms.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Included Canggu pockets</strong>
+                  <span>Berawa, Batu Bolong, Pererenan, Echo Beach and Uma Buluh are all inside the Canggu travel zone.</span>
+                </div>
+                <div>
+                  <strong>Best training windows</strong>
+                  <span>Early mornings (06:30–09:00) avoid peak Canggu lane traffic and midday terrace heat.</span>
+                </div>
+                <div>
+                  <strong>Popular Canggu disciplines</strong>
+                  <span><Link to="/bali/personal-training">Strength training</Link>, <Link to="/bali/private-yoga">private yoga</Link>, <Link to="/bali/mat-pilates">mat Pilates</Link> and <Link to="/mobility-coaching">mobility coaching</Link>.</span>
+                </div>
+              </div>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              defaultArea="canggu"
+              defaultService="personal-training"
+              heading="Plan your Canggu villa sessions."
+              subheading="Travel is included across Berawa, Batu Bolong, Pererenan and Echo Beach. Select your format for exact published pack rates."
+            />
+          </div>
+        </section>
+      )}
       <section className="section-compact">
         <div className="shell split-feature">
           <div><Eyebrow>Venues we can use</Eyebrow><h2>{area.driveNote}</h2><BookingChoice /></div>
@@ -312,6 +345,155 @@ export function CityServicePage() {
         {guide ? <JakartaBooking yoga /> : <Link to={bookingHref} className="button button-primary">Check availability<ArrowUpRight size={16} /></Link>}
       </PageIntro>
       <section className="section-compact"><div className="shell"><p className="price-highlight">{`${service.durationMin} minutes in ${city}. Written quote before you pay.`}</p></div></section>
+      {city === 'Jakarta' && service.slug === 'personal-training' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Jakarta Direct Answer</p>
+              <h2>How does a home-visit personal trainer in Jakarta work?</h2>
+              <p>A personal trainer travels to your apartment, house or approved private building gym across South and Central Jakarta with portable training equipment. Personal training runs in 3, 5 or 10-session packs for one or two adults, confirmed by a written quote naming your coach, access details and 24-hour rescheduling policy before payment. North, West and East Jakarta are available on request.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Included Jakarta zones</strong>
+                  <span><Link to="/jakarta/south-jakarta">South Jakarta</Link> (Kemang, Senopati, SCBD, Pondok Indah) and <Link to="/jakarta/central-jakarta">Central Jakarta</Link> (Menteng, Thamrin, Kuningan).</span>
+                </div>
+                <div>
+                  <strong>Home vs. condo gym</strong>
+                  <span>A clear living-room floor is always reliable; building gyms work once management confirms visiting-coach access.</span>
+                </div>
+                <div>
+                  <strong>Bahasa Indonesia rates</strong>
+                  <span>Prefer Indonesian pricing details? Open our <Link to="/id/harga">Indonesian pricing page</Link> or <Link to="/pricing">all pack prices</Link>.</span>
+                </div>
+              </div>
+            </div>
+            <div className="pf-compare-wrap" style={{ marginBottom: '2rem' }} tabIndex={0}>
+              <table className="pf-compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Jakarta venue</th>
+                    <th scope="col">Space needed</th>
+                    <th scope="col">Access prep to mention</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Apartment living room</th>
+                    <td>Clear rectangle (about 2m × 2.5m) with rug corners secured</td>
+                    <td>Tower name, lobby visitor desk procedure and lift access for equipment bag.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Residential condo gym</th>
+                    <td>Open floor corner clear of shared peak-hour traffic</td>
+                    <td>Written confirmation that an outside personal trainer may enter during your window.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Landed family house</th>
+                    <td>Indoor living area, covered garage or shaded terrace</td>
+                    <td>Cluster gate registration, parking note and preferred WIB morning or evening window.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Jakarta"
+              defaultService="personal-training"
+              heading="Plan your Jakarta personal training pack."
+              subheading="Pick 3, 5 or 10 home-visit sessions, solo or as a pair, then share your building name for a written quote."
+            />
+          </div>
+        </section>
+      )}
+      {city === 'Bali' && service.slug === 'personal-training' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Bali Direct Answer</p>
+              <h2>How does private personal training at a Bali villa work?</h2>
+              <p>A named personal trainer arrives at your Bali villa or home with portable strength equipment, ready to coach in a shaded living room, covered deck or villa gym. Travel is included across Canggu, Seminyak, Sanur and Ubud, with other Bali areas available on request. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, backed by clear 24-hour rescheduling terms.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Planning a specific Bali area?</strong>
+                  <span>Open <Link to="/bali/canggu">personal trainer in Canggu</Link>, <Link to="/bali/seminyak">Seminyak</Link>, <Link to="/bali/ubud">Ubud</Link> or <Link to="/bali/sanur">Sanur</Link> for local access notes.</span>
+                </div>
+                <div>
+                  <strong>Villa setup essentials</strong>
+                  <span>A dry, level indoor floor or shaded terrace outperforms wet poolside stone in Bali humidity.</span>
+                </div>
+                <div>
+                  <strong>Packs &amp; flat group rates</strong>
+                  <span>Compare <Link to="/pricing">all Bali pack prices</Link>, <Link to="/programmes">3/5/10-session blocks</Link> and <Link to="/group-sessions">villa group sessions</Link>.</span>
+                </div>
+              </div>
+            </div>
+            <div className="pf-compare-wrap" style={{ marginBottom: '2rem' }} tabIndex={0}>
+              <table className="pf-compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Bali villa space</th>
+                    <th scope="col">Best time of day</th>
+                    <th scope="col">Equipment &amp; floor note</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Enclosed living room</th>
+                    <td>Any window (06:30–19:00)</td>
+                    <td>Air-conditioned tile or timber floor; ideal for midday strength work and focused coaching.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Shaded deck or joglo</th>
+                    <td>Early morning before 09:00</td>
+                    <td>Dry sheltered floor out of direct sun; check for rain spray or slippery stone edges.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Private villa gym</th>
+                    <td>Morning or late afternoon</td>
+                    <td>Coach builds around existing racks or benches plus portable bands, mats and extras.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              defaultService="personal-training"
+              heading="Plan your Bali villa strength pack."
+              subheading="Choose 3, 5 or 10 private sessions or a villa group workout, with travel included across Canggu, Seminyak, Sanur and Ubud."
+            />
+          </div>
+        </section>
+      )}
+      {city === 'Bali' && service.slug === 'private-yoga' && (
+        <section className="section-compact">
+          <div className="shell">
+            <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
+              <p className="eyebrow">Bali Yoga Direct Answer</p>
+              <h2>How do you book private yoga at a Bali villa?</h2>
+              <p>Private yoga in Bali sends an instructor straight to your villa or home for a tailored 60-minute practice paced to your level. Choose a 3, 5 or 10-session personal pack (for 1 or 2 adults) or a flat-rate group class for 3 to 10 villa guests. Travel is included across Canggu, Seminyak, Sanur and Ubud, and every booking is confirmed in writing with 24-hour rescheduling terms before payment.</p>
+              <div className="pf-answer-grid">
+                <div>
+                  <strong>Solo or couples</strong>
+                  <span>Share a shaded deck or indoor room; a second adult adds {formatPrice(PRICING.secondPersonPerSession)} per session on personal packs.</span>
+                </div>
+                <div>
+                  <strong>Villa group yoga (3–10)</strong>
+                  <span>Book a flat-rate <Link to="/group-sessions">group session</Link> on a lawn or open pavilion for retreats, families or trips.</span>
+                </div>
+                <div>
+                  <strong>Popular Bali yoga areas</strong>
+                  <span><Link to="/bali/canggu">Canggu</Link>, <Link to="/bali/seminyak">Seminyak</Link>, <Link to="/bali/ubud">Ubud</Link> and <Link to="/bali/sanur">Sanur</Link> (other areas on request).</span>
+                </div>
+              </div>
+            </div>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              defaultService="private-yoga"
+              heading="Plan your private yoga session in Bali."
+              subheading="Select a personal pack for 1–2 adults or a flat-rate villa group class for 3–10 guests."
+            />
+          </div>
+        </section>
+      )}
       {copy && (
         <section className="section-compact">
           <div className="shell split-feature">
@@ -387,30 +569,30 @@ export function CityServicePage() {
               <h2>How private yoga formats work at a Bali villa.</h2>
               <p className="large-copy">Whether you are practising solo, sharing the mat with a partner, or hosting a full villa group, participant rules are stated clearly on your written quote before you pay.</p>
             </div>
-            <div className="table-scroll" tabIndex={0} style={{ overflowX: 'auto' }}>
-              <table className="comparison-table" style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem' }}>
+            <div className="pf-compare-wrap" tabIndex={0}>
+              <table className="pf-compare-table">
                 <thead>
                   <tr>
-                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Format</th>
-                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Participants</th>
-                    <th style={{ textAlign: 'left', padding: '0.65rem 0.75rem', borderBottom: '2px solid currentColor' }}>Best Space &amp; Booking Path</th>
+                    <th scope="col">Format</th>
+                    <th scope="col">Participants</th>
+                    <th scope="col">Best Space &amp; Booking Path</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>1-to-1 Private Yoga</strong></td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>1 adult</td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Quiet indoor room or shaded terrace; 3, 5 or 10-session personal pack.</td>
+                    <th scope="row">1-to-1 Private Yoga</th>
+                    <td>1 adult</td>
+                    <td>Quiet indoor room or shaded terrace; 3, 5 or 10-session personal pack.</td>
                   </tr>
                   <tr>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Couples / Pair Yoga</strong></td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Up to 2 adults, second guest extra</td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Two mats spaced 1m apart in shade; the second guest costs extra per session.</td>
+                    <th scope="row">Couples / Pair Yoga</th>
+                    <td>Up to 2 adults, second guest extra</td>
+                    <td>Two mats spaced 1m apart in shade; the second guest adds {formatPrice(PRICING.secondPersonPerSession)} per session.</td>
                   </tr>
                   <tr>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}><strong>Villa Group Yoga</strong></td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>3–10 guests</td>
-                    <td style={{ padding: '0.6rem 0.75rem', borderBottom: '1px solid rgba(0,0,0,0.12)' }}>Flat-rate <Link to="/group-sessions">group session</Link> on a villa lawn or open pavilion before 09:00 heat.</td>
+                    <th scope="row">Villa Group Yoga</th>
+                    <td>3–10 guests</td>
+                    <td>Flat-rate <Link to="/group-sessions">group session</Link> on a villa lawn or open pavilion before 09:00 heat.</td>
                   </tr>
                 </tbody>
               </table>

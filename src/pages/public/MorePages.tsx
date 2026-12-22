@@ -21,8 +21,9 @@ import { packServiceJsonLd, priceCatalogJsonLd, collectionJsonLd, contactPageJso
 import { trackChoice, trackWhatsApp } from '@/lib/analytics'
 import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import NotFound from './NotFound'
-import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING } from '@/data/pricing'
-import { GroupPriceTable, PackPriceTable } from '@/components/PriceTables'
+import { MIN_PERSONAL_SESSIONS, PACK_SIZES, PRICING, formatPrice } from '@/data/pricing'
+import { PackPriceTable, GroupPriceTable } from '@/components/PriceTables'
+import { InteractiveSessionPlanner } from '@/components/InteractiveSessionPlanner'
 import { seoOverride } from '@/data/seoOverrides'
 
 const PRICING_SEO = seoOverride('/pricing')
@@ -676,6 +677,70 @@ export function PricingPage() {
               <h2>Group sessions and personal training packs.</h2>
               <p className="sol-lead">Book a group session one at a time, or personal training in packs of 3, 5 or 10 sessions. Minimum {MIN_PERSONAL_SESSIONS} sessions for personal training.</p>
             </div>
+          </div>
+          <div style={{ marginBottom: '2.25rem' }}>
+            <InteractiveSessionPlanner
+              defaultCity="Bali"
+              heading="Preview your personal pack or group quote."
+              subheading="Select your city, discipline and format to see exact published rates and open a pre-filled enquiry."
+            />
+          </div>
+          <div className="pf-answer-box" style={{ marginBottom: '2.25rem' }}>
+            <p className="eyebrow">Quick Answer</p>
+            <h2>How much does a personal trainer session cost in Bali and Jakarta?</h2>
+            <p>A 60-minute private session in a personal pack is priced by discipline tier and pack size (3, 5 or 10 visits), with lower per-session rates on 5- and 10-session blocks. For 3 to 10 people training together, one flat group-session fee covers the whole group. Every booking receives a written quote naming the instructor, total and 24-hour rescheduling terms before payment.</p>
+            <div className="pf-answer-grid">
+              <div>
+                <strong>Personal packs (1–2 adults)</strong>
+                <span>Choose 3, 5 or 10 visits. Add a second adult for {formatPrice(PRICING.secondPersonPerSession)} per session (boxing is 1 person only).</span>
+              </div>
+              <div>
+                <strong>Group sessions (3–10 adults)</strong>
+                <span>One flat price for 60 minutes on eligible disciplines. Over 10 guests is quoted on request.</span>
+              </div>
+              <div>
+                <strong>Bahasa Indonesia rates</strong>
+                <span>Looking for Indonesian pricing? View the <Link to="/id/harga" className="text-link">Indonesian pricing guide</Link> for exact pack totals.</span>
+              </div>
+            </div>
+          </div>
+          <div className="pf-compare-wrap" style={{ marginBottom: '2.25rem' }} tabIndex={0}>
+            <table className="pf-compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Booking option</th>
+                  <th scope="col">Headcount</th>
+                  <th scope="col">Session minimum</th>
+                  <th scope="col">Best for</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">3-session personal pack</th>
+                  <td>1–2 adults</td>
+                  <td>3 sessions</td>
+                  <td>Short villa stays, trial routines or first-time private coaching in one city.</td>
+                </tr>
+                <tr>
+                  <th scope="row">5-session personal pack</th>
+                  <td>1–2 adults</td>
+                  <td>5 sessions</td>
+                  <td>One- to two-week stays balancing strength, yoga, Pilates or mobility with continuity.</td>
+                </tr>
+                <tr>
+                  <th scope="row">10-session personal pack</th>
+                  <td>1–2 adults</td>
+                  <td>10 sessions</td>
+                  <td>Residents and longer stays locking in the lowest published per-session pack rate.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Group session (flat rate)</th>
+                  <td>3–10 adults</td>
+                  <td>1 group session</td>
+                  <td>Family villas, friend trips or retreats sharing one 60-minute class on eligible disciplines.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
           <div className="price-tables-stack">
             <h3>Personal training packs</h3>

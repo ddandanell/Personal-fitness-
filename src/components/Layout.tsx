@@ -30,9 +30,11 @@ export default function Layout({ children }: { children?: ReactNode }) {
   const [openFor, setOpenFor] = useState<string | null>(null)
   const [desktopGroup, setDesktopGroup] = useState('')
   const [mobileGroup, setMobileGroup] = useState('')
+  const [headerScrolled, setHeaderScrolled] = useState(false)
   const desktopNavRef = useRef<HTMLElement>(null)
   const mobileNavRef = useRef<HTMLElement>(null)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
+  const progressBarRef = useRef<HTMLDivElement>(null)
   const hoverCloseTimer = useRef<number | null>(null)
 
   const clearHoverClose = () => {
@@ -140,6 +142,32 @@ export default function Layout({ children }: { children?: ReactNode }) {
   }, [])
 
   useEffect(() => {
+    let raf = 0
+    const updateScrollChrome = () => {
+      raf = 0
+      const y = window.scrollY || 0
+      setHeaderScrolled(y > 12)
+      if (progressBarRef.current) {
+        const doc = document.documentElement
+        const max = Math.max(1, doc.scrollHeight - window.innerHeight)
+        const ratio = Math.min(1, Math.max(0, y / max))
+        progressBarRef.current.style.transform = `scaleX(${ratio.toFixed(4)})`
+      }
+    }
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(updateScrollChrome)
+    }
+    updateScrollChrome()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      if (raf) window.cancelAnimationFrame(raf)
+    }
+  }, [pathname])
+
+  useEffect(() => {
     setDesktopGroup('')
     setMobileGroup('')
   }, [routeKey])
@@ -195,7 +223,8 @@ export default function Layout({ children }: { children?: ReactNode }) {
         {isId ? 'Lewati ke konten' : 'Skip to content'}
       </a>
       <StructuredData data={siteGraph()} />
-      <header className="site-header">
+      <header className={'site-header' + (headerScrolled ? ' is-scrolled' : '')}>
+        <div ref={progressBarRef} className="pf-scroll-progress" aria-hidden="true" />
         <div className="shell header-main">
           <Link to={homePath} className="brand" aria-label={homeLabel} onClick={goHome}>
             <img src="/brand/personalfitness-mark.png" width="38" height="38" decoding="async" alt="" />

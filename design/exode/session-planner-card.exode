@@ -1,0 +1,325 @@
+{
+  "format": "exode",
+  "version": "7.6",
+  "meta": {
+    "name": "PersonalFitness.id — Interactive Session Planner Card",
+    "slug": "session-planner-card",
+    "description": "Lightweight native-object interactive card blueprint built to the create_interactive_component standard: native Rectangle backgrounds and Text labels (zero SVG text), Boolean state inputs (isHovered, isActive), transform/opacity keyframe transitions, Hover/Click interaction rules, and zero visual effects.",
+    "author": "PersonalFitness.id Design System",
+    "note": "To run live ExodeUI MCP validate_artboard / critique_artboard rendering, authenticate via `npx @exodeui/cli login`."
+  },
+  "artboard": {
+    "id": "artboard_session_planner_card",
+    "name": "Session Planner Card",
+    "width": 440,
+    "height": 240,
+    "backgroundColor": "#FAF8F4"
+  },
+  "inputs": [
+    {
+      "id": "input_isHovered",
+      "name": "isHovered",
+      "value": {
+        "type": "Boolean",
+        "value": false
+      }
+    },
+    {
+      "id": "input_isActive",
+      "name": "isActive",
+      "value": {
+        "type": "Boolean",
+        "value": false
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "card_bg",
+      "name": "Card Surface",
+      "type": "Rectangle",
+      "x": 220,
+      "y": 120,
+      "width": 392,
+      "height": 188,
+      "cornerRadius": 16,
+      "fill": "#FFFFFF",
+      "stroke": "#E5E2DC",
+      "strokeWidth": 1,
+      "opacity": 1,
+      "scale_x": 1,
+      "scale_y": 1
+    },
+    {
+      "id": "active_indicator",
+      "name": "Active Selection Bar",
+      "type": "Rectangle",
+      "x": 220,
+      "y": 29,
+      "width": 360,
+      "height": 3,
+      "cornerRadius": 2,
+      "fill": "#1F332B",
+      "opacity": 0,
+      "scale_x": 0.4,
+      "scale_y": 1
+    },
+    {
+      "id": "badge_pill",
+      "name": "Popular Pill Background",
+      "type": "Rectangle",
+      "x": 344,
+      "y": 60,
+      "width": 106,
+      "height": 24,
+      "cornerRadius": 999,
+      "fill": "#EBF0ED",
+      "opacity": 1,
+      "scale_x": 1,
+      "scale_y": 1
+    },
+    {
+      "id": "badge_label",
+      "name": "Popular Pill Text",
+      "type": "Text",
+      "x": 344,
+      "y": 60,
+      "text": "Most popular",
+      "fontFamily": "Plus Jakarta Sans",
+      "fontSize": 11,
+      "fontWeight": 600,
+      "fill": "#1F332B",
+      "textAlign": "center",
+      "opacity": 1
+    },
+    {
+      "id": "eyebrow_label",
+      "name": "Pack Eyebrow",
+      "type": "Text",
+      "x": 52,
+      "y": 60,
+      "text": "PERSONAL PACK",
+      "fontFamily": "Plus Jakarta Sans",
+      "fontSize": 11,
+      "fontWeight": 600,
+      "fill": "#7F462D",
+      "textAlign": "left",
+      "opacity": 1
+    },
+    {
+      "id": "title_label",
+      "name": "Pack Title",
+      "type": "Text",
+      "x": 52,
+      "y": 98,
+      "text": "5-Session Private Pack",
+      "fontFamily": "Cormorant Garamond",
+      "fontSize": 28,
+      "fontWeight": 600,
+      "fill": "#181A18",
+      "textAlign": "left",
+      "opacity": 1
+    },
+    {
+      "id": "meta_label",
+      "name": "Pack Meta",
+      "type": "Text",
+      "x": 52,
+      "y": 134,
+      "text": "60 min at your villa or home · Named instructor",
+      "fontFamily": "Plus Jakarta Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fill": "#555A55",
+      "textAlign": "left",
+      "opacity": 1
+    },
+    {
+      "id": "cta_bg",
+      "name": "Select CTA Surface",
+      "type": "Rectangle",
+      "x": 220,
+      "y": 182,
+      "width": 336,
+      "height": 42,
+      "cornerRadius": 10,
+      "fill": "#1F332B",
+      "opacity": 1,
+      "scale_x": 1,
+      "scale_y": 1
+    },
+    {
+      "id": "cta_label",
+      "name": "Select CTA Text",
+      "type": "Text",
+      "x": 220,
+      "y": 182,
+      "text": "Request written quote",
+      "fontFamily": "Plus Jakarta Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fill": "#FAF8F4",
+      "textAlign": "center",
+      "opacity": 1
+    }
+  ],
+  "animations": [
+    {
+      "id": "anim_hover_enter",
+      "name": "Hover Lift",
+      "duration": 0.22,
+      "tracks": [
+        {
+          "objectId": "card_bg",
+          "property": "y",
+          "keyframes": [
+            { "time": 0, "value": 120, "easing": "easeOutCubic" },
+            { "time": 0.22, "value": 116 }
+          ]
+        },
+        {
+          "objectId": "card_bg",
+          "property": "scale_x",
+          "keyframes": [
+            { "time": 0, "value": 1, "easing": "easeOutCubic" },
+            { "time": 0.22, "value": 1.015 }
+          ]
+        },
+        {
+          "objectId": "card_bg",
+          "property": "scale_y",
+          "keyframes": [
+            { "time": 0, "value": 1, "easing": "easeOutCubic" },
+            { "time": 0.22, "value": 1.015 }
+          ]
+        },
+        {
+          "objectId": "cta_bg",
+          "property": "scale_x",
+          "keyframes": [
+            { "time": 0, "value": 1, "easing": "easeOutCubic" },
+            { "time": 0.22, "value": 1.02 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anim_active_select",
+      "name": "Active Select",
+      "duration": 0.18,
+      "tracks": [
+        {
+          "objectId": "active_indicator",
+          "property": "opacity",
+          "keyframes": [
+            { "time": 0, "value": 0, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 1 }
+          ]
+        },
+        {
+          "objectId": "active_indicator",
+          "property": "scale_x",
+          "keyframes": [
+            { "time": 0, "value": 0.4, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 1 }
+          ]
+        },
+        {
+          "objectId": "card_bg",
+          "property": "scale_x",
+          "keyframes": [
+            { "time": 0, "value": 0.985, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 1 }
+          ]
+        },
+        {
+          "objectId": "card_bg",
+          "property": "scale_y",
+          "keyframes": [
+            { "time": 0, "value": 0.985, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anim_exit_reset",
+      "name": "Exit Reset",
+      "duration": 0.18,
+      "tracks": [
+        {
+          "objectId": "card_bg",
+          "property": "y",
+          "keyframes": [
+            { "time": 0, "value": 116, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 120 }
+          ]
+        },
+        {
+          "objectId": "card_bg",
+          "property": "scale_x",
+          "keyframes": [
+            { "time": 0, "value": 1.015, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 1 }
+          ]
+        },
+        {
+          "objectId": "card_bg",
+          "property": "scale_y",
+          "keyframes": [
+            { "time": 0, "value": 1.015, "easing": "easeOutCubic" },
+            { "time": 0.18, "value": 1 }
+          ]
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "id": "rule_hover_toggle",
+      "objectId": "card_bg",
+      "triggers": ["Hover"],
+      "action": "Toggle Boolean",
+      "targetInputId": "input_isHovered",
+      "transitionDuration": 220,
+      "easingCurve": "easeOutCubic"
+    },
+    {
+      "id": "rule_hover_play",
+      "objectId": "card_bg",
+      "triggers": ["Hover"],
+      "action": "Play Animation",
+      "targetAnimationId": "anim_hover_enter",
+      "transitionDuration": 220,
+      "easingCurve": "easeOutCubic"
+    },
+    {
+      "id": "rule_click_toggle",
+      "objectId": "card_bg",
+      "triggers": ["Click"],
+      "action": "Toggle Boolean",
+      "targetInputId": "input_isActive",
+      "transitionDuration": 180,
+      "easingCurve": "easeOutCubic"
+    },
+    {
+      "id": "rule_click_play",
+      "objectId": "card_bg",
+      "triggers": ["Click"],
+      "action": "Play Animation",
+      "targetAnimationId": "anim_active_select",
+      "transitionDuration": 180,
+      "easingCurve": "easeOutCubic"
+    },
+    {
+      "id": "rule_cta_click",
+      "objectId": "cta_bg",
+      "triggers": ["Click"],
+      "action": "Play Animation",
+      "targetAnimationId": "anim_active_select",
+      "transitionDuration": 180,
+      "easingCurve": "easeOutCubic"
+    }
+  ],
+  "effects": []
+}
