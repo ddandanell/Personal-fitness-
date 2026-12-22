@@ -196,11 +196,11 @@
     "origin": "generated-illustration"
   },
   "/bali": {
-    "src": "/images/locations/bali.webp",
-    "alt": "Female Indonesian personal trainer coaching an adult European male visitor doing a controlled standing light dumbbell curl",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/bali-villa-bale.webp",
+    "alt": "Private yoga session in an open bale beside a Bali villa pool",
+    "width": 1600,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/jakarta": {
     "src": "/images/locations/jakarta.webp",
@@ -343,11 +343,11 @@
     "origin": "generated-illustration"
   },
   "/": {
-    "src": "/images/editorial/home.webp",
-    "alt": "Female Indonesian personal trainer coaching an adult European woman through a simple standing light dumbbell exercise",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/bali-villa-bale.webp",
+    "alt": "Private yoga session in an open bale beside a Bali villa pool",
+    "width": 1600,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/pricing": {
     "src": "/images/sessions/real/pricing-indra.webp",
@@ -987,11 +987,11 @@
     "origin": "generated-illustration"
   },
   "/contact": {
-    "src": "/images/editorial/can-i-get-a-personal-trainer-to-my-villa-bali-couple.webp",
-    "alt": "A couple talking with a trainer about a private villa session",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/yoga-viona.webp",
+    "alt": "Viona guiding a client through a standing yoga pose in an open villa bale",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/id/kontak": {
     "src": "/images/editorial/home-workout-rainy-season-bali-living-room.webp",
@@ -1015,18 +1015,18 @@
     "origin": "generated-illustration"
   },
   "/services": {
-    "src": "/images/editorial/one-week-vs-two-week-private-training-2.webp",
-    "alt": "A trainer planning a short private training stay with an adult client",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/strength-indra.webp",
+    "alt": "Indra spotting a client during a private bench press session in a villa gym",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/team": {
-    "src": "/images/editorial/villa-hotel-partners.webp",
-    "alt": "Instructors preparing a villa session space for arriving guests",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/mobility-putri.webp",
+    "alt": "Putri giving hands-on guidance during a side stretch on the mat at a villa",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/partner-terms": {
     "src": "/images/editorial/hotel-villa-yacht-training-space-2.webp",

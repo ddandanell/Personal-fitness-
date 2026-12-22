@@ -193,11 +193,10 @@ function LivingHero() {
         </div>
         <div className="hero-session-image">
           <img
-            src="/images/editorial/home.webp"
-            srcSet="/images/editorial/home-640.webp 640w, /images/editorial/home.webp 1440w"
+            src="/images/sessions/real/bali-villa-bale.webp"
             sizes="100vw"
-            width={1440}
-            height={960}
+            width={1600}
+            height={900}
             alt="Instructor coaching an adult client through a private villa workout"
             loading="eager"
             decoding="async"

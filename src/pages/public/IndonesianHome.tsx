@@ -55,7 +55,7 @@ export default function IndonesianHome() {
             <p className="hero-micro">Kutipan tertulis sebelum Anda bayar. WhatsApp {WHATSAPP_DISPLAY}.</p>
           </div>
           <div className="hero-session-image">
-            <img src="/images/editorial/home.webp" srcSet="/images/editorial/home-640.webp 640w, /images/editorial/home.webp 1440w" sizes="100vw" width="1440" height="960" alt="Pelatih privat mendampingi klien dewasa di villa" loading="eager" decoding="async" fetchPriority="high" />
+            <img src="/images/sessions/real/bali-villa-bale.webp" sizes="100vw" width="1600" height="900" alt="Pelatih privat mendampingi klien dewasa di villa" loading="eager" decoding="async" fetchPriority="high" />
           </div>
         </div>
       </section>

@@ -1743,7 +1743,11 @@ svg.lucide {
 /* Real session photos (Dec 2026): keep the coach and client in frame inside the wide hero banners. */
 .app-shell main .page-intro-media img[src*="/images/sessions/real/strength-indra"] { object-position: center 75%; }
 .app-shell main .page-intro-media img[src*="/images/sessions/real/yoga-viona"] { object-position: center 70%; }
-.app-shell main .page-intro-media img[src*="/images/sessions/real/pilates-putri"] { object-position: center 70%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/pilates-putri"] { object-position: 80% 70%; }
 .app-shell main .page-intro-media img[src*="/images/sessions/real/mobility-putri"] { object-position: center 60%; }
-.app-shell main .page-intro-media img[src*="/images/sessions/real/meditation-viona"] { object-position: center 60%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/meditation-viona"] { object-position: 80% 60%; }
 .app-shell main .sales-hero .hero-session-image img[src*="/images/sessions/real/pricing-indra"] { object-position: center 60%; }
+/* Real session photos in the full-bleed heroes on the homepage, /bali, /about and villa partners: keep the bale and both people in frame. */
+.app-shell main .sales-hero .hero-session-image img[src*="/images/sessions/real/bali-villa-bale"],
+.app-shell main .page-intro-media img[src*="/images/sessions/real/bali-villa-bale"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/bali-villa-bale"] { object-position: 50% 55%; }
