@@ -2046,3 +2046,80 @@ svg.lucide {
     transition: none !important;
   }
 }
+
+/* ==========================================================================
+   Inline Navigation Language Selector (replaces first-visit pop-up)
+   ========================================================================== */
+
+.pf-lang-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-card);
+  flex-shrink: 0;
+}
+
+.pf-lang-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 36px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--muted);
+  text-decoration: none;
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.pf-lang-option:hover {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.pf-lang-option.is-active {
+  background: var(--brand);
+  color: var(--dark-ink);
+}
+
+.pf-lang-option:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .pf-lang-pill {
+    min-height: 40px;
+    padding: 2px;
+  }
+  .pf-lang-option {
+    min-width: 32px;
+    min-height: 34px;
+    padding: 0 8px;
+    font-size: 0.74rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-header .header-main {
+    gap: 6px;
+  }
+  .site-header .header-actions {
+    gap: 6px;
+  }
+  .pf-lang-option {
+    min-width: 28px;
+    padding: 0 6px;
+    font-size: 0.7rem;
+  }
+}

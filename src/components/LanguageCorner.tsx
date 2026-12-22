@@ -1,21 +1,9 @@
-import { Globe, X } from 'lucide-react'
-import { useState, useSyncExternalStore } from 'react'
 import { Link } from 'react-router'
 
-const STORAGE_KEY = 'pf-lang-visit'
-
-function subscribe() {
-  return () => {}
-}
-
-function firstVisitSnapshot() {
-  try {
-    return !window.localStorage.getItem(STORAGE_KEY)
-  } catch {
-    return false
-  }
-}
-
+/**
+ * Clean, always-visible inline language selector in the header navigation.
+ * No first-visit pop-up dialog or floating overlay.
+ */
 export function LanguageCorner({
   isId,
   switchTo,
@@ -27,74 +15,35 @@ export function LanguageCorner({
   menuOpen: boolean
   onNavigate: () => void
 }) {
-  const firstVisit = useSyncExternalStore(subscribe, firstVisitSnapshot, () => false)
-  const [dismissed, setDismissed] = useState(false)
-  const promptOpen = firstVisit && !dismissed
-  const current = isId ? 'ID' : 'EN'
-  const nextHref = isId ? switchTo.en : switchTo.id
-  const nextLabel = isId ? 'Switch to English' : 'Ganti ke Bahasa Indonesia'
-
-  const remember = (value: string) => {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, value)
-    } catch {
-      /* The toggle still works when storage is unavailable. */
-    }
-    setDismissed(true)
-  }
-
+  void menuOpen
   return (
-    <div className="lang-corner">
+    <div
+      className="pf-lang-pill"
+      role="group"
+      aria-label={isId ? 'Pilih bahasa' : 'Language'}
+    >
       <Link
-        to={nextHref}
-        hrefLang={isId ? 'en' : 'id'}
-        lang={isId ? 'en' : 'id'}
-        className="lang-corner-toggle"
-        aria-label={nextLabel}
-        onClick={() => {
-          remember(isId ? 'en' : 'id')
-          onNavigate()
-        }}
+        to={switchTo.en}
+        hrefLang="en"
+        lang="en"
+        className={'pf-lang-option' + (!isId ? ' is-active' : '')}
+        aria-current={!isId ? 'true' : undefined}
+        aria-label={isId ? 'Switch to English' : 'English (current language)'}
+        onClick={onNavigate}
       >
-        <Globe size={15} aria-hidden="true" />
-        <span>{current}</span>
+        EN
       </Link>
-      {promptOpen && !menuOpen && (
-        <div className="lang-corner-pop" role="dialog" aria-labelledby="lang-corner-title">
-          <div className="lang-corner-pop-head">
-            <p id="lang-corner-title">{isId ? 'English atau Bahasa Indonesia?' : 'English or Bahasa Indonesia?'}</p>
-            <button type="button" className="lang-corner-dismiss" aria-label={isId ? 'Tutup' : 'Dismiss'} onClick={() => remember('dismissed')}>
-              <X size={16} aria-hidden="true" />
-            </button>
-          </div>
-          <div className="lang-corner-choices">
-            <Link
-              to={switchTo.en}
-              hrefLang="en"
-              lang="en"
-              className={'lang-corner-choice' + (!isId ? ' is-current' : '')}
-              onClick={() => {
-                remember('en')
-                onNavigate()
-              }}
-            >
-              English
-            </Link>
-            <Link
-              to={switchTo.id}
-              hrefLang="id"
-              lang="id"
-              className={'lang-corner-choice' + (isId ? ' is-current' : '')}
-              onClick={() => {
-                remember('id')
-                onNavigate()
-              }}
-            >
-              Bahasa Indonesia
-            </Link>
-          </div>
-        </div>
-      )}
+      <Link
+        to={switchTo.id}
+        hrefLang="id"
+        lang="id"
+        className={'pf-lang-option' + (isId ? ' is-active' : '')}
+        aria-current={isId ? 'true' : undefined}
+        aria-label={isId ? 'Bahasa Indonesia (bahasa aktif)' : 'Ganti ke Bahasa Indonesia'}
+        onClick={onNavigate}
+      >
+        ID
+      </Link>
     </div>
   )
 }
