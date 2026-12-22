@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:59:53.452Z",
+  "generatedAt": "2026-12-22T15:45:06.217Z",
   "pages": [
     {
       "path": "/",
@@ -23,7 +23,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/about",
       "localMinimum": false,
-      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
+      "primaryImage": "/images/sessions/real/about-putri-coaching.webp"
     },
     {
       "path": "/bali",
@@ -31,7 +31,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali",
       "localMinimum": true,
-      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
+      "primaryImage": "/images/sessions/real/bali-pool-bale-39.webp"
     },
     {
       "path": "/bali/boxing-fitness",
@@ -127,7 +127,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/contact",
       "localMinimum": false,
-      "primaryImage": "/images/sessions/real/yoga-viona.webp"
+      "primaryImage": "/images/sessions/real/contact-poolside-coaching.webp"
     },
     {
       "path": "/editorial-policy",
@@ -143,7 +143,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/faq",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/mat-pilates-couple-ubud-villa-living-room.webp"
+      "primaryImage": "/images/sessions/real/faq-seated-twist.webp"
     },
     {
       "path": "/group-sessions",
@@ -151,7 +151,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/group-sessions",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/personal-trainer-for-family-holiday-2.webp"
+      "primaryImage": "/images/sessions/real/group-sessions-gym.webp"
     },
     {
       "path": "/guided-meditation",
@@ -167,7 +167,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/how-it-works",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/how-it-works.webp"
+      "primaryImage": "/images/sessions/real/how-it-works-seated-coaching.webp"
     },
     {
       "path": "/id",
@@ -583,7 +583,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/programmes.webp"
+      "primaryImage": "/images/sessions/real/programmes-squat-coaching.webp"
     },
     {
       "path": "/refunds-rescheduling",
@@ -599,7 +599,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/personal-trainer-apartemen-jakarta-sesi-band.webp"
+      "primaryImage": "/images/sessions/real/resources-childs-pose.webp"
     },
     {
       "path": "/resources/beginners-private-training",
@@ -983,7 +983,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/services",
       "localMinimum": false,
-      "primaryImage": "/images/sessions/real/strength-indra.webp"
+      "primaryImage": "/images/sessions/real/services-overhead-press.webp"
     },
     {
       "path": "/solutions",
@@ -991,7 +991,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/villa-wellness-revenue-guest-training-pavilion.webp"
+      "primaryImage": "/images/sessions/real/solutions-villa-pool.webp"
     },
     {
       "path": "/solutions/corporate",
@@ -999,7 +999,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/corporate",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/hotel-gym-personal-training-bali.webp"
+      "primaryImage": "/images/sessions/real/corporate-kettlebell.webp"
     },
     {
       "path": "/solutions/property-managers",
@@ -1007,7 +1007,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/property-managers",
       "localMinimum": false,
-      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
+      "primaryImage": "/images/sessions/real/partner-instructor-pool.webp"
     },
     {
       "path": "/solutions/remote-indonesia",
@@ -1015,7 +1015,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/remote-indonesia",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/raja-ampat-remote-wellness-logistics-2.webp"
+      "primaryImage": "/images/sessions/real/remote-indonesia-bale-pool.webp"
     },
     {
       "path": "/solutions/retreats",
@@ -1023,7 +1023,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/retreats",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/private-wellness-villa-estate-buyout-2.webp"
+      "primaryImage": "/images/sessions/real/retreats-pool-lunge.webp"
     },
     {
       "path": "/solutions/travel-agencies",
@@ -1031,7 +1031,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/travel-agencies",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/travel-training-couples-and-groups-2.webp"
+      "primaryImage": "/images/sessions/real/travel-agencies-pool-squats.webp"
     },
     {
       "path": "/swimming",
@@ -1047,7 +1047,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/team",
       "localMinimum": false,
-      "primaryImage": "/images/sessions/real/mobility-putri.webp"
+      "primaryImage": "/images/sessions/real/team-hands-on-stretch.webp"
     },
     {
       "path": "/terms",
@@ -1247,10 +1247,10 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/zumba-dance-fitness",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/core-zumba-dance-fitness.webp"
+      "primaryImage": "/images/sessions/real/zumba-standing-stretch.webp"
     }
   ],
   "locationPages": 41,
   "minimumLocationWords": 1211,
-  "uniquePrimaryImages": 106
+  "uniquePrimaryImages": 112
 }

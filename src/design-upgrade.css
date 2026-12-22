@@ -1754,3 +1754,24 @@ svg.lucide {
 
 /* Property managers partner photo: full width of its column (kept out of inline styles). */
 .partner-b2b-photo { width: 100%; height: auto; display: block; }
+
+/* Unique real session photos on nav-page heroes (Dec 22 2026): keep heads in frame. */
+.app-shell main .page-intro-media img[src*="/images/sessions/real/services-overhead-press"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/group-sessions-gym"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/corporate-kettlebell"] { object-position: center 8%; }
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/partner-instructor-pool"] { object-position: center 0%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/zumba-standing-stretch"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/remote-indonesia-bale-pool"] { object-position: center 18%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/about-putri-coaching"] { object-position: center 55%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/programmes-squat-coaching"],
+.app-shell main .page-intro-media img[src*="/images/sessions/real/team-hands-on-stretch"],
+.app-shell main .page-intro-media img[src*="/images/sessions/real/faq-seated-twist"],
+.app-shell main .page-intro-media img[src*="/images/sessions/real/resources-childs-pose"],
+.app-shell main .page-intro-media img[src*="/images/sessions/real/how-it-works-seated-coaching"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/retreats-pool-lunge"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/travel-agencies-pool-squats"] { object-position: center 40%; }
+.app-shell main .page-intro-media img[src*="/images/sessions/real/bali-pool-bale-39"],
+.app-shell main .sol-hero-media img[src*="/images/sessions/real/solutions-villa-pool"] { object-position: center 50%; }
+@media (min-width: 701px) {
+  .app-shell main .page-intro-media img[src*="/images/sessions/real/contact-poolside-coaching"] { object-position: center 0%; }
+}

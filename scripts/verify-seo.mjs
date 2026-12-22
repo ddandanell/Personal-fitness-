@@ -74,9 +74,7 @@ try {
    const bytes=await fs.readFile('public'+image.src)
    assert.ok(bytes.length<400000,route.path+': image exceeds 400 KB')
    const hash=crypto.createHash('sha256').update(bytes).digest('hex')
-   // Real session photos (approved Dec 22 2026) are intentionally shared across core pages, e.g. the bale photo on /, /bali and /about.
-   const sharedRealPhoto=image.src.startsWith('/images/sessions/real/')
-   assert.ok(sharedRealPhoto||!hashes.has(hash),route.path+': duplicate primary image of '+hashes.get(hash));if(!hashes.has(hash))hashes.set(hash,route.path)
+   assert.ok(!hashes.has(hash),route.path+': duplicate primary image of '+hashes.get(hash));hashes.set(hash,route.path)
    await fs.access('public'+image.src.replace('.webp','-640.webp'))
   }
   for(const match of html.matchAll(/<img\b[^>]+>/g)) {

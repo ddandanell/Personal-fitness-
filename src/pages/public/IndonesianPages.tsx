@@ -247,7 +247,7 @@ const PACK_COPY = [
 
 export function IndonesianPersonalPacks() {
   const packRef = useRef<PackSelector>(null)
-  const photo = { ...SOLUTION_PHOTOS.general, alt: 'Paviliun latihan terbuka di Bali yang disiapkan dengan matras dan peralatan kekuatan portabel untuk sesi grup privat' }
+  const photo = { src: '/images/sessions/real/programmes-squat-coaching.webp', alt: 'Pelatih mendampingi klien saat barbell back squat di gym villa', width: 1200, height: 900 }
   const data = solutionServiceJsonLd({
     name: 'Paket latihan personal Bali & Jakarta: 3, 5 atau 10 sesi',
     description: 'Latihan personal privat di villa, rumah atau hotel di Bali dan Jakarta dalam paket 3, 5 atau 10 sesi, minimal 3 sesi, dengan penawaran tertulis.',
@@ -469,7 +469,7 @@ const PILLARS_ID: ReadonlyArray<{ slug: SolutionSlug; to: string; tag: string; t
 ]
 
 export function IndonesianSolutionsHub() {
-  const photo = { ...SOLUTION_PHOTOS.general, alt: 'Paviliun latihan terbuka di Bali yang disiapkan dengan matras dan peralatan kekuatan portabel untuk sesi grup privat' }
+  const photo = { src: '/images/sessions/real/solutions-villa-pool.webp', alt: 'Sesi pendampingan privat di dek kolam villa di depan bale terbuka', width: 1600, height: 900 }
   return (
     <div lang="id">
       <StructuredData data={solutionServiceJsonLd({

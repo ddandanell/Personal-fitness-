@@ -15,10 +15,10 @@ const SEO = seoOverride('/group-sessions')
 const MAX = PRICING.groupSession.maxGuests
 
 const PHOTO = {
-  src: '/images/editorial/personal-trainer-for-family-holiday-2.webp',
-  alt: 'Indonesian instructor coaching a father and teenage son on mats on a Bali villa terrace during a family group session',
-  width: 1440,
-  height: 960,
+  src: '/images/sessions/real/group-sessions-gym.webp',
+  alt: 'Coach guiding two clients through a dumbbell shoulder press in a villa gym',
+  width: 1200,
+  height: 900,
 }
 
 

@@ -196,8 +196,8 @@
     "origin": "generated-illustration"
   },
   "/bali": {
-    "src": "/images/sessions/real/bali-villa-bale.webp",
-    "alt": "Private yoga session in an open bale beside a Bali villa pool",
+    "src": "/images/sessions/real/bali-pool-bale-39.webp",
+    "alt": "Second view of a Bali villa pool and open bale with lounge beds",
     "width": 1600,
     "height": 900,
     "origin": "real-session-photo"
@@ -357,9 +357,9 @@
     "origin": "real-session-photo"
   },
   "/about": {
-    "src": "/images/sessions/real/bali-villa-bale.webp",
-    "alt": "Private yoga session in an open bale beside a Bali villa pool",
-    "width": 1600,
+    "src": "/images/sessions/real/about-putri-coaching.webp",
+    "alt": "Coach kneeling beside a client during a one-to-one mat session on a villa deck",
+    "width": 1200,
     "height": 900,
     "origin": "real-session-photo"
   },
@@ -378,18 +378,18 @@
     "origin": "generated-illustration"
   },
   "/programmes": {
-    "src": "/images/editorial/programmes.webp",
-    "alt": "Male Indonesian coach reviewing a blank weekly planner tablet with an adult European woman beside light dumbbells and a mat",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/programmes-squat-coaching.webp",
+    "alt": "Coach spotting a client during a barbell back squat in a villa gym",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/how-it-works": {
-    "src": "/images/editorial/how-it-works.webp",
-    "alt": "Female Indonesian personal trainer welcoming an adult Australian male client into a prepared private home exercise room, simple professional warm-up conversation",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/how-it-works-seated-coaching.webp",
+    "alt": "Coach seated beside a client and guiding a seated twist in an open villa bale",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/service-areas": {
     "src": "/images/editorial/service-areas.webp",
@@ -637,11 +637,11 @@
     "origin": "generated-illustration"
   },
   "/zumba-dance-fitness": {
-    "src": "/images/editorial/core-zumba-dance-fitness.webp",
-    "alt": "Indonesian instructor leading an adult guest through a dance-fitness step in a villa living room",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/zumba-standing-stretch.webp",
+    "alt": "Coach supporting a client in a standing side stretch in an open villa bale",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/villademo": {
     "src": "/images/villademo/guest-villa.webp",
@@ -938,57 +938,57 @@
     "origin": "generated-illustration"
   },
   "/solutions": {
-    "src": "/images/editorial/villa-wellness-revenue-guest-training-pavilion.webp",
-    "alt": "Open-air Bali training pavilion prepared with mats and portable strength equipment for a private group session",
-    "width": 1440,
-    "height": 1080,
-    "origin": "generated-illustration"
-  },
-  "/solutions/retreats": {
-    "src": "/images/editorial/private-wellness-villa-estate-buyout-2.webp",
-    "alt": "Private villa estate terrace in Bali arranged for a multi-day retreat fitness and movement programme",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
-  },
-  "/solutions/corporate": {
-    "src": "/images/editorial/hotel-gym-personal-training-bali.webp",
-    "alt": "Structured strength and conditioning space prepared for a recurring corporate team training session",
-    "width": 1440,
-    "height": 1080,
-    "origin": "generated-illustration"
-  },
-  "/solutions/travel-agencies": {
-    "src": "/images/editorial/travel-training-couples-and-groups-2.webp",
-    "alt": "Private instructor guiding a small family and guest group on a shaded terrace during a Bali villa stay",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
-  },
-  "/solutions/remote-indonesia": {
-    "src": "/images/editorial/raja-ampat-remote-wellness-logistics-2.webp",
-    "alt": "Portable training kit and coaching setup prepared for a remote island and yacht assignment in Indonesia",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
-  },
-  "/group-sessions": {
-    "src": "/images/editorial/personal-trainer-for-family-holiday-2.webp",
-    "alt": "Indonesian instructor coaching a father and teenage son on mats on a Bali villa terrace during a family group session",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
-  },
-  "/solutions/property-managers": {
-    "src": "/images/sessions/real/bali-villa-bale.webp",
-    "alt": "Private yoga session in an open bale beside a Bali villa pool",
+    "src": "/images/sessions/real/solutions-villa-pool.webp",
+    "alt": "Private coaching sessions on a villa pool deck in front of an open bale",
     "width": 1600,
     "height": 900,
     "origin": "real-session-photo"
   },
+  "/solutions/retreats": {
+    "src": "/images/sessions/real/retreats-pool-lunge.webp",
+    "alt": "Coach and client in a lunge stretch on mats beside a villa pool with rice fields behind",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
+  },
+  "/solutions/corporate": {
+    "src": "/images/sessions/real/corporate-kettlebell.webp",
+    "alt": "Coach guiding a client through a kettlebell lift in a villa gym",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
+  },
+  "/solutions/travel-agencies": {
+    "src": "/images/sessions/real/travel-agencies-pool-squats.webp",
+    "alt": "Coach working with two guests on squats and lunges on a villa deck by the pool",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
+  },
+  "/solutions/remote-indonesia": {
+    "src": "/images/sessions/real/remote-indonesia-bale-pool.webp",
+    "alt": "Coach assisting a client with a standing forward fold in a bale above a villa pool",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
+  },
+  "/group-sessions": {
+    "src": "/images/sessions/real/group-sessions-gym.webp",
+    "alt": "Coach guiding two clients through a dumbbell shoulder press in a villa gym",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
+  },
+  "/solutions/property-managers": {
+    "src": "/images/sessions/real/partner-instructor-pool.webp",
+    "alt": "Instructor in a PersonalFitness.id Instructor shirt looking over a villa pool and palms",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
+  },
   "/contact": {
-    "src": "/images/sessions/real/yoga-viona.webp",
-    "alt": "Viona guiding a client through a standing yoga pose in an open villa bale",
+    "src": "/images/sessions/real/contact-poolside-coaching.webp",
+    "alt": "Coach kneeling beside a client during a seated stretch on a villa deck by the pool",
     "width": 1200,
     "height": 900,
     "origin": "real-session-photo"
@@ -1001,29 +1001,29 @@
     "origin": "generated-illustration"
   },
   "/faq": {
-    "src": "/images/editorial/mat-pilates-couple-ubud-villa-living-room.webp",
-    "alt": "A couple preparing mats for a private session in a villa living room",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/faq-seated-twist.webp",
+    "alt": "Client in a seated twist with a coach sitting on a mat in an open villa bale",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/resources": {
-    "src": "/images/editorial/personal-trainer-apartemen-jakarta-sesi-band.webp",
-    "alt": "A trainer coaching a resistance-band session in a Jakarta apartment",
-    "width": 1440,
-    "height": 960,
-    "origin": "generated-illustration"
+    "src": "/images/sessions/real/resources-childs-pose.webp",
+    "alt": "Coach giving hands-on guidance during a child's pose stretch on a villa deck",
+    "width": 1200,
+    "height": 900,
+    "origin": "real-session-photo"
   },
   "/services": {
-    "src": "/images/sessions/real/strength-indra.webp",
-    "alt": "Indra spotting a client during a private bench press session in a villa gym",
+    "src": "/images/sessions/real/services-overhead-press.webp",
+    "alt": "Coach and client pressing dumbbells overhead together in a villa gym",
     "width": 1200,
     "height": 900,
     "origin": "real-session-photo"
   },
   "/team": {
-    "src": "/images/sessions/real/mobility-putri.webp",
-    "alt": "Putri giving hands-on guidance during a side stretch on the mat at a villa",
+    "src": "/images/sessions/real/team-hands-on-stretch.webp",
+    "alt": "Coach giving hands-on guidance during a standing forward fold on a mat in a villa bale",
     "width": 1200,
     "height": 900,
     "origin": "real-session-photo"
