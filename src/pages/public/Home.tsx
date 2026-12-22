@@ -34,13 +34,11 @@ import { Eyebrow, IntroText, SectionTitle, TextLink } from '@/components/Primiti
 import TrainerProfiles from '@/components/TrainerProfiles'
 import QuoteRequest from '@/components/QuoteRequest'
 import { ContactCTA } from '@/components/ContactCTA'
-import { HeroAmbientLayer } from '@/components/HeroAmbientLayer'
 import { MagneticButton } from '@/components/MagneticButton'
 import { AppIcon } from '@/components/AppIcon'
 import { WellnessImage } from '@/components/WellnessImage'
 import { BriefBar } from '@/components/BriefBar'
 import { PictureMotion } from '@/components/PictureMotion'
-import { UnicornScene } from '@/components/UnicornScene'
 import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { isIndexableServiceSlug, publicServices, sessionPhoto } from '@/data/publicOffer'
 import { faqs } from '@/data/content'
@@ -164,10 +162,8 @@ function LivingHero() {
   }, { scope: stage })
 
   return (
-    <section ref={stage} className="sales-hero pf-hero-layered living-hero">
-      <HeroAmbientLayer />
-      <UnicornScene />
-      <div className="shell sales-hero-grid living-hero-grid">
+    <section ref={stage} className="sales-hero">
+      <div className="shell sales-hero-grid">
         <div className="sales-hero-copy">
           <Eyebrow light>Bali · Jakarta · Indonesia</Eyebrow>
           <h1>{HOME_SEO?.h1 || 'Personal trainer at your villa or home in Bali and Jakarta'}</h1>
@@ -190,42 +186,24 @@ function LivingHero() {
               WhatsApp us
             </a>
           </div>
+          <p className="hero-micro">
+            <AppIcon icon={Shield01Icon} size={16} />
+            <span>Written quote before payment · Coach named in advance · Free rescheduling up to 24 hours before, if supply allows</span>
+          </p>
         </div>
-        <div className="living-hero-stage">
-          <figure className="living-hero-photo" data-tilt="">
-            <div className="living-hero-ken">
-              <WellnessImage
-                src="/images/editorial/home.webp"
-                alt="Instructor coaching an adult client through a private villa workout"
-                width={1440}
-                height={960}
-                sizes="(max-width: 900px) 92vw, 46vw"
-                eager
-              />
-            </div>
-          </figure>
-          <figure className="living-hero-detail" data-tilt="">
-            <WellnessImage
-              src="/images/editorial/core-private-yoga.webp"
-              alt="Private yoga session in a villa setting"
-              width={800}
-              height={870}
-              sizes="180px"
-            />
-          </figure>
+        <div className="hero-session-image">
+          <img
+            src="/images/editorial/home.webp"
+            srcSet="/images/editorial/home-640.webp 640w, /images/editorial/home.webp 1440w"
+            sizes="100vw"
+            width={1440}
+            height={960}
+            alt="Instructor coaching an adult client through a private villa workout"
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
+          />
         </div>
-        <ul className="hero-trust-strip">
-          {trust.map((item) => (
-            <li key={item.title}>
-              <AppIcon icon={item.icon} size={16} />
-              <span>{item.title}</span>
-            </li>
-          ))}
-        </ul>
-        <p className="hero-micro">
-          <AppIcon icon={Shield01Icon} size={16} />
-          <span>Written quote before payment · Coach named in advance · Free rescheduling up to 24 hours before, if supply allows</span>
-        </p>
       </div>
     </section>
   )
