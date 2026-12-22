@@ -575,7 +575,7 @@ export function ServicesHub() {
               A shaded terrace, garden lawn, living area or residential gym is all you need. Your coach brings the agreed mats, bands or portable gear for the discipline you choose.
             </p>
             <p>
-              Private strength training is coached one-to-one or for a pair. Private yoga and guided meditation allow a second guest for a fee. Mat Pilates runs on an even floor without a reformer. Mobility coaching focuses on non-clinical movement. Boxing fitness is pad work for one guest only.
+              Private strength training, private yoga, mat Pilates, mobility coaching, Zumba &amp; Dance Fitness and guided meditation are for one or two guests; a second guest costs extra per private visit. Boxing fitness is pad work for one guest only.
             </p>
             <div className="cluster" style={{ marginTop: '1.25rem' }}>
               <Link to="/bali" className="text-link">Bali areas<ArrowUpRight size={15} /></Link>
@@ -591,7 +591,7 @@ export function ServicesHub() {
                 'A qualified instructor for your discipline, named on the written quote',
                 'Portable mats, bands, pads or recovery tools brought as agreed',
                 'Venue suitability and villa or apartment access checked before confirmation',
-                'Yoga and guided meditation allow a second guest for a fee. Boxing is for one guest',
+                'One or two guests on private visits, second guest extra. Boxing is for one guest',
                 'Free rescheduling up to 24 hours before your session, as supply allows',
               ].map((item) => (
                 <li key={item}>

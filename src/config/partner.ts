@@ -35,7 +35,7 @@ export const partner: PartnerConfig = {
   LIABILITY_TEXT: null,
   FOUNDER: null,
   COACHES: [],
-  INSTAGRAM_URL: null,
+  INSTAGRAM_URL: 'https://www.instagram.com/personalfitness.id',
   GBP_URL: null,
   COORDINATION_HOURS: '08:00-20:00',
   GA4_ID: 'G-0V93D5LJF4',

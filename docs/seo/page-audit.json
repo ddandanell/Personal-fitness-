@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:28:39.105Z",
+  "generatedAt": "2026-12-22T13:59:53.452Z",
   "pages": [
     {
       "path": "/",
@@ -7,7 +7,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/home.webp"
+      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
     },
     {
       "path": "/410",
@@ -23,7 +23,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/about",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/about.webp"
+      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
     },
     {
       "path": "/bali",
@@ -31,7 +31,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali",
       "localMinimum": true,
-      "primaryImage": "/images/locations/bali.webp"
+      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
     },
     {
       "path": "/bali/boxing-fitness",
@@ -43,7 +43,7 @@
     },
     {
       "path": "/bali/canggu",
-      "mainWords": 1786,
+      "mainWords": 1790,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/canggu",
       "localMinimum": true,
@@ -67,7 +67,7 @@
     },
     {
       "path": "/bali/personal-training",
-      "mainWords": 2468,
+      "mainWords": 2472,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/personal-training",
       "localMinimum": true,
@@ -75,7 +75,7 @@
     },
     {
       "path": "/bali/private-yoga",
-      "mainWords": 2465,
+      "mainWords": 2469,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/private-yoga",
       "localMinimum": true,
@@ -91,7 +91,7 @@
     },
     {
       "path": "/bali/seminyak",
-      "mainWords": 1761,
+      "mainWords": 1765,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/seminyak",
       "localMinimum": true,
@@ -99,7 +99,7 @@
     },
     {
       "path": "/bali/ubud",
-      "mainWords": 1784,
+      "mainWords": 1788,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/ubud",
       "localMinimum": true,
@@ -127,7 +127,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/contact",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/can-i-get-a-personal-trainer-to-my-villa-bali-couple.webp"
+      "primaryImage": "/images/sessions/real/yoga-viona.webp"
     },
     {
       "path": "/editorial-policy",
@@ -159,7 +159,7 @@
       "indexable": false,
       "canonical": "https://www.personalfitness.id/guided-meditation",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/core-guided-meditation.webp"
+      "primaryImage": "/images/sessions/real/meditation-viona.webp"
     },
     {
       "path": "/how-it-works",
@@ -379,7 +379,7 @@
     },
     {
       "path": "/jakarta/personal-training",
-      "mainWords": 2599,
+      "mainWords": 2603,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/personal-training",
       "localMinimum": true,
@@ -495,7 +495,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mat-pilates",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/core-mat-pilates.webp"
+      "primaryImage": "/images/sessions/real/pilates-putri.webp"
     },
     {
       "path": "/mobility-coaching",
@@ -503,7 +503,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mobility-coaching",
       "localMinimum": false,
-      "primaryImage": "/images/locations/mobility-coaching.webp"
+      "primaryImage": "/images/sessions/real/mobility-putri.webp"
     },
     {
       "path": "/nutrition-consultation",
@@ -535,7 +535,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/personal-training",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/core-personal-training.webp"
+      "primaryImage": "/images/sessions/real/strength-indra.webp"
     },
     {
       "path": "/physiotherapy",
@@ -547,11 +547,11 @@
     },
     {
       "path": "/pricing",
-      "mainWords": 2247,
+      "mainWords": 2251,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/pricing",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/pricing.webp"
+      "primaryImage": "/images/sessions/real/pricing-indra.webp"
     },
     {
       "path": "/privacy",
@@ -567,7 +567,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/private-yoga",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/core-private-yoga.webp"
+      "primaryImage": "/images/sessions/real/yoga-viona.webp"
     },
     {
       "path": "/professional-standards",
@@ -579,7 +579,7 @@
     },
     {
       "path": "/programmes",
-      "mainWords": 1268,
+      "mainWords": 1272,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,
@@ -979,11 +979,11 @@
     },
     {
       "path": "/services",
-      "mainWords": 600,
+      "mainWords": 590,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/services",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/one-week-vs-two-week-private-training-2.webp"
+      "primaryImage": "/images/sessions/real/strength-indra.webp"
     },
     {
       "path": "/solutions",
@@ -1007,7 +1007,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/property-managers",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/villa-yoga-instructor-ubud-pavilion.webp"
+      "primaryImage": "/images/sessions/real/bali-villa-bale.webp"
     },
     {
       "path": "/solutions/remote-indonesia",
@@ -1047,7 +1047,7 @@
       "indexable": true,
       "canonical": "https://www.personalfitness.id/team",
       "localMinimum": false,
-      "primaryImage": "/images/editorial/villa-hotel-partners.webp"
+      "primaryImage": "/images/sessions/real/mobility-putri.webp"
     },
     {
       "path": "/terms",
@@ -1243,7 +1243,7 @@
     },
     {
       "path": "/zumba-dance-fitness",
-      "mainWords": 2168,
+      "mainWords": 2172,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/zumba-dance-fitness",
       "localMinimum": false,
@@ -1252,5 +1252,5 @@
   ],
   "locationPages": 41,
   "minimumLocationWords": 1211,
-  "uniquePrimaryImages": 112
+  "uniquePrimaryImages": 106
 }

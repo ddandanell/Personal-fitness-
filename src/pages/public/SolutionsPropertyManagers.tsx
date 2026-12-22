@@ -80,7 +80,7 @@ export default function SolutionsPropertyManagers() {
       <section className="sol-section sol-section--stone">
         <div className="shell">
           <figure style={{ position: 'relative', margin: '0 auto', maxWidth: 960, borderRadius: 16, overflow: 'hidden' }}>
-            <img src="/images/sessions/real/partner-b2b.webp" sizes="(max-width: 700px) 92vw, 960px" alt="Instructor wearing an &quot;In partnership with PersonalFitness.id&quot; shirt at a villa" width={1200} height={900} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', display: 'block' }} />
+            <img src="/images/sessions/real/partner-b2b.webp" sizes="(max-width: 700px) 92vw, 960px" alt="Instructor wearing an &quot;In partnership with PersonalFitness.id&quot; shirt at a villa" width={1200} height={900} loading="lazy" decoding="async" className="partner-b2b-photo" />
           </figure>
         </div>
       </section>

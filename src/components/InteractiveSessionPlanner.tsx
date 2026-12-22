@@ -1,7 +1,7 @@
 import { ArrowUpRight, Check, MapPin, ShieldCheck, Users } from 'lucide-react'
 import { useState } from 'react'
 import { ContactCTA } from '@/components/ContactCTA'
-import { allowsGroup, indexableServices } from '@/data/publicOffer'
+import { allowsGroup, publicServices } from '@/data/publicOffer'
 import { PACK_SIZES, PRICING, formatPrice, packTotal, tierForService, type PackSize } from '@/data/pricing'
 import type { City } from '@/data/catalog'
 
@@ -32,7 +32,7 @@ export function InteractiveSessionPlanner({
   subheading = 'Choose your city, discipline and format to see exact published rates and open a pre-filled enquiry.',
   id = 'session-planner',
 }: InteractiveSessionPlannerProps) {
-  const selectableServices = indexableServices.filter((s) => tierForService(s.slug) !== null)
+  const selectableServices = publicServices.filter((s) => tierForService(s.slug) !== null)
   const initialService = selectableServices.some((s) => s.slug === defaultService)
     ? defaultService
     : (selectableServices[0]?.slug ?? 'personal-training')
@@ -124,6 +124,7 @@ export function InteractiveSessionPlanner({
                     onClick={() => {
                       setServiceSlug(item.slug)
                       if (!allowsGroup(item.slug)) setMode('pack')
+                      if (item.slug === 'boxing-fitness') setIsPair(false)
                     }}
                   >
                     {item.title}
@@ -217,7 +218,7 @@ export function InteractiveSessionPlanner({
               </div>
             )}
 
-            {effectiveMode === 'pack' && (
+            {effectiveMode === 'pack' && selectedService?.slug !== 'boxing-fitness' && (
               <div className="pf-pair-toggle">
                 <button
                   type="button"
