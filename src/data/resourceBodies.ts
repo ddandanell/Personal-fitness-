@@ -47,7 +47,7 @@ export const resourceBodies: Record<string, string[]> = {
     'Ask us for a written quote.',
     'Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.',
     `Payment details are shared in your written quote. Card numbers in WhatsApp are a reason to stop the conversation and start again on a safe channel. Email ${COMPANY_EMAIL} if that is easier.`,
-    'Compare the name on your quote with the one you give to reception. If a substitute is proposed, ask for the new name and start time in writing before updating the visitor pass. A profile photograph is illustrative and does not establish who will visit.',
+    'Compare the name on your quote with the one you give to reception. If a substitute is proposed, ask for the new name and start time in writing before updating the visitor pass.',
     'Cancellation follows the refunds page: more than 24 hours can be rescheduled if supply allows; inside 24 hours the session is charged; a professional no-show is not charged. Programme unused sessions follow the validity window written on the quote.',
     'Villa managers should not treat a guest quote as a partnership agreement. Menu cards, partner codes and partnership terms live on the partner programme and partner terms. Guests still pay the amount on their written quote.',
     'If anything on the quote is unclear, ask. The quote wins. If the room fails a space check, we say so before you pay rather than invent a different hour after arrival.',
