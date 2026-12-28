@@ -128,25 +128,76 @@ try {
 
   enquiry.resetEnquiryLimits()
   const stored = []
-  const storedOk = await enquiry.handleEnquiry(valid, {
-    env: { RESEND_API_KEY: 'x' },
-    ip: '203.0.113.70',
-    origin: 'https://www.personalfitness.id',
-    send: async () => {},
-    store: async (row) => { stored.push(row) },
-  })
-  assert.equal(storedOk.status, 200)
-  assert.equal(stored.length, 1)
-  assert.equal(stored[0].kind, 'quote')
+  for (const kind of ['contact', 'quote', 'partner', 'schedule']) {
+    const emailOnly = await enquiry.handleEnquiry({ ...valid, kind }, {
+      env: {},
+      ip: '203.0.113.70',
+      origin: 'https://www.personalfitness.id',
+      send: async () => {},
+      store: async (row) => { stored.push(row) },
+    })
+    assert.equal(emailOnly.status, 200)
+    assert.equal(emailOnly.body.ok, true)
+  }
+  assert.equal(stored.length, 0, 'Delivered emails must never create duplicate database records')
 
   const storeFailed = await enquiry.handleEnquiry(valid, {
     env: { RESEND_API_KEY: 'x' },
     ip: '203.0.113.71',
     origin: 'https://www.personalfitness.id',
-    send: async () => {},
+    send: async () => { throw new Error('resend') },
     store: async () => { throw new Error('supabase') },
   })
-  assert.equal(storeFailed.status, 200)
+  assert.equal(storeFailed.status, 502)
+  assert.equal(storeFailed.body.ok, false)
+
+  // Exercise the real provider/store routing with mock HTTP only: no live leads.
+  const originalFetch = globalThis.fetch
+  const requests = []
+  let mailStatus = 200
+  let databaseStatus = 201
+  globalThis.fetch = async (url, init) => {
+    requests.push({ url: String(url), init })
+    const status = String(url) === 'https://api.resend.com/emails' ? mailStatus : databaseStatus
+    return new Response(null, { status })
+  }
+  try {
+    const env = {
+      RESEND_API_KEY: 'test-only',
+      SUPABASE_URL: 'https://example.supabase.co',
+      SUPABASE_PUBLISHABLE_KEY: 'test-only',
+    }
+    const accepted = await enquiry.handleEnquiry(valid, { env, ip: '203.0.113.90' })
+    assert.equal(accepted.status, 200)
+    assert.equal(requests.length, 1)
+    assert.equal(requests[0].url, 'https://api.resend.com/emails')
+
+    requests.length = 0
+    mailStatus = 503
+    const recovered = await enquiry.handleEnquiry(valid, { env, ip: '203.0.113.91' })
+    assert.equal(recovered.status, 200)
+    assert.equal(recovered.body.ok, true)
+    assert.equal(requests.length, 2)
+    assert.equal(requests[1].url, 'https://example.supabase.co/rest/v1/inquiries')
+    assert.equal(requests[1].init.method, 'POST')
+    assert.equal(requests[1].init.headers.Prefer, 'return=minimal')
+
+    requests.length = 0
+    const databaseOnly = await enquiry.handleEnquiry({ ...valid, kind: 'partner' }, {
+      env: { SUPABASE_URL: env.SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY: env.SUPABASE_PUBLISHABLE_KEY },
+      ip: '203.0.113.92',
+    })
+    assert.equal(databaseOnly.status, 200)
+    assert.equal(requests.length, 1)
+    assert.equal(requests[0].url, 'https://example.supabase.co/rest/v1/partner_signups')
+
+    databaseStatus = 503
+    const bothUnavailable = await enquiry.handleEnquiry(valid, { env, ip: '203.0.113.93' })
+    assert.equal(bothUnavailable.status, 502)
+    assert.equal(bothUnavailable.body.ok, false)
+  } finally {
+    globalThis.fetch = originalFetch
+  }
 
   const phoneOnly = await enquiry.handleEnquiry({
     kind: 'quote',

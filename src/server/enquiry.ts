@@ -195,6 +195,10 @@ export async function handleEnquiry(raw: unknown, options: {
     if (!name.toLowerCase().includes('key') && !name.toLowerCase().includes('pass')) console.error('enquiry send failed', name)
     result = failure(502, 'send_failed', unavailable)
   }
+  // Email is the primary record. Do not duplicate delivered leads in the database
+  // or wait for Supabase when the mail provider has already accepted the enquiry.
+  if (result.body.ok) return result
+
   let stored = false
   try {
     if (options.store) {
