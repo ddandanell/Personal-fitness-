@@ -241,6 +241,106 @@ try {
   assert.equal(storeMod.supabaseCredentials({}), null)
   assert.equal(Boolean(storeMod.supabaseCredentials({ SUPABASE_URL: 'https://example.supabase.co', SUPABASE_PUBLISHABLE_KEY: 'pub' })), true)
 
+  // Google Sheets storage through the Apps Script webhook.
+  const sheetsMod = await vite.ssrLoadModule('/src/server/sheetsStore.ts')
+  const sheetRow = sheetsMod.sheetRowForEnquiry({
+    kind: 'contact',
+    name: 'Ada',
+    email: 'ada@example.com',
+    phone: '',
+    company: '',
+    message: 'Hello\nService: Private Yoga\nCity: Bali\nArea / venue context: Canggu, private villa\nPreferred date / time: next week\n',
+    page: '/contact',
+  }, new Date('2026-12-28T13:00:00Z'))
+  assert.equal(sheetRow.table, 'inquiries')
+  assert.deepEqual(Object.keys(sheetRow.row), ['timestamp', 'kind', 'name', 'email', 'whatsapp', 'villa_or_hotel', 'area', 'service', 'preferred_date', 'message', 'source_page'])
+  assert.equal(sheetRow.row.timestamp, '2026-12-28T21:00:00+08:00')
+  assert.equal(sheetRow.row.kind, 'contact')
+  assert.equal(sheetRow.row.service, 'Private Yoga')
+  assert.equal(sheetRow.row.source_page, '/contact')
+  const partnerRow = sheetsMod.sheetRowForEnquiry({
+    kind: 'partner',
+    name: 'Sari',
+    email: 'sari@example.com',
+    phone: '+62 812-3456-7890',
+    company: 'Sari Villas',
+    message: '=HYPERLINK("https://evil.test")',
+    page: '/villa-hotel-partners',
+  })
+  assert.equal(partnerRow.table, 'partner_signups')
+  assert.deepEqual(Object.keys(partnerRow.row), ['timestamp', 'company', 'contact', 'email', 'whatsapp', 'message', 'source_page'])
+  assert.equal(partnerRow.row.contact, 'Sari')
+  assert.equal(partnerRow.row.source_page, '/villa-hotel-partners')
+  assert.equal(partnerRow.row.message.startsWith("'="), true)
+  assert.equal(sheetsMod.safeCell('+62 812'), "'+62 812")
+  assert.equal(sheetsMod.safeCell('Canggu'), 'Canggu')
+  assert.equal(sheetsMod.sheetsWebhook({}), null)
+  assert.equal(sheetsMod.sheetsWebhook({ ENQUIRY_SHEET_WEBHOOK_URL: 'https://script.google.com/macros/s/x/exec' }), null)
+  assert.equal(sheetsMod.sheetsWebhook({ ENQUIRY_SHEET_WEBHOOK_URL: 'https://evil.test/exec', ENQUIRY_SHEET_SECRET: 's' }), null)
+
+  const realFetch = globalThis.fetch
+  const sheetEnv = { ENQUIRY_SHEET_WEBHOOK_URL: 'https://script.google.com/macros/s/test/exec', ENQUIRY_SHEET_SECRET: 'sheet-secret-value' }
+  const calls = []
+  const mockFetch = (status, body) => async (url, init) => {
+    calls.push({ url: String(url), init })
+    return new Response(body, { status, headers: { 'Content-Type': 'application/json' } })
+  }
+  try {
+    globalThis.fetch = mockFetch(200, JSON.stringify({ ok: true }))
+    enquiry.resetEnquiryLimits()
+    const sheetSaved = await enquiry.handleEnquiry(valid, { env: sheetEnv, ip: '203.0.113.90', origin: 'https://www.personalfitness.id' })
+    assert.equal(sheetSaved.status, 200)
+    assert.equal(sheetSaved.body.ok, true)
+    assert.equal(calls.length, 1)
+    assert.equal(calls[0].init.method, 'POST')
+    assert.equal(calls[0].init.redirect, 'follow')
+    const posted = JSON.parse(calls[0].init.body)
+    assert.equal(posted.secret, 'sheet-secret-value')
+    assert.equal(posted.table, 'inquiries')
+    assert.equal(posted.row.name, 'Ada')
+    assert.equal(typeof posted.row.timestamp, 'string')
+
+    calls.length = 0
+    globalThis.fetch = mockFetch(200, '<!DOCTYPE html><html><body>Sign in</body></html>')
+    const htmlPage = await enquiry.handleEnquiry(valid, { env: sheetEnv, ip: '203.0.113.91', origin: 'https://www.personalfitness.id' })
+    assert.equal(htmlPage.status, 503)
+    assert.equal(calls.length, 1)
+
+    globalThis.fetch = mockFetch(200, JSON.stringify({ ok: false, error: 'unauthorized' }))
+    const rejected = await enquiry.handleEnquiry(valid, { env: sheetEnv, ip: '203.0.113.92', origin: 'https://www.personalfitness.id' })
+    assert.equal(rejected.status, 503)
+    assert.equal(JSON.stringify(rejected.body).includes('sheet-secret-value'), false)
+
+    globalThis.fetch = mockFetch(500, JSON.stringify({ ok: true }))
+    const serverError = await enquiry.handleEnquiry(valid, { env: sheetEnv, ip: '203.0.113.93', origin: 'https://www.personalfitness.id' })
+    assert.equal(serverError.status, 503)
+
+    calls.length = 0
+    globalThis.fetch = mockFetch(200, JSON.stringify({ ok: true }))
+    const noSecret = await enquiry.handleEnquiry(valid, {
+      env: { ENQUIRY_SHEET_WEBHOOK_URL: sheetEnv.ENQUIRY_SHEET_WEBHOOK_URL },
+      ip: '203.0.113.94',
+      origin: 'https://www.personalfitness.id',
+    })
+    assert.equal(noSecret.status, 503)
+    assert.equal(calls.length, 0)
+
+    globalThis.fetch = async () => { throw new Error('network') }
+    const sheetDownSupabaseOff = await enquiry.handleEnquiry(valid, { env: sheetEnv, ip: '203.0.113.95', origin: 'https://www.personalfitness.id' })
+    assert.equal(sheetDownSupabaseOff.status, 503)
+
+    globalThis.fetch = mockFetch(200, JSON.stringify({ ok: true }))
+    const sheetAndMailFail = await enquiry.handleEnquiry(valid, {
+      env: { ...sheetEnv, RESEND_API_KEY: 'x' },
+      ip: '203.0.113.96',
+      origin: 'https://www.personalfitness.id',
+      send: async () => { throw new Error('resend') },
+    })
+    assert.equal(sheetAndMailFail.status, 200)
+  } finally {
+    globalThis.fetch = realFetch
+  }
+
   enquiry.resetEnquiryLimits()
   for (let index = 0; index < 8; index += 1) {
     const result = await enquiry.handleEnquiry(valid, { env: {}, ip: '203.0.113.50', send: async () => {} })

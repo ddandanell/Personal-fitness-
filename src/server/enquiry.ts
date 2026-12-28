@@ -1,6 +1,7 @@
 import { COMPANY_EMAIL } from '../data/company.js'
 import { extractAddress, safeFromHeader, smtpSend, type OutboundMail } from './smtp.js'
 import { storeEnquiry } from './supabaseStore.js'
+import { storeEnquiryInSheet } from './sheetsStore.js'
 
 export type EnquiryKind = 'contact' | 'quote' | 'partner' | 'schedule'
 export type EnquiryCode = 'invalid' | 'missing_name' | 'invalid_email' | 'missing_contact' | 'missing_message' | 'invalid_kind' | 'unavailable' | 'rate' | 'forbidden' | 'send_failed'
@@ -201,13 +202,21 @@ export async function handleEnquiry(raw: unknown, options: {
       await options.store(parsed.value)
       stored = true
     } else {
-      stored = (await storeEnquiry(env, parsed.value)).stored
+      // Google Sheets (Apps Script webhook) and Supabase are independent stores.
+      // Supabase is skipped quietly when its env vars are absent, so removing it later breaks nothing.
+      const results = await Promise.allSettled([storeEnquiryInSheet(env, parsed.value), storeEnquiry(env, parsed.value)])
+      stored = results.some((result) => result.status === 'fulfilled' && result.value.stored)
+      for (const result of results) {
+        if (result.status !== 'rejected') continue
+        const name = result.reason instanceof Error ? result.reason.message.replace(/[\r\n]/g, ' ').slice(0, 80) : 'store'
+        if (!name.toLowerCase().includes('key') && !name.toLowerCase().includes('pass') && !name.toLowerCase().includes('secret')) console.error('enquiry store failed', name)
+      }
     }
   } catch (error) {
     const name = error instanceof Error ? error.message.replace(/[\r\n]/g, ' ').slice(0, 80) : 'store'
     if (!name.toLowerCase().includes('key') && !name.toLowerCase().includes('pass')) console.error('enquiry supabase store failed', name)
   }
-  // A lead saved to Supabase is a successful enquiry even when email delivery is off or fails.
+  // A lead saved to Google Sheets or Supabase is a successful enquiry even when email delivery is off or fails.
   // Visitors only see an error when neither the save nor the email went through.
   if (stored && !result.body.ok) result = { status: 200, body: { ok: true as const } }
   return result
