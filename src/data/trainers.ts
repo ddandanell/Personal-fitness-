@@ -33,7 +33,7 @@ export const leadCoaches: LeadCoach[] = [
   {
     name: 'Shein',
     role: 'Yoga & Mat Pilates Coach',
-    bio: 'Certified yoga instructor and Mat Pilates Level 1 & 2 certified, teaching Vinyasa and Yin yoga alongside mat Pilates. Welcoming, well-structured sessions with supportive modifications.',
+    bio: '250-hour trained yoga teacher and Mat Pilates Level 1 & 2 certified, teaching Vinyasa and Yin yoga alongside mat Pilates. Welcoming, well-structured sessions with supportive modifications.',
     photo: '/images/team/shein.webp',
     photoAlt: 'Shein, yoga and mat Pilates coach',
   },

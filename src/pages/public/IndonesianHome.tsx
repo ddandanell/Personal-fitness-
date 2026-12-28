@@ -51,7 +51,7 @@ const coachBiosId: Record<string, string> = {
   Indra: 'Pelatih kekuatan dengan pengalaman lebih dari 5 tahun dan latar belakang powerlifting, berfokus pada mekanika tubuh dan teknik. Latihan energik dengan perhatian yang tenang dan teknis pada form.',
   Putri: 'Instruktur Pilates Mat, Reformer, dan Floating bersertifikat yang memadukan latihan intens untuk otot inti dengan koreksi postur. Hangat, tenang, dan memberi semangat di setiap sesi.',
   Viona: 'Pengajar yoga Hatha, Vinyasa, dan Gentle Flow dengan pelatihan 200 jam Yoga Alliance. Pendampingan yang tenang dan penuh kesadaran dengan alignment yang tepat, latihan napas, dan arahan yang jelas.',
-  Shein: 'Instruktur yoga bersertifikat dengan sertifikasi Mat Pilates Level 1 & 2, mengajar yoga Vinyasa dan Yin serta mat Pilates. Sesi yang ramah dan terstruktur dengan modifikasi yang mendukung.',
+  Shein: 'Pengajar yoga dengan pelatihan 250 jam dan sertifikasi Mat Pilates Level 1 & 2, mengajar yoga Vinyasa dan Yin serta mat Pilates. Sesi yang ramah dan terstruktur dengan modifikasi yang mendukung.',
   Lidiya: 'Pelatih yoga dan Tai Chi dengan pengalaman mengajar 8 tahun dan pelatihan 200 jam Yoga Alliance. Sesi yang hangat, tenang namun energik, cocok untuk pemula dan latihan restoratif.',
   Hendy: 'Pelatih Pilates dengan pengalaman mengajar lebih dari 4 tahun dan latar belakang personal training serta bela diri. Pilates yang penuh kesadaran dan terkontrol untuk membangun kekuatan, mobilitas, dan postur.',
 }

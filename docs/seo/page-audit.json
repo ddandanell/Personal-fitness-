@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T12:34:06.164Z",
+  "generatedAt": "2026-12-28T12:36:53.275Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 2012,
+      "mainWords": 2013,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/id",
-      "mainWords": 1255,
+      "mainWords": 1258,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id",
       "localMinimum": false,
@@ -1043,7 +1043,7 @@
     },
     {
       "path": "/team",
-      "mainWords": 488,
+      "mainWords": 489,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/team",
       "localMinimum": false,
