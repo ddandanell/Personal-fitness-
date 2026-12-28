@@ -2620,3 +2620,19 @@ main:has(.sales-hero) .breadcrumbs li:not(:last-child)::after {
   .hero-facts strong { font-size: 0.84rem; }
   .hero-facts span { font-size: 0.66rem; }
 }
+
+
+/* Coach profile photos (4:5), full-bleed at the top of each card */
+.trainer-card .trainer-photo {
+  aspect-ratio: 4 / 5;
+  margin: calc(-1 * clamp(22px, 2.6vw, 30px));
+  margin-bottom: 1.1rem;
+  border-radius: 0;
+}
+.trainer-card .trainer-photo img {
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+.trainer-card .trainer-card-head {
+  padding-top: 0.15rem;
+}

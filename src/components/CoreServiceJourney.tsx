@@ -24,7 +24,7 @@ const JOURNEYS: Record<string, Journey> = {
     whoPoints: ['Adults training at a villa or home', 'A second guest on an eligible pack', 'Villa groups that want a shared strength hour', 'Office teams that want a regular session'],
     whyTitle: 'Why book strength coaching with PersonalFitness.id',
     why: [
-      ['Named strength coach', 'Indra leads strength coaching and has trained more than 100 clients in Bali since 2022. The quote names the trainer for your pack.'],
+      ['Named strength coach', 'Indra coaches strength training and has trained more than 100 clients in Bali since 2022. The quote names the trainer for your pack.'],
       ['Kit comes to the room', 'Portable kit arrives when the plan needs it. A clear floor is enough if you have no home gym.'],
       ['A program, not a random hour', 'Most clients keep a pack of 3, 5 or 10 sessions so the next visit builds on the last.'],
       ['Written quote first', 'You see the trainer, time, address and total before payment. Free rescheduling runs up to 24 hours before, if supply allows.'],
@@ -47,7 +47,7 @@ const JOURNEYS: Record<string, Journey> = {
     whoPoints: ['One guest who wants a calm hour', 'Two people when two mats fit', 'Villa friends who prefer a group class', 'A retreat or team that wants yoga on site'],
     whyTitle: 'Why guests choose this private yoga team',
     why: [
-      ['Named yoga teacher', 'Viona leads yoga. She completed 200-hour Yoga Alliance teacher training at Bali Yoga Hub in Ubud and teaches in English. The quote names the teacher.'],
+      ['Named yoga teacher', 'Viona coaches yoga. She completed 200-hour Yoga Alliance teacher training at Bali Yoga Hub in Ubud and teaches in English. The quote names the teacher.'],
       ['Mats and props as listed', 'Tell us what you already have. The quote lists any mats or props the teacher will bring.'],
       ['A short practice rhythm', 'A stay or a work month holds better with a pack than with one isolated class.'],
       ['Written quote first', 'The quote names the teacher, time, room and total. Free rescheduling is available up to 24 hours before, if supply allows.'],
@@ -132,7 +132,7 @@ export function CoreServiceJourney({ slug }: { slug: string }) {
       {coaches.length > 0 && (
         <section className="sol-section">
           <div className="shell">
-            <SectionTitle eyebrow="Lead coaches" title={slug === 'private-yoga' ? 'The yoga teacher named on your quote' : 'The strength coach named on your quote'} copy="The instructor for your pack is named on the written quote." />
+            <SectionTitle eyebrow="Vetted instructors" title={slug === 'private-yoga' ? 'The yoga teacher named on your quote' : 'The strength coach named on your quote'} copy="The instructor for your pack is named on the written quote." />
             <div className="grid-3">
               {coaches.map((coach) => (
                 <article key={coach.name}>

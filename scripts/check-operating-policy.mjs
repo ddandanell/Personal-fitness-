@@ -10,7 +10,9 @@ const COMMISSION_PAGES = new Set(['/solutions/property-managers', '/id/solusi/pr
 for (const page of manifest) {
   const html = await fs.readFile(page.path === '/' ? 'dist/index.html' : 'dist' + page.path + '.html', 'utf8')
   const text = textOf(html)
-  assert.ok(!/36[ -]hours?|36 jam|\bvetted\b|Pay only on the link|payment link/i.test(text), page.path + ': superseded policy')
+  // Owner decision 2026-12-28: coach sections may say "vetted instructors" ("A selection of our vetted instructors").
+  const policyText = text.replace(/\bvetted (instructors?|coaches)\b/gi, ' ')
+  assert.ok(!/36[ -]hours?|36 jam|\bvetted\b|Pay only on the link|payment link/i.test(policyText), page.path + ': superseded policy')
   assert.ok(!/Rp 50\.000\s*(?:to Rp |[-–])\s*100\.000/i.test(text), page.path + ': old Bali travel range')
   for (const match of html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)) {
     const paragraph = textOf(match[1])
@@ -29,7 +31,9 @@ for (const page of manifest) {
 }
 const team = await fs.readFile('dist/team.html','utf8')
 const teamMain = team.match(/<main\b[\s\S]*?<\/main>/)?.[0] || ''
-assert.ok(!/<img[^>]+(?:professionals|founder|coach)/.test(teamMain), 'Public coach photos remain held')
+// Owner decision 2026-12-28: the six approved coach profile photos (/images/team/) are published on /team.
+const teamImgs = [...teamMain.matchAll(/<img\b[^>]*>/g)].map((m) => m[0]).filter((tag) => !/src="\/images\/team\/(indra|putri|viona|shein|lidiya|hendy)\.webp"/.test(tag))
+assert.ok(!teamImgs.some((tag) => /professionals|founder|coach/.test(tag)), 'Public coach photos remain held')
 const server = await createServer({server:{middlewareMode:true},appType:'custom',logLevel:'error'})
 try {
   const { TRAVEL_DISCLAIMER, TRAVEL_DISCLAIMER_ID } = await server.ssrLoadModule('/src/data/offerCopy.ts')

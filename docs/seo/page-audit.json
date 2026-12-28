@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T15:45:06.217Z",
+  "generatedAt": "2026-12-28T07:02:16.546Z",
   "pages": [
     {
       "path": "/",
-      "mainWords": 1982,
+      "mainWords": 2012,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/",
       "localMinimum": false,
@@ -35,7 +35,7 @@
     },
     {
       "path": "/bali/boxing-fitness",
-      "mainWords": 1880,
+      "mainWords": 1862,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/bali/boxing-fitness",
       "localMinimum": true,
@@ -59,7 +59,7 @@
     },
     {
       "path": "/bali/mat-pilates",
-      "mainWords": 2077,
+      "mainWords": 2066,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/mat-pilates",
       "localMinimum": true,
@@ -67,7 +67,7 @@
     },
     {
       "path": "/bali/personal-training",
-      "mainWords": 2472,
+      "mainWords": 2443,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/personal-training",
       "localMinimum": true,
@@ -75,7 +75,7 @@
     },
     {
       "path": "/bali/private-yoga",
-      "mainWords": 2469,
+      "mainWords": 2443,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/private-yoga",
       "localMinimum": true,
@@ -115,7 +115,7 @@
     },
     {
       "path": "/boxing-fitness",
-      "mainWords": 1818,
+      "mainWords": 1800,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/boxing-fitness",
       "localMinimum": false,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/id",
-      "mainWords": 1134,
+      "mainWords": 1224,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id",
       "localMinimum": false,
@@ -267,7 +267,7 @@
     },
     {
       "path": "/jakarta/boxing-fitness",
-      "mainWords": 1907,
+      "mainWords": 1889,
       "indexable": false,
       "canonical": "https://www.personalfitness.id/jakarta/boxing-fitness",
       "localMinimum": true,
@@ -355,7 +355,7 @@
     },
     {
       "path": "/jakarta/mat-pilates",
-      "mainWords": 2120,
+      "mainWords": 2109,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/mat-pilates",
       "localMinimum": true,
@@ -379,7 +379,7 @@
     },
     {
       "path": "/jakarta/personal-training",
-      "mainWords": 2603,
+      "mainWords": 2574,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/personal-training",
       "localMinimum": true,
@@ -411,7 +411,7 @@
     },
     {
       "path": "/jakarta/private-yoga",
-      "mainWords": 2360,
+      "mainWords": 2334,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/jakarta/private-yoga",
       "localMinimum": true,
@@ -491,7 +491,7 @@
     },
     {
       "path": "/mat-pilates",
-      "mainWords": 2251,
+      "mainWords": 2238,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mat-pilates",
       "localMinimum": false,
@@ -499,7 +499,7 @@
     },
     {
       "path": "/mobility-coaching",
-      "mainWords": 1904,
+      "mainWords": 1886,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/mobility-coaching",
       "localMinimum": false,
@@ -531,7 +531,7 @@
     },
     {
       "path": "/personal-training",
-      "mainWords": 2699,
+      "mainWords": 2675,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/personal-training",
       "localMinimum": false,
@@ -563,7 +563,7 @@
     },
     {
       "path": "/private-yoga",
-      "mainWords": 2353,
+      "mainWords": 2326,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/private-yoga",
       "localMinimum": false,
@@ -1043,7 +1043,7 @@
     },
     {
       "path": "/team",
-      "mainWords": 500,
+      "mainWords": 557,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/team",
       "localMinimum": false,

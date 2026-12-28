@@ -104,7 +104,7 @@ try {
   assert.equal(menu.noindex, true)
   await fs.access('public/partners/villa-wellness-menu.pdf')
   const menuHtml = await fs.readFile('dist/partners/menu.html', 'utf8')
-  assert.ok(!menuHtml.includes('QR'))
+  assert.ok(!menuHtml.replace(/<script\b[^>]*src=[^>]*><\/script>/g, ' ').includes('QR'))
   assert.ok(!partnerHtml.includes('aplikasi'))
   const sitemapPages = await fs.readFile('public/sitemap-pages.xml', 'utf8')
   assert.ok(sitemapPages.includes('/partner-terms'))

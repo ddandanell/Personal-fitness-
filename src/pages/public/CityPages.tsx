@@ -586,7 +586,7 @@ export function CityServicePage() {
       {coaches.length > 0 && (
         <section className="section-compact">
           <div className="shell">
-            <div className="section-title"><div><Eyebrow>Lead coaches</Eyebrow><h2>Coaches for {service.title.toLowerCase()} in {city}</h2><p>The instructor for your pack is named on the written quote.</p></div></div>
+            <div className="section-title"><div><Eyebrow>Vetted instructors</Eyebrow><h2>Coaches for {service.title.toLowerCase()} in {city}</h2><p>The instructor for your pack is named on the written quote.</p></div></div>
             <div className="grid-3">
               {coaches.map((coach) => (
                 <article key={coach.name}>

@@ -152,7 +152,7 @@ export default function IndonesianHome() {
               <article key={coach.name}>
                 <h3>{coach.name}</h3>
                 <p className="eyebrow">{coach.role}</p>
-                <p>{coach.name === 'Viona' ? 'Viona mengajar Hatha, Vinyasa, dan Gentle Flow. Ia menyelesaikan pelatihan guru 200 jam Yoga Alliance di Bali Yoga Hub, Ubud. Sesi dalam bahasa Inggris.' : coach.name === 'Putri' ? 'Putri mengajar mat Pilates untuk seluruh tubuh dan inti. Ia pernah mengajar di studio Pilates di Bali, dari Canggu hingga Renon, dan berlatih Pilates berbasis postur di Vor Academy. Sesi dalam bahasa Inggris.' : 'Indra melatih kekuatan dan atletik di Bali sejak 2022, dengan lebih dari 100 klien. Sesi dalam bahasa Indonesia dan Inggris.'}</p>
+                <p>{coach.name === 'Viona' ? 'Viona mengajar Hatha, Vinyasa, dan Gentle Flow. Ia menyelesaikan pelatihan guru 200 jam Yoga Alliance di Bali Yoga Hub, Ubud. Sesi dalam bahasa Inggris.' : coach.name === 'Putri' ? 'Putri mengajar mat Pilates untuk seluruh tubuh dan inti. Ia pernah mengajar di studio Pilates di Bali, dari Canggu hingga Renon, dan berlatih Pilates berbasis postur di Vor Academy. Sesi dalam bahasa Inggris.' : coach.name === 'Indra' ? 'Indra melatih kekuatan dan atletik di Bali sejak 2022, dengan lebih dari 100 klien. Sesi dalam bahasa Indonesia dan Inggris.' : coach.bio}</p>
               </article>
             ))}
           </div>

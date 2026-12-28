@@ -7,7 +7,7 @@ import { COMPANY_EMAIL, COMPANY_EMAIL_HREF } from '@/data/company'
 import { WHATSAPP_DISPLAY, whatsappDraftUrl } from '@/lib/whatsapp'
 import { trackWhatsApp } from '@/lib/analytics'
 import { founderReady, partner, visibleCoaches } from '@/config/partner'
-import { leadCoaches } from '@/data/trainers'
+import { leadCoaches, trainerPhotoSrcSet, TRAINERS_EYEBROW, TRAINERS_HEADING, TRAINERS_INTRO, TRAINERS_POOL_LINE } from '@/data/trainers'
 
 const teamStandards = [
   'Identity and local work eligibility verified before any assignment',
@@ -120,43 +120,46 @@ export default function Team() {
         <div className="shell">
           <div className="sol-section-head">
             <div>
-              <Eyebrow>Discipline leads</Eyebrow>
-              <h2>Lead coaches across our core disciplines.</h2>
+              <Eyebrow>{TRAINERS_EYEBROW}</Eyebrow>
+              <h2>{TRAINERS_HEADING}</h2>
               <p className="sol-lead">
-                Our lead coaches anchor programme quality across yoga, mat Pilates and private strength training, supported by a wider pool of screened instructors across Bali and Jakarta.
+                {TRAINERS_INTRO} Every instructor is assigned by discipline and area, and named on your written quote before you confirm.
               </p>
             </div>
           </div>
 
-          <div className="sol-grid-3">
+          <div className="sol-grid-3 trainer-grid">
             {leadCoaches.map((coach, index) => (
-              <article className="sol-card" key={coach.name}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem' }}>
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      width: '2.5rem',
-                      height: '2.5rem',
-                      borderRadius: '999px',
-                      backgroundColor: '#1F332B',
-                      color: '#FAF8F4',
-                      display: 'grid',
-                      placeItems: 'center',
-                      fontFamily: '"Cormorant Garamond", Georgia, serif',
-                      fontSize: '1.2rem',
-                      fontWeight: 500,
-                    }}
-                  >
-                    {coach.name.charAt(0)}
-                  </span>
-                  <span style={{ fontSize: '0.75rem', letterSpacing: '0.08em', color: '#555A55' }}>0{index + 1}</span>
+              <article className="sol-card trainer-card motion-card" key={coach.name}>
+                <div className="trainer-photo">
+                  <img
+                    src={coach.photo}
+                    srcSet={trainerPhotoSrcSet(coach.photo)}
+                    sizes="(max-width: 680px) 92vw, (max-width: 960px) 46vw, 30vw"
+                    alt={coach.photoAlt}
+                    width={800}
+                    height={1000}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
-                <p className="sol-card-tag">{coach.role}</p>
-                <h3>{coach.name}</h3>
-                <p>{coach.bio}</p>
+                <div className="trainer-card-head">
+                  <div className="trainer-card-identity">
+                    <div>
+                      <p className="sol-card-tag">{coach.role}</p>
+                      <h3 className="trainer-card-name">{coach.name}</h3>
+                    </div>
+                  </div>
+                  <span className="trainer-card-index">0{index + 1}</span>
+                </div>
+                <div className="trainer-card-copy">
+                  <p className="trainer-card-bio">{coach.bio}</p>
+                </div>
               </article>
             ))}
           </div>
+
+          <p className="trainer-pool-note">{TRAINERS_POOL_LINE}</p>
 
           {visibleCoaches.length > 0 && (
             <div className="sol-grid-3" style={{ marginTop: '1.5rem' }}>
