@@ -1,5 +1,5 @@
 import { waGeneral } from '@/data/whatsapp'
-import { ArrowUpRight, Check, ShieldCheck } from 'lucide-react'
+import { ArrowUpRight, Check } from 'lucide-react'
 import { Link } from 'react-router'
 import { Eyebrow, PageIntro } from '@/components/Primitives'
 import { CtaBand } from '@/components/SiteBlocks'
@@ -174,23 +174,6 @@ export default function Team() {
             </div>
           )}
 
-          {!founder && visibleCoaches.length === 0 && (
-            <div className="sol-card" style={{ marginTop: '1.75rem', display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
-              <ShieldCheck size={22} style={{ flexShrink: 0, marginTop: '0.15rem', color: '#1F332B' }} aria-hidden="true" />
-              <div>
-                <h3 style={{ marginTop: 0 }}>Why we do not publish a public trainer directory</h3>
-                <p style={{ marginBottom: '0.5rem' }}>
-                  We publish a coach&rsquo;s individual portrait and certificate details only when that person has given explicit consent for public display. Until then, your written quote names the qualified professional assigned to your session.
-                </p>
-                <p style={{ marginBottom: 0 }}>
-                  For retreats, corporate teams, travel agencies or remote Indonesia deployments, explore{' '}
-                  <Link to="/solutions">Solutions</Link>. Villa managers can start on the{' '}
-                  <Link to="/solutions/property-managers">partner programme</Link>, and private clients can start on{' '}
-                  <Link to="/contact">Contact</Link>.
-                </p>
-              </div>
-            </div>
-          )}
         </div>
       </section>
 

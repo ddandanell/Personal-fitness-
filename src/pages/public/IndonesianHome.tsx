@@ -10,7 +10,7 @@ import { WHATSAPP_DISPLAY } from '@/lib/whatsapp'
 import { indexableServices } from '@/data/publicOffer'
 import { seoOverride } from '@/data/seoOverrides'
 import { waGeneral } from '@/data/whatsapp'
-import { leadCoaches } from '@/data/trainers'
+import { leadCoaches, trainerPhotoSrcSet } from '@/data/trainers'
 
 const ID_SEO = seoOverride('/id')
 
@@ -37,6 +37,24 @@ const steps = [
   ['02', 'Baca kutipan tertulis', 'Kami mencocokkan pelatih, mengecek ruang, lalu mengirim satu kutipan tertulis sebelum Anda bayar.'],
   ['03', 'Berlatih di tempat Anda', 'Pelatih datang ke villa, rumah, atau kantor dengan alat yang disepakati, pada jam di kutipan.'],
 ]
+
+const coachRolesId: Record<string, string> = {
+  Indra: 'Pelatih Kekuatan & Mekanika Tubuh',
+  Putri: 'Pelatih Pilates',
+  Viona: 'Pelatih Yoga',
+  Shein: 'Pelatih Yoga & Mat Pilates',
+  Lidiya: 'Pelatih Yoga & Tai Chi',
+  Hendy: 'Pelatih Pilates',
+}
+
+const coachBiosId: Record<string, string> = {
+  Indra: 'Pelatih kekuatan dengan pengalaman lebih dari 5 tahun dan latar belakang powerlifting, berfokus pada mekanika tubuh dan teknik. Latihan energik dengan perhatian yang tenang dan teknis pada form.',
+  Putri: 'Instruktur Pilates Mat, Reformer, dan Floating bersertifikat yang memadukan latihan intens untuk otot inti dengan koreksi postur. Hangat, tenang, dan memberi semangat di setiap sesi.',
+  Viona: 'Pengajar yoga Hatha, Vinyasa, dan Gentle Flow dengan pelatihan 200 jam Yoga Alliance. Pendampingan yang tenang dan penuh kesadaran dengan alignment yang tepat, latihan napas, dan arahan yang jelas.',
+  Shein: 'Instruktur yoga bersertifikat dengan sertifikasi Mat Pilates Level 1 & 2, mengajar yoga Vinyasa dan Yin serta mat Pilates. Sesi yang ramah dan terstruktur dengan modifikasi yang mendukung.',
+  Lidiya: 'Pelatih yoga dan Tai Chi dengan pengalaman mengajar 8 tahun dan pelatihan 200 jam Yoga Alliance. Sesi yang hangat, tenang namun energik, cocok untuk pemula dan latihan restoratif.',
+  Hendy: 'Pelatih Pilates dengan pengalaman mengajar lebih dari 4 tahun dan latar belakang personal training serta bela diri. Pilates yang penuh kesadaran dan terkontrol untuk membangun kekuatan, mobilitas, dan postur.',
+}
 
 export default function IndonesianHome() {
   return (
@@ -146,13 +164,27 @@ export default function IndonesianHome() {
 
       <section className="section section-light" lang="id">
         <div className="shell">
-          <SectionTitle eyebrow="Pelatih utama" title="Kenali pelatih utama kami." copy="Nama instruktur untuk paket Anda tertulis di kutipan sebelum Anda konfirmasi." />
+          <SectionTitle eyebrow="Instruktur terseleksi" title="Sebagian dari instruktur terseleksi kami" copy="Sebagian dari instruktur terseleksi kami di bidang kekuatan, Pilates, yoga, mobilitas, dan Tai Chi. Setiap instruktur ditentukan berdasarkan disiplin dan area, dan namanya tercantum di kutipan tertulis sebelum Anda konfirmasi." />
           <div className="grid-3">
             {leadCoaches.map((coach) => (
-              <article key={coach.name}>
-                <h3>{coach.name}</h3>
-                <p className="eyebrow">{coach.role}</p>
-                <p>{coach.name === 'Viona' ? 'Viona mengajar Hatha, Vinyasa, dan Gentle Flow. Ia menyelesaikan pelatihan guru 200 jam Yoga Alliance di Bali Yoga Hub, Ubud. Sesi dalam bahasa Inggris.' : coach.name === 'Putri' ? 'Putri mengajar mat Pilates untuk seluruh tubuh dan inti. Ia pernah mengajar di studio Pilates di Bali, dari Canggu hingga Renon, dan berlatih Pilates berbasis postur di Vor Academy. Sesi dalam bahasa Inggris.' : coach.name === 'Indra' ? 'Indra melatih kekuatan dan atletik di Bali sejak 2022, dengan lebih dari 100 klien. Sesi dalam bahasa Indonesia dan Inggris.' : coach.bio}</p>
+              <article className="sol-card trainer-card" key={coach.name}>
+                <div className="trainer-photo">
+                  <img
+                    src={coach.photo}
+                    srcSet={trainerPhotoSrcSet(coach.photo)}
+                    sizes="(max-width: 680px) 92vw, (max-width: 960px) 46vw, 30vw"
+                    alt={coach.photoAlt}
+                    width={800}
+                    height={1000}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div className="trainer-card-copy">
+                  <p className="eyebrow">{coachRolesId[coach.name]}</p>
+                  <h3 className="trainer-card-name">{coach.name}</h3>
+                  <p className="trainer-card-bio">{coachBiosId[coach.name]}</p>
+                </div>
               </article>
             ))}
           </div>
