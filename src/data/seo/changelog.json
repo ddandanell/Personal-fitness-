@@ -5635,6 +5635,94 @@
     "position": null
    },
    "evaluateOn": "2027-01-19"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/jakarta/private-yoga",
+   "primary": "private yoga jakarta",
+   "kind": "gsc-ctr",
+   "reason": "Replaced 4 template 'Planning note N' blocks (repeated paragraphs) with distinct sections built only from facts already on the page, and removed a doubled 'Local details' paragraph. Locked primary keyword and H1 unchanged. Title and meta rewritten for CTR: 1 click from 72 impressions at avg position 8.0.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 72,
+    "clicks": 1,
+    "position": 8.0
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert <sha of this commit>",
+   "title": {
+    "old": "Private Yoga Jakarta: Classes at Home | PersonalFitness.id",
+    "new": "Private Yoga Jakarta: At-Home Classes | PersonalFitness.id"
+   },
+   "description": {
+    "old": "Arrange private yoga in your Jakarta apartment. Check the space for one or two mats, confirm building access and ask for a written quote on WhatsApp.",
+    "new": "Private yoga classes in Jakarta, at your home or apartment, for one person or a pair. Tell us your building and preferred time and get a written quote."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/jakarta/personal-training",
+   "primary": "personal trainer jakarta",
+   "kind": "content-quality",
+   "reason": "Replaced 2 template 'Planning note N' blocks (repeated paragraphs) with distinct sections built only from facts already on the page, and removed a doubled 'Local details' paragraph. Locked primary keyword and H1 unchanged. Title and meta unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 227,
+    "clicks": 7,
+    "position": 17.0
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert <sha of this commit>"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/bali/private-yoga",
+   "primary": "private yoga bali",
+   "kind": "content-quality",
+   "reason": "Replaced 3 template 'Planning note N' blocks (repeated paragraphs) with distinct sections built only from facts already on the page, and removed a doubled 'Local details' paragraph. Locked primary keyword and H1 unchanged. Title and meta unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 20.0
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert <sha of this commit>"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/bali/mat-pilates",
+   "primary": "private pilates bali",
+   "kind": "content-quality",
+   "reason": "Replaced 5 template 'Planning note N' blocks (repeated paragraphs) with distinct sections built only from facts already on the page, and removed a doubled 'Local details' paragraph. Locked primary keyword and H1 unchanged. Title and meta unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 1,
+    "clicks": 0,
+    "position": 8.0
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert <sha of this commit>"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/jakarta/mat-pilates",
+   "primary": "private pilates jakarta",
+   "kind": "content-quality",
+   "reason": "Replaced 5 template 'Planning note N' blocks (repeated paragraphs) with distinct sections built only from facts already on the page, and removed a doubled 'Local details' paragraph. Locked primary keyword and H1 unchanged. Title and meta unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 9,
+    "clicks": 0,
+    "position": 10.8
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert <sha of this commit>"
   }
  ]
 }

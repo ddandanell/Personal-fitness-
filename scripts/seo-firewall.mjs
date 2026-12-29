@@ -268,6 +268,26 @@ if (active301Count < 19) {
   errors.push(`[Redirect Ledger] Expected >= 19 active single-hop 301 redirects in vercel.json, found ${active301Count}`)
 }
 
+// Rule 8: Template residue and banned body wording in built HTML (added 2026-12-29).
+// "Planning note N for this ... booking" blocks must never ship,
+// in visible copy or in the client bundle.
+{
+  const scanFiles = []
+  const collect = (dir) => {
+    for (const name of fs.readdirSync(dir)) {
+      const full = path.join(dir, name)
+      if (fs.statSync(full).isDirectory()) collect(full)
+      else if (/\.(html|js)$/.test(name)) scanFiles.push(full)
+    }
+  }
+  collect(distDir)
+  for (const full of scanFiles) {
+    const text = fs.readFileSync(full, 'utf8')
+    const rel = path.relative(distDir, full)
+    if (/planning note \d/i.test(text)) errors.push(`[Rule 8] Template "Planning note" text found in dist/${rel}`)
+  }
+}
+
 if (errors.length > 0) {
   console.error('[seo-firewall] BUILD BLOCKED — ' + errors.length + ' violation(s):\n' + errors.map((e) => '  - ' + e).join('\n'))
   process.exit(1)
