@@ -183,7 +183,7 @@ export async function handleEnquiry(raw: unknown, options: {
     return { status: 200, body: { ok: true as const } }
   }
   const parsed = parseEnquiry(body)
-  if (!parsed.ok) return failure(400, parsed.code, parsed.error)
+  if (parsed.ok === false) return failure(400, parsed.code, parsed.error)
   const env = options.env || process.env
   const mail = mailFor(env, parsed.value)
   let result: { status: number; body: { ok: true } | { ok: false; code: EnquiryCode; error: string } } = { status: 200, body: { ok: true as const } }
