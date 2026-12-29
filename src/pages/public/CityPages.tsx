@@ -231,7 +231,7 @@ export function AreaPage() {
             <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
               <p className="eyebrow">Canggu Direct Answer</p>
               <h2>How does a personal trainer in Canggu come to your villa?</h2>
-              <p>A named instructor comes directly to your villa or home in Berawa, Batu Bolong, Pererenan or Echo Beach with portable equipment and zero extra travel fee. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests. Send your pin, a shaded floor note and a two-hour window to receive a written quote with 24-hour rescheduling terms.</p>
+              <p>A named instructor comes directly to your villa or home in Berawa, Batu Bolong, Pererenan or Echo Beach with portable equipment. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests. Send your pin, a shaded floor note and a two-hour window to receive a written quote with 24-hour rescheduling terms.</p>
               <div className="pf-answer-grid">
                 <div>
                   <strong>Included Canggu pockets</strong>
@@ -263,7 +263,7 @@ export function AreaPage() {
             <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
               <p className="eyebrow">Ubud Direct Answer</p>
               <h2>How does a personal trainer in Ubud reach your villa?</h2>
-              <p>A named instructor comes straight to your Ubud villa or home with portable equipment and zero extra travel fee inside Ubud. We coordinate access notes across central Ubud, Penestanan, Sayan, Nyuh Kuning and Mas—including scooter-only lanes and wet-season indoor setups. Choose a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, with 24-hour rescheduling terms confirmed in writing.</p>
+              <p>A named instructor comes straight to your Ubud villa or home with portable equipment. We coordinate access notes across central Ubud, Penestanan, Sayan, Nyuh Kuning and Mas—including scooter-only lanes and wet-season indoor setups. Choose a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, with 24-hour rescheduling terms confirmed in writing.</p>
               <div className="pf-answer-grid">
                 <div>
                   <strong>Included Ubud pockets</strong>
@@ -295,7 +295,7 @@ export function AreaPage() {
             <div className="pf-answer-box" style={{ marginBottom: '2rem' }}>
               <p className="eyebrow">Seminyak Direct Answer</p>
               <h2>How does a personal trainer in Seminyak work at your villa or hotel?</h2>
-              <p>A named instructor travels to your Seminyak villa, gated compound or approved hotel suite with portable kit and zero extra travel fee. Send your gate or reception procedure across Seminyak, Petitenget, Oberoi and Batu Belig along with a dry indoor or shaded floor note. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, with 24-hour rescheduling terms written into your quote.</p>
+              <p>A named instructor travels to your Seminyak villa, gated compound or approved hotel suite with portable kit. Send your gate or reception procedure across Seminyak, Petitenget, Oberoi and Batu Belig along with a dry indoor or shaded floor note. Book a 3, 5 or 10-session personal pack (1–2 adults) or a flat-rate group session for 3 to 10 guests, with 24-hour rescheduling terms written into your quote.</p>
               <div className="pf-answer-grid">
                 <div>
                   <strong>Included Seminyak pockets</strong>

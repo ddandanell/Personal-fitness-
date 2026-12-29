@@ -269,7 +269,7 @@ if (active301Count < 19) {
 }
 
 // Rule 8: Template residue and banned body wording in built HTML (added 2026-12-29).
-// "Planning note N for this ... booking" blocks must never ship,
+// "Planning note N for this ... booking" blocks and guest "travel fee" wording must never ship,
 // in visible copy or in the client bundle.
 {
   const scanFiles = []
@@ -285,6 +285,7 @@ if (active301Count < 19) {
     const text = fs.readFileSync(full, 'utf8')
     const rel = path.relative(distDir, full)
     if (/planning note \d/i.test(text)) errors.push(`[Rule 8] Template "Planning note" text found in dist/${rel}`)
+    if (/travel (fee|surcharge)s?\b/i.test(text)) errors.push(`[Rule 8] Travel-fee wording found in dist/${rel}`)
   }
 }
 

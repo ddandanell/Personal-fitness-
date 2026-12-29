@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:47:00.275Z",
+  "generatedAt": "2026-12-29T12:47:51.697Z",
   "pages": [
     {
       "path": "/",
@@ -43,7 +43,7 @@
     },
     {
       "path": "/bali/canggu",
-      "mainWords": 1790,
+      "mainWords": 1785,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/canggu",
       "localMinimum": true,
@@ -91,7 +91,7 @@
     },
     {
       "path": "/bali/seminyak",
-      "mainWords": 1765,
+      "mainWords": 1760,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/seminyak",
       "localMinimum": true,
@@ -99,7 +99,7 @@
     },
     {
       "path": "/bali/ubud",
-      "mainWords": 1788,
+      "mainWords": 1781,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali/ubud",
       "localMinimum": true,

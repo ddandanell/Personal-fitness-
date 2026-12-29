@@ -5650,7 +5650,7 @@
     "position": 8.0
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert <sha of this commit>",
+   "rollback": "git revert 440114c",
    "title": {
     "old": "Private Yoga Jakarta: Classes at Home | PersonalFitness.id",
     "new": "Private Yoga Jakarta: At-Home Classes | PersonalFitness.id"
@@ -5674,7 +5674,7 @@
     "position": 17.0
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert <sha of this commit>"
+   "rollback": "git revert 440114c"
   },
   {
    "date": "2026-12-29",
@@ -5690,7 +5690,7 @@
     "position": 20.0
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert <sha of this commit>"
+   "rollback": "git revert 440114c"
   },
   {
    "date": "2026-12-29",
@@ -5706,7 +5706,7 @@
     "position": 8.0
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert <sha of this commit>"
+   "rollback": "git revert 440114c"
   },
   {
    "date": "2026-12-29",
@@ -5722,7 +5722,55 @@
     "position": 10.8
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert <sha of this commit>"
+   "rollback": "git revert 440114c"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/bali/canggu",
+   "primary": "personal trainer canggu",
+   "kind": "content-rule",
+   "reason": "Removed the phrase 'zero extra travel fee' (Ubud: 'zero extra travel fee inside Ubud') from the area answer box body copy, per the content rule never to mention travel fees. No new claim added; title, meta, H1 and locked primary keyword unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 19,
+    "clicks": 1,
+    "position": 11.9
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert 693dd64"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/bali/seminyak",
+   "primary": "personal trainer seminyak",
+   "kind": "content-rule",
+   "reason": "Removed the phrase 'zero extra travel fee' (Ubud: 'zero extra travel fee inside Ubud') from the area answer box body copy, per the content rule never to mention travel fees. No new claim added; title, meta, H1 and locked primary keyword unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 22,
+    "clicks": 1,
+    "position": 15.7
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert 693dd64"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "/bali/ubud",
+   "primary": "personal trainer ubud",
+   "kind": "content-rule",
+   "reason": "Removed the phrase 'zero extra travel fee' (Ubud: 'zero extra travel fee inside Ubud') from the area answer box body copy, per the content rule never to mention travel fees. No new claim added; title, meta, H1 and locked primary keyword unchanged.",
+   "baseline": {
+    "window": "2026-11-30..2026-12-27",
+    "source": "GSC page report (final data)",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-26",
+   "rollback": "git revert 693dd64"
   }
  ]
 }
