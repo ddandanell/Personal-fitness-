@@ -1,6 +1,6 @@
 import { COMPANY_EMAIL } from '../data/company.js'
 import { extractAddress, safeFromHeader, smtpSend, type OutboundMail } from './smtp.js'
-import { storeEnquiry } from './supabaseStore.js'
+import { storeEnquiry } from './blobStore.js'
 import { storeEnquiryInSheet } from './sheetsStore.js'
 
 export type EnquiryKind = 'contact' | 'quote' | 'partner' | 'schedule'
@@ -202,8 +202,8 @@ export async function handleEnquiry(raw: unknown, options: {
       await options.store(parsed.value)
       stored = true
     } else {
-      // Google Sheets (Apps Script webhook) and Supabase are independent stores.
-      // Supabase is skipped quietly when its env vars are absent, so removing it later breaks nothing.
+      // Private Blob storage and the optional Google Sheets copy are independent.
+      // No requests are made to the former Supabase database.
       const results = await Promise.allSettled([storeEnquiryInSheet(env, parsed.value), storeEnquiry(env, parsed.value)])
       stored = results.some((result) => result.status === 'fulfilled' && result.value.stored)
       for (const result of results) {
@@ -214,9 +214,9 @@ export async function handleEnquiry(raw: unknown, options: {
     }
   } catch (error) {
     const name = error instanceof Error ? error.message.replace(/[\r\n]/g, ' ').slice(0, 80) : 'store'
-    if (!name.toLowerCase().includes('key') && !name.toLowerCase().includes('pass')) console.error('enquiry supabase store failed', name)
+    if (!name.toLowerCase().includes('key') && !name.toLowerCase().includes('pass')) console.error('enquiry store failed', name)
   }
-  // A lead saved to Google Sheets or Supabase is a successful enquiry even when email delivery is off or fails.
+  // A lead saved to private Blob storage or Google Sheets is a successful enquiry even when email delivery is off or fails.
   // Visitors only see an error when neither the save nor the email went through.
   if (stored && !result.body.ok) result = { status: 200, body: { ok: true as const } }
   return result

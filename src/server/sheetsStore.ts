@@ -1,4 +1,4 @@
-import { payloadForEnquiry } from './supabaseStore.js'
+import { payloadForEnquiry } from './enquiryRecord.js'
 
 type EnquiryRecord = Parameters<typeof payloadForEnquiry>[0]
 type StoreEnv = NodeJS.ProcessEnv

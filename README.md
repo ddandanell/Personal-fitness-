@@ -31,7 +31,7 @@ With the production preview running on `127.0.0.1:4173`, the two scripts in `scr
 
 ## Enquiry behaviour
 
-Quote, schedule and villa-partner forms post to `/api/enquiry`. The server emails `hello@personalfitness.id` from `src/data/company.ts`, with the visitor's address as Reply-To. WhatsApp drafts and copy remain available. A submission does not process payment or confirm a booking. If Resend and SMTP are both unset, the form stays on the page and shows `hello@personalfitness.id`. See `.env.example` for the Vercel variables. Unpriced specialist requests state that a written quote is required rather than generating a zero-price estimate.
+Quote, schedule and villa-partner forms post to `/api/enquiry`. The server emails `hello@personalfitness.id` from `src/data/company.ts`, with the visitor's address as Reply-To. WhatsApp drafts and copy remain available. A submission does not process payment or confirm a booking. Each validated enquiry is also saved as a separate private JSON file in Vercel Blob; the optional Google Sheets copy is unchanged. A successful save counts as accepted even if email is unavailable. If neither email nor storage succeeds, the form shows `hello@personalfitness.id`. Supabase is no longer contacted. See `.env.example` for the Vercel variables. Unpriced specialist requests state that a written quote is required rather than generating a zero-price estimate.
 
 ## Content and imagery
 
@@ -56,3 +56,11 @@ Run `npm run lint`, `npm run build`, `npm run verify` and `node scripts/verify-l
 Read AGENTS.md and docs/seo/AUTOPILOT.md before changes. The 28 area pages, both city hubs, service-area directory and ten city service pages have at least 1,000 main-content words. Location pages use self canonicals and appear in the generated sitemap. Run npm run check:release before publishing. The audit covers 92 rendered pages, metadata, keyword ownership, links, image assets, pricing cases and location word counts.
 
 The page image registry owns distinct primary illustrations, responsive WebP variants and alt text. The daily maintenance automation replenishes useful content and validates changes. A backup GitHub workflow releases at most one queued guide per Bali date after the same release checks. Check production build-info.json against the exact GitHub revision before claiming publication.
+
+### Private enquiry storage
+
+Connect a **private** Vercel Blob store to the project for Production and Preview before deploying this change. The server uses `@vercel/blob` with `BLOB_STORE_ID` and Vercel-managed OIDC credentials. Do not expose Blob credentials with a `VITE_` prefix. For local server use, connect Development and refresh the environment, or set a server-only `BLOB_READ_WRITE_TOKEN`.
+
+Records are independent JSON files under `enquiries/YYYY-MM-DD/`, with a timestamp, kind, full validated submission, and structured inquiry or partner fields. Paths contain no visitor names or addresses. There is no public read endpoint or shared JSON file to overwrite, and no SQL or user-account system is introduced. Authorized store administrators can download the JSON files from Blob storage. The optional Sheets copy remains available for tabular operations.
+
+Deploying this change stops all Supabase writes, even if old `SUPABASE_*` variables remain. Existing Supabase records are **not migrated or deleted**. Keep the old database intact until any required historical export has been completed. The connection and provider billing are separate from whether this application uses it. PR #21's older email-first Supabase fallback is superseded by this storage change; do not merge that fallback back into the app.
