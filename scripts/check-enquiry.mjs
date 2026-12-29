@@ -42,6 +42,8 @@ try {
     kind: 'quote',
     name: 'Ada',
     email: 'ada@example.com',
+    phone: '',
+    company: '',
     message: 'Private Strength Training in Canggu tomorrow morning for one person.',
     page: '/contact',
   }
@@ -144,7 +146,7 @@ try {
     ip: '203.0.113.71',
     origin: 'https://www.personalfitness.id',
     send: async () => {},
-    store: async () => { throw new Error('supabase') },
+    store: async () => { throw new Error('blob') },
   })
   assert.equal(storeFailed.status, 200)
 
@@ -195,7 +197,7 @@ try {
     env: {},
     ip: '203.0.113.76',
     origin: 'https://www.personalfitness.id',
-    store: async () => { throw new Error('supabase') },
+    store: async () => { throw new Error('blob') },
   })
   assert.equal(lostNoMail.status, 503)
   assert.equal(lostNoMail.body.code, 'unavailable')
@@ -210,7 +212,7 @@ try {
   assert.equal(honeypotSkip.status, 200)
   assert.equal(honeypotStored, false)
 
-  const storeMod = await vite.ssrLoadModule('/src/server/supabaseStore.ts')
+  const storeMod = await vite.ssrLoadModule('/src/server/enquiryRecord.ts')
   const inquiryPayload = storeMod.payloadForEnquiry({
     kind: 'contact',
     name: 'Ada',
@@ -238,8 +240,92 @@ try {
   assert.equal(partnerPayload.row.contact, 'Sari')
   assert.equal(partnerPayload.row.company, 'Sari Villas')
   assert.equal(partnerPayload.row.whatsapp, '+62 812-3456-7890')
-  assert.equal(storeMod.supabaseCredentials({}), null)
-  assert.equal(Boolean(storeMod.supabaseCredentials({ SUPABASE_URL: 'https://example.supabase.co', SUPABASE_PUBLISHABLE_KEY: 'pub' })), true)
+  const blobMod = await vite.ssrLoadModule('/src/server/blobStore.ts')
+  const uploads = []
+  const upload = async (pathname, body, options) => {
+    uploads.push({ pathname, body: JSON.parse(body), options })
+    return { pathname }
+  }
+  assert.deepEqual(await blobMod.storeEnquiry({}, valid, upload), { stored: false })
+  assert.equal(uploads.length, 0)
+  for (const kind of ['contact', 'quote', 'partner', 'schedule']) {
+    const row = { ...valid, kind }
+    assert.deepEqual(await blobMod.storeEnquiry({ BLOB_STORE_ID: 'store_test' }, row, upload), { stored: true })
+    const saved = uploads.at(-1)
+    assert.match(saved.pathname, /^enquiries\/\d{4}-\d{2}-\d{2}\/[0-9a-f-]+\.json$/)
+    assert.equal(saved.pathname.includes(row.name), false)
+    assert.equal(saved.body.kind, kind)
+    assert.equal(saved.body.message, valid.message)
+    assert.equal(saved.body.page, valid.page)
+    assert.equal(saved.body.name, valid.name)
+    assert.equal(saved.body.version, 1)
+    assert.equal(saved.body.table, kind === 'partner' ? 'partner_signups' : 'inquiries')
+    assert.equal(saved.options.access, 'private')
+    assert.equal(saved.options.contentType, 'application/json')
+    assert.equal(saved.options.allowOverwrite, false)
+    assert.equal(saved.options.storeId, 'store_test')
+    assert.equal('token' in saved.options, false)
+    assert.equal('oidcToken' in saved.options, false)
+    assert.equal(Number.isNaN(Date.parse(saved.body.createdAt)), false)
+  }
+  assert.equal(new Set(uploads.map((item) => item.pathname)).size, 4)
+  assert.deepEqual(await blobMod.storeEnquiry({ BLOB_STORE_ID: 'store_test' }, valid, async () => { throw new Error('private error') }), { stored: false })
+  await blobMod.storeEnquiry({ BLOB_READ_WRITE_TOKEN: 'local-test-token' }, valid, upload)
+  assert.equal(uploads.at(-1).options.token, 'local-test-token')
+  await blobMod.storeEnquiry({ BLOB_STORE_ID: 'store_test', BLOB_READ_WRITE_TOKEN: 'unused' }, valid, upload)
+  assert.equal('token' in uploads.at(-1).options, false)
+
+  // Credentials left over from the old connection must never cause a request.
+  const previousFetch = globalThis.fetch
+  let oldStoreCalls = 0
+  try {
+    globalThis.fetch = async () => { oldStoreCalls++; throw new Error('unexpected old database request') }
+    enquiry.resetEnquiryLimits()
+    const oldEnv = { SUPABASE_URL: 'https://example.supabase.co', SUPABASE_PUBLISHABLE_KEY: 'pub' }
+    const oldOnly = await enquiry.handleEnquiry(valid, { env: oldEnv, ip: '203.0.113.100' })
+    assert.equal(oldOnly.status, 503)
+    const emailOnly = await enquiry.handleEnquiry(valid, { env: oldEnv, ip: '203.0.113.101', send: async () => {} })
+    assert.equal(emailOnly.status, 200)
+    assert.equal(oldStoreCalls, 0)
+  } finally {
+    globalThis.fetch = previousFetch
+  }
+
+  // Exercise the real SDK transport, with all network requests intercepted.
+  const blobCalls = []
+  const blobEnv = { BLOB_READ_WRITE_TOKEN: 'vercel_blob_rw_teststore_testcredential' }
+  try {
+    globalThis.fetch = async (url, init) => {
+      blobCalls.push({ url: String(url), init })
+      assert.equal(String(url).includes('/rest/v1/'), false)
+      const pathname = new URL(String(url)).searchParams.get('pathname')
+      return new Response(JSON.stringify({ pathname, url: 'https://teststore.private.blob.vercel-storage.com/' + pathname, contentType: 'application/json' }), {
+        status: 200, headers: { 'Content-Type': 'application/json' },
+      })
+    }
+    enquiry.resetEnquiryLimits()
+    for (const kind of ['contact', 'quote', 'partner', 'schedule']) {
+      const saved = await enquiry.handleEnquiry({ ...valid, kind }, { env: blobEnv, ip: '203.0.113.102' })
+      assert.equal(saved.status, 200)
+      assert.equal(saved.body.ok, true)
+    }
+    assert.equal(blobCalls.length, 4)
+    for (const call of blobCalls) {
+      assert.equal(call.init.method, 'PUT')
+      assert.equal(new Headers(call.init.headers).get('x-vercel-blob-access'), 'private')
+      assert.equal(new Headers(call.init.headers).get('x-allow-overwrite'), '0')
+      assert.equal(JSON.parse(call.init.body).name, valid.name)
+    }
+    globalThis.fetch = async () => new Response(JSON.stringify({ error: { code: 'forbidden', message: 'test denied' } }), {
+      status: 403, headers: { 'Content-Type': 'application/json' },
+    })
+    const denied = await enquiry.handleEnquiry(valid, { env: blobEnv, ip: '203.0.113.103' })
+    assert.equal(denied.status, 503)
+    const emailFallback = await enquiry.handleEnquiry(valid, { env: blobEnv, ip: '203.0.113.104', send: async () => {} })
+    assert.equal(emailFallback.status, 200)
+  } finally {
+    globalThis.fetch = previousFetch
+  }
 
   // Google Sheets storage through the Apps Script webhook.
   const sheetsMod = await vite.ssrLoadModule('/src/server/sheetsStore.ts')
