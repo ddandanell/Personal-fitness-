@@ -41,7 +41,7 @@ export const leadCoaches: LeadCoach[] = [
     name: 'Lidiya',
     role: 'Yoga & Tai Chi Coach',
     bio: 'Yoga and Tai Chi coach with 8 years of teaching experience and 200-hour Yoga Alliance training. Warm, calm yet energetic sessions, well suited to beginners and restorative practice.',
-    photo: '/images/team/lidiya.webp',
+    photo: '/images/team/lidiya-blacktop.webp',
     photoAlt: 'Lidiya, yoga and Tai Chi coach',
   },
   {
