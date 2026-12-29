@@ -5738,7 +5738,7 @@
     "position": 11.9
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert 693dd64"
+   "rollback": "git revert 4a7413b"
   },
   {
    "date": "2026-12-29",
@@ -5754,7 +5754,7 @@
     "position": 15.7
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert 693dd64"
+   "rollback": "git revert 4a7413b"
   },
   {
    "date": "2026-12-29",
@@ -5770,7 +5770,7 @@
     "position": null
    },
    "evaluateOn": "2027-01-26",
-   "rollback": "git revert 693dd64"
+   "rollback": "git revert 4a7413b"
   }
  ]
 }
