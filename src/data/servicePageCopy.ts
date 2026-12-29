@@ -49,7 +49,7 @@ export const SERVICE_PAGE_COPY: Record<string, ServicePageCopy> = {
       ['What is the minimum booking?', 'Personal training is sold as packs of 3, 5 or 10 sessions. The minimum is 3 sessions. Three or more people book a group session.'],
       ['Can two people share a strength session?', 'A second adult can join a pack session for the published extra fee. The quote lists who is joining. Boxing stays one person.'],
       ['Do I need a home gym?', 'No. A clear floor is enough for most sessions. Tell us about any dumbbells or a bench you already have.'],
-      ['Who will coach my pack?', 'The written quote names the instructor. Indra coaches strength training and has trained clients in Bali since 2022. You can ask for English or Indonesian.'],
+      ['Who will coach my pack?', 'The written quote names the instructor. Indra coaches strength training and has trained clients in Bali since 2021. You can ask for English or Indonesian.'],
       ['When can I reschedule?', 'Free rescheduling is available up to 24 hours before the session, if supply allows. Inside 24 hours, the session is charged.'],
     ],
   },
@@ -261,7 +261,7 @@ export const CITY_SERVICE_FAQS: Record<string, FaqPair[]> = {
     ['Which Canggu pockets are covered?', 'Canggu includes Berawa, Batu Bolong, Pererenan and Echo Beach. Petitenget sits with Seminyak. Send the pocket, not only “Bali”.'],
     ['What time is best for villa training?', 'Many guests train before 09:00 or after 16:00 to avoid midday heat. Keep an indoor floor free if rain is forecast.'],
     ['How many sessions should I book for a short stay?', 'A 3-session pack fits a short stay. A 5-session pack fits one or two weeks. The minimum is 3 sessions.'],
-    ['Who will train me in Bali?', 'The written quote names the instructor. Indra coaches strength training and has trained more than 100 clients in Bali since 2022.'],
+    ['Who will train me in Bali?', 'The written quote names the instructor. Indra coaches strength training and has trained more than 100 clients in Bali since 2021.'],
     ['How do I request a Bali villa trainer?', 'Send Bali, the area, private strength training, a two-hour window and the headcount on WhatsApp +62 811-3803-488.'],
   ],
   'jakarta/personal-training': [

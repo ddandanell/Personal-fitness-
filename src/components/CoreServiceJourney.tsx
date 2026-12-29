@@ -24,7 +24,7 @@ const JOURNEYS: Record<string, Journey> = {
     whoPoints: ['Adults training at a villa or home', 'A second guest on an eligible pack', 'Villa groups that want a shared strength hour', 'Office teams that want a regular session'],
     whyTitle: 'Why book strength coaching with PersonalFitness.id',
     why: [
-      ['Named strength coach', 'Indra coaches strength training and has trained more than 100 clients in Bali since 2022. The quote names the trainer for your pack.'],
+      ['Named strength coach', 'Indra coaches strength training and has trained more than 100 clients in Bali since 2021. The quote names the trainer for your pack.'],
       ['Kit comes to the room', 'Portable kit arrives when the plan needs it. A clear floor is enough if you have no home gym.'],
       ['A program, not a random hour', 'Most clients keep a pack of 3, 5 or 10 sessions so the next visit builds on the last.'],
       ['Written quote first', 'You see the trainer, time, address and total before payment. Free rescheduling runs up to 24 hours before, if supply allows.'],

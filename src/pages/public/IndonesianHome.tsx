@@ -25,7 +25,7 @@ const faqs = [
 ] as const
 
 const whyUs = [
-  ['Instruktur yang disebut', 'Viona memimpin yoga setelah pelatihan 200 jam Yoga Alliance. Putri memimpin Pilates. Indra memimpin latihan kekuatan dan telah melatih lebih dari 100 klien di Bali sejak 2022. Nama instruktur ada di kutipan.'],
+  ['Instruktur yang disebut', 'Viona memimpin yoga setelah pelatihan 200 jam Yoga Alliance. Putri memimpin Pilates. Indra memimpin latihan kekuatan dan telah melatih lebih dari 100 klien di Bali sejak 2021. Nama instruktur ada di kutipan.'],
   ['Peralatan dibawa pelatih', 'Matras, band, dan alat portabel datang bersama sesi, jadi Anda bisa berlatih di villa, rumah, atau kantor.'],
   ['Program yang disesuaikan', 'Kebanyakan klien mengambil paket dan menjaga ritme mingguan. Rencana mengikuti jadwal dan tujuan Anda.'],
   ['Kutipan tertulis sebelum bayar', 'Kutipan menyebut pelatih, jam, tempat, dan total. Penjadwalan ulang gratis hingga 24 jam sebelumnya, jika tersedia.'],
