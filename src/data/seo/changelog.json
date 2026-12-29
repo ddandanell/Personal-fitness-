@@ -5771,6 +5771,15 @@
    },
    "evaluateOn": "2027-01-26",
    "rollback": "git revert 4a7413b"
+  },
+  {
+   "date": "2026-12-29",
+   "page": "queue: single-session-deposit-or-full-upfront-pack-payment.md (held, not published)",
+   "primary": "deposit or full upfront fitness pack payment",
+   "kind": "content-rule",
+   "reason": "Removed the sentence 'There is no separate guest travel fee for an accepted visit inside those four named areas.' from the queued guide body, per the content rule never to mention travel fees. The preceding sentence 'In Bali, travel is included across Canggu, Seminyak, Sanur and Ubud.' is kept, so no claim is lost or added. Manifest metadata unchanged. The guide is held (owner decision 2026-12-09) and not published.",
+   "evaluateOn": null,
+   "rollback": "git revert <sha of this commit>"
   }
  ]
 }
