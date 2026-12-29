@@ -70,7 +70,7 @@ The region is known for its marine environment, and local rules and conservation
 
 - Two resistance bands and a set of mini loops.
 - A lightweight non-slip mat.
-- A small foam roller or massage ball.
+- A small foam roller or mobility ball.
 - A waterproof bag for kit.
 - Reef-safe sunscreen, a hat and a water bottle.
 - Spare training clothes that dry quickly.

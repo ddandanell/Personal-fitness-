@@ -34,7 +34,7 @@ The first guest visit is still a paid hour. There is no free intro for a “VIP 
 
 ## What we will not do for a property
 
-We will not staff a public beach club as a default venue. We will not relabel massage or spa as a live catalogue item. We will not send a professional through a gate nobody mentioned. We will not confirm 07:00 for a guest who has not approved the hour. We will not take settlement in chat.
+We will not staff a public beach club as a default venue. We will not relabel spa treatments as a live catalogue item. We will not send a professional through a gate nobody mentioned. We will not confirm 07:00 for a guest who has not approved the hour. We will not take settlement in chat.
 
 Swimming stays held even if the villa has a pool. Clinical requests stay held.
 

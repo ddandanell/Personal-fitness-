@@ -587,11 +587,6 @@ const serviceKeyword: Record<string, { keyword: string; title: string; descripti
     title: 'Private Mobility Coaching at Home',
     description: 'Non-clinical mobility and assisted stretching in Bali and Jakarta, at your home or villa.',
   },
-  'massage-and-bodywork': {
-    keyword: 'private massage at home Bali',
-    title: 'Private Massage at Home in Bali',
-    description: 'In-villa and at-home massage and bodywork in Bali and Jakarta, quoted with setup, duration and access.',
-  },
   'boxing-fitness': {
     keyword: 'private boxing fitness at home',
     title: 'Pad-Only Boxing Fitness at Home',

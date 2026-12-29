@@ -57,7 +57,7 @@ Bring compact kit:
 
 - Resistance bands and mini loops.
 - A non-slip travel mat.
-- A small foam roller or massage ball.
+- A small foam roller or mobility ball.
 
 Ask the property what it has. See the [travel training equipment packing list](/resources/travel-training-equipment-packing-list).
 

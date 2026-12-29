@@ -30,7 +30,7 @@ A full onboard kit fits in a small bag:
 - Long resistance bands in two strengths.
 - Mini loops for hips and glutes.
 - A non-slip mat.
-- A small foam roller or massage ball.
+- A small foam roller or mobility ball.
 - A towel and water bottle.
 
 Suspension straps can be excellent, but only with a fitting the captain approves. Never anchor bands to rails, lines or equipment without permission.

@@ -16,7 +16,7 @@ If your first message says only “my back hurts, which one fixes it?”, neithe
 
 Mobility coaching is the more precise choice when you want to practise usable movement range. Someone who has spent a long flight seated, works at a desk or wants a lighter movement-focused visit may prefer this format. The brief can name general stiffness from sitting or a wish to build a simple movement routine. It should not name a medical outcome that the session cannot promise.
 
-The room can be simple. A mat-sized dry floor, stable chair and clear wall are useful starting points. You do not need a reformer, massage table or full gym. Tell the coordinator whether you prefer active movement, gentle guided stretching or a combination. Any hands-on assistance requires consent and remains within the confirmed professional scope.
+The room can be simple. A mat-sized dry floor, stable chair and clear wall are useful starting points. You do not need a reformer, massage table or full gym. Tell our team whether you prefer active movement, gentle guided stretching or a combination. Any hands-on assistance requires consent and remains within the confirmed professional scope.
 
 The existing guide, [mobility coaching at home: what it is and is not](/resources/mobility-coaching-at-home-what-it-is-and-is-not), explains the service boundaries in more detail. It protects the format from being sold as treatment.
 
@@ -26,7 +26,7 @@ Private Strength Training is the clearer choice when you want a coached exercise
 
 You do not need a complete home gym. A clear indoor area can support bodyweight work and agreed portable equipment. If your villa or apartment has dumbbells, resistance bands or a private gym room, describe them before the quote. Do not assume that a photograph of gym equipment proves it is safe, complete or available for an outside professional.
 
-Private Strength Training can include mobility exercises as part of a warm-up or movement preparation. That does not make the booking a separate mobility session. The main purpose of the hour still matters. When someone wants thirty minutes of training and thirty minutes of assisted stretching, the coordinator needs to decide whether one professional can deliver that exact scope or whether two named sessions are more honest.
+Private Strength Training can include mobility exercises as part of a warm-up or movement preparation. That does not make the booking a separate mobility session. The main purpose of the hour still matters. When someone wants thirty minutes of training and thirty minutes of assisted stretching, we check whether one instructor can deliver that exact scope or whether two named sessions are more honest.
 
 ## Compare the two formats side by side
 
@@ -59,7 +59,7 @@ Neither format should be described as fixing a desk-related condition. “I sit 
 
 ## Which format fits a beginner
 
-A beginner can book either service. For mobility, write that you are new to coached stretching or movement practice. For private strength training, write that you are new to structured exercise or returning after a long break. The coordinator can then look for an appropriate professional and confirm the intended pace.
+A beginner can book either service. For mobility, write that you are new to coached stretching or movement practice. For private strength training, write that you are new to structured exercise or returning after a long break. We can then arrange an appropriate instructor and confirm the intended pace.
 
 Do not choose mobility only because you think training must be intense. A private beginner training visit should not be sold as punishment. Do not choose training because you think mobility is passive. Mobility coaching can involve active practice and attention. The service title should match the focus, not a stereotype.
 
