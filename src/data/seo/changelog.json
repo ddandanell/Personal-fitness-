@@ -5831,6 +5831,26 @@
    },
    "evaluateOn": "2027-01-27",
    "rollback": "git revert <sha of this commit>"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+   "primary": "ubud villa session access",
+   "kind": "internal-links",
+   "reason": "GSC 2026-10-01..2026-12-29: this guide had 7 impressions at position 14.3 for 'personal trainer ubud', while /bali/ubud had none attributed to that query. Targeted internal-link correction, not a rewrite: directed closing and checklist links to the locked owner and fixed a 'personal trainer in Canggu' anchor that pointed to another guide. Title, meta description, H1 and primary keyword unchanged.",
+   "content": {
+    "old": "If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.\n6. Open [Bali private strength training](/bali/personal-training).\nAn Ubud personal trainer is useful when the path, the floor and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [Bali](/bali) and send the area.\nThe [Ubud area page](/bali/ubud) is an indexable local planning page with the current travel rule and enquiry route.",
+    "new": "If your stay is actually Pererenan, see [personal trainer in Canggu](/bali/canggu) for sessions in Canggu, or read the [Canggu villa access guide](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) to plan access.\n6. Open the page for a [personal trainer in Ubud](/bali/ubud) to see the Ubud session details and enquiry options.\nA private Ubud session is useful when the path, the floor and the quote match. When you are ready, visit [personal trainer in Ubud](/bali/ubud), send your location, access details and preferred times, and review your written quote before confirming.\nSee [personal trainer in Ubud](/bali/ubud) for the current Ubud travel details and to request a written quote."
+   },
+   "baseline": {
+    "window": "2026-12-01..2026-12-28",
+    "source": "GSC page report (final data)",
+    "impressions": 34,
+    "clicks": 0,
+    "position": 8.2
+   },
+   "evaluateOn": "2027-01-27",
+   "rollback": "git revert <sha of this commit>"
   }
  ]
 }

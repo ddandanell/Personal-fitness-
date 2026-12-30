@@ -4,7 +4,7 @@ If you searched for a personal trainer in Ubud because the villa has a valley vi
 
 ## What travel included means in Ubud
 
-Travel is included in [Ubud](/bali/ubud) and [Sanur](/bali/sanur), just as it is in [Canggu](/bali/canggu) and [Seminyak](/bali/seminyak). The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) for that area’s access planning.
+Travel is included in [Ubud](/bali/ubud) and [Sanur](/bali/sanur), just as it is in [Canggu](/bali/canggu) and [Seminyak](/bali/seminyak). The coordinator still checks the exact address, access and instructor timing. If your stay is actually Pererenan, see [personal trainer in Canggu](/bali/canggu) for sessions in Canggu, or read the [Canggu villa access guide](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates) to plan access.
 
 Eligible [packs](/programmes) reduce the session price as published; travel to Ubud stays included.
 
@@ -55,10 +55,10 @@ If the stay is Sanur, say Sanur: travel is included, while shoreline access and 
 3. Describe steps, path and indoor floor.
 4. Check that Ubud travel is included in the written quote.
 5. Pick a two-hour window that survives the approach.
-6. Open [Bali private strength training](/bali/personal-training).
+6. Open the page for a [personal trainer in Ubud](/bali/ubud) to see the Ubud session details and enquiry options.
 7. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-An Ubud personal trainer is useful when the path, the floor and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [Bali](/bali) and send the area.
+A private Ubud session is useful when the path, the floor and the quote match. When you are ready, visit [personal trainer in Ubud](/bali/ubud), send your location, access details and preferred times, and review your written quote before confirming.
 
 ## A worked Ubud morning
 
@@ -72,7 +72,7 @@ Ubud, valley or ridge, indoor teak or outdoor deck, one or two people, training 
 
 If the professional cannot reach you on the day, the hour is at risk. Keep the same contact number on the quote. If you change villas after payment, send the new address before the 24-hour rescheduling cutoff. Travel remains included across Ubud, Sanur, Canggu and Seminyak. Moving accommodation still needs an access and availability check; travel stays included in these named areas.
 
-The [Ubud area page](/bali/ubud) is an indexable local planning page with the current travel rule and enquiry route. This article answers the narrower question of training access and quote preparation. The [Bali hub](/bali) compares the wider service area. WhatsApp +62 811-3803-488.
+See [personal trainer in Ubud](/bali/ubud) for the current Ubud travel details and to request a written quote. This article answers the narrower question of training access and quote preparation. The [Bali hub](/bali) compares the wider service area. WhatsApp +62 811-3803-488.
 
 ## Confirm the session format
 
