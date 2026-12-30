@@ -1,6 +1,6 @@
 A [personal trainer in Canggu](/bali/canggu) is an in-villa hour in a published in-zone cluster, not a beach-club class and not island-wide coverage. Travel for that cluster is already included. For pack options, see [Bali private strength training](/bali/personal-training). Use this guide to check access, heat, permission and how the quote is built.
 
-If you searched for a personal trainer in Canggu because you are staying near Batu Bolong, start with the lane, the gate and a dry indoor floor. A pin on a map is not a briefing. The [Canggu cluster page](/bali/canggu) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
+If you searched for a personal trainer in Canggu because you are staying near Batu Bolong, start with the lane, the gate and a dry indoor floor. A pin on a map is not a briefing. See [personal trainer in Canggu](/bali/canggu) for sessions in Canggu, Berawa and Pererenan and to request a written quote.
 
 ## What in-zone means in Canggu
 
@@ -42,13 +42,13 @@ Keep card numbers, ID photos and medical files out. If you want a template, use 
 
 We reply with a written quote or a request for one missing fact. The written quote is what you pay. Confirmation names the professional, the arrival window and the access note. Pay securely using the payment details in your written quote.
 
-The sequence sits on [how it works](/how-it-works). The city hub sits on [personal trainer in Bali](/bali). The managed-session investigation sits on [what a Bali villa session includes](/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes).
+The sequence sits on [how it works](/how-it-works). For other parts of the island, the Bali hub lists options for a [fitness trainer in Bali](/bali). The managed-session investigation sits on [what a Bali villa session includes](/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes).
 
 ## What we will not sell you in Canggu
 
 We will not claim every street from Echo Beach to Seminyak is the same driveway. We will not run a default session on packed sand. We will not confirm 07:00 before supply and access are checked. We will not take payment in chat. We will not invent island-wide coverage because Canggu is famous.
 
-If the stay is actually in Ubud, say Ubud. If it is Seminyak, use [personal trainer in Seminyak](/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates). Honest geography is cheaper than a wasted visit.
+If the stay is actually in Ubud, say Ubud. If it is Seminyak, see [personal trainer in Seminyak](/bali/seminyak). Honest geography is cheaper than a wasted visit.
 
 ## A checklist you can actually use
 
@@ -57,10 +57,10 @@ If the stay is actually in Ubud, say Ubud. If it is Seminyak, use [personal trai
 3. Choose an indoor floor and a two-hour window.
 4. Tell the host a professional is coming.
 5. Decide one person or extra people.
-6. Open [Bali private strength training](/bali/personal-training) for the details.
+6. Open the page for a [personal trainer in Canggu](/bali/canggu) to see the Canggu session details and enquiry options.
 7. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-A Canggu personal trainer is useful when the villa, the window and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [Bali private strength training](/bali/personal-training) and send the area.
+A private Canggu session is useful when the villa, the time window and the quote match. When you are ready, visit [personal trainer in Canggu](/bali/canggu), send your location and preferred times, and review your written quote before confirming.
 
 ## Practical notes for Canggu villas
 

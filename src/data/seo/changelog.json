@@ -5811,6 +5811,26 @@
     "position": null
    },
    "evaluateOn": "2027-01-27"
+  },
+  {
+   "date": "2026-12-30",
+   "page": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+   "primary": "canggu villa training access",
+   "kind": "internal-links",
+   "reason": "GSC 2026-10-01..2026-12-29: this guide received more impressions than /bali/canggu for 'personal trainer canggu' (12 vs 6) and 'personal trainer pererenan' (12 vs 5). Strengthened contextual links to the locked owner and corrected commercial anchors that pointed to other pages. Title, meta description, H1 and primary keyword unchanged.",
+   "content": {
+    "old": "The [Canggu cluster page](/bali/canggu) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.\nThe city hub sits on [personal trainer in Bali](/bali).\nIf it is Seminyak, use [personal trainer in Seminyak](/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates).\n6. Open [Bali private strength training](/bali/personal-training) for the details.\nA Canggu personal trainer is useful when the villa, the window and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [Bali private strength training](/bali/personal-training) and send the area.",
+    "new": "See [personal trainer in Canggu](/bali/canggu) for sessions in Canggu, Berawa and Pererenan and to request a written quote.\nFor other parts of the island, the Bali hub lists options for a [fitness trainer in Bali](/bali).\nIf it is Seminyak, see [personal trainer in Seminyak](/bali/seminyak).\n6. Open the page for a [personal trainer in Canggu](/bali/canggu) to see the Canggu session details and enquiry options.\nA private Canggu session is useful when the villa, the time window and the quote match. When you are ready, visit [personal trainer in Canggu](/bali/canggu), send your location and preferred times, and review your written quote before confirming."
+   },
+   "baseline": {
+    "window": "2026-12-01..2026-12-28",
+    "source": "GSC page report (final data)",
+    "impressions": 31,
+    "clicks": 0,
+    "position": 15.6
+   },
+   "evaluateOn": "2027-01-27",
+   "rollback": "git revert <sha of this commit>"
   }
  ]
 }
