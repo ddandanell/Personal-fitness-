@@ -5830,7 +5830,7 @@
     "position": 15.6
    },
    "evaluateOn": "2027-01-27",
-   "rollback": "git revert <sha of this commit>"
+   "rollback": "git revert 7c6222a"
   },
   {
    "date": "2026-12-30",
@@ -5850,7 +5850,7 @@
     "position": 8.2
    },
    "evaluateOn": "2027-01-27",
-   "rollback": "git revert <sha of this commit>"
+   "rollback": "git revert b49baa5"
   }
  ]
 }
