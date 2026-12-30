@@ -1,0 +1,921 @@
+{
+ "property": "sc-domain:personalfitness.id",
+ "startDate": "2026-10-01",
+ "endDate": "2026-12-29",
+ "dimensions": [
+  "page"
+ ],
+ "dataState": "all",
+ "pulled": "2026-12-30",
+ "rows": [
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/personal-training"
+   ],
+   "clicks": 11,
+   "impressions": 289,
+   "ctr": 0.03806228373702422,
+   "position": 16.491349480968857
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/"
+   ],
+   "clicks": 8,
+   "impressions": 243,
+   "ctr": 0.03292181069958848,
+   "position": 25.17283950617284
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/boxing-fitness"
+   ],
+   "clicks": 7,
+   "impressions": 176,
+   "ctr": 0.03977272727272727,
+   "position": 8.306818181818182
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/kelapa-gading"
+   ],
+   "clicks": 6,
+   "impressions": 62,
+   "ctr": 0.0967741935483871,
+   "position": 20.306451612903224
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/harga-personal-trainer-ke-rumah-jakarta"
+   ],
+   "clicks": 6,
+   "impressions": 68,
+   "ctr": 0.08823529411764706,
+   "position": 6.117647058823529
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/personal-training"
+   ],
+   "clicks": 5,
+   "impressions": 209,
+   "ctr": 0.023923444976076555,
+   "position": 18.425837320574164
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/south-jakarta"
+   ],
+   "clicks": 5,
+   "impressions": 141,
+   "ctr": 0.03546099290780142,
+   "position": 10.680851063829786
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali"
+   ],
+   "clicks": 3,
+   "impressions": 138,
+   "ctr": 0.021739130434782608,
+   "position": 28.166666666666668
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta"
+   ],
+   "clicks": 3,
+   "impressions": 69,
+   "ctr": 0.043478260869565216,
+   "position": 8.956521739130434
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/pricing"
+   ],
+   "clicks": 3,
+   "impressions": 346,
+   "ctr": 0.008670520231213872,
+   "position": 19.335260115606935
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/boxing-fitness"
+   ],
+   "clicks": 2,
+   "impressions": 105,
+   "ctr": 0.01904761904761905,
+   "position": 10.571428571428571
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id"
+   ],
+   "clicks": 2,
+   "impressions": 134,
+   "ctr": 0.014925373134328358,
+   "position": 36.559701492537314
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/pondok-indah"
+   ],
+   "clicks": 2,
+   "impressions": 7,
+   "ctr": 0.2857142857142857,
+   "position": 5
+  },
+  {
+   "keys": [
+    "http://personalfitness.id/"
+   ],
+   "clicks": 1,
+   "impressions": 43,
+   "ctr": 0.023255813953488372,
+   "position": 2.0697674418604652
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/canggu"
+   ],
+   "clicks": 1,
+   "impressions": 37,
+   "ctr": 0.02702702702702703,
+   "position": 10.567567567567568
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/seminyak"
+   ],
+   "clicks": 1,
+   "impressions": 23,
+   "ctr": 0.043478260869565216,
+   "position": 15.26086956521739
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/boxing-fitness"
+   ],
+   "clicks": 1,
+   "impressions": 34,
+   "ctr": 0.029411764705882353,
+   "position": 8.794117647058822
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/guided-meditation"
+   ],
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 0.0625,
+   "position": 13
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/cilandak"
+   ],
+   "clicks": 1,
+   "impressions": 18,
+   "ctr": 0.05555555555555555,
+   "position": 10.61111111111111
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/east-jakarta"
+   ],
+   "clicks": 1,
+   "impressions": 19,
+   "ctr": 0.05263157894736842,
+   "position": 12.947368421052632
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/kuningan"
+   ],
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 0.5,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/north-jakarta"
+   ],
+   "clicks": 1,
+   "impressions": 9,
+   "ctr": 0.1111111111111111,
+   "position": 7.555555555555555
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/private-yoga"
+   ],
+   "clicks": 1,
+   "impressions": 108,
+   "ctr": 0.00925925925925926,
+   "position": 8.555555555555555
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/mat-pilates"
+   ],
+   "clicks": 1,
+   "impressions": 68,
+   "ctr": 0.014705882352941176,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/private-yoga"
+   ],
+   "clicks": 1,
+   "impressions": 75,
+   "ctr": 0.013333333333333334,
+   "position": 17.346666666666668
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access"
+   ],
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 0.3333333333333333,
+   "position": 34.333333333333336
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing"
+   ],
+   "clicks": 1,
+   "impressions": 8,
+   "ctr": 0.125,
+   "position": 7.625
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/villa-hotel-partners"
+   ],
+   "clicks": 1,
+   "impressions": 18,
+   "ctr": 0.05555555555555555,
+   "position": 32.77777777777778
+  },
+  {
+   "keys": [
+    "https://personalfitness.id/"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.6666666666666665
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 11.25
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/about"
+   ],
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 45.476190476190474
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/guided-meditation"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/mat-pilates"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/private-yoga"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 44.666666666666664
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/bali/uluwatu"
+   ],
+   "clicks": 0,
+   "impressions": 56,
+   "ctr": 0,
+   "position": 19.803571428571427
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/contact"
+   ],
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 7.666666666666667
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/contact#city=Jakarta&service=personal-training&programme=pack-10&participants=1"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/contact#city=Jakarta&service=personal-training&programme=pack-3&participants=1"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/contact#city=Jakarta&service=personal-training&programme=pack-5&participants=1"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/contact?city=Jakarta&area=kebon-jeruk"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 31.5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/contact?service=mat-pilates"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 55.666666666666664
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/faq"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 26.2
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/group-sessions"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 37.75
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/how-it-works"
+   ],
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 18.272727272727273
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/mitra-villa"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/solusi"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/solusi/agen-perjalanan"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.333333333333333
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/solusi/perusahaan"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 6.625
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/solusi/property-manager"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/solusi/remote-indonesia"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/id/solusi/retreat"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/central-jakarta"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 7.125
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/gondangdia"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/kebayoran"
+   ],
+   "clicks": 0,
+   "impressions": 38,
+   "ctr": 0,
+   "position": 23.394736842105264
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/kemang"
+   ],
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 34.054545454545455
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/mat-pilates"
+   ],
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 18.1875
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/menteng"
+   ],
+   "clicks": 0,
+   "impressions": 38,
+   "ctr": 0,
+   "position": 19.342105263157897
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/pluit"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 4.25
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/puri-indah"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/sunter"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 31.2
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/jakarta/west-jakarta"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/mobility-coaching"
+   ],
+   "clicks": 0,
+   "impressions": 48,
+   "ctr": 0,
+   "position": 12.1875
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/personal-training"
+   ],
+   "clicks": 0,
+   "impressions": 270,
+   "ctr": 0,
+   "position": 45.68518518518518
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/professional-standards"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/programmes"
+   ],
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 12.03125
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/refunds-rescheduling"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources"
+   ],
+   "clicks": 0,
+   "impressions": 554,
+   "ctr": 0,
+   "position": 16.386281588447652
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/can-a-yoga-teacher-come-to-my-villa-bali"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 8.125
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/can-i-get-a-personal-trainer-to-my-villa-bali"
+   ],
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 12.736842105263158
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/extra-people-and-pair-pricing-yoga-training-and-boxing"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session"
+   ],
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 20.44
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/how-villa-managers-add-wellness-revenue"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/jakarta-apartment-session"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/keep-training-routine-while-travelling"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 16.375
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-for-hotel-guests-bali"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes"
+   ],
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 40.5625
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates"
+   ],
+   "clicks": 0,
+   "impressions": 46,
+   "ctr": 0,
+   "position": 17.5
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates"
+   ],
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 7.428571428571429
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates"
+   ],
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 7.9743589743589745
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 14.666666666666666
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/private-boxing-fitness-at-home-what-pad-only-means"
+   ],
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 9.142857142857142
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/private-yoga-prices-in-bali-duration-travel-and-group-size"
+   ],
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 6.25
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/rainy-season-workout-bali"
+   ],
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 41.266666666666666
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/train-in-a-bali-villa"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 4.571428571428571
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/travel-training-weather-cancellation-changes"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 17.6
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay"
+   ],
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/what-a-travel-personal-trainer-does"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.25
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/what-your-quote-contains"
+   ],
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 12.375
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/yacht-crew-fitness-wellness"
+   ],
+   "clicks": 0,
+   "impressions": 30,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/yacht-personal-trainer-what-to-expect"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 8.857142857142858
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/resources/yacht-training-space-safety-checklist"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/safety"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/service-areas"
+   ],
+   "clicks": 0,
+   "impressions": 23,
+   "ctr": 0,
+   "position": 21.869565217391305
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/solutions"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 14.333333333333334
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/solutions/travel-agencies"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/team"
+   ],
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 12.857142857142858
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/terms"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/travel-personal-trainer"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 9.714285714285714
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/yacht-personal-trainer"
+   ],
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 17.666666666666668
+  },
+  {
+   "keys": [
+    "https://www.personalfitness.id/zumba-dance-fitness"
+   ],
+   "clicks": 0,
+   "impressions": 78,
+   "ctr": 0,
+   "position": 9.82051282051282
+  }
+ ]
+}

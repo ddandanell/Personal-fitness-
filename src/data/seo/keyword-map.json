@@ -2033,6 +2033,19 @@
       "secondary": [],
       "anchor": "personal trainer lokasi terpencil Indonesia untuk yacht, pulau dan estate",
       "hreflangPair": "/solutions/remote-indonesia"
+    },
+    "/resources/how-to-stay-fit-on-holiday-in-bali": {
+      "type": "support",
+      "money": false,
+      "status": "live",
+      "priority": "P3",
+      "primary": "how to stay fit on holiday in bali",
+      "secondary": [
+        "bali holiday fitness routine",
+        "active holiday bali villa",
+        "bali vacation fitness plan"
+      ],
+      "target": "/bali"
     }
   },
   "freedKeywords": [

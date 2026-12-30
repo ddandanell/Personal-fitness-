@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:47:51.697Z",
+  "generatedAt": "2026-12-30T00:24:54.221Z",
   "pages": [
     {
       "path": "/",
@@ -27,7 +27,7 @@
     },
     {
       "path": "/bali",
-      "mainWords": 1878,
+      "mainWords": 1892,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali",
       "localMinimum": true,
@@ -595,7 +595,7 @@
     },
     {
       "path": "/resources",
-      "mainWords": 1657,
+      "mainWords": 1703,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources",
       "localMinimum": false,
@@ -680,6 +680,14 @@
       "canonical": "https://www.personalfitness.id/resources/hotel-villa-yacht-training-space",
       "localMinimum": false,
       "primaryImage": "/images/editorial/hotel-villa-yacht-training-space.webp"
+    },
+    {
+      "path": "/resources/how-to-stay-fit-on-holiday-in-bali",
+      "mainWords": 2398,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/resources/how-to-stay-fit-on-holiday-in-bali",
+      "localMinimum": false,
+      "primaryImage": "/images/editorial/how-to-stay-fit-on-holiday-in-bali.webp"
     },
     {
       "path": "/resources/how-villa-managers-add-wellness-revenue",
@@ -1252,5 +1260,5 @@
   ],
   "locationPages": 41,
   "minimumLocationWords": 1154,
-  "uniquePrimaryImages": 112
+  "uniquePrimaryImages": 113
 }

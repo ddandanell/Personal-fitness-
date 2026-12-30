@@ -1,6 +1,6 @@
 {
  "about": "Next daily blog keywords, each locked to the money page it must lift. Take the first row whose status is \"next\", write it per docs/SEO_SYSTEM.md section 4, then set status to \"published\" and add the post to keyword-map.json as a support page with this target. Re-rank after each GSC report (scripts/seo/gsc-report.mjs). Language mix about 4 English to 1 Bahasa.",
- "updated": "2026-11-25",
+ "updated": "2026-12-30",
  "items": [
   {
    "rank": 1,
@@ -60,7 +60,7 @@
    "target": "/bali",
    "angle": "Holiday routine angle that links every Bali service from the hub.",
    "why": "P1 hub with no support guide",
-   "status": "next"
+   "status": "published"
   },
   {
    "rank": 7,
@@ -221,6 +221,36 @@
    "angle": "Bali rainy season starting: in-house private sessions at your villa, home or hotel keep you consistent when rain makes outdoor plans and gym trips hard; build a home routine and feel better through the wet months.",
    "why": "Founder topic for 25 Nov 2026 (seasonal: rainy season starting); supports P1 /bali/personal-training",
    "status": "published"
+  },
+  {
+   "rank": 24,
+   "id": "GSC-1230-01",
+   "keyword": "what to wear and bring to private yoga in jakarta",
+   "language": "en",
+   "target": "/jakarta/private-yoga",
+   "angle": "Practical preparation for a first apartment yoga class in Jakarta: clothing, personal items and what the instructor brings. Distinct from the space, access and pair-pricing guide.",
+   "why": "GSC 2026-12-30: \"private yoga class\" 16 impressions at position 7.3 and \"yoga private class\" 3 at 6.7 on /jakarta/private-yoga.",
+   "status": "next"
+  },
+  {
+   "rank": 25,
+   "id": "GSC-1230-02",
+   "keyword": "how to plan strength training around a busy jakarta work week",
+   "language": "en",
+   "target": "/jakarta/personal-training",
+   "angle": "Scheduling a strength pack around office hours, evening meetings and weekdays at home in Jakarta; link private strength training and the Jakarta personal trainer page.",
+   "why": "GSC 2026-12-30: \"strength training jakarta\" 2 impressions at position 19 and \"private fitness trainer\" 14 at 10.4 on /jakarta/personal-training.",
+   "status": "next"
+  },
+  {
+   "rank": 26,
+   "id": "GSC-1230-03",
+   "keyword": "group fitness session for friends sharing a bali villa",
+   "language": "en",
+   "target": "/group-sessions",
+   "angle": "How adult friends sharing a villa choose between a group session and personal packs, handle mixed fitness levels and confirm headcount.",
+   "why": "GSC 2026-12-30: \"small group personal training\" position 12.8 and \"group fitness classes\" position 7; reader question for the indexable group sessions page.",
+   "status": "next"
   }
  ],
  "dropped": [

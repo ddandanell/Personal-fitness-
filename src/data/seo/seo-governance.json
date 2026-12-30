@@ -2269,6 +2269,12 @@
       "seo_status": "redirected",
       "redirect_to": "/swimming",
       "publish_priority": 100
+    },
+    {
+      "path": "/resources/how-to-stay-fit-on-holiday-in-bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
     }
   ]
 }

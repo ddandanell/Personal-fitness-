@@ -777,6 +777,11 @@
       "primaryKeyword": "personal trainer lokasi terpencil indonesia",
       "role": "hub-or-service",
       "commercialOwner": "/id/solusi/remote-indonesia"
+    },
+    "/resources/how-to-stay-fit-on-holiday-in-bali": {
+      "primaryKeyword": "how to stay fit on holiday in bali",
+      "role": "supporting-guide",
+      "commercialOwner": "/bali"
     }
   }
 }

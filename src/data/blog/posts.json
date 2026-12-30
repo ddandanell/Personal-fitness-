@@ -1269,5 +1269,42 @@
       }
     ],
     "landingLabel": "yacht personal trainer"
+  },
+  {
+    "slug": "how-to-stay-fit-on-holiday-in-bali",
+    "briefId": "B040",
+    "title": "How to Stay Fit on Holiday in Bali: Plan Your Villa Week",
+    "description": "Learn how to stay fit on holiday in Bali with private strength, yoga and Pilates at your villa, around your day trips. Get a quote on WhatsApp.",
+    "date": "2026-12-30",
+    "primaryQuery": "how to stay fit on holiday in bali",
+    "service": "Private Strength Training",
+    "city": "Bali",
+    "landingPage": "/bali",
+    "image": "/images/editorial/how-to-stay-fit-on-holiday-in-bali.webp",
+    "imageAlt": "How to stay fit on holiday in Bali: an Indonesian trainer coaches a guest through a squat on a shaded villa terrace",
+    "bodyFile": "how-to-stay-fit-on-holiday-in-bali.md",
+    "faqs": [
+      {
+        "q": "Can beginners book private sessions during a Bali holiday?",
+        "a": "Yes. Tell us when you enquire that you are new to exercise or returning after a break. The instructor uses the opening minutes to see how you move and then sets the session to suit you. If you have an injury or a health condition that affects exercise, speak to your doctor before the trip."
+      },
+      {
+        "q": "Do I need to bring workout equipment to Bali?",
+        "a": "No. Our instructor brings the mats and portable equipment agreed in your written quote. Bring comfortable exercise clothing and, if you like, your own training shoes. If your villa already has equipment you would like to use, mention it in your enquiry so it can be considered before the quote is sent."
+      },
+      {
+        "q": "Can my partner join my sessions in Bali?",
+        "a": "Yes, for the services described in this guide. Personal packs are for one or two adults, and a second person adds Rp 250.000 per session. Three to ten adults can book a group session at a flat price for the group. Write down who will attend each date, because a villa's number of guests may differ from the number exercising."
+      },
+      {
+        "q": "Can I split one pack between Canggu and Ubud?",
+        "a": "You can request sessions at both addresses. Include each villa, the dates you will be there and your preferred times in the first enquiry. We confirm each location before sending the written quote. If you later change accommodation, tell us as soon as possible so the new address can be checked before the next session."
+      },
+      {
+        "q": "How do I confirm sessions before arriving in Bali?",
+        "a": "Send your area, service, preferred dates with a two-hour window and the number of people through WhatsApp or our contact page. We check availability and send a written quote. Your booking is confirmed after you accept that quote and follow its payment instructions. Enquiring does not require payment, and we reply between 08:00 and 20:00 Bali time."
+      }
+    ],
+    "landingLabel": "fitness trainer in Bali"
   }
 ]

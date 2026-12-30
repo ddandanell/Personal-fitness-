@@ -1,0 +1,4796 @@
+{
+ "date": "2026-12-30",
+ "minImpressions": 50,
+ "pages": [
+  {
+   "page": "/resources",
+   "impressions": 554,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 16.386281588447652,
+   "type": "utility",
+   "primary": "bali jakarta fitness guides"
+  },
+  {
+   "page": "/pricing",
+   "impressions": 346,
+   "clicks": 3,
+   "ctr": 0.008670520231213872,
+   "position": 19.335260115606935,
+   "type": "pricing",
+   "primary": "personal trainer bali price"
+  },
+  {
+   "page": "/",
+   "impressions": 297,
+   "clicks": 9,
+   "ctr": 0.030303030303030304,
+   "position": 21.235690235690235,
+   "type": "home",
+   "primary": "personal trainer at your villa or home Bali Jakarta"
+  },
+  {
+   "page": "/jakarta/personal-training",
+   "impressions": 289,
+   "clicks": 11,
+   "ctr": 0.03806228373702422,
+   "position": 16.491349480968857,
+   "type": "service-area",
+   "primary": "personal trainer jakarta"
+  },
+  {
+   "page": "/personal-training",
+   "impressions": 270,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 45.68518518518518,
+   "type": "service",
+   "primary": "private strength training at home"
+  },
+  {
+   "page": "/bali/personal-training",
+   "impressions": 209,
+   "clicks": 5,
+   "ctr": 0.023923444976076555,
+   "position": 18.425837320574164,
+   "type": "service-area",
+   "primary": "personal trainer bali"
+  },
+  {
+   "page": "/jakarta/boxing-fitness",
+   "impressions": 176,
+   "clicks": 7,
+   "ctr": 0.03977272727272727,
+   "position": 8.306818181818182,
+   "type": "service-area",
+   "primary": "private boxing jakarta"
+  },
+  {
+   "page": "/jakarta/south-jakarta",
+   "impressions": 141,
+   "clicks": 5,
+   "ctr": 0.03546099290780142,
+   "position": 10.680851063829786,
+   "type": "area",
+   "primary": "personal trainer jakarta selatan"
+  },
+  {
+   "page": "/bali",
+   "impressions": 138,
+   "clicks": 3,
+   "ctr": 0.021739130434782608,
+   "position": 28.166666666666668,
+   "type": "area",
+   "primary": "fitness trainer bali"
+  },
+  {
+   "page": "/id",
+   "impressions": 134,
+   "clicks": 2,
+   "ctr": 0.014925373134328358,
+   "position": 36.559701492537314,
+   "type": "home",
+   "primary": "personal trainer datang ke rumah"
+  },
+  {
+   "page": "/jakarta/private-yoga",
+   "impressions": 108,
+   "clicks": 1,
+   "ctr": 0.009259259259259259,
+   "position": 8.555555555555555,
+   "type": "service-area",
+   "primary": "private yoga jakarta"
+  },
+  {
+   "page": "/bali/boxing-fitness",
+   "impressions": 105,
+   "clicks": 2,
+   "ctr": 0.01904761904761905,
+   "position": 10.571428571428571,
+   "type": "service-area",
+   "primary": "private boxing bali"
+  },
+  {
+   "page": "/zumba-dance-fitness",
+   "impressions": 78,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9.82051282051282,
+   "type": "service",
+   "primary": "zumba and dance fitness at your villa"
+  },
+  {
+   "page": "/private-yoga",
+   "impressions": 75,
+   "clicks": 1,
+   "ctr": 0.013333333333333334,
+   "position": 17.346666666666668,
+   "type": "service",
+   "primary": "private yoga at home"
+  },
+  {
+   "page": "/jakarta",
+   "impressions": 69,
+   "clicks": 3,
+   "ctr": 0.043478260869565216,
+   "position": 8.956521739130434,
+   "type": "area",
+   "primary": "home fitness trainer jakarta"
+  },
+  {
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "impressions": 68,
+   "clicks": 6,
+   "ctr": 0.08823529411764706,
+   "position": 6.117647058823529,
+   "type": "support",
+   "primary": "berapa harga personal trainer ke rumah di jakarta"
+  },
+  {
+   "page": "/mat-pilates",
+   "impressions": 68,
+   "clicks": 1,
+   "ctr": 0.014705882352941176,
+   "position": 10,
+   "type": "service",
+   "primary": "private mat pilates at home"
+  },
+  {
+   "page": "/jakarta/kelapa-gading",
+   "impressions": 62,
+   "clicks": 6,
+   "ctr": 0.0967741935483871,
+   "position": 20.306451612903224,
+   "type": "area",
+   "primary": "personal trainer kelapa gading"
+  },
+  {
+   "page": "/bali/uluwatu",
+   "impressions": 56,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 19.803571428571427,
+   "type": "area",
+   "primary": "personal trainer uluwatu"
+  },
+  {
+   "page": "/jakarta/kemang",
+   "impressions": 55,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 34.054545454545455,
+   "type": "area",
+   "primary": "personal trainer kemang"
+  },
+  {
+   "page": "/mobility-coaching",
+   "impressions": 48,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.1875,
+   "type": "service",
+   "primary": "assisted stretching at home"
+  },
+  {
+   "page": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+   "impressions": 46,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 17.5,
+   "type": "support",
+   "primary": "canggu villa training access"
+  },
+  {
+   "page": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+   "impressions": 39,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 7.9743589743589745,
+   "type": "support",
+   "primary": "ubud villa session access"
+  },
+  {
+   "page": "/jakarta/kebayoran",
+   "impressions": 38,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 23.394736842105264,
+   "type": "area",
+   "primary": "personal trainer kebayoran"
+  },
+  {
+   "page": "/jakarta/menteng",
+   "impressions": 38,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 19.342105263157897,
+   "type": "area",
+   "primary": "personal trainer menteng"
+  },
+  {
+   "page": "/bali/canggu",
+   "impressions": 37,
+   "clicks": 1,
+   "ctr": 0.02702702702702703,
+   "position": 10.567567567567568,
+   "type": "area",
+   "primary": "personal trainer canggu"
+  },
+  {
+   "page": "/boxing-fitness",
+   "impressions": 34,
+   "clicks": 1,
+   "ctr": 0.029411764705882353,
+   "position": 8.794117647058822,
+   "type": "service",
+   "primary": "private boxing lessons at home"
+  },
+  {
+   "page": "/programmes",
+   "impressions": 32,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.03125,
+   "type": "pricing",
+   "primary": "personal training packages bali"
+  },
+  {
+   "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+   "impressions": 32,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 40.5625,
+   "type": "support",
+   "primary": "in-villa training session bali"
+  },
+  {
+   "page": "/resources/yacht-crew-fitness-wellness",
+   "impressions": 30,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 11,
+   "type": "support",
+   "primary": "yacht crew fitness and wellness"
+  },
+  {
+   "page": "/contact",
+   "impressions": 26,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 15.73076923076923,
+   "type": "conversion",
+   "primary": "contact personalfitness.id whatsapp"
+  },
+  {
+   "page": "/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
+   "impressions": 25,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 20.44,
+   "type": "support",
+   "primary": "first home training session jakarta"
+  },
+  {
+   "page": "/bali/seminyak",
+   "impressions": 23,
+   "clicks": 1,
+   "ctr": 0.043478260869565216,
+   "position": 15.26086956521739,
+   "type": "area",
+   "primary": "personal trainer seminyak"
+  },
+  {
+   "page": "/service-areas",
+   "impressions": 23,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 21.869565217391305,
+   "type": "hub",
+   "primary": "areas we cover bali jakarta"
+  },
+  {
+   "page": "/how-it-works",
+   "impressions": 22,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 18.272727272727273,
+   "type": "conversion",
+   "primary": "how to book a personal trainer at home"
+  },
+  {
+   "page": "/about",
+   "impressions": 21,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 45.476190476190474,
+   "type": "utility",
+   "primary": "about personalfitness.id"
+  },
+  {
+   "page": "/team",
+   "impressions": 21,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.857142857142858,
+   "type": "utility",
+   "primary": "PersonalFitness.id team"
+  },
+  {
+   "page": "/jakarta/east-jakarta",
+   "impressions": 19,
+   "clicks": 1,
+   "ctr": 0.05263157894736842,
+   "position": 12.947368421052632,
+   "type": "area",
+   "primary": "personal trainer jakarta timur"
+  },
+  {
+   "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+   "impressions": 19,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.736842105263158,
+   "type": "support",
+   "primary": "can I get a personal trainer to my villa in Bali"
+  },
+  {
+   "page": "/jakarta/cilandak",
+   "impressions": 18,
+   "clicks": 1,
+   "ctr": 0.05555555555555555,
+   "position": 10.61111111111111,
+   "type": "area",
+   "primary": "personal trainer cilandak"
+  },
+  {
+   "page": "/villa-hotel-partners",
+   "impressions": 18,
+   "clicks": 1,
+   "ctr": 0.05555555555555555,
+   "position": 32.77777777777778,
+   "type": "partners",
+   "primary": "villa wellness partner programme bali"
+  },
+  {
+   "page": "/guided-meditation",
+   "impressions": 16,
+   "clicks": 1,
+   "ctr": 0.0625,
+   "position": 13,
+   "type": "service",
+   "primary": "private meditation sessions at home"
+  },
+  {
+   "page": "/jakarta/mat-pilates",
+   "impressions": 16,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 18.1875,
+   "type": "service-area",
+   "primary": "private pilates jakarta"
+  },
+  {
+   "page": "/resources/what-your-quote-contains",
+   "impressions": 16,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.375,
+   "type": "support",
+   "primary": "personal training quote"
+  },
+  {
+   "page": "/resources/rainy-season-workout-bali",
+   "impressions": 15,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 41.266666666666666,
+   "type": "support",
+   "primary": "rainy season workout bali"
+  },
+  {
+   "page": "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+   "impressions": 15,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 25,
+   "type": "support",
+   "primary": "how many sessions 2 3 4 week stay"
+  },
+  {
+   "page": "/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates",
+   "impressions": 14,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 7.428571428571429,
+   "type": "support",
+   "primary": "petitenget seminyak villa sessions"
+  },
+  {
+   "page": "/resources/private-boxing-fitness-at-home-what-pad-only-means",
+   "impressions": 14,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9.142857142857142,
+   "type": "support",
+   "primary": "what pad-only boxing means"
+  },
+  {
+   "page": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+   "impressions": 12,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6.25,
+   "type": "support",
+   "primary": "what changes the price of private yoga"
+  },
+  {
+   "page": "/yacht-personal-trainer",
+   "impressions": 12,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 17.666666666666668,
+   "type": "service",
+   "primary": "yacht personal trainer"
+  },
+  {
+   "page": "/faq",
+   "impressions": 10,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 26.2,
+   "type": "conversion",
+   "primary": "personal trainer bali jakarta faq"
+  },
+  {
+   "page": "/resources/travel-training-weather-cancellation-changes",
+   "impressions": 10,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 17.6,
+   "type": "support",
+   "primary": "travel training weather and cancellation"
+  },
+  {
+   "page": "/jakarta/north-jakarta",
+   "impressions": 9,
+   "clicks": 1,
+   "ctr": 0.1111111111111111,
+   "position": 7.555555555555555,
+   "type": "area",
+   "primary": "personal trainer jakarta utara"
+  },
+  {
+   "page": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+   "impressions": 8,
+   "clicks": 1,
+   "ctr": 0.125,
+   "position": 7.625,
+   "type": "support",
+   "primary": "yoga in a jakarta apartment"
+  },
+  {
+   "page": "/id/solusi/perusahaan",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6.625,
+   "type": "service",
+   "primary": "program wellness perusahaan jakarta"
+  },
+  {
+   "page": "/jakarta/central-jakarta",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 7.125,
+   "type": "area",
+   "primary": "personal trainer jakarta pusat"
+  },
+  {
+   "page": "/jakarta/pluit",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 4.25,
+   "type": "area",
+   "primary": "personal trainer pluit"
+  },
+  {
+   "page": "/resources/can-a-yoga-teacher-come-to-my-villa-bali",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 8.125,
+   "type": "support",
+   "primary": "can a yoga teacher come to my villa in bali"
+  },
+  {
+   "page": "/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 8.5,
+   "type": "support",
+   "primary": "extra-person pair pricing"
+  },
+  {
+   "page": "/resources/keep-training-routine-while-travelling",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 16.375,
+   "type": "support",
+   "primary": "keep training routine while travelling"
+  },
+  {
+   "page": "/jakarta/pondok-indah",
+   "impressions": 7,
+   "clicks": 2,
+   "ctr": 0.2857142857142857,
+   "position": 5,
+   "type": "area",
+   "primary": "personal trainer pondok indah"
+  },
+  {
+   "page": "/resources/train-in-a-bali-villa",
+   "impressions": 7,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 4.571428571428571,
+   "type": "support",
+   "primary": "how to set up a villa for a workout"
+  },
+  {
+   "page": "/resources/yacht-personal-trainer-what-to-expect",
+   "impressions": 7,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 8.857142857142858,
+   "type": "support",
+   "primary": "yacht personal trainer what to expect"
+  },
+  {
+   "page": "/travel-personal-trainer",
+   "impressions": 7,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9.714285714285714,
+   "type": "service",
+   "primary": "travel personal trainer"
+  },
+  {
+   "page": "/jakarta/puri-indah",
+   "impressions": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6,
+   "type": "area",
+   "primary": "personal trainer puri indah"
+  },
+  {
+   "page": "/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
+   "impressions": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 14.666666666666666,
+   "type": "support",
+   "primary": "uluwatu bukit trainer"
+  },
+  {
+   "page": "/solutions",
+   "impressions": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 14.333333333333334,
+   "type": "hub",
+   "primary": "fitness and wellness solutions Indonesia"
+  },
+  {
+   "page": "/jakarta/sunter",
+   "impressions": 5,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 31.2,
+   "type": "area",
+   "primary": "personal trainer sunter"
+  },
+  {
+   "page": "/group-sessions",
+   "impressions": 4,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 37.75,
+   "type": "service",
+   "primary": "group fitness session villa Bali"
+  },
+  {
+   "page": "/resources/what-a-travel-personal-trainer-does",
+   "impressions": 4,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 13.25,
+   "type": "support",
+   "primary": "what a travel personal trainer does"
+  },
+  {
+   "page": "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
+   "impressions": 3,
+   "clicks": 1,
+   "ctr": 0.3333333333333333,
+   "position": 34.333333333333336,
+   "type": "support",
+   "primary": "south jakarta lobby access home trainer"
+  },
+  {
+   "page": "/bali/private-yoga",
+   "impressions": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44.666666666666664,
+   "type": "service-area",
+   "primary": "private yoga bali"
+  },
+  {
+   "page": "/id/solusi/agen-perjalanan",
+   "impressions": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6.333333333333333,
+   "type": "service",
+   "primary": "mitra wellness agen perjalanan bali"
+  },
+  {
+   "page": "/resources/yacht-training-space-safety-checklist",
+   "impressions": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 58,
+   "type": "support",
+   "primary": "yacht training space checklist"
+  },
+  {
+   "page": "/jakarta/kuningan",
+   "impressions": 2,
+   "clicks": 1,
+   "ctr": 0.5,
+   "position": 4,
+   "type": "area",
+   "primary": "personal trainer kuningan"
+  },
+  {
+   "page": "/id/solusi/property-manager",
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6.5,
+   "type": "partners",
+   "primary": "mitra wellness pengelola properti bali"
+  },
+  {
+   "page": "/id/solusi/remote-indonesia",
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 5.5,
+   "type": "service",
+   "primary": "personal trainer lokasi terpencil indonesia"
+  },
+  {
+   "page": "/jakarta/west-jakarta",
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 10.5,
+   "type": "area",
+   "primary": "personal trainer jakarta barat"
+  },
+  {
+   "page": "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 8,
+   "type": "support",
+   "primary": "mat vs reformer pilates price"
+  },
+  {
+   "page": "/bali/guided-meditation",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6,
+   "type": "service-area",
+   "primary": "guided meditation bali"
+  },
+  {
+   "page": "/bali/mat-pilates",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 8,
+   "type": "service-area",
+   "primary": "private pilates bali"
+  },
+  {
+   "page": "/id/mitra-villa",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 3,
+   "type": "partners",
+   "primary": "program mitra villa bali"
+  },
+  {
+   "page": "/id/solusi",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 7,
+   "type": "hub",
+   "primary": "solusi kebugaran wellness indonesia"
+  },
+  {
+   "page": "/id/solusi/retreat",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 58,
+   "type": "service",
+   "primary": "tim fitness retreat bali"
+  },
+  {
+   "page": "/jakarta/gondangdia",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9,
+   "type": "area",
+   "primary": "personal trainer gondangdia"
+  },
+  {
+   "page": "/professional-standards",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 5,
+   "type": "utility",
+   "primary": "private trainer vetting Bali"
+  },
+  {
+   "page": "/refunds-rescheduling",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 81,
+   "type": "utility",
+   "primary": "personal training cancellation policy"
+  },
+  {
+   "page": "/resources/how-villa-managers-add-wellness-revenue",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 4,
+   "type": "support",
+   "primary": "how villa managers add wellness revenue"
+  },
+  {
+   "page": "/resources/jakarta-apartment-session",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 85,
+   "type": "support",
+   "primary": "jakarta apartment training lobby"
+  },
+  {
+   "page": "/resources/personal-trainer-for-hotel-guests-bali",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9,
+   "type": "support",
+   "primary": "personal trainer for hotel guests bali"
+  },
+  {
+   "page": "/safety",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 53,
+   "type": "utility",
+   "primary": "private session safety"
+  },
+  {
+   "page": "/solutions/travel-agencies",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 20,
+   "type": "service",
+   "primary": "travel agency wellness partner Bali"
+  },
+  {
+   "page": "/terms",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 2,
+   "type": "utility",
+   "primary": "PersonalFitness.id service terms"
+  }
+ ],
+ "rewrite": [
+  {
+   "page": "/jakarta/private-yoga",
+   "impressions": 108,
+   "clicks": 1,
+   "ctr": 0.009259259259259259,
+   "position": 8.555555555555555,
+   "type": "service-area",
+   "primary": "private yoga jakarta"
+  },
+  {
+   "page": "/zumba-dance-fitness",
+   "impressions": 78,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9.82051282051282,
+   "type": "service",
+   "primary": "zumba and dance fitness at your villa"
+  },
+  {
+   "page": "/mat-pilates",
+   "impressions": 68,
+   "clicks": 1,
+   "ctr": 0.014705882352941176,
+   "position": 10,
+   "type": "service",
+   "primary": "private mat pilates at home"
+  }
+ ],
+ "watch": [
+  {
+   "page": "/personal-training",
+   "impressions": 270,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 45.68518518518518,
+   "type": "service",
+   "primary": "private strength training at home"
+  },
+  {
+   "page": "/bali/uluwatu",
+   "impressions": 56,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 19.803571428571427,
+   "type": "area",
+   "primary": "personal trainer uluwatu"
+  },
+  {
+   "page": "/jakarta/kemang",
+   "impressions": 55,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 34.054545454545455,
+   "type": "area",
+   "primary": "personal trainer kemang"
+  },
+  {
+   "page": "/mobility-coaching",
+   "impressions": 48,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.1875,
+   "type": "service",
+   "primary": "assisted stretching at home"
+  },
+  {
+   "page": "/jakarta/kebayoran",
+   "impressions": 38,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 23.394736842105264,
+   "type": "area",
+   "primary": "personal trainer kebayoran"
+  },
+  {
+   "page": "/jakarta/menteng",
+   "impressions": 38,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 19.342105263157897,
+   "type": "area",
+   "primary": "personal trainer menteng"
+  },
+  {
+   "page": "/programmes",
+   "impressions": 32,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12.03125,
+   "type": "pricing",
+   "primary": "personal training packages bali"
+  },
+  {
+   "page": "/service-areas",
+   "impressions": 23,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 21.869565217391305,
+   "type": "hub",
+   "primary": "areas we cover bali jakarta"
+  },
+  {
+   "page": "/jakarta/mat-pilates",
+   "impressions": 16,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 18.1875,
+   "type": "service-area",
+   "primary": "private pilates jakarta"
+  },
+  {
+   "page": "/yacht-personal-trainer",
+   "impressions": 12,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 17.666666666666668,
+   "type": "service",
+   "primary": "yacht personal trainer"
+  },
+  {
+   "page": "/id/solusi/perusahaan",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6.625,
+   "type": "service",
+   "primary": "program wellness perusahaan jakarta"
+  },
+  {
+   "page": "/jakarta/central-jakarta",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 7.125,
+   "type": "area",
+   "primary": "personal trainer jakarta pusat"
+  },
+  {
+   "page": "/jakarta/pluit",
+   "impressions": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 4.25,
+   "type": "area",
+   "primary": "personal trainer pluit"
+  },
+  {
+   "page": "/travel-personal-trainer",
+   "impressions": 7,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 9.714285714285714,
+   "type": "service",
+   "primary": "travel personal trainer"
+  },
+  {
+   "page": "/jakarta/puri-indah",
+   "impressions": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 6,
+   "type": "area",
+   "primary": "personal trainer puri indah"
+  },
+  {
+   "page": "/solutions",
+   "impressions": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 14.333333333333334,
+   "type": "hub",
+   "primary": "fitness and wellness solutions Indonesia"
+  },
+  {
+   "page": "/jakarta/sunter",
+   "impressions": 5,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 31.2,
+   "type": "area",
+   "primary": "personal trainer sunter"
+  }
+ ],
+ "striking": [
+  {
+   "query": "yacht fitness",
+   "page": "/resources/yacht-crew-fitness-wellness",
+   "moneyPage": "/yacht-personal-trainer",
+   "impressions": 21,
+   "position": 13.047619047619047
+  },
+  {
+   "query": "zumba classes near me only for ladies",
+   "page": "/zumba-dance-fitness",
+   "moneyPage": "/zumba-dance-fitness",
+   "impressions": 21,
+   "position": 10.142857142857142
+  },
+  {
+   "query": "boxing classes near me",
+   "page": "/bali/boxing-fitness",
+   "moneyPage": "/bali/boxing-fitness",
+   "impressions": 16,
+   "position": 9.3125
+  },
+  {
+   "query": "private yoga class",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 16,
+   "position": 7.3125
+  },
+  {
+   "query": "private boxing",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 15,
+   "position": 6.333333333333333
+  },
+  {
+   "query": "zumba classes near me free",
+   "page": "/zumba-dance-fitness",
+   "moneyPage": "/zumba-dance-fitness",
+   "impressions": 15,
+   "position": 8.733333333333334
+  },
+  {
+   "query": "private fitness trainer",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 14,
+   "position": 10.428571428571429
+  },
+  {
+   "query": "personal trainer pererenan",
+   "page": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+   "moneyPage": "/bali/canggu",
+   "impressions": 12,
+   "position": 11.166666666666666
+  },
+  {
+   "query": "private yoga",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 12,
+   "position": 15.166666666666666
+  },
+  {
+   "query": "boxing classes near me",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 11,
+   "position": 8.272727272727273
+  },
+  {
+   "query": "personal trainer near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 11,
+   "position": 14.636363636363637
+  },
+  {
+   "query": "be more kemang",
+   "page": "/jakarta/kemang",
+   "moneyPage": "/jakarta/kemang",
+   "impressions": 9,
+   "position": 9.444444444444445
+  },
+  {
+   "query": "private yoga jakarta",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 9,
+   "position": 5.444444444444445
+  },
+  {
+   "query": "gym near me zumba",
+   "page": "/zumba-dance-fitness",
+   "moneyPage": "/zumba-dance-fitness",
+   "impressions": 7,
+   "position": 9.714285714285714
+  },
+  {
+   "query": "personal trainer jakarta selatan",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 7,
+   "position": 8.571428571428571
+  },
+  {
+   "query": "personal trainer ubud",
+   "page": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+   "moneyPage": "/bali/ubud",
+   "impressions": 7,
+   "position": 14.285714285714286
+  },
+  {
+   "query": "ladies zumba classes near me",
+   "page": "/zumba-dance-fitness",
+   "moneyPage": "/zumba-dance-fitness",
+   "impressions": 6,
+   "position": 6.5
+  },
+  {
+   "query": "personal trainer canggu",
+   "page": "/bali/canggu",
+   "moneyPage": "/bali/canggu",
+   "impressions": 6,
+   "position": 20
+  },
+  {
+   "query": "privat boxing",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 6,
+   "position": 8.833333333333332
+  },
+  {
+   "query": "private boxing",
+   "page": "/bali/boxing-fitness",
+   "moneyPage": "/bali/boxing-fitness",
+   "impressions": 6,
+   "position": 6.5
+  },
+  {
+   "query": "zumba classes near me",
+   "page": "/zumba-dance-fitness",
+   "moneyPage": "/zumba-dance-fitness",
+   "impressions": 6,
+   "position": 7.5
+  },
+  {
+   "query": "personal trainer jakarta",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 5,
+   "position": 19.4
+  },
+  {
+   "query": "boxing jakarta",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 5,
+   "position": 12.2
+  },
+  {
+   "query": "personal trainer jakarta",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 5,
+   "position": 16.6
+  },
+  {
+   "query": "personal trainer pererenan",
+   "page": "/bali/canggu",
+   "moneyPage": "/bali/canggu",
+   "impressions": 5,
+   "position": 9.6
+  },
+  {
+   "query": "yachts+workout",
+   "page": "/resources/yacht-crew-fitness-wellness",
+   "moneyPage": "/yacht-personal-trainer",
+   "impressions": 5,
+   "position": 8.6
+  },
+  {
+   "query": "kickboxing for homeowners",
+   "page": "/boxing-fitness",
+   "moneyPage": "/boxing-fitness",
+   "impressions": 4,
+   "position": 5
+  },
+  {
+   "query": "personal trainer home visit",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 4,
+   "position": 6.5
+  },
+  {
+   "query": "private trainer",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 4,
+   "position": 10.5
+  },
+  {
+   "query": "boxing classes",
+   "page": "/boxing-fitness",
+   "moneyPage": "/boxing-fitness",
+   "impressions": 3,
+   "position": 18
+  },
+  {
+   "query": "boxing private",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 3,
+   "position": 7.333333333333333
+  },
+  {
+   "query": "gym personal trainer",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 3,
+   "position": 11.333333333333334
+  },
+  {
+   "query": "jasa personal trainer",
+   "page": "/jakarta/east-jakarta",
+   "moneyPage": "/jakarta/east-jakarta",
+   "impressions": 3,
+   "position": 11.333333333333334
+  },
+  {
+   "query": "kave private fitness studio south jakarta city",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 3,
+   "position": 8.666666666666668
+  },
+  {
+   "query": "personal trainer ke rumah",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 3,
+   "position": 8
+  },
+  {
+   "query": "private trainer near me",
+   "page": "/jakarta/kemang",
+   "moneyPage": "/jakarta/kemang",
+   "impressions": 3,
+   "position": 15
+  },
+  {
+   "query": "yoga private class",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 3,
+   "position": 6.666666666666667
+  },
+  {
+   "query": "privat boxing",
+   "page": "/boxing-fitness",
+   "moneyPage": "/boxing-fitness",
+   "impressions": 2,
+   "position": 5.5
+  },
+  {
+   "query": "adult workout classes near me",
+   "page": "/jakarta/cilandak",
+   "moneyPage": "/jakarta/cilandak",
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "query": "boxing training near me",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 2,
+   "position": 9
+  },
+  {
+   "query": "core private training barito",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 2,
+   "position": 7.5
+  },
+  {
+   "query": "home personal trainer",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "query": "house of boxing jakarta",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 2,
+   "position": 8.5
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "page": "/programmes",
+   "moneyPage": "/programmes",
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "query": "personal fitness",
+   "page": "/id",
+   "moneyPage": "/id",
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "query": "personal trainer pererenan",
+   "page": "/bali",
+   "moneyPage": "/bali",
+   "impressions": 2,
+   "position": 17
+  },
+  {
+   "query": "personal trainer pererenan",
+   "page": "/bali/uluwatu",
+   "moneyPage": "/bali/uluwatu",
+   "impressions": 2,
+   "position": 19
+  },
+  {
+   "query": "personal training price",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "query": "personally trained",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 2,
+   "position": 11
+  },
+  {
+   "query": "price workout",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 2,
+   "position": 20
+  },
+  {
+   "query": "privat boxing",
+   "page": "/bali/boxing-fitness",
+   "moneyPage": "/bali/boxing-fitness",
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "query": "privat yoga",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 2,
+   "position": 11
+  },
+  {
+   "query": "private gym instructor near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "query": "private mat pilates",
+   "page": "/mat-pilates",
+   "moneyPage": "/mat-pilates",
+   "impressions": 2,
+   "position": 6.5
+  },
+  {
+   "query": "private strength training",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 9.5
+  },
+  {
+   "query": "private trainer near me",
+   "page": "/jakarta/central-jakarta",
+   "moneyPage": "/jakarta/central-jakarta",
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "query": "private trainer near me",
+   "page": "/jakarta/kebayoran",
+   "moneyPage": "/jakarta/kebayoran",
+   "impressions": 2,
+   "position": 18
+  },
+  {
+   "query": "private training",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 12
+  },
+  {
+   "query": "private yoga class",
+   "page": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "query": "strength training jakarta",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 19
+  },
+  {
+   "query": "workout price",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "query": "yacht fitness",
+   "page": "/resources/yacht-personal-trainer-what-to-expect",
+   "moneyPage": "/yacht-personal-trainer",
+   "impressions": 2,
+   "position": 13
+  },
+  {
+   "query": "yoga private",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 2,
+   "position": 6.5
+  },
+  {
+   "query": "personal trainer near me",
+   "page": "/jakarta/north-jakarta",
+   "moneyPage": "/jakarta/north-jakarta",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "\"citywide24.com\"",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "360 move uluwatu",
+   "page": "/bali/uluwatu",
+   "moneyPage": "/bali/uluwatu",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "alluring trainer near me",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "alluring trainer near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "at my hotel",
+   "page": "/mat-pilates",
+   "moneyPage": "/mat-pilates",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "average price of a personal trainer",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "bali exercise",
+   "page": "/bali",
+   "moneyPage": "/bali",
+   "impressions": 1,
+   "position": 17
+  },
+  {
+   "query": "bali personal trainer",
+   "page": "/bali/personal-training",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "bali private yoga",
+   "page": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+   "moneyPage": "/bali/private-yoga",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "be more indonesia - menteng central jakarta city",
+   "page": "/jakarta/menteng",
+   "moneyPage": "/jakarta/menteng",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "berapa harga personal trainer",
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "moneyPage": "/id/harga",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "biaya",
+   "page": "/id",
+   "moneyPage": "/id",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "moneyPage": "/id/harga",
+   "impressions": 1,
+   "position": 16
+  },
+  {
+   "query": "boxing class bali",
+   "page": "/bali/boxing-fitness",
+   "moneyPage": "/bali/boxing-fitness",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "boxing denpasar",
+   "page": "/bali/boxing-fitness",
+   "moneyPage": "/bali/boxing-fitness",
+   "impressions": 1,
+   "position": 20
+  },
+  {
+   "query": "boxing gym",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "boxing gym jakarta",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "boxing gym rent",
+   "page": "/boxing-fitness",
+   "moneyPage": "/boxing-fitness",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "boxing house",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "boxing personal trainer",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "boxing private",
+   "page": "/boxing-fitness",
+   "moneyPage": "/boxing-fitness",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "brainy stretch near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "cheap personal trainer",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "check for me",
+   "page": "/bali/personal-training",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "concierge weight loss coach near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "credible mobility near me",
+   "page": "/mobility-coaching",
+   "moneyPage": "/mobility-coaching",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "diastasis recti personal trainer near me",
+   "page": "/bali",
+   "moneyPage": "/bali",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "fitness indonesia",
+   "page": "/solutions",
+   "moneyPage": "/solutions",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "fitness trainer near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 16
+  },
+  {
+   "query": "go workout bali",
+   "page": "/bali/uluwatu",
+   "moneyPage": "/bali/uluwatu",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "group fitness classes",
+   "page": "/group-sessions",
+   "moneyPage": "/group-sessions",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "gym boxing",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "gym coach near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "gym instructor near me",
+   "page": "/jakarta/kelapa-gading",
+   "moneyPage": "/jakarta/kelapa-gading",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "gym kebayoran lama",
+   "page": "/jakarta/kebayoran",
+   "moneyPage": "/jakarta/kebayoran",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "gym pribadi",
+   "page": "/jakarta/kebayoran",
+   "moneyPage": "/jakarta/kebayoran",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "gym trainer home service",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "gym trainer home service",
+   "page": "/personal-training",
+   "moneyPage": "/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "gym with personal trainer",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "harga personal trainer jakarta",
+   "page": "/jakarta/kebayoran",
+   "moneyPage": "/jakarta/kebayoran",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "harga personal trainer jakarta",
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "moneyPage": "/id/harga",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "hire personal trainer",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "home gym cilandak",
+   "page": "/jakarta/cilandak",
+   "moneyPage": "/jakarta/cilandak",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "home personal trainer",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "home personal trainer near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "how about in indonesia",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "how much for a trainer",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "hulking private near me",
+   "page": "/mobility-coaching",
+   "moneyPage": "/mobility-coaching",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "hushed trainer near me",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "in jakarta",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "instinctive routine near me",
+   "page": "/jakarta/cilandak",
+   "moneyPage": "/jakarta/cilandak",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "jakarta selatan",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "jasa personal trainer gym",
+   "page": "/id",
+   "moneyPage": "/id",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "jasa personal trainer gym",
+   "page": "/jakarta/east-jakarta",
+   "moneyPage": "/jakarta/east-jakarta",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "kisaran harga berapa",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "knowledgeable strength near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "loose personal near me",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "mitra wellness",
+   "page": "/id/solusi/agen-perjalanan",
+   "moneyPage": "/id/solusi/agen-perjalanan",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "mobility coaches",
+   "page": "/mobility-coaching",
+   "moneyPage": "/mobility-coaching",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "more",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "package pricing",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "personal boxing trainer",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "personal fitness",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "personal fitness trainer",
+   "page": "/bali/personal-training",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "personal fitness trainer in bali",
+   "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "personal karyoca",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "personal pilates",
+   "page": "/mat-pilates",
+   "moneyPage": "/mat-pilates",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "personal stretching coach near me",
+   "page": "/mobility-coaching",
+   "moneyPage": "/mobility-coaching",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "personal trainer at home",
+   "page": "/personal-training",
+   "moneyPage": "/personal-training",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "personal trainer canggu",
+   "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 17
+  },
+  {
+   "query": "personal trainer gym",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "personal trainer home gym",
+   "page": "/bali/personal-training",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "personal trainer home gym",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "personal trainer home visit",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "personal trainer home visit",
+   "page": "/jakarta/north-jakarta",
+   "moneyPage": "/jakarta/north-jakarta",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "personal trainer home visits",
+   "page": "/personal-training",
+   "moneyPage": "/personal-training",
+   "impressions": 1,
+   "position": 18
+  },
+  {
+   "query": "personal trainer jakarta",
+   "page": "/jakarta/central-jakarta",
+   "moneyPage": "/jakarta/central-jakarta",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "personal trainer jakarta",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "personal trainer jakarta selatan",
+   "page": "/id/solusi/perusahaan",
+   "moneyPage": "/id/solusi/perusahaan",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "personal trainer near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "personal trainer packages",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "personal trainer price",
+   "page": "/bali/uluwatu",
+   "moneyPage": "/bali/uluwatu",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "personal trainer price",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "personal trainer private gym",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "personal trainer sessions",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "personal trainer vicino a me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "personal trainers near me",
+   "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "personal training services",
+   "page": "/personal-training",
+   "moneyPage": "/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "personal yoga studio",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "physical coach",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 13
+  },
+  {
+   "query": "physical therapy personal trainer",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "pilates mat classes near me",
+   "page": "/jakarta/mat-pilates",
+   "moneyPage": "/jakarta/mat-pilates",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "powerful coordination near me",
+   "page": "/personal-training",
+   "moneyPage": "/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "price workout ticket",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "private boxing",
+   "page": "/boxing-fitness",
+   "moneyPage": "/boxing-fitness",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "private boxing trainer",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "private boxing training",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "private fitness",
+   "page": "/id",
+   "moneyPage": "/id",
+   "impressions": 1,
+   "position": 20
+  },
+  {
+   "query": "private fitness",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "private fitness coaching",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "private fitness delivery",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "private fitness trainer",
+   "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "moneyPage": "/id/harga",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "private fitness training",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "private gym",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "private gym room",
+   "page": "/jakarta/boxing-fitness",
+   "moneyPage": "/jakarta/boxing-fitness",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "private pilates",
+   "page": "/mat-pilates",
+   "moneyPage": "/mat-pilates",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "private pt near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "private pt near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "private trainer",
+   "page": "/bali",
+   "moneyPage": "/bali",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "private trainer near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 18
+  },
+  {
+   "query": "private workout",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "private yoga instructor near me",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "pt coach near me",
+   "page": "/bali",
+   "moneyPage": "/bali",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "pt sessions near me",
+   "page": "/jakarta/kelapa-gading",
+   "moneyPage": "/jakarta/kelapa-gading",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "scrawny coach near me",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "small group personal training",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "smoggy trainer near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "south jakarta",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "standing substitution near me",
+   "page": "/jakarta",
+   "moneyPage": "/jakarta",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "strength and conditioning near me",
+   "page": "/jakarta/personal-training",
+   "moneyPage": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "synonymous trainer near me",
+   "page": "/bali/personal-training",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "tense trainer near me",
+   "page": "/jakarta/south-jakarta",
+   "moneyPage": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "travel weather workout",
+   "page": "/resources/travel-training-weather-cancellation-changes",
+   "moneyPage": "/travel-personal-trainer",
+   "impressions": 1,
+   "position": 19
+  },
+  {
+   "query": "travel workout error",
+   "page": "/resources/travel-training-weather-cancellation-changes",
+   "moneyPage": "/travel-personal-trainer",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "trip trainer online",
+   "page": "/travel-personal-trainer",
+   "moneyPage": "/travel-personal-trainer",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "weather workout insurance",
+   "page": "/resources/rainy-season-workout-bali",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "weather workout price",
+   "page": "/resources/rainy-season-workout-bali",
+   "moneyPage": "/bali/personal-training",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "website personal trainer",
+   "page": "/",
+   "moneyPage": "/",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "weight loss",
+   "page": "/bali/uluwatu",
+   "moneyPage": "/bali/uluwatu",
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "query": "what's cheapest",
+   "page": "/private-yoga",
+   "moneyPage": "/private-yoga",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "yak fitness price",
+   "page": "/pricing",
+   "moneyPage": "/pricing",
+   "impressions": 1,
+   "position": 19
+  },
+  {
+   "query": "yoga cilandak",
+   "page": "/jakarta/cilandak",
+   "moneyPage": "/jakarta/cilandak",
+   "impressions": 1,
+   "position": 11
+  },
+  {
+   "query": "yoga private classes near me",
+   "page": "/jakarta/private-yoga",
+   "moneyPage": "/jakarta/private-yoga",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "zumba classes near me schedule",
+   "page": "/zumba-dance-fitness",
+   "moneyPage": "/zumba-dance-fitness",
+   "impressions": 1,
+   "position": 7
+  }
+ ],
+ "cannibal": [
+  {
+   "query": "personal trainer jakarta",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/jakarta/central-jakarta",
+     "impressions": 1,
+     "position": 10
+    },
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 12
+    },
+    {
+     "page": "/jakarta",
+     "impressions": 5,
+     "position": 16.6
+    },
+    {
+     "page": "/",
+     "impressions": 5,
+     "position": 19.4
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 5,
+     "position": 23.6
+    },
+    {
+     "page": "/jakarta/menteng",
+     "impressions": 1,
+     "position": 35
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 42
+    },
+    {
+     "page": "/jakarta/kebayoran",
+     "impressions": 2,
+     "position": 53.5
+    }
+   ]
+  },
+  {
+   "query": "personal trainer near me",
+   "pages": [
+    {
+     "page": "/jakarta/north-jakarta",
+     "impressions": 1,
+     "position": 6
+    },
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 11
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 11,
+     "position": 14.636363636363637
+    },
+    {
+     "page": "/jakarta/sunter",
+     "impressions": 3,
+     "position": 46.333333333333336
+    },
+    {
+     "page": "/",
+     "impressions": 5,
+     "position": 64
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 6,
+     "position": 66.83333333333333
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 79
+    },
+    {
+     "page": "/bali",
+     "impressions": 1,
+     "position": 84
+    },
+    {
+     "page": "/resources",
+     "impressions": 2,
+     "position": 91
+    },
+    {
+     "page": "/faq",
+     "impressions": 2,
+     "position": 94.5
+    },
+    {
+     "page": "/about",
+     "impressions": 1,
+     "position": 95
+    }
+   ]
+  },
+  {
+   "query": "personalfitness",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 1
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 3
+    },
+    {
+     "page": "/jakarta/east-jakarta",
+     "impressions": 1,
+     "position": 3
+    },
+    {
+     "page": "/how-it-works",
+     "impressions": 1,
+     "position": 4
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 4
+    },
+    {
+     "page": "/about",
+     "impressions": 2,
+     "position": 8
+    }
+   ]
+  },
+  {
+   "query": "privat boxing",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/bali/boxing-fitness",
+     "impressions": 2,
+     "position": 5
+    },
+    {
+     "page": "/boxing-fitness",
+     "impressions": 2,
+     "position": 5.5
+    },
+    {
+     "page": "/jakarta/boxing-fitness",
+     "impressions": 6,
+     "position": 8.833333333333332
+    }
+   ]
+  },
+  {
+   "query": "alluring trainer near me",
+   "pages": [
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 7
+    },
+    {
+     "page": "/jakarta",
+     "impressions": 1,
+     "position": 13
+    }
+   ]
+  },
+  {
+   "query": "bali personal trainer",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 2
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 13
+    }
+   ]
+  },
+  {
+   "query": "bali private yoga",
+   "pages": [
+    {
+     "page": "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+     "impressions": 1,
+     "position": 13
+    },
+    {
+     "page": "/private-yoga",
+     "impressions": 1,
+     "position": 31
+    }
+   ]
+  },
+  {
+   "query": "bali pt course",
+   "pages": [
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 54
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 86
+    }
+   ]
+  },
+  {
+   "query": "best personal trainer",
+   "pages": [
+    {
+     "page": "/resources",
+     "impressions": 4,
+     "position": 42.5
+    },
+    {
+     "page": "/team",
+     "impressions": 1,
+     "position": 62
+    }
+   ]
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 9
+    },
+    {
+     "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+     "impressions": 1,
+     "position": 16
+    },
+    {
+     "page": "/id",
+     "impressions": 1,
+     "position": 53
+    },
+    {
+     "page": "/contact",
+     "impressions": 1,
+     "position": 56
+    },
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 59.5
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 65
+    },
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 66
+    },
+    {
+     "page": "/jakarta/kemang",
+     "impressions": 2,
+     "position": 71
+    },
+    {
+     "page": "/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
+     "impressions": 3,
+     "position": 78.33333333333333
+    },
+    {
+     "page": "/pricing",
+     "impressions": 2,
+     "position": 80.5
+    },
+    {
+     "page": "/jakarta/kebayoran",
+     "impressions": 4,
+     "position": 81
+    },
+    {
+     "page": "/contact",
+     "impressions": 1,
+     "position": 91
+    },
+    {
+     "page": "/jakarta/east-jakarta",
+     "impressions": 1,
+     "position": 92
+    },
+    {
+     "page": "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
+     "impressions": 1,
+     "position": 93
+    }
+   ]
+  },
+  {
+   "query": "boxing classes near me",
+   "pages": [
+    {
+     "page": "/jakarta/boxing-fitness",
+     "impressions": 11,
+     "position": 8.272727272727273
+    },
+    {
+     "page": "/bali/boxing-fitness",
+     "impressions": 16,
+     "position": 9.3125
+    }
+   ]
+  },
+  {
+   "query": "boxing private",
+   "pages": [
+    {
+     "page": "/jakarta/boxing-fitness",
+     "impressions": 3,
+     "position": 7.333333333333333
+    },
+    {
+     "page": "/boxing-fitness",
+     "impressions": 1,
+     "position": 10
+    }
+   ]
+  },
+  {
+   "query": "fitness classes near me",
+   "pages": [
+    {
+     "page": "/about",
+     "impressions": 4,
+     "position": 53
+    },
+    {
+     "page": "/resources",
+     "impressions": 2,
+     "position": 96.5
+    }
+   ]
+  },
+  {
+   "query": "fitness trainer near me",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 16
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 2,
+     "position": 45.5
+    },
+    {
+     "page": "/",
+     "impressions": 4,
+     "position": 60.75
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 68
+    },
+    {
+     "page": "/about",
+     "impressions": 1,
+     "position": 70
+    }
+   ]
+  },
+  {
+   "query": "go workout bali",
+   "pages": [
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 1,
+     "position": 9
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 2,
+     "position": 28.5
+    },
+    {
+     "page": "/bali",
+     "impressions": 1,
+     "position": 50
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 68
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 76
+    }
+   ]
+  },
+  {
+   "query": "gym personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta",
+     "impressions": 3,
+     "position": 11.333333333333334
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 4,
+     "position": 25.5
+    },
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 59
+    }
+   ]
+  },
+  {
+   "query": "gym trainer home service",
+   "pages": [
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 10
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 11
+    }
+   ]
+  },
+  {
+   "query": "gym with personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 9
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 46
+    }
+   ]
+  },
+  {
+   "query": "harga",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 4
+    },
+    {
+     "page": "/jakarta/menteng",
+     "impressions": 2,
+     "position": 4
+    }
+   ]
+  },
+  {
+   "query": "harga personal trainer jakarta",
+   "pages": [
+    {
+     "page": "/jakarta/kebayoran",
+     "impressions": 1,
+     "position": 6
+    },
+    {
+     "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+     "impressions": 1,
+     "position": 11
+    }
+   ]
+  },
+  {
+   "query": "hire personal trainer",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 4
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 6
+    }
+   ]
+  },
+  {
+   "query": "hire personal trainer at home",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 1
+    }
+   ]
+  },
+  {
+   "query": "home personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 2,
+     "position": 5
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 9
+    }
+   ]
+  },
+  {
+   "query": "jasa personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta/east-jakarta",
+     "impressions": 3,
+     "position": 11.333333333333334
+    },
+    {
+     "page": "/resources",
+     "impressions": 12,
+     "position": 32.58333333333333
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 28,
+     "position": 65.53571428571429
+    },
+    {
+     "page": "/",
+     "impressions": 11,
+     "position": 72.72727272727273
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 7,
+     "position": 83.14285714285714
+    },
+    {
+     "page": "/id",
+     "impressions": 5,
+     "position": 93.6
+    }
+   ]
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "pages": [
+    {
+     "page": "/programmes",
+     "impressions": 2,
+     "position": 10
+    },
+    {
+     "page": "/resources",
+     "impressions": 12,
+     "position": 16
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 23,
+     "position": 60.91304347826087
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 45,
+     "position": 70.73333333333333
+    },
+    {
+     "page": "/id",
+     "impressions": 17,
+     "position": 73.23529411764706
+    },
+    {
+     "page": "/",
+     "impressions": 4,
+     "position": 73.25
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 96
+    }
+   ]
+  },
+  {
+   "query": "jasa personal trainer gym",
+   "pages": [
+    {
+     "page": "/jakarta/east-jakarta",
+     "impressions": 1,
+     "position": 5
+    },
+    {
+     "page": "/id",
+     "impressions": 1,
+     "position": 9
+    }
+   ]
+  },
+  {
+   "query": "personal coach",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 35.5
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 43
+    }
+   ]
+  },
+  {
+   "query": "personal fitness",
+   "pages": [
+    {
+     "page": "/bali",
+     "impressions": 2,
+     "position": 2.5
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 2,
+     "position": 3.5
+    },
+    {
+     "page": "/id",
+     "impressions": 2,
+     "position": 6
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 7
+    }
+   ]
+  },
+  {
+   "query": "personal fitness trainer",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 6
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 2,
+     "position": 43.5
+    },
+    {
+     "page": "/",
+     "impressions": 3,
+     "position": 55.666666666666664
+    },
+    {
+     "page": "/id",
+     "impressions": 2,
+     "position": 62
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 2,
+     "position": 62
+    },
+    {
+     "page": "/how-it-works",
+     "impressions": 1,
+     "position": 95
+    }
+   ]
+  },
+  {
+   "query": "personal fitness trainer in bali",
+   "pages": [
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 1,
+     "position": 12
+    },
+    {
+     "page": "/bali",
+     "impressions": 1,
+     "position": 30
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 30
+    }
+   ]
+  },
+  {
+   "query": "personal fitness trainer near me",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 3,
+     "position": 32.33333333333333
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 3,
+     "position": 53
+    },
+    {
+     "page": "/bali",
+     "impressions": 7,
+     "position": 75.28571428571429
+    },
+    {
+     "page": "/",
+     "impressions": 3,
+     "position": 76.66666666666667
+    },
+    {
+     "page": "/resources",
+     "impressions": 8,
+     "position": 84.5
+    }
+   ]
+  },
+  {
+   "query": "personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/resources",
+     "impressions": 3,
+     "position": 41.333333333333336
+    },
+    {
+     "page": "/",
+     "impressions": 4,
+     "position": 51.75
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 4,
+     "position": 57.75
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 3,
+     "position": 73.66666666666667
+    }
+   ]
+  },
+  {
+   "query": "personal trainer at home",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 11
+    }
+   ]
+  },
+  {
+   "query": "personal trainer bali",
+   "pages": [
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 4,
+     "position": 32.75
+    },
+    {
+     "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+     "impressions": 1,
+     "position": 33
+    },
+    {
+     "page": "/contact",
+     "impressions": 1,
+     "position": 42
+    },
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 12,
+     "position": 42.333333333333336
+    },
+    {
+     "page": "/",
+     "impressions": 4,
+     "position": 62.5
+    },
+    {
+     "page": "/bali",
+     "impressions": 11,
+     "position": 63.63636363636363
+    },
+    {
+     "page": "/id",
+     "impressions": 14,
+     "position": 64.85714285714286
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 15,
+     "position": 65.53333333333333
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 11,
+     "position": 66.18181818181819
+    },
+    {
+     "page": "/pricing",
+     "impressions": 6,
+     "position": 88.83333333333333
+    },
+    {
+     "page": "/resources",
+     "impressions": 5,
+     "position": 94.2
+    },
+    {
+     "page": "/about",
+     "impressions": 1,
+     "position": 97
+    }
+   ]
+  },
+  {
+   "query": "personal trainer canggu",
+   "pages": [
+    {
+     "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+     "impressions": 1,
+     "position": 17
+    },
+    {
+     "page": "/bali/canggu",
+     "impressions": 6,
+     "position": 20
+    },
+    {
+     "page": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+     "impressions": 12,
+     "position": 26.166666666666668
+    }
+   ]
+  },
+  {
+   "query": "personal trainer denpasar",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 2,
+     "position": 47.5
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 4,
+     "position": 52.75
+    },
+    {
+     "page": "/resources",
+     "impressions": 2,
+     "position": 56.5
+    },
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 2,
+     "position": 62.5
+    },
+    {
+     "page": "/bali",
+     "impressions": 3,
+     "position": 65
+    },
+    {
+     "page": "/about",
+     "impressions": 2,
+     "position": 68
+    }
+   ]
+  },
+  {
+   "query": "personal trainer fitness",
+   "pages": [
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 35
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 69
+    }
+   ]
+  },
+  {
+   "query": "personal trainer gym",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 10
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 32
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 69
+    }
+   ]
+  },
+  {
+   "query": "personal trainer gym bali",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 5,
+     "position": 28.2
+    },
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 1,
+     "position": 29
+    }
+   ]
+  },
+  {
+   "query": "personal trainer home gym",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 5
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 5
+    }
+   ]
+  },
+  {
+   "query": "personal trainer home visit",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 4,
+     "position": 6.5
+    },
+    {
+     "page": "/jakarta",
+     "impressions": 1,
+     "position": 8
+    },
+    {
+     "page": "/jakarta/north-jakarta",
+     "impressions": 1,
+     "position": 9
+    }
+   ]
+  },
+  {
+   "query": "personal trainer home visits",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 4
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 18
+    }
+   ]
+  },
+  {
+   "query": "personal trainer jakarta selatan",
+   "pages": [
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 7,
+     "position": 8.571428571428571
+    },
+    {
+     "page": "/id/solusi/perusahaan",
+     "impressions": 1,
+     "position": 9
+    }
+   ]
+  },
+  {
+   "query": "personal trainer online",
+   "pages": [
+    {
+     "page": "/id",
+     "impressions": 16,
+     "position": 89.0625
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 11,
+     "position": 97.0909090909091
+    }
+   ]
+  },
+  {
+   "query": "personal trainer online indonesia",
+   "pages": [
+    {
+     "page": "/id",
+     "impressions": 1,
+     "position": 51
+    },
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 64
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 5,
+     "position": 66
+    },
+    {
+     "page": "/pricing",
+     "impressions": 1,
+     "position": 70
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 77
+    }
+   ]
+  },
+  {
+   "query": "personal trainer pererenan",
+   "pages": [
+    {
+     "page": "/bali/canggu",
+     "impressions": 5,
+     "position": 9.6
+    },
+    {
+     "page": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+     "impressions": 12,
+     "position": 11.166666666666666
+    },
+    {
+     "page": "/bali",
+     "impressions": 2,
+     "position": 17
+    },
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 2,
+     "position": 19
+    }
+   ]
+  },
+  {
+   "query": "personal trainer price",
+   "pages": [
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 1,
+     "position": 7
+    },
+    {
+     "page": "/pricing",
+     "impressions": 1,
+     "position": 8
+    }
+   ]
+  },
+  {
+   "query": "personal trainer private",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 28
+    }
+   ]
+  },
+  {
+   "query": "personal trainer ubud",
+   "pages": [
+    {
+     "page": "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+     "impressions": 7,
+     "position": 14.285714285714286
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 5,
+     "position": 64
+    },
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 1,
+     "position": 65
+    },
+    {
+     "page": "/id",
+     "impressions": 1,
+     "position": 67
+    },
+    {
+     "page": "/bali",
+     "impressions": 3,
+     "position": 80.33333333333333
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 93
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 99
+    }
+   ]
+  },
+  {
+   "query": "personal trainers near me",
+   "pages": [
+    {
+     "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+     "impressions": 1,
+     "position": 12
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 74
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 98
+    }
+   ]
+  },
+  {
+   "query": "personal training",
+   "pages": [
+    {
+     "page": "/resources/home-personal-training-in-jakarta-how-to-set-up-your-first-session",
+     "impressions": 2,
+     "position": 42
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 2,
+     "position": 45
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 57
+    },
+    {
+     "page": "/resources",
+     "impressions": 3,
+     "position": 67.33333333333333
+    },
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 73.5
+    },
+    {
+     "page": "/pricing",
+     "impressions": 2,
+     "position": 85
+    },
+    {
+     "page": "/about",
+     "impressions": 1,
+     "position": 99
+    }
+   ]
+  },
+  {
+   "query": "personal training bali",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 12,
+     "position": 39.333333333333336
+    },
+    {
+     "page": "/programmes",
+     "impressions": 2,
+     "position": 40.5
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 2,
+     "position": 45
+    },
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 3,
+     "position": 51.666666666666664
+    },
+    {
+     "page": "/",
+     "impressions": 4,
+     "position": 62.25
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 67
+    },
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 3,
+     "position": 68.66666666666667
+    },
+    {
+     "page": "/group-sessions",
+     "impressions": 2,
+     "position": 69
+    },
+    {
+     "page": "/pricing",
+     "impressions": 2,
+     "position": 74
+    },
+    {
+     "page": "/bali",
+     "impressions": 2,
+     "position": 80.5
+    },
+    {
+     "page": "/about",
+     "impressions": 1,
+     "position": 95
+    },
+    {
+     "page": "/villa-hotel-partners",
+     "impressions": 1,
+     "position": 98
+    }
+   ]
+  },
+  {
+   "query": "personal training canggu bali",
+   "pages": [
+    {
+     "page": "/bali/uluwatu",
+     "impressions": 2,
+     "position": 31
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 2,
+     "position": 41.5
+    },
+    {
+     "page": "/",
+     "impressions": 5,
+     "position": 42
+    },
+    {
+     "page": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+     "impressions": 1,
+     "position": 47
+    },
+    {
+     "page": "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+     "impressions": 4,
+     "position": 47.5
+    }
+   ]
+  },
+  {
+   "query": "personal training in bali",
+   "pages": [
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 24
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 2,
+     "position": 27
+    }
+   ]
+  },
+  {
+   "query": "personlig trener bali",
+   "pages": [
+    {
+     "page": "/bali/personal-training",
+     "impressions": 5,
+     "position": 47.6
+    },
+    {
+     "page": "/resources",
+     "impressions": 4,
+     "position": 69.75
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 4,
+     "position": 84.75
+    },
+    {
+     "page": "/bali",
+     "impressions": 3,
+     "position": 91.66666666666669
+    }
+   ]
+  },
+  {
+   "query": "physical therapy personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 8
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 55
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 74
+    }
+   ]
+  },
+  {
+   "query": "private boxing",
+   "pages": [
+    {
+     "page": "/jakarta/boxing-fitness",
+     "impressions": 15,
+     "position": 6.333333333333333
+    },
+    {
+     "page": "/bali/boxing-fitness",
+     "impressions": 6,
+     "position": 6.5
+    },
+    {
+     "page": "/boxing-fitness",
+     "impressions": 1,
+     "position": 7
+    }
+   ]
+  },
+  {
+   "query": "private fitness",
+   "pages": [
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 10
+    },
+    {
+     "page": "/id",
+     "impressions": 1,
+     "position": 20
+    }
+   ]
+  },
+  {
+   "query": "private fitness trainer",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 14,
+     "position": 10.428571428571429
+    },
+    {
+     "page": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+     "impressions": 1,
+     "position": 12
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 6,
+     "position": 51.166666666666664
+    },
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 57
+    },
+    {
+     "page": "/jakarta/kebayoran",
+     "impressions": 1,
+     "position": 57
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 59
+    },
+    {
+     "page": "/pricing",
+     "impressions": 1,
+     "position": 69
+    },
+    {
+     "page": "/id",
+     "impressions": 1,
+     "position": 71
+    }
+   ]
+  },
+  {
+   "query": "private gym",
+   "pages": [
+    {
+     "page": "/about",
+     "impressions": 1,
+     "position": 2
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 6
+    }
+   ]
+  },
+  {
+   "query": "private personal trainer",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 2,
+     "position": 4
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 2,
+     "position": 26
+    }
+   ]
+  },
+  {
+   "query": "private pt near me",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 10
+    },
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 10
+    }
+   ]
+  },
+  {
+   "query": "private trainer",
+   "pages": [
+    {
+     "page": "/bali",
+     "impressions": 1,
+     "position": 7
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 4,
+     "position": 10.5
+    },
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 1,
+     "position": 21
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 3,
+     "position": 45.666666666666664
+    }
+   ]
+  },
+  {
+   "query": "private trainer fitness bali",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 2,
+     "position": 20.5
+    },
+    {
+     "page": "/id",
+     "impressions": 2,
+     "position": 20.5
+    },
+    {
+     "page": "/bali",
+     "impressions": 2,
+     "position": 22.5
+    },
+    {
+     "page": "/bali/personal-training",
+     "impressions": 1,
+     "position": 24
+    },
+    {
+     "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+     "impressions": 2,
+     "position": 29
+    }
+   ]
+  },
+  {
+   "query": "private trainer near me",
+   "pages": [
+    {
+     "page": "/jakarta/central-jakarta",
+     "impressions": 2,
+     "position": 10
+    },
+    {
+     "page": "/jakarta/kemang",
+     "impressions": 3,
+     "position": 15
+    },
+    {
+     "page": "/jakarta/kebayoran",
+     "impressions": 2,
+     "position": 18
+    },
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 18
+    },
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 1,
+     "position": 52
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 6,
+     "position": 58.333333333333336
+    }
+   ]
+  },
+  {
+   "query": "private yoga",
+   "pages": [
+    {
+     "page": "/jakarta/private-yoga",
+     "impressions": 12,
+     "position": 15.166666666666666
+    },
+    {
+     "page": "/private-yoga",
+     "impressions": 7,
+     "position": 22
+    }
+   ]
+  },
+  {
+   "query": "private yoga class",
+   "pages": [
+    {
+     "page": "/jakarta/private-yoga",
+     "impressions": 16,
+     "position": 7.3125
+    },
+    {
+     "page": "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+     "impressions": 2,
+     "position": 10
+    }
+   ]
+  },
+  {
+   "query": "private yoga session",
+   "pages": [
+    {
+     "page": "/jakarta/private-yoga",
+     "impressions": 8,
+     "position": 22.375
+    },
+    {
+     "page": "/private-yoga",
+     "impressions": 3,
+     "position": 25.333333333333332
+    }
+   ]
+  },
+  {
+   "query": "professional trainer near me",
+   "pages": [
+    {
+     "page": "/jakarta/personal-training",
+     "impressions": 2,
+     "position": 81.5
+    },
+    {
+     "page": "/personal-training",
+     "impressions": 1,
+     "position": 92
+    },
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 98
+    }
+   ]
+  },
+  {
+   "query": "studio primadona",
+   "pages": [
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 44
+    },
+    {
+     "page": "/jakarta/south-jakarta",
+     "impressions": 1,
+     "position": 54
+    }
+   ]
+  },
+  {
+   "query": "treeniloma indonesiassa",
+   "pages": [
+    {
+     "page": "/service-areas",
+     "impressions": 9,
+     "position": 47.888888888888886
+    },
+    {
+     "page": "/resources",
+     "impressions": 12,
+     "position": 71.66666666666667
+    }
+   ]
+  },
+  {
+   "query": "what about mat pilates?",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 1
+    },
+    {
+     "page": "/bali",
+     "impressions": 1,
+     "position": 2
+    }
+   ]
+  },
+  {
+   "query": "what's cheapest",
+   "pages": [
+    {
+     "page": "/",
+     "impressions": 1,
+     "position": 2
+    },
+    {
+     "page": "/private-yoga",
+     "impressions": 1,
+     "position": 7
+    }
+   ]
+  },
+  {
+   "query": "yacht fitness",
+   "pages": [
+    {
+     "page": "/resources/yacht-personal-trainer-what-to-expect",
+     "impressions": 2,
+     "position": 13
+    },
+    {
+     "page": "/resources/yacht-crew-fitness-wellness",
+     "impressions": 21,
+     "position": 13.047619047619047
+    }
+   ]
+  },
+  {
+   "query": "your daily canggu",
+   "pages": [
+    {
+     "page": "/bali/canggu",
+     "impressions": 1,
+     "position": 32
+    },
+    {
+     "page": "/bali",
+     "impressions": 1,
+     "position": 50
+    },
+    {
+     "page": "/resources",
+     "impressions": 2,
+     "position": 66.5
+    }
+   ]
+  },
+  {
+   "query": "zumba classes near me",
+   "pages": [
+    {
+     "page": "/zumba-dance-fitness",
+     "impressions": 6,
+     "position": 7.5
+    },
+    {
+     "page": "/resources",
+     "impressions": 1,
+     "position": 93
+    }
+   ]
+  }
+ ],
+ "misrouted": [
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 5,
+   "position": 19.4
+  },
+  {
+   "query": "bali fitness classes",
+   "landed": "/resources",
+   "lockedTo": "/bali",
+   "impressions": 8,
+   "position": 11.5
+  },
+  {
+   "query": "bali personal trainer",
+   "landed": "/",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "query": "bali personal trainer",
+   "landed": "/personal-training",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "query": "bali private yoga",
+   "landed": "/private-yoga",
+   "lockedTo": "/bali/private-yoga",
+   "impressions": 1,
+   "position": 31
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 59.5
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/contact",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 56
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/contact",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 91
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/id",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 53
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/jakarta/east-jakarta",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 92
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/jakarta/kebayoran",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 4,
+   "position": 81
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/jakarta/kemang",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 71
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/jakarta/south-jakarta",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 66
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/pricing",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 80.5
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/resources",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 65
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/resources/harga-personal-trainer-ke-rumah-jakarta",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 16
+  },
+  {
+   "query": "booking personal trainer jakarta",
+   "landed": "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 93
+  },
+  {
+   "query": "cheap personal trainer",
+   "landed": "/",
+   "lockedTo": "/pricing",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "harga personal trainer",
+   "landed": "/pricing",
+   "lockedTo": "/id/harga",
+   "impressions": 34,
+   "position": 89.88235294117646
+  },
+  {
+   "query": "harga personal trainer jakarta",
+   "landed": "/jakarta/kebayoran",
+   "lockedTo": "/id/harga",
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "query": "home personal trainer",
+   "landed": "/",
+   "lockedTo": "/personal-training",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "home personal trainer",
+   "landed": "/jakarta/personal-training",
+   "lockedTo": "/personal-training",
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "query": "jasa personal trainer",
+   "landed": "/",
+   "lockedTo": "/id",
+   "impressions": 11,
+   "position": 72.72727272727273
+  },
+  {
+   "query": "jasa personal trainer",
+   "landed": "/jakarta/east-jakarta",
+   "lockedTo": "/id",
+   "impressions": 3,
+   "position": 11.333333333333334
+  },
+  {
+   "query": "jasa personal trainer",
+   "landed": "/jakarta/personal-training",
+   "lockedTo": "/id",
+   "impressions": 7,
+   "position": 83.14285714285714
+  },
+  {
+   "query": "jasa personal trainer",
+   "landed": "/personal-training",
+   "lockedTo": "/id",
+   "impressions": 28,
+   "position": 65.53571428571429
+  },
+  {
+   "query": "jasa personal trainer",
+   "landed": "/resources",
+   "lockedTo": "/id",
+   "impressions": 12,
+   "position": 32.58333333333333
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "landed": "/",
+   "lockedTo": "/id",
+   "impressions": 4,
+   "position": 73.25
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "landed": "/bali/personal-training",
+   "lockedTo": "/id",
+   "impressions": 1,
+   "position": 96
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "landed": "/jakarta/personal-training",
+   "lockedTo": "/id",
+   "impressions": 23,
+   "position": 60.91304347826087
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "landed": "/personal-training",
+   "lockedTo": "/id",
+   "impressions": 45,
+   "position": 70.73333333333333
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "landed": "/programmes",
+   "lockedTo": "/id",
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "query": "jasa personal trainer fitness",
+   "landed": "/resources",
+   "lockedTo": "/id",
+   "impressions": 12,
+   "position": 16
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 4,
+   "position": 62.5
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/about",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 1,
+   "position": 97
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/bali",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 11,
+   "position": 63.63636363636363
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/bali/uluwatu",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 4,
+   "position": 32.75
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/contact",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 1,
+   "position": 42
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/id",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 14,
+   "position": 64.85714285714286
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/personal-training",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 15,
+   "position": 65.53333333333333
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/pricing",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 6,
+   "position": 88.83333333333333
+  },
+  {
+   "query": "personal trainer bali",
+   "landed": "/resources",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 5,
+   "position": 94.2
+  },
+  {
+   "query": "personal trainer canggu",
+   "landed": "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+   "lockedTo": "/bali/canggu",
+   "impressions": 1,
+   "position": 17
+  },
+  {
+   "query": "personal trainer home visit",
+   "landed": "/jakarta",
+   "lockedTo": "/personal-training",
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "query": "personal trainer home visit",
+   "landed": "/jakarta/north-jakarta",
+   "lockedTo": "/personal-training",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "personal trainer home visit",
+   "landed": "/jakarta/personal-training",
+   "lockedTo": "/personal-training",
+   "impressions": 4,
+   "position": 6.5
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/jakarta",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 5,
+   "position": 16.6
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/jakarta/central-jakarta",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/jakarta/kebayoran",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 2,
+   "position": 53.5
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/jakarta/menteng",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 35
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/jakarta/south-jakarta",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "query": "personal trainer jakarta",
+   "landed": "/personal-training",
+   "lockedTo": "/jakarta/personal-training",
+   "impressions": 1,
+   "position": 42
+  },
+  {
+   "query": "personal trainer jakarta selatan",
+   "landed": "/id/solusi/perusahaan",
+   "lockedTo": "/jakarta/south-jakarta",
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "query": "personal trainer ke rumah",
+   "landed": "/jakarta/personal-training",
+   "lockedTo": "/id",
+   "impressions": 3,
+   "position": 8
+  },
+  {
+   "query": "personal trainer pererenan",
+   "landed": "/bali",
+   "lockedTo": "/bali/canggu",
+   "impressions": 2,
+   "position": 17
+  },
+  {
+   "query": "personal trainer pererenan",
+   "landed": "/bali/uluwatu",
+   "lockedTo": "/bali/canggu",
+   "impressions": 2,
+   "position": 19
+  },
+  {
+   "query": "personal trainer price",
+   "landed": "/bali/uluwatu",
+   "lockedTo": "/pricing",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "personal trainer ubud",
+   "landed": "/bali",
+   "lockedTo": "/bali/ubud",
+   "impressions": 3,
+   "position": 80.33333333333333
+  },
+  {
+   "query": "personal trainer ubud",
+   "landed": "/bali/personal-training",
+   "lockedTo": "/bali/ubud",
+   "impressions": 5,
+   "position": 64
+  },
+  {
+   "query": "personal trainer ubud",
+   "landed": "/id",
+   "lockedTo": "/bali/ubud",
+   "impressions": 1,
+   "position": 67
+  },
+  {
+   "query": "personal trainer ubud",
+   "landed": "/personal-training",
+   "lockedTo": "/bali/ubud",
+   "impressions": 1,
+   "position": 93
+  },
+  {
+   "query": "personal trainer ubud",
+   "landed": "/resources",
+   "lockedTo": "/bali/ubud",
+   "impressions": 1,
+   "position": 99
+  },
+  {
+   "query": "personal trainer ubud",
+   "landed": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+   "lockedTo": "/bali/ubud",
+   "impressions": 1,
+   "position": 65
+  },
+  {
+   "query": "private boxing",
+   "landed": "/boxing-fitness",
+   "lockedTo": "/bali/boxing-fitness",
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "query": "private boxing",
+   "landed": "/jakarta/boxing-fitness",
+   "lockedTo": "/bali/boxing-fitness",
+   "impressions": 15,
+   "position": 6.333333333333333
+  },
+  {
+   "query": "private trainer fitness bali",
+   "landed": "/",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 2,
+   "position": 20.5
+  },
+  {
+   "query": "private trainer fitness bali",
+   "landed": "/bali",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 2,
+   "position": 22.5
+  },
+  {
+   "query": "private trainer fitness bali",
+   "landed": "/id",
+   "lockedTo": "/bali/personal-training",
+   "impressions": 2,
+   "position": 20.5
+  },
+  {
+   "query": "private yoga at home",
+   "landed": "/jakarta/private-yoga",
+   "lockedTo": "/private-yoga",
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "query": "private yoga bali",
+   "landed": "/private-yoga",
+   "lockedTo": "/bali/private-yoga",
+   "impressions": 3,
+   "position": 62.666666666666664
+  },
+  {
+   "query": "private yoga session",
+   "landed": "/jakarta/private-yoga",
+   "lockedTo": "/private-yoga",
+   "impressions": 8,
+   "position": 22.375
+  }
+ ],
+ "due": [
+  "/",
+  "/bali",
+  "/bodywork-recovery",
+  "/boxing-fitness",
+  "/contact",
+  "/faq",
+  "/guided-meditation",
+  "/how-it-works",
+  "/id/mitra-villa",
+  "/jakarta/central-jakarta",
+  "/jakarta/east-jakarta",
+  "/jakarta/north-jakarta",
+  "/jakarta/west-jakarta",
+  "/jakarta/south-jakarta",
+  "/jakarta",
+  "/programmes",
+  "/service-areas",
+  "/services",
+  "/villa-hotel-partners",
+  "/zumba-dance-fitness",
+  "/pricing",
+  "/bali/personal-training",
+  "/bali/boxing-fitness",
+  "/mat-pilates",
+  "/jakarta/mat-pilates",
+  "/private-yoga",
+  "/resources/beginners-private-training",
+  "/resources/boxing-fitness-in-a-jakarta-apartment-pads-noise-and-one-person",
+  "/resources/can-i-get-a-personal-trainer-to-my-villa-bali",
+  "/resources/couples-private-yoga",
+  "/resources/extra-people-and-pair-pricing-yoga-training-and-boxing",
+  "/resources/free-introduction-vs-paid-first-session-what-personalfitness-id-offers",
+  "/resources/guided-meditation-at-home-what-the-hour-is-and-is-not",
+  "/resources/how-to-plan-a-weekly-villa-wellness-schedule-for-guests",
+  "/resources/how-to-prepare-a-quiet-room-for-guided-meditation-at-home",
+  "/resources/how-to-prepare-for-a-bodywork-and-recovery-session-at-your-villa",
+  "/resources/how-villa-managers-book-guest-fitness-sessions",
+  "/resources/jakarta-apartment-session",
+  "/resources/mat-pilates-at-home-what-you-need-and-what-you-do-not",
+  "/resources/mat-pilates-prices-why-mat-reformer-studio-and-home-sessions-differ",
+  "/resources/mobility-coaching-or-personal-training-which-home-session-fits",
+  "/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like",
+  "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+  "/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates",
+  "/resources/personal-trainer-in-seminyak-petitenget-villas-and-in-zone-rates",
+  "/resources/personal-trainer-in-south-jakarta-kemang-senopati-and-lobby-access",
+  "/resources/personal-trainer-in-ubud-travel-access-and-outer-zone-rates",
+  "/resources/personal-trainer-in-uluwatu-bukit-travel-and-indoor-floors",
+  "/resources/personal-trainer-jakarta-prices-studio-home-and-managed-service-costs",
+  "/resources/private-boxing-fitness-at-home-what-pad-only-means",
+  "/resources/private-yoga-for-beginners-at-home-in-bali-and-jakarta",
+  "/resources/private-yoga-in-a-jakarta-apartment-space-access-and-pair-pricing",
+  "/resources/private-yoga-in-bali-one-to-one-couples-and-villa-groups-explained",
+  "/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
+  "/resources/private-yoga-prices-in-bali-duration-travel-and-group-size",
+  "/resources/single-session-deposit-or-full-upfront-pack-how-payment-confirmation-works",
+  "/resources/sixty-or-ninety-minutes-how-home-session-duration-is-quoted",
+  "/resources/train-in-a-bali-villa",
+  "/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay",
+  "/resources/what-a-written-quote-includes-before-you-pay",
+  "/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer",
+  "/resources/what-your-quote-contains",
+  "/jakarta/private-yoga",
+  "/zumba-dance-fitness"
+ ]
+}

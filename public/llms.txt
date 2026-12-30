@@ -159,6 +159,7 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 - https://www.personalfitness.id/resources/what-your-quote-contains
 - https://www.personalfitness.id/resources/beginners-private-training
 - https://www.personalfitness.id/resources/couples-private-yoga
+- https://www.personalfitness.id/resources/how-to-stay-fit-on-holiday-in-bali
 
 ## Not booked here
 
