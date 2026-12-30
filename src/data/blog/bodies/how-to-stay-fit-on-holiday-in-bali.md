@@ -4,8 +4,6 @@ Your holiday might include surf mornings on the coast, quiet days in Ubud or a m
 
 [Check Bali dates and get a written quote on WhatsApp](https://wa.me/628113803488?text=Hi%20PersonalFitness.id%2C%20I%20would%20like%20a%20written%20quote%20for%20sessions%20during%20my%20Bali%20holiday.%0AArea%3A%20%0ADates%3A%20%0AService%3A%20%0ANumber%20of%20people%3A%20%0ARef%3A%20blog-how-to-stay-fit-on-holiday-in-bali)
 
-![How to stay fit on holiday in Bali: an Indonesian trainer coaches a guest through a squat on a shaded villa terrace](/images/editorial/how-to-stay-fit-on-holiday-in-bali.webp)
-
 ## How to stay fit on holiday in Bali without filling every day
 
 Start with the fixed parts of your itinerary: arrival, checkout, any transfer to another villa, tours with an early pickup and dinners you have already reserved. Your exercise plan then goes into the gaps. Starting the other way round often means moving sessions after you have paid.
