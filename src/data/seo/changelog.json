@@ -5893,6 +5893,26 @@
    },
    "evaluateOn": "2027-01-28",
    "rollback": "git revert <sha of this commit>"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/resources/personal-trainer-in-bali-what-a-managed-in-villa-session-includes",
+   "primary": "in-villa training session bali",
+   "kind": "internal-links",
+   "reason": "GSC final 2026-10-01..2026-12-29: for 'personal trainer bali', this guide had 12 impressions at position 42.3, /bali/personal-training had 11 at 66.2 and /bali had 11 at 63.6. The guide also appeared for related commercial Bali training queries in 2026-12-02..2026-12-29. Added an early locked-anchor link and enquiry and closing links to /bali/personal-training, and corrected a Canggu anchor. Title, meta description, H1 and primary keyword unchanged.",
+   "content": {
+    "old": "PersonalFitness.id coordinates that sequence from the [homepage](/) through a written quote.\nOpen the [homepage](/) if you still need the whole offer. Then message WhatsApp with four lines:\nIf the villa is in Canggu, continue with [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates).\nPersonalFitness.id exists to hold that line from the first WhatsApp to aftercare. If that is what you wanted when you typed the query, start on the [homepage](/) and send the area.",
+    "new": "PersonalFitness.id coordinates each session with a [personal trainer in Bali](/bali/personal-training), starting with your enquiry and a written quote.\nReview the details for training with a [personal trainer in Bali](/bali/personal-training), or open the [homepage](/) to see the whole offer. Then message WhatsApp with four lines:\nIf the villa is in Canggu, see [personal trainer in Canggu](/bali/canggu) or read the [Canggu villa access guide](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates).\nWhen you are ready to arrange a session, visit [personal trainer in Bali](/bali/personal-training), send your area, preferred times and goals, and review your written quote before confirming."
+   },
+   "baseline": {
+    "window": "2026-12-02..2026-12-29",
+    "source": "GSC page report (final data)",
+    "impressions": 11,
+    "clicks": 0,
+    "position": 42
+   },
+   "evaluateOn": "2027-01-28",
+   "rollback": "git revert <sha of this commit>"
   }
  ]
 }

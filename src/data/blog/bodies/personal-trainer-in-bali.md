@@ -1,4 +1,4 @@
-A managed in-villa personal trainer in Bali is not a gym drop-in and it is not a public list of coaches. It is a 60-minute private session at a villa or home you already have permission to use, with the professional, travel, price and cancellation terms confirmed before you pay. PersonalFitness.id coordinates that sequence from the [homepage](/) through a written quote.
+A managed in-villa personal trainer in Bali is not a gym drop-in and it is not a public list of coaches. It is a 60-minute private session at a villa or home you already have permission to use, with the professional, travel, price and cancellation terms confirmed before you pay. PersonalFitness.id coordinates each session with a [personal trainer in Bali](/bali/personal-training), starting with your enquiry and a written quote.
 
 If you searched for a personal trainer in Bali because you are staying in [Canggu](/bali/canggu), [Seminyak](/bali/seminyak), [Ubud](/bali/ubud), [Sanur](/bali/sanur) or another published cluster on our [Bali hub](/bali), start with the practical facts: duration, headcount, floor, heat, access and the window you can actually keep. The session page at [Bali private strength training](/bali/personal-training) explains the training options. Use this guide to check what is included, what is not, and how to avoid paying for a photograph of a workout that never had a confirmation.
 
@@ -42,7 +42,7 @@ Public sand, temples and busy bars need written venue permission and a usable pr
 
 ## How to send the first message
 
-Open the [homepage](/) if you still need the whole offer. Then message WhatsApp with four lines: private strength training, Bali, the area and venue type, and a two-hour window. Add headcount. Add a one-line goal such as beginner strength or keep my routine. Keep health files, ID photos and card numbers out.
+Review the details for training with a [personal trainer in Bali](/bali/personal-training), or open the [homepage](/) to see the whole offer. Then message WhatsApp with four lines: private strength training, Bali, the area and venue type, and a two-hour window. Add headcount. Add a one-line goal such as beginner strength or keep my routine. Keep health files, ID photos and card numbers out.
 
 We reply with a written quote or a request for one missing fact. The written quote is the document you accept. The confirmation is the document that names who is coming.
 
@@ -61,6 +61,6 @@ If the villa is in Canggu, start at [Canggu sessions](/bali/canggu). If you alre
 9. Open [how it works](/how-it-works) if you want the eight steps in order.
 10. Send the message. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-If the villa is in Canggu, continue with [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates). If you are still writing the first message, use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer).
+If the villa is in Canggu, see [personal trainer in Canggu](/bali/canggu) or read the [Canggu villa access guide](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates). If you are still writing the first message, use [what to put in a WhatsApp enquiry](/resources/what-to-put-in-a-whatsapp-enquiry-for-a-home-trainer).
 
-A personal trainer in Bali is useful when the hour is real. The way to make it real is to treat the villa as a workplace for 60 minutes, not as a backdrop. PersonalFitness.id exists to hold that line from the first WhatsApp to aftercare. If that is what you wanted when you typed the query, start on the [homepage](/) and send the area.
+A personal trainer in Bali is useful when the hour is real. The way to make it real is to treat the villa as a workplace for 60 minutes, not as a backdrop. When you are ready to arrange a session, visit [personal trainer in Bali](/bali/personal-training), send your area, preferred times and goals, and review your written quote before confirming.
