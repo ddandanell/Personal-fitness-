@@ -1306,5 +1306,35 @@
       }
     ],
     "landingLabel": "fitness trainer in Bali"
+  },
+  {
+    "slug": "jasa-personal-trainer-ke-rumah-di-bali",
+    "briefId": "B041",
+    "title": "Jasa Personal Trainer ke Rumah di Bali: Proses dan Paket",
+    "description": "Ketahui cara kerja jasa personal trainer ke rumah di Bali, pilihan latihan, peralatan, dan paket sesi. Minta penawaran tertulis lewat WhatsApp.",
+    "date": "2026-12-31",
+    "lang": "id",
+    "primaryQuery": "jasa personal trainer ke rumah di Bali",
+    "service": "Private Strength Training",
+    "city": "Bali",
+    "landingPage": "/id",
+    "image": "/images/editorial/jasa-personal-trainer-ke-rumah-di-bali.webp",
+    "imageAlt": "Jasa personal trainer ke rumah di Bali: pelatih membimbing klien mengangkat dumbel di rumah",
+    "bodyFile": "jasa-personal-trainer-ke-rumah-di-bali.md",
+    "faqs": [
+      {
+        "q": "Apakah saya perlu menyiapkan peralatan olahraga sendiri?",
+        "a": "Tidak. Pelatih membawa matras, band, dan alat portabel yang telah disepakati dalam penawaran tertulis. Anda cukup menyiapkan pakaian olahraga dan ruang yang sesuai. Jika ingin menggunakan alat yang sudah ada di rumah, sebutkan saat meminta penawaran."
+      },
+      {
+        "q": "Apakah tersedia sesi perkenalan gratis?",
+        "a": "Tidak. Setiap kunjungan, termasuk kunjungan pertama, dicantumkan dalam penawaran tertulis. Latihan privat dimulai dengan paket minimum 3 sesi. Sesi pertama Anda berlangsung selama 60 menit dan sudah merupakan bagian dari paket yang dipesan."
+      },
+      {
+        "q": "Bisakah seluruh sesi menggunakan bahasa Indonesia?",
+        "a": "Bisa. PersonalFitness.id menyediakan sesi dalam bahasa Indonesia dan bahasa Inggris. Tulis bahasa pilihan Anda pada pesan pertama, bersama dengan area, jenis latihan, jumlah peserta, dan jadwal yang diinginkan."
+      }
+    ],
+    "landingLabel": "personal trainer datang ke rumah"
   }
 ]

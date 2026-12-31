@@ -782,6 +782,11 @@
       "primaryKeyword": "how to stay fit on holiday in bali",
       "role": "supporting-guide",
       "commercialOwner": "/bali"
+    },
+    "/resources/jasa-personal-trainer-ke-rumah-di-bali": {
+      "primaryKeyword": "jasa personal trainer ke rumah di Bali",
+      "role": "supporting-guide",
+      "commercialOwner": "/id"
     }
   }
 }

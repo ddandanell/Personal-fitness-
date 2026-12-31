@@ -5851,6 +5851,28 @@
    },
    "evaluateOn": "2027-01-27",
    "rollback": "git revert b49baa5"
+  },
+  {
+   "date": "2026-12-31",
+   "page": "/resources/jasa-personal-trainer-ke-rumah-di-bali",
+   "primary": "jasa personal trainer ke rumah di Bali",
+   "kind": "new-guide",
+   "reason": "New daily support guide for /id, topic 1 from the SEO-Bot plan of 30 Dec 2026.",
+   "title": {
+    "old": null,
+    "new": "Jasa Personal Trainer ke Rumah di Bali: Proses dan Paket"
+   },
+   "description": {
+    "old": null,
+    "new": "Ketahui cara kerja jasa personal trainer ke rumah di Bali, pilihan latihan, peralatan, dan paket sesi. Minta penawaran tertulis lewat WhatsApp."
+   },
+   "baseline": {
+    "window": "2026-10-02/2026-12-30",
+    "impressions": 0,
+    "clicks": 0,
+    "position": null
+   },
+   "evaluateOn": "2027-01-28"
   }
  ]
 }

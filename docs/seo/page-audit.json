@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:59:00.757Z",
+  "generatedAt": "2026-12-31T00:18:45.821Z",
   "pages": [
     {
       "path": "/",
@@ -27,7 +27,7 @@
     },
     {
       "path": "/bali",
-      "mainWords": 1892,
+      "mainWords": 1890,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/bali",
       "localMinimum": true,
@@ -171,7 +171,7 @@
     },
     {
       "path": "/id",
-      "mainWords": 1258,
+      "mainWords": 1268,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id",
       "localMinimum": false,
@@ -595,7 +595,7 @@
     },
     {
       "path": "/resources",
-      "mainWords": 1703,
+      "mainWords": 1742,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources",
       "localMinimum": false,
@@ -712,6 +712,14 @@
       "canonical": "https://www.personalfitness.id/resources/jakarta-apartment-session",
       "localMinimum": false,
       "primaryImage": "/images/editorial/jakarta-apartment-session.webp"
+    },
+    {
+      "path": "/resources/jasa-personal-trainer-ke-rumah-di-bali",
+      "mainWords": 1257,
+      "indexable": true,
+      "canonical": "https://www.personalfitness.id/resources/jasa-personal-trainer-ke-rumah-di-bali",
+      "localMinimum": false,
+      "primaryImage": "/images/editorial/jasa-personal-trainer-ke-rumah-di-bali.webp"
     },
     {
       "path": "/resources/keep-training-routine-while-travelling",
@@ -1260,5 +1268,5 @@
   ],
   "locationPages": 41,
   "minimumLocationWords": 1154,
-  "uniquePrimaryImages": 113
+  "uniquePrimaryImages": 114
 }

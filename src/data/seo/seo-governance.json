@@ -2275,6 +2275,12 @@
       "seo_status": "indexable",
       "redirect_to": null,
       "publish_priority": 100
+    },
+    {
+      "path": "/resources/jasa-personal-trainer-ke-rumah-di-bali",
+      "seo_status": "indexable",
+      "redirect_to": null,
+      "publish_priority": 100
     }
   ]
 }

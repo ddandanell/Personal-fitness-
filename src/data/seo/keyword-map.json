@@ -2046,6 +2046,18 @@
         "bali vacation fitness plan"
       ],
       "target": "/bali"
+    },
+    "/resources/jasa-personal-trainer-ke-rumah-di-bali": {
+      "type": "support",
+      "money": false,
+      "status": "live",
+      "priority": "P3",
+      "primary": "jasa personal trainer ke rumah di Bali",
+      "secondary": [
+        "cara memesan pelatih kebugaran ke rumah bali",
+        "persiapan latihan dengan pelatih di rumah bali"
+      ],
+      "target": "/id"
     }
   },
   "freedKeywords": [

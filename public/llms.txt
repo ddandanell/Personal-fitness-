@@ -160,6 +160,7 @@ Sitemap: https://www.personalfitness.id/sitemap.xml
 - https://www.personalfitness.id/resources/beginners-private-training
 - https://www.personalfitness.id/resources/couples-private-yoga
 - https://www.personalfitness.id/resources/how-to-stay-fit-on-holiday-in-bali
+- https://www.personalfitness.id/resources/jasa-personal-trainer-ke-rumah-di-bali
 
 ## Not booked here
 
