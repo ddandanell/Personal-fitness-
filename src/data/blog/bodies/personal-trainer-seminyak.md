@@ -1,12 +1,12 @@
 A [personal trainer in Seminyak](/bali/seminyak) is an in-villa hour in the same in-zone Bali cluster as [Canggu](/bali/canggu), not a beach-club class and not a walk-in studio. Travel for that cluster is already included. For pack options, see [Bali private strength training](/bali/personal-training). Use this guide to check compact villas, one-way streets and how the quote is built.
 
-If you searched for a personal trainer in Seminyak because you are staying near Petitenget, start with the usable indoor space, not the listing size. Many villas here look large from the pool and still have a small living-room rectangle. The [Seminyak cluster page](/bali/seminyak) explains visitor access. Indexable booking still runs through [Bali](/bali) and the session pages.
+If you searched for a personal trainer in Seminyak because you are staying near Petitenget, start with the usable indoor space, not the listing size. Many villas here look large from the pool and still have a small living-room rectangle. See [personal trainer in Seminyak](/bali/seminyak) for sessions in Seminyak and Petitenget and to request a written quote. For other parts of the island, visit our [Bali page](/bali).
 
 ## What in-zone means in Seminyak
 
 In-zone means a private strength training session already includes travel for this cluster. It does not mean every lane is easy. One-way streets, villa-staff rules and parking restrictions can delay a professional even when the fee is already included. Name Seminyak or Petitenget, not only “Bali”.
 
-Yoga in the same villa is a different product: [private yoga in Bali](/private-yoga) allows a second guest for a fee. Do not mix those rules in one WhatsApp sentence.
+Yoga in the same villa is a different product: [private yoga in Bali](/bali/private-yoga) allows a second guest for a fee. Do not mix those rules in one WhatsApp sentence.
 
 A villa Instagram that says “we can arrange a trainer” is not this service. PersonalFitness.id matches, quotes and confirms. There is no public trainer directory.
 
@@ -26,9 +26,9 @@ The [pricing page](/pricing) explains how the written quote is built. Travel is 
 
 A longer stay in Seminyak can use a 3, 5 or 10-session pack when that many appointments fit the calendar. Travel is already included across the four named Bali areas. Unused sessions follow the validity window on the quote. Read [two, three or four weeks](/resources/two-three-or-four-weeks-choosing-a-fitness-programme-for-your-stay) to plan the count around your stay.
 
-There is no free intro hour. The first visit is quoted in writing like any other. Compare quotes like for like using [personal trainer Bali prices](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like).
+There is no free intro hour. The first visit is quoted in writing like any other. See [personal trainer prices in Bali and Jakarta](/pricing), or read our guide to [comparing Bali personal training quotes](/resources/personal-trainer-bali-prices-how-to-compare-quotes-like-for-like).
 
-If the stay is actually Canggu, use [personal trainer in Canggu](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates). Honest geography is cheaper than a wasted visit.
+If the stay is actually Canggu, see [personal trainer in Canggu](/bali/canggu) or read the [Canggu villa access guide](/resources/personal-trainer-in-canggu-villa-access-and-in-zone-rates). Honest geography is cheaper than a wasted visit.
 
 Seminyak traffic is not Canggu traffic. A Petitenget pin can still sit behind a one-way loop that adds fifteen minutes. That is why we ask for a two-hour window. It is also why we will not confirm a single minute before supply and access are checked. If the villa manager can send an entrance voice note, send it. A map pin without a gate is a delay.
 
@@ -55,10 +55,10 @@ The sequence sits on [how it works](/how-it-works). Pay securely using the payme
 3. Tell the host a professional is coming.
 4. Pick a two-hour window.
 5. Decide one person or extra people.
-6. Open [Bali private strength training](/bali/personal-training) for the details.
+6. Open the page for a [personal trainer in Seminyak](/bali/seminyak) to see the Seminyak session details and enquiry options.
 7. Send WhatsApp. Wait for the quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp.
 
-A Seminyak personal trainer is useful when the villa, the window and the quote match. PersonalFitness.id exists to hold that line. If that is what you wanted when you typed the query, start on the [homepage](/) or [Bali private strength training](/bali/personal-training) and send the area.
+A private Seminyak session is useful when the villa, the time window and the quote match. When you are ready, visit [personal trainer in Seminyak](/bali/seminyak), send your location, access details and preferred times, and review your written quote before confirming.
 
 ## Seminyak versus Canggu on the same terms
 
