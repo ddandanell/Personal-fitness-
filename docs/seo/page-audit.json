@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:55:26.719Z",
+  "generatedAt": "2027-01-01T00:52:41.681Z",
   "pages": [
     {
       "path": "/",
@@ -595,7 +595,7 @@
     },
     {
       "path": "/resources",
-      "mainWords": 1742,
+      "mainWords": 1744,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources",
       "localMinimum": false,
@@ -699,7 +699,7 @@
     },
     {
       "path": "/resources/how-villa-managers-book-guest-fitness-sessions",
-      "mainWords": 1455,
+      "mainWords": 1804,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/how-villa-managers-book-guest-fitness-sessions",
       "localMinimum": false,
@@ -1019,7 +1019,7 @@
     },
     {
       "path": "/solutions/property-managers",
-      "mainWords": 524,
+      "mainWords": 526,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/property-managers",
       "localMinimum": false,

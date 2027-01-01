@@ -540,8 +540,16 @@
         "a": "No. It is a diary problem. Send the dates and wait for a written yes, a second window, or a decline."
       },
       {
+        "q": "Who pays for a guest's fitness session?",
+        "a": "Under the villa partner terms, guests pay PersonalFitness.id the amount on their written quote. Payment instructions are on that quote."
+      },
+      {
+        "q": "How do we make sure a booking is linked to our villa?",
+        "a": "A booking is linked to your villa if the guest's first WhatsApp message carries your partner code, or if your team sends the request."
+      },
+      {
         "q": "Can the trainer also treat a guest shoulder?",
-        "a": "No. Live hours stay fitness. Physiotherapy and nutrition stay held."
+        "a": "No. Our sessions are fitness only. We do not offer physiotherapy or nutrition services."
       }
     ],
     "imageAlt": "Indonesian male yoga instructor guiding three adult European villa guests through a simple standing stretch",
