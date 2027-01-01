@@ -707,7 +707,7 @@ export function IndonesianPropertyManagers() {
         ['Layanan tambahan untuk tamu villa', 'Sesi grup dan paket latihan personal di villa atau properti, dijalankan oleh instruktur kami sendiri.'],
         ['Tanpa pekerjaan bagi tim Anda', 'Tamu atau tim Anda mengirim permintaan pemesanan. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
       ]} />
-      <Steps eyebrow="Cara kerja" title="Tamu memesan, kami menjalankan, Anda dibayar setiap bulan" dark steps={[
+      <Steps eyebrow="Cara kerja" title="Tamu memesan, kami menjalankan, Anda mendapat bagian dari setiap pemesanan" dark steps={[
         ['01', 'Anda merekomendasikan kami', 'Bagikan tautan atau kode QR khusus properti Anda. Jika tamu beralih ke WhatsApp, minta mereka menyertakan kode mitra pada pesan pertama. Cocokkan rujukan dengan laporan pemesanan Anda dan beri tahu kami jika ada yang terlewat.'],
         ['02', 'Tamu memesan', 'Tamu Anda memesan sesi grup atau paket personal ke kami dan menerima penawaran tertulis.'],
         ['03', 'Kami menjalankan sesi', 'Instruktur kami datang ke villa atau properti membawa peralatan dan menjalankan sesi.'],
