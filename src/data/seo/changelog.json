@@ -5943,7 +5943,8 @@
     "clicks": 0,
     "position": null
    },
-   "evaluateOn": "2027-01-29"
+   "evaluateOn": "2027-01-29",
+   "rollback": "git revert 0dd8558"
   },
   {
    "date": "2027-01-01",
@@ -5974,7 +5975,8 @@
     "clicks": 0,
     "position": null
    },
-   "evaluateOn": "2027-01-29"
+   "evaluateOn": "2027-01-29",
+   "rollback": "git revert 80fad3f"
   }
  ]
 }
