@@ -5992,7 +5992,8 @@
    "description": {
     "old": "Read the villa partner terms for Bali properties. See how guest bookings are attributed, what information is shared and how to end the pilot.",
     "new": "Villa partner terms for Bali properties: commission and net-rate partnerships, cashless payment, 24-hour booking notice and guest privacy rules."
-   }
+   },
+   "rollback": "git revert c98a59b"
   },
   {
    "date": "2027-01-01",
@@ -6000,7 +6001,8 @@
    "evaluateOn": "2027-01-29",
    "page": "/solutions/property-managers",
    "primary": "property manager wellness partner Bali",
-   "reason": "Aligned with the new partner terms: both commission and net-rate partnerships, commission paid after the guest's payment instead of monthly, booking by guest or team, terms agreed in writing; body 'Other areas on request' rephrased neutrally. Also updated /id/solusi/property-manager the same way in Indonesian, the partner menu PDF/PNG, /terms ('coordinated session' -> 'provides private and group sessions') and /pricing on-request wording in the page body."
+   "reason": "Aligned with the new partner terms: both commission and net-rate partnerships, commission paid after the guest's payment instead of monthly, booking by guest or team, terms agreed in writing; body 'Other areas on request' rephrased neutrally. Also updated /id/solusi/property-manager the same way in Indonesian, the partner menu PDF/PNG, /terms ('coordinated session' -> 'provides private and group sessions') and /pricing on-request wording in the page body.",
+   "rollback": "git revert c98a59b"
   },
   {
    "date": "2027-01-01",
@@ -6008,7 +6010,8 @@
    "evaluateOn": "2027-01-29",
    "page": "/resources/how-villa-managers-book-guest-fitness-sessions",
    "primary": "how villa managers book guest fitness sessions",
-   "reason": "Aligned payment wording with the new partner terms (both models), dropped the 30-day pilot, replaced 'coordinates/coordinator' with neutral wording, rephrased 'Other areas on request'. Also aligned /resources/how-villa-managers-add-wellness-revenue and partner payment lines in resourceBodies."
+   "reason": "Aligned payment wording with the new partner terms (both models), dropped the 30-day pilot, replaced 'coordinates/coordinator' with neutral wording, rephrased 'Other areas on request'. Also aligned /resources/how-villa-managers-add-wellness-revenue and partner payment lines in resourceBodies.",
+   "rollback": "git revert c98a59b"
   }
  ]
 }
