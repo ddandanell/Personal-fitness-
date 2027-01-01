@@ -911,6 +911,14 @@
       {
         "q": "Who decides where we train on a yacht?",
         "a": "The captain. Onboard spaces are reviewed separately, and no deck is assumed suitable."
+      },
+      {
+        "q": "What if it rains before an outdoor session?",
+        "a": "Agree on an indoor alternative with the property before the session. If the outdoor floor becomes wet or unsafe, the session moves or the plan changes."
+      },
+      {
+        "q": "Do I need to send photos with my first enquiry?",
+        "a": "No. Describing the type of property and the available spaces is enough to start. Photos of the empty space can help us plan, and the professional still checks the space on arrival."
       }
     ],
     "landingLabel": "travel personal trainer"
