@@ -6,7 +6,7 @@ const manifest = JSON.parse(await fs.readFile('dist/route-manifest.json', 'utf8'
 const textOf = html => html.replace(/<script\b[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
 const includedBaliAreas = ['Canggu', 'Seminyak', 'Sanur', 'Ubud']
 let checked = 0
-const COMMISSION_PAGES = new Set(['/solutions/property-managers', '/id/solusi/property-manager'])
+const COMMISSION_PAGES = new Set(['/solutions/property-managers', '/id/solusi/property-manager', '/partner-terms'])
 for (const page of manifest) {
   const html = await fs.readFile(page.path === '/' ? 'dist/index.html' : 'dist' + page.path + '.html', 'utf8')
   const text = textOf(html)

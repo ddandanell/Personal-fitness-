@@ -463,7 +463,7 @@ export function IndonesianPricing() {
 const PILLARS_ID: ReadonlyArray<{ slug: SolutionSlug; to: string; tag: string; title: string; summary: string; items: string[]; cta: string; featured?: boolean }> = [
   { slug: 'corporate', to: '/id/solusi/perusahaan', tag: 'HR, People Ops & Pendiri', title: 'Wellness Perusahaan & Latihan Tim', summary: 'Sesi kebugaran karyawan mingguan yang terstruktur di Jakarta dan Bali, dengan semua detail operasional kami tangani.', items: ['Jadwal rutin 1x atau 2x seminggu atau ritme khusus perusahaan', 'Instruktur utama yang konsisten dengan cadangan, peralatan portabel dibawa ke lokasi', 'Penyesuaian untuk level campuran dan faktur bulanan gabungan'], cta: 'Lihat wellness perusahaan', featured: true },
   { slug: 'retreats', to: '/id/solusi/retreat', tag: 'Penyelenggara & Venue Retreat', title: 'Tim Instruktur & Peralatan Retreat', summary: 'Tim instruktur lengkap, peralatan portabel, dan pengaturan di lokasi untuk retreat di Bali dan Indonesia.', items: ['Instruktur untuk kekuatan, yoga, Pilates dan mobilitas', 'Peralatan portabel, pemasangan harian dan pembongkaran setelah retreat', 'Satu orang di lokasi yang menjaga jadwal dan cadangan'], cta: 'Lihat solusi retreat' },
-  { slug: 'property-managers', to: '/id/solusi/property-manager', tag: 'Pengelola Properti & Perusahaan Villa', title: 'Sesi Tamu untuk Pengelola Properti', summary: 'Anda merekomendasikan kami ke tamu Anda. Kami menjalankan sesi grup dan paket latihan personal di properti Anda, dengan laporan bulanan untuk Anda.', items: ['Layanan tambahan untuk tamu tanpa pekerjaan tambahan bagi tim Anda', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi', 'Laporan dan pembayaran bulanan kepada Anda'], cta: 'Lihat kerja sama pengelola properti' },
+  { slug: 'property-managers', to: '/id/solusi/property-manager', tag: 'Pengelola Properti & Perusahaan Villa', title: 'Sesi Tamu untuk Pengelola Properti', summary: 'Anda merekomendasikan kami ke tamu Anda. Kami menjalankan sesi grup dan paket latihan personal di properti Anda, dengan ketentuan kerja sama yang disepakati secara tertulis.', items: ['Layanan tambahan untuk tamu tanpa pekerjaan tambahan bagi tim Anda', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi', 'Ketentuan kerja sama yang disepakati secara tertulis'], cta: 'Lihat kerja sama pengelola properti' },
   { slug: 'travel-agencies', to: '/id/solusi/agen-perjalanan', tag: 'Agen Perjalanan, DMC & Concierge', title: 'Paket Agen Perjalanan & Grup', summary: 'Satu mitra wellness untuk agen, DMC dan concierge, dengan instruktur kami sendiri yang menjalankan sesi selama perjalanan tamu.', items: ['Proposal paket khusus untuk keluarga, grup privat dan perjalanan insentif', 'Kelanjutan yang mulus di satu villa atau beberapa lokasi', 'Kelayakan tempat dicek lebih dulu dan penagihan yang ramah agen'], cta: 'Lihat kerja sama agen' },
   { slug: 'remote-indonesia', to: '/id/solusi/remote-indonesia', tag: 'Yacht, Pulau & Estate Terpencil', title: 'Penugasan di Lokasi Terpencil Indonesia', summary: 'Instruktur kami yang berpengalaman dan berbahasa Inggris bepergian ke seluruh Indonesia untuk penugasan singkat atau panjang.', items: ['Charter singkat (3–14 hari), residensi musiman (1–3 bulan), atau penempatan jangka panjang', 'Untuk yacht phinisi, pulau pribadi, resor terpencil dan lokasi proyek', 'Logistik perjalanan dan peralatan portabel diatur dari awal sampai akhir'], cta: 'Lihat penugasan terpencil' },
 ]
@@ -681,21 +681,21 @@ export function IndonesianPropertyManagers() {
     <div lang="id">
       <StructuredData data={solutionServiceJsonLd({
         name: 'Mitra wellness pengelola villa & properti di Bali',
-        description: 'Sesi grup dan paket latihan personal di properti untuk tamu pengelola villa dan properti di Bali, dijalankan oleh instruktur PersonalFitness.id, dengan komisi dibayar bulanan.',
+        description: 'Sesi grup dan paket latihan personal di properti untuk tamu pengelola villa dan properti di Bali, dijalankan oleh instruktur PersonalFitness.id, dengan ketentuan kerja sama yang disepakati secara tertulis.',
         path: '/id/solusi/property-manager', serviceType: 'Sesi wellness tamu untuk pengelola properti', areaServed: ['Bali'], photo,
       })} />
       <StructuredData data={faqJsonLd([
-        ['Siapa yang membayar sesi tamu?', 'Tamu membayar kepada kami. Kami membayar komisi Anda setiap bulan dengan laporan.'],
+        ['Siapa yang membayar sesi tamu?', 'Untuk mitra komisi, tamu membayar kepada kami, lalu kami membayar komisi Anda setelah pembayaran tamu kami terima. Untuk mitra tarif net, Anda membayar tarif net yang disepakati dan menetapkan harga untuk tamu Anda.'],
         ['Apa yang bisa dipesan tamu?', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi di properti Anda.'],
-        ['Apakah tim villa perlu mengatur jadwal?', 'Tidak. Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
-        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Area lain atas permintaan.'],
+        ['Apakah tim villa perlu mengatur jadwal?', 'Tidak harus. Tamu atau tim Anda bisa mengirim permintaan pemesanan. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
+        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.'],
         ['Bagaimana cara mulai?', 'Kirim nama perusahaan, jumlah villa dan area. Kami mengirim rate card dan ketentuan mitra secara tertulis.'],
       ])} />
       <Hero
         path="/id/solusi/property-manager"
         eyebrow="Pengelola villa · Pengelola properti · Perusahaan villa · Sewa liburan"
         fallbackH1="Mitra wellness pengelola villa & properti di Bali"
-        fallbackIntro="Anda merekomendasikan kami ke tamu Anda. Kami menjalankan sesi di properti Anda. Anda mendapat komisi, dibayar setiap bulan."
+        fallbackIntro="Anda merekomendasikan kami ke tamu Anda. Kami menjalankan sesi di properti Anda. Kerja sama bisa berupa komisi atau tarif net."
         photo={photo}
         actions={<>
           <WaButton href={waPropertyManager('id')} location="id_property_managers_hero" label="Minta rate card" primary />
@@ -703,22 +703,22 @@ export function IndonesianPropertyManagers() {
         </>}
       />
       <Cards eyebrow="Yang Anda dapatkan" title="Lebih banyak untuk tamu Anda, tanpa pekerjaan tambahan bagi tim Anda" cols={3} featuredFirst items={[
-        ['Komisi', 'Anda mendapat komisi atas sesi yang dipesan tamu Anda, dibayar setiap bulan dengan laporan yang jelas.'],
+        ['Komisi atau tarif net', 'Mitra komisi mendapat komisi atas sesi yang dipesan tamunya, dibayar setelah pembayaran tamu kami terima, dengan laporan yang jelas. Mitra tarif net memesan dengan tarif net yang disepakati.'],
         ['Layanan tambahan untuk tamu villa', 'Sesi grup dan paket latihan personal di villa atau properti, dijalankan oleh instruktur kami sendiri.'],
-        ['Tanpa pekerjaan bagi tim Anda', 'Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
+        ['Tanpa pekerjaan bagi tim Anda', 'Tamu atau tim Anda mengirim permintaan pemesanan. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
       ]} />
       <Steps eyebrow="Cara kerja" title="Tamu memesan, kami menjalankan, Anda dibayar setiap bulan" dark steps={[
-        ['01', 'Anda merekomendasikan kami', 'Bagikan tautan atau kode QR khusus properti Anda. Jika tamu beralih ke WhatsApp, minta mereka menyertakan kode mitra pada pesan pertama. Cocokkan rujukan dengan laporan bulanan dan beri tahu kami jika ada yang terlewat.'],
+        ['01', 'Anda merekomendasikan kami', 'Bagikan tautan atau kode QR khusus properti Anda. Jika tamu beralih ke WhatsApp, minta mereka menyertakan kode mitra pada pesan pertama. Cocokkan rujukan dengan laporan pemesanan Anda dan beri tahu kami jika ada yang terlewat.'],
         ['02', 'Tamu memesan', 'Tamu Anda memesan sesi grup atau paket personal ke kami dan menerima penawaran tertulis.'],
         ['03', 'Kami menjalankan sesi', 'Instruktur kami datang ke villa atau properti membawa peralatan dan menjalankan sesi.'],
-        ['04', 'Komisi dibayar bulanan', 'Setiap bulan Anda menerima laporan pemesanan tamu dan komisi Anda.'],
+        ['04', 'Anda mendapat bagian dari setiap pemesanan', 'Mitra komisi dibayar setelah pembayaran tamu kami terima dan menerima laporan pemesanan tamunya. Mitra tarif net membayar tarif net yang disepakati.'],
       ]} />
       <section className="sol-section sol-section--stone" lang="id">
         <div className="shell">
           <div className="sol-section-head">
             <p className="sol-eyebrow">Yang bisa dipesan tamu Anda</p>
             <h2>Sesi grup dan paket latihan personal</h2>
-            <p className="sol-lead">Perjalanan sudah termasuk di properti di Canggu, Seminyak, Sanur dan Ubud. Area lain atas permintaan.</p>
+            <p className="sol-lead">Perjalanan sudah termasuk di properti di Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.</p>
           </div>
           <div className="sol-grid-2">
             <article className="sol-card">
@@ -741,10 +741,10 @@ export function IndonesianPropertyManagers() {
         </div>
       </section>
       <Faqs title="Pertanyaan dari pengelola properti" faqs={[
-        ['Siapa yang membayar sesi tamu?', 'Tamu membayar kepada kami. Kami membayar komisi Anda setiap bulan dengan laporan.'],
+        ['Siapa yang membayar sesi tamu?', 'Untuk mitra komisi, tamu membayar kepada kami, lalu kami membayar komisi Anda setelah pembayaran tamu kami terima. Untuk mitra tarif net, Anda membayar tarif net yang disepakati dan menetapkan harga untuk tamu Anda.'],
         ['Apa yang bisa dipesan tamu?', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi di properti Anda.'],
-        ['Apakah tim villa perlu mengatur jadwal?', 'Tidak. Tamu memesan langsung ke kami. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
-        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Area lain atas permintaan.'],
+        ['Apakah tim villa perlu mengatur jadwal?', 'Tidak harus. Tamu atau tim Anda bisa mengirim permintaan pemesanan. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
+        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.'],
         ['Bagaimana cara mulai?', 'Kirim nama perusahaan, jumlah villa dan area. Kami mengirim rate card dan ketentuan mitra secara tertulis.'],
       ]} />
       <LinkBand eyebrow="Rate card" title="Dapatkan rate card untuk properti Anda" lead="Sebutkan perusahaan, jumlah villa atau properti dan area Anda. Kami mengirim rate card dan ketentuan mitra." links={[['/partner-terms', 'Ketentuan mitra']]} />

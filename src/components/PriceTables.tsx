@@ -61,7 +61,7 @@ export function PackPriceTable({ lang = 'en', serviceSlug }: { lang?: Lang; serv
 }
 
 /** Group session prices by group size. */
-export function GroupPriceTable({ lang = 'en' }: { lang?: Lang }) {
+export function GroupPriceTable({ lang = 'en', neutralWording = false }: { lang?: Lang; neutralWording?: boolean }) {
   const t = copy[lang]
   return (
     <div className="price-block">
@@ -72,11 +72,11 @@ export function GroupPriceTable({ lang = 'en' }: { lang?: Lang }) {
             {PRICING.groupSession.tiers.map((tier) => (
               <tr key={tier.label}><td>{lang === 'id' ? tier.labelId : tier.label}</td><td><strong>{formatPrice(tier.price)}</strong></td></tr>
             ))}
-            <tr><td>{lang === 'id' ? 'Lebih dari 10 orang' : 'More than 10 people'}</td><td>{lang === 'id' ? 'Atas permintaan' : 'On request'}</td></tr>
+            <tr><td>{lang === 'id' ? 'Lebih dari 10 orang' : 'More than 10 people'}</td><td>{lang === 'id' ? 'Atas permintaan' : neutralWording ? 'Quoted in writing' : 'On request'}</td></tr>
           </tbody>
         </table>
       </div>
-      <p className="small muted">{t.groupNote}</p>
+      <p className="small muted">{neutralWording && lang !== 'id' ? 'The group rate covers the whole group for an eligible activity. More than 10 people: quoted in writing.' : t.groupNote}</p>
     </div>
   )
 }

@@ -30,18 +30,23 @@ const PRICING_SEO = seoOverride('/pricing')
 
 const travelZones = [
   ['Bali in-zone', 'Included', 'Canggu and Seminyak. Travel is already included.'],
-  ['Canggu, Seminyak, Sanur and Ubud', 'Travel included', 'Travel is included in these areas. Other areas are on request.'],
+  ['Canggu, Seminyak, Sanur and Ubud', 'Travel included', 'Travel is included in these areas. For other areas, send your address and we confirm travel in your written quote.'],
   ['Jakarta in-zone', 'Included', 'South and Central Jakarta. Building access is collected before confirmation.'],
-  ['North, West, East Jakarta', 'By quote', 'Available by request; we confirm instructor availability for your address.'],
+  ['North, West, East Jakarta', 'By quote', 'Send your address; we confirm instructor availability for it.'],
 ]
 
 const quoteSteps = [
   ['Service and format', 'The session type, such as strength training, yoga or Pilates, and the format you choose.'],
   ['People and length', 'How many people take part, how long each session runs and how many sessions you want.'],
-  ['Travel', 'Travel is included in the four named Bali areas. South and Central Jakarta include travel; other Jakarta areas are available by request after an availability check.'],
+  ['Travel', 'Travel is included in the four named Bali areas. South and Central Jakarta include travel; for other Jakarta areas, send your address and we confirm instructor availability.'],
   ['Package', 'Blocks of 3, 5 and 10 sessions, and larger packages for villas and retreats, are quoted together so the written quote shows one clear total.'],
 ]
 
+const pricingFaqWording: Record<string, string> = {
+  'Which Bali areas are in-zone?': 'Travel is included across Canggu (including Berawa, Batu Bolong, Pererenan and Echo Beach), Seminyak (including Petitenget), Sanur and Ubud. For other areas, send your address and we confirm travel in your written quote.',
+  'Which Jakarta areas are in-zone?': 'South Jakarta pockets including Kemang, Senopati, SCBD, Kebayoran, Cilandak, Pondok Indah and Kuningan, plus Central Jakarta pockets including Menteng, Gondangdia and Thamrin, are in-zone. For North Jakarta (Kelapa Gading, Sunter, Pluit, PIK), West Jakarta (Puri Indah, Kebon Jeruk) and East Jakarta (Rawamangun, Pulomas), send your address and we confirm instructor availability. BSD is outside DKI and is quoted or declined.',
+  'Do you cover the whole of Bali or Jakarta?': 'No. We publish clusters we can honour. Travel is included in the four named Bali areas; for other Bali areas, send your address and we confirm travel in your written quote. Jakarta coverage and travel follow its published clusters.',
+}
 const priceFaqKeys = [
   'How do I book a personal trainer in Bali on WhatsApp?',
   'Is Canggu in-zone for a personal trainer?',
@@ -92,7 +97,7 @@ export function Programmes() {
               subheading="Switch between Bali and Jakarta, pick a discipline and preview exact published pack totals."
             />
           </div>
-          <ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /><p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
+          <ProgrammeGrid /><div style={{ marginTop: 28 }}><h2>Pack prices by discipline</h2><PackPriceTable /><p className="small muted mix-note">Want to mix disciplines in one pack? Tell us when you ask for your written quote.</p></div><p className="small muted" style={{ marginTop: 18 }}>Personal training is sold in packs only, minimum 3 sessions. For 3 or more people at once, book a <Link to="/group-sessions">group session</Link> at one flat price.</p></div></section>
       <section className="section-compact section-light">
         <div className="shell split-feature">
           <div>
@@ -709,6 +714,7 @@ export function PricingPage() {
           <div style={{ marginBottom: '2.25rem' }}>
             <InteractiveSessionPlanner
               defaultCity="Bali"
+              neutralTravelWording
               heading="Preview your personal pack or group quote."
               subheading="Select your city, discipline and format to see exact published rates and open a pre-filled enquiry."
             />
@@ -724,7 +730,7 @@ export function PricingPage() {
               </div>
               <div>
                 <strong>Group sessions (3–10 adults)</strong>
-                <span>One flat price for 60 minutes on eligible disciplines. Over 10 guests is quoted on request.</span>
+                <span>One flat price for 60 minutes on eligible disciplines. Over 10 guests is quoted separately in writing.</span>
               </div>
               <div>
                 <strong>Bahasa Indonesia rates</strong>
@@ -773,12 +779,12 @@ export function PricingPage() {
           <div className="price-tables-stack">
             <h3>Personal training packs</h3>
             <PackPriceTable />
-            <p className="small muted mix-note">Want to mix disciplines in one pack? Possible on request.</p>
+            <p className="small muted mix-note">Want to mix disciplines in one pack? Tell us when you ask for your written quote.</p>
             <div className="cluster" style={{ margin: '6px 0 26px' }}>
               {PACK_SIZES.map((size) => <span className="cluster" key={size}><Link onClick={() => trackChoice('pack', size)} to={'/contact#programme=pack-' + size} className="text-link">Quote a {size}-session pack<ArrowUpRight size={15} /></Link><a onClick={() => trackWhatsApp('pricing_pack', { pack_size: String(size) })} href={waPack({ size })} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">WhatsApp</a></span>)}
             </div>
             <h3>Group sessions</h3>
-            <GroupPriceTable />
+            <GroupPriceTable neutralWording />
             <div className="cluster"><Link to="/group-sessions" className="sol-card-link">Group sessions<ArrowUpRight size={15} /></Link><a href={waGroup()} target="_blank" rel="noopener noreferrer" className="text-link booking-wa">Ask about a group session on WhatsApp</a></div>
           </div>
           <p className="small muted" style={{ marginTop: 18 }}>
@@ -904,11 +910,12 @@ export function PricingPage() {
       </section>
 
       <section className="sol-section sol-section--stone">
-        <StructuredData data={faqJsonLd(faqs.filter(([question]) => priceFaqKeys.includes(question)))} />
+        <StructuredData data={faqJsonLd(faqs.filter(([question]) => priceFaqKeys.includes(question)).map(([question, answer]) => [question, pricingFaqWording[question] ?? answer] as [string, string]))} />
         <div className="content-shell sol-faq-list">
           <SectionTitle eyebrow="Questions" title="Quotes, travel and confirmation." />
           {faqs
             .filter(([question]) => priceFaqKeys.includes(question))
+            .map(([question, answer]) => [question, pricingFaqWording[question] ?? answer] as const)
             .map(([question, answer]) => (
               <details className="faq-item sol-faq-item" key={question}>
                 <summary>
@@ -1325,7 +1332,7 @@ const legalCopy = {
     lede: 'The contract for a session is the written quote you accept, plus these terms.',
     cta: 'Ask about a quote',
     blocks: [
-      ['Parties', 'PersonalFitness.id sells a coordinated session. Our professional delivers a named service in a named cluster. They are not offering you a separate studio membership through this site.'],
+      ['Parties', 'PersonalFitness.id provides private and group sessions. Our professional delivers a named service in a named cluster. They are not offering you a separate studio membership through this site.'],
       ['Scope', 'The selected service and written quote define the scope. General fitness and relaxation sessions do not include clinical diagnosis or treatment. Clinical or qualified health requests require an appropriately authorised professional and any separate clinical agreement. Swimming requires a suitable permitted pool; chef and equipment requests are itemised separately.'],
       ['Quotes and payment', 'A deposit confirms each booking after the written quote is accepted, as set out in that quote. Payment instructions are on the written quote. We never ask for card or bank details in WhatsApp. Free rescheduling is available up to 24 hours before the session, if supply allows. Inside 24 hours, the session is charged. Chat messages are not settlement.'],
       ['Prepaid wellness plans', 'Payment terms for a pack are set out in your written quote. A monthly wellness plan is a four-week block paid ahead with an agreed session count, dates and validity window. There is no automatic renewal. Held services, food, rentals and external costs are quoted separately.'],

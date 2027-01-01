@@ -523,7 +523,7 @@
     "slug": "how-villa-managers-book-guest-fitness-sessions",
     "briefId": "B021",
     "title": "How villa managers book guest fitness sessions",
-    "description": "One coordinator, a named session and a written quote. How hosts book training, yoga, Pilates, boxing or meditation for guests.",
+    "description": "One contact, a named session and a written quote. How hosts book training, yoga, Pilates, boxing or meditation for guests.",
     "primaryQuery": "how villa managers book guest fitness sessions",
     "service": "Booking",
     "city": "Bali & Jakarta",
@@ -541,7 +541,7 @@
       },
       {
         "q": "Who pays for a guest's fitness session?",
-        "a": "Under the villa partner terms, guests pay PersonalFitness.id the amount on their written quote. Payment instructions are on that quote."
+        "a": "It depends on the partnership. Guests can pay PersonalFitness.id the amount on their written quote. Net-rate partners pay PersonalFitness.id an agreed net rate and set their own guest price. Payment details are on the written quote or invoice."
       },
       {
         "q": "How do we make sure a booking is linked to our villa?",
@@ -816,7 +816,7 @@
     "slug": "how-villa-managers-add-wellness-revenue",
     "briefId": "B038",
     "title": "How Villa Managers Add Wellness Revenue in Bali",
-    "description": "How villa managers add wellness revenue in Bali: guests book group sessions or personal packs at the villa and a coordinator handles the rest. Ask on WhatsApp.",
+    "description": "How villa managers add wellness revenue in Bali: guests book group sessions or personal packs at the villa and we handle the rest. Ask on WhatsApp.",
     "date": "2026-12-06",
     "primaryQuery": "how villa managers add wellness revenue",
     "service": "Booking",
@@ -828,23 +828,23 @@
     "faqs": [
       {
         "q": "How does the partner programme work for villa managers?",
-        "a": "Your guests book group sessions or personal packs at the villa, by email or WhatsApp, with your partner code or through your team. The guest pays PersonalFitness.id the amount on their written quote, and a coordinator handles the rest."
+        "a": "Your guests book group sessions or personal packs at the villa, by email or WhatsApp, with your partner code or through your team. When guests pay PersonalFitness.id directly, they pay the amount on their written quote. Net-rate partners pay PersonalFitness.id an agreed net rate. We handle the rest."
       },
       {
         "q": "Do we need staff or equipment to offer wellness sessions?",
-        "a": "No. The professional travels to the villa and the coordinator handles the quote, the booking and the payment. Most sessions need only a covered terrace, a pavilion, a lawn or a large living room. If a villa has a terrace, studio or large living room, we can review it after a space check."
+        "a": "No. The professional travels to the villa and we handle the quote, the booking and the payment. Most sessions need only a covered terrace, a pavilion, a lawn or a large living room. If a villa has a terrace, studio or large living room, we can review it after a space check."
       },
       {
         "q": "Who takes the payment from the guest?",
-        "a": "The guest pays PersonalFitness.id directly, using the payment instructions on the written quote. Your team never handles card or bank details, and we never ask for them in WhatsApp."
+        "a": "When guests pay PersonalFitness.id directly, they use the payment instructions on the written quote. Net-rate partners pay PersonalFitness.id an agreed net rate. Your team never handles card or bank details, and we never ask for them in WhatsApp."
       },
       {
         "q": "Which areas of Bali does the partner programme cover?",
-        "a": "Travel is included across Canggu, Seminyak, Sanur and Ubud. Villas in other areas of Bali are on request, so send the location and we will confirm availability in writing before you offer sessions to guests."
+        "a": "Travel is included across Canggu, Seminyak, Sanur and Ubud. For villas in other areas of Bali, send the location and we will confirm availability in writing before you offer sessions to guests."
       },
       {
         "q": "Can we try it before signing up all our villas?",
-        "a": "Yes. The partner terms begin with a 30-day pilot at one or two villas. Either side can stop with 14 days' notice by email or WhatsApp. Only our short partner terms apply; there is no long contract."
+        "a": "Yes. You can start with one or two villas. The partner terms are agreed in writing with each partner; there is no long contract."
       }
     ],
     "landingLabel": "wellness partner for property managers in Bali"

@@ -91,7 +91,7 @@ export function getResource(slug: string) {
 
 export const pageMeta: Record<string, [string, string]> = {
   '/villa-hotel-partners': ['Villa Wellness Partner Programme Bali', 'Add yoga, private strength training and Pilates to every villa you manage. Guests book on WhatsApp. Start with a 30-day pilot.'],
-  '/partner-terms': ['Villa Partner Terms | PersonalFitness.id', 'Attribution, pilot and guest privacy for villa managers.'],
+  '/partner-terms': ['Villa Partner Terms in Bali | Payment and Booking Rules', 'Villa partner terms for Bali properties: commission and net-rate partnerships, cashless payment, 24-hour booking notice and guest privacy rules.'],
   '/team': ['Team | PersonalFitness.id', 'Our own instructors. The coach who arrives is named on your quote.'],
   '/id/mitra-villa': ['Program Mitra Wellness Villa di Bali', 'Tambahkan yoga, private strength training dan Pilates di setiap villa Anda. Tamu pesan lewat WhatsApp. Mulai pilot 30 hari.'],
   '/partners/menu': ['Villa wellness menu card', 'Printable A5 guest menu for villa partners.'],

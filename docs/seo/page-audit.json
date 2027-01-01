@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:52:41.681Z",
+  "generatedAt": "2027-01-01T14:38:52.148Z",
   "pages": [
     {
       "path": "/",
@@ -211,7 +211,7 @@
     },
     {
       "path": "/id/solusi",
-      "mainWords": 720,
+      "mainWords": 724,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/solusi",
       "localMinimum": false,
@@ -235,7 +235,7 @@
     },
     {
       "path": "/id/solusi/property-manager",
-      "mainWords": 500,
+      "mainWords": 585,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/id/solusi/property-manager",
       "localMinimum": false,
@@ -515,7 +515,7 @@
     },
     {
       "path": "/partner-terms",
-      "mainWords": 158,
+      "mainWords": 314,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/partner-terms",
       "localMinimum": false,
@@ -547,7 +547,7 @@
     },
     {
       "path": "/pricing",
-      "mainWords": 2251,
+      "mainWords": 2302,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/pricing",
       "localMinimum": false,
@@ -579,7 +579,7 @@
     },
     {
       "path": "/programmes",
-      "mainWords": 1272,
+      "mainWords": 1278,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/programmes",
       "localMinimum": false,
@@ -595,7 +595,7 @@
     },
     {
       "path": "/resources",
-      "mainWords": 1744,
+      "mainWords": 1743,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources",
       "localMinimum": false,
@@ -691,7 +691,7 @@
     },
     {
       "path": "/resources/how-villa-managers-add-wellness-revenue",
-      "mainWords": 2040,
+      "mainWords": 2067,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/how-villa-managers-add-wellness-revenue",
       "localMinimum": false,
@@ -699,7 +699,7 @@
     },
     {
       "path": "/resources/how-villa-managers-book-guest-fitness-sessions",
-      "mainWords": 1804,
+      "mainWords": 1862,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/how-villa-managers-book-guest-fitness-sessions",
       "localMinimum": false,
@@ -875,7 +875,7 @@
     },
     {
       "path": "/resources/train-in-a-bali-villa",
-      "mainWords": 1169,
+      "mainWords": 1166,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/train-in-a-bali-villa",
       "localMinimum": false,
@@ -939,7 +939,7 @@
     },
     {
       "path": "/resources/what-your-quote-contains",
-      "mainWords": 791,
+      "mainWords": 788,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/resources/what-your-quote-contains",
       "localMinimum": false,
@@ -1019,7 +1019,7 @@
     },
     {
       "path": "/solutions/property-managers",
-      "mainWords": 526,
+      "mainWords": 582,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/solutions/property-managers",
       "localMinimum": false,
@@ -1067,7 +1067,7 @@
     },
     {
       "path": "/terms",
-      "mainWords": 287,
+      "mainWords": 288,
       "indexable": true,
       "canonical": "https://www.personalfitness.id/terms",
       "localMinimum": false,

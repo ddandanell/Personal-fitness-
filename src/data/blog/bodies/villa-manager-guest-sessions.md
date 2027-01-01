@@ -1,4 +1,4 @@
-Here is how to book fitness sessions for villa guests without adding extra coordination work for your reception team. PersonalFitness.id is a [wellness partner for property managers in Bali](/solutions/property-managers). We arrange private strength training, private yoga, mat Pilates, mobility and dance fitness, alongside boxing fitness and guided meditation, at properties in published Bali and Jakarta clusters. Your team shares the details, and we coordinate the quote, the instructor and the session.
+Here is how to book fitness sessions for villa guests without adding extra organising work for your reception team. PersonalFitness.id is a [wellness partner for property managers in Bali](/solutions/property-managers). We arrange private strength training, private yoga, mat Pilates, mobility and dance fitness, alongside boxing fitness and guided meditation, at properties in published Bali and Jakarta clusters. Your team shares the details, and we prepare the quote and provide the instructor and the session.
 
 Offer your guest a choice before or during their stay. Once they know which session they want, send us the number of guests and a preferred time, or share our details so the guest can contact us directly.
 
@@ -6,7 +6,7 @@ Offer your guest a choice before or during their stay. Once they know which sess
 
 ## What your guests and your team can expect
 
-PersonalFitness.id coordinates a private session at a villa, home or other suitable lawful space that the guest has permission to use. Guests do not need to travel to exercise, and your team does not need to find or schedule instructors. Read about [how to book a personal trainer at home](/how-it-works), from the first enquiry to the session.
+PersonalFitness.id provides a private session at a villa, home or other suitable lawful space that the guest has permission to use. Guests do not need to travel to exercise, and your team does not need to find or schedule instructors. Read about [how to book a personal trainer at home](/how-it-works), from the first enquiry to the session.
 
 The process runs from enquiry to match, written quote, payment, confirmation and the session itself. Agree on the meeting point with your guest before the instructor arrives.
 
@@ -23,7 +23,7 @@ Send WhatsApp +62 811-3803-488 or email hello@personalfitness.id with the follow
 - The number of guests and whether the guest will be present.
 - Your partner code, if your property has one.
 
-A booking is linked to your villa if the guest's first WhatsApp message carries your partner code, or if your team sends the request. Under our [villa partner terms](/partner-terms), guests pay the amount on their written quote.
+A booking is linked to your villa if the guest's first WhatsApp message carries your partner code, or if your team sends the request. Under our [villa partner terms](/partner-terms), payment depends on the partnership: guests can pay PersonalFitness.id, or a net-rate partner pays us an agreed net rate and sets its own guest price.
 
 Here is an example your team can adapt, replacing the details with those of your guest:
 
@@ -35,7 +35,7 @@ For two guests, check the participant rules first. If they want training for two
 
 ## Guest privacy, access and choosing a space
 
-Access notes belong on the booking record: entrance, parking, staff name, dog and stairs. Personal session notes do not belong on a reception whiteboard, and a guest's training goal should not appear on a public timetable. The coordinator can keep a practical, non-clinical brief with the guest's permission. Clinical records stay with a clinician. We do not book physiotherapy or nutrition on this site.
+Access notes belong on the booking record: entrance, parking, staff name, dog and stairs. Personal session notes do not belong on a reception whiteboard, and a guest's training goal should not appear on a public timetable. Our team can keep a practical, non-clinical brief with the guest's permission. Clinical records stay with a clinician. We do not book physiotherapy or nutrition on this site.
 
 Photographs are off by default. Many guests and many properties do not want a content shoot. Ask before anyone films.
 
@@ -45,11 +45,11 @@ Before the session, choose a quiet, dry and level area and agree an indoor alter
 
 A property can enquire about a repeating schedule, such as sunrise yoga two mornings a week or training for one person. Each recurring slot still depends on instructor availability. Prepaying a [programme](/programmes) is 3, 5 or 10 named visits with a validity window, not an open membership for whoever checks in.
 
-In-zone Canggu and Seminyak include travel on core sessions. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request. Jakarta buildings need lobby rules on the quote. We do not claim island-wide or city-wide coverage.
+In-zone Canggu and Seminyak include travel on core sessions. Travel is included across Canggu, Seminyak, Sanur and Ubud. For other areas, send the property address and we confirm travel in the written quote. Jakarta buildings need lobby rules on the quote. We do not claim island-wide or city-wide coverage.
 
-The first guest visit is still a paid hour. There is no free intro session. Guests pay PersonalFitness.id directly using the instructions on their written quote, so your reception team does not need to collect payment.
+The first guest visit is still a paid hour. There is no free intro session. When guests pay PersonalFitness.id directly, they use the instructions on their written quote. Net-rate partners are invoiced at the agreed net rate. Either way, all payments are cashless and your team never collects cash.
 
-You do not have to introduce the service across every property at once. The partner programme starts with a 30-day pilot at one or two villas, and either side can stop with 14 days' notice by email or WhatsApp. Learn more about working with a [wellness partner for property managers in Bali](/solutions/property-managers).
+You do not have to introduce the service across every property at once. You can start with one or two properties, with the partner terms agreed in writing. Learn more about working with a [wellness partner for property managers in Bali](/solutions/property-managers).
 
 ## What we need before accepting a guest session
 
@@ -77,7 +77,7 @@ If the guest checks out early, unused prepaid visits follow the validity window.
 
 ## Keeping communication simple during the stay
 
-One property contact is better than five guest phones. The coordinator needs a person who can answer access questions the same day. Guests can still receive the confirmation, and they should not be asked to forward medical letters or card numbers. Payment details from the written quote go to the guest.
+One property contact is better than five guest phones. Our team needs a person who can answer access questions the same day. Guests can still receive the confirmation, and they should not be asked to forward medical letters or card numbers. When guests pay PersonalFitness.id directly, payment details from the written quote go to the guest.
 
 Recurring slots, including a regular Monday yoga session, remain subject to availability. A wedding week is not an automatic surcharge; the main question is whether an instructor is available. Send the dates, and we will accept, offer a second window or decline in writing before you promise the couple a private class on the lawn.
 

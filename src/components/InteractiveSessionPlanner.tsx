@@ -14,6 +14,8 @@ export type InteractiveSessionPlannerProps = {
   heading?: string
   subheading?: string
   id?: string
+  /** Pricing page uses neutral wording without "on request". */
+  neutralTravelWording?: boolean
 }
 
 /**
@@ -31,6 +33,7 @@ export function InteractiveSessionPlanner({
   heading = 'Build your written quote preview.',
   subheading = 'Choose your city, discipline and format to see exact published rates and open a pre-filled enquiry.',
   id = 'session-planner',
+  neutralTravelWording = false,
 }: InteractiveSessionPlannerProps) {
   const selectableServices = publicServices.filter((s) => tierForService(s.slug) !== null)
   const initialService = selectableServices.some((s) => s.slug === defaultService)
@@ -59,8 +62,8 @@ export function InteractiveSessionPlanner({
 
   const travelNote =
     city === 'Bali'
-      ? 'Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.'
-      : 'Travel is included in South and Central Jakarta. North, West and East Jakarta are on request.'
+      ? (neutralTravelWording ? 'Travel is included across Canggu, Seminyak, Sanur and Ubud. For other areas, send your address and we confirm travel in your written quote.' : 'Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.')
+      : (neutralTravelWording ? 'Travel is included in South and Central Jakarta. For North, West and East Jakarta, send your address and we confirm instructor availability.' : 'Travel is included in South and Central Jakarta. North, West and East Jakarta are on request.')
 
   const activeArea = city === defaultCity ? defaultArea : ''
   const activeAreaLabel = activeArea
