@@ -32,7 +32,7 @@ for (const page of manifest) {
 const team = await fs.readFile('dist/team.html','utf8')
 const teamMain = team.match(/<main\b[\s\S]*?<\/main>/)?.[0] || ''
 // Owner decision 2026-12-28: the six approved coach profile photos (/images/team/) are published on /team.
-const teamImgs = [...teamMain.matchAll(/<img\b[^>]*>/g)].map((m) => m[0]).filter((tag) => !/src="\/images\/team\/(indra|putri|viona|shein|lidiya-blacktop|hendy)\.webp"/.test(tag))
+const teamImgs = [...teamMain.matchAll(/<img\b[^>]*>/g)].map((m) => m[0]).filter((tag) => !/src="\/images\/team\/(indra|putri|viona|shein|lidiya-blacktop|hendy-studio)\.webp"/.test(tag))
 assert.ok(!teamImgs.some((tag) => /professionals|founder|coach/.test(tag)), 'Public coach photos remain held')
 const server = await createServer({server:{middlewareMode:true},appType:'custom',logLevel:'error'})
 try {

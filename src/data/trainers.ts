@@ -48,7 +48,7 @@ export const leadCoaches: LeadCoach[] = [
     name: 'Hendy',
     role: 'Pilates Coach',
     bio: 'Pilates coach with 4+ years of teaching experience and a background in personal training and martial arts. Mindful, controlled Pilates that builds strength, mobility and posture.',
-    photo: '/images/team/hendy.webp',
+    photo: '/images/team/hendy-studio.webp',
     photoAlt: 'Hendy, Pilates coach',
   },
 ]
