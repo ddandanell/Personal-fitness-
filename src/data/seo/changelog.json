@@ -6030,7 +6030,8 @@
     "clicks": 0,
     "position": 6.5
    },
-   "evaluateOn": "2027-01-30"
+   "evaluateOn": "2027-01-30",
+   "rollback": "git revert ecf21bd"
   },
   {
    "date": "2027-01-02",
@@ -6049,7 +6050,8 @@
     "clicks": null,
     "position": null
    },
-   "evaluateOn": "2027-01-30"
+   "evaluateOn": "2027-01-30",
+   "rollback": "git revert dbc40e7"
   }
  ]
 }
