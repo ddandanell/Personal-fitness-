@@ -6031,6 +6031,25 @@
     "position": 6.5
    },
    "evaluateOn": "2027-01-30"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "content-quality",
+   "page": "/resources/private-yoga-or-mat-pilates-choosing-a-home-session",
+   "primary": "private yoga or mat pilates",
+   "content": {
+    "old": "In Bali, Canggu, Seminyak, Sanur and Ubud are the Bali areas with travel included. Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request., while Travel is included across Canggu, Seminyak, Sanur and Ubud. Other areas on request.",
+    "new": "In Bali, travel is included in Canggu, Seminyak, Sanur and Ubud. For other areas, send the property address and we confirm travel in your written quote."
+   },
+   "reason": "Targeted defect fix: the location paragraph repeated the Bali travel coverage three times, joined by broken punctuation (\", while\"), and used banned \"Other areas on request\" wording. Replaced only that passage with one clear statement, preserving coverage and links. Title, meta, H1 and locked keywords unchanged.",
+   "baseline": {
+    "window": "2026-12-04..2026-12-31",
+    "source": "Search Console final returned no rows for this URL",
+    "impressions": null,
+    "clicks": null,
+    "position": null
+   },
+   "evaluateOn": "2027-01-30"
   }
  ]
 }
