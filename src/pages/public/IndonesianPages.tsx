@@ -688,7 +688,7 @@ export function IndonesianPropertyManagers() {
         ['Siapa yang membayar sesi tamu?', 'Untuk mitra komisi, tamu membayar kepada kami, lalu kami membayar komisi Anda setelah pembayaran tamu kami terima. Untuk mitra tarif net, Anda membayar tarif net yang disepakati dan menetapkan harga untuk tamu Anda.'],
         ['Apa yang bisa dipesan tamu?', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi di properti Anda.'],
         ['Apakah tim villa perlu mengatur jadwal?', 'Tidak harus. Tamu atau tim Anda bisa mengirim permintaan pemesanan. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
-        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.'],
+        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan perjalanan dalam penawaran tertulis.'],
         ['Bagaimana cara mulai?', 'Kirim nama perusahaan, jumlah villa dan area. Kami mengirim rate card dan ketentuan mitra secara tertulis.'],
       ])} />
       <Hero
@@ -718,7 +718,7 @@ export function IndonesianPropertyManagers() {
           <div className="sol-section-head">
             <p className="sol-eyebrow">Yang bisa dipesan tamu Anda</p>
             <h2>Sesi grup dan paket latihan personal</h2>
-            <p className="sol-lead">Perjalanan sudah termasuk di properti di Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.</p>
+            <p className="sol-lead">Perjalanan sudah termasuk di properti di Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan perjalanan dalam penawaran tertulis.</p>
           </div>
           <div className="sol-grid-2">
             <article className="sol-card">
@@ -744,7 +744,7 @@ export function IndonesianPropertyManagers() {
         ['Siapa yang membayar sesi tamu?', 'Untuk mitra komisi, tamu membayar kepada kami, lalu kami membayar komisi Anda setelah pembayaran tamu kami terima. Untuk mitra tarif net, Anda membayar tarif net yang disepakati dan menetapkan harga untuk tamu Anda.'],
         ['Apa yang bisa dipesan tamu?', 'Sesi grup hingga 10 tamu dan paket personal 3, 5 atau 10 sesi di properti Anda.'],
         ['Apakah tim villa perlu mengatur jadwal?', 'Tidak harus. Tamu atau tim Anda bisa mengirim permintaan pemesanan. Kami mengatur jadwal, peralatan, sesi dan pembayaran.'],
-        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.'],
+        ['Di area mana perjalanan tamu sudah termasuk?', 'Canggu, Seminyak, Sanur dan Ubud. Untuk area lain, kirim alamat properti dan kami konfirmasikan perjalanan dalam penawaran tertulis.'],
         ['Bagaimana cara mulai?', 'Kirim nama perusahaan, jumlah villa dan area. Kami mengirim rate card dan ketentuan mitra secara tertulis.'],
       ]} />
       <LinkBand eyebrow="Rate card" title="Dapatkan rate card untuk properti Anda" lead="Sebutkan perusahaan, jumlah villa atau properti dan area Anda. Kami mengirim rate card dan ketentuan mitra." links={[['/partner-terms', 'Ketentuan mitra']]} />

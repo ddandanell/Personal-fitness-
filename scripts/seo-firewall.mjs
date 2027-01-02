@@ -286,6 +286,7 @@ if (active301Count < 19) {
     const rel = path.relative(distDir, full)
     if (/planning note \d/i.test(text)) errors.push(`[Rule 8] Template "Planning note" text found in dist/${rel}`)
     if (/travel (fee|surcharge)s?\b/i.test(text)) errors.push(`[Rule 8] Travel-fee wording found in dist/${rel}`)
+    if (/biaya\s+(?:perjalanan|transportasi)\b/i.test(text)) errors.push(`[Rule 8] Indonesian travel-fee wording found in dist/${rel}`)
   }
 }
 

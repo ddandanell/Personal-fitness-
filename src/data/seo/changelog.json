@@ -6012,6 +6012,25 @@
    "primary": "how villa managers book guest fitness sessions",
    "reason": "Aligned payment wording with the new partner terms (both models), dropped the 30-day pilot, replaced 'coordinates/coordinator' with neutral wording, rephrased 'Other areas on request'. Also aligned /resources/how-villa-managers-add-wellness-revenue and partner payment lines in resourceBodies.",
    "rollback": "git revert c98a59b"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "content-rule",
+   "page": "/id/solusi/property-manager",
+   "primary": "mitra wellness pengelola properti bali",
+   "content": {
+    "old": "Untuk area lain, kirim alamat properti dan kami konfirmasikan biaya perjalanan dalam penawaran tertulis.",
+    "new": "Untuk area lain, kirim alamat properti dan kami konfirmasikan perjalanan dalam penawaran tertulis."
+   },
+   "reason": "Targeted content-rule fix: the 2027-01-01 partner-terms release (c98a59b) introduced Indonesian travel-fee wording in the body and FAQ (visible and JSON-LD). Removed only \"biaya\" to align with the English /solutions/property-managers page. Extended SEO firewall Rule 8 to Indonesian travel-fee wording. No broader rewrite; title, meta, H1 and locked keywords unchanged.",
+   "baseline": {
+    "window": "2026-12-04..2026-12-31",
+    "source": "Search Console final",
+    "impressions": 2,
+    "clicks": 0,
+    "position": 6.5
+   },
+   "evaluateOn": "2027-01-30"
   }
  ]
 }
